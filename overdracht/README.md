@@ -1,0 +1,19 @@
+# Overdracht naschoolse ICT
+
+## Pedagogische aanpak
+Het uitgangspunt is een praktische benadering. Start vanuit wat leerlingen graag doen; een eigen tekening, verhaal, personage of game wordt een vertrekpunt om programmeren begrijpelijk te maken. De docent helpt leerlingen hun ideeën op te delen in objecten, gebeurtenissen en acties. Ontwerpen en programmeren horen bij elkaar. Veiligheid, respect, zelfstandig werken en hulp vragen zijn onderdeel van de les, geen losstaand thema.
+
+De eerdere docent adviseerde een hands-on aanpak: theorie koppelen aan iets dat leerlingen meteen kunnen proberen. Houd de instap klein, toon één voorbeeld en bied verdieping aan wie verder wil. Gebruik bestaande apparatuur en gratis hulpmiddelen.
+
+## Leerlijn
+1. Kennismaken, klasafspraken, online veiligheid en digitale interesses.
+2. Scratch: sprite, blok, gebeurtenis, beweging, tekst, geluid.
+3. Een verhaal en een tekening ontleden in decor en onafhankelijke sprites.
+4. Begin met een startproject en één scène. Laat een sprite bewegen en een tweede reageren. Twijfel? Eén object is genoeg. Snellere leerlingen voegen interactie, kostuums of scènes toe.
+5. Zelfstandig inloggen, ZIP herkennen/uitpakken, een .sb3-bestand openen, werk opslaan.
+
+## Voor morgen / volgende lessen
+- Gebruik de drie PDF-presentaties om de route te tonen, en het fictieve voorbeeld in les 4 om een maakopdracht te demonstreren.
+- Laat leerlingen terugkijken op hun eerdere project via de schoolomgeving, als de school dit toestaat. Vraag wie het beheer van leerlingaccounts overneemt en hoe projecten bewaard worden. Deel geen wachtwoorden.
+- Mogelijk vervolg (voorstel): gebeurtenissen en interactie, herhaling, variabelen (score of aantal levens), `als`-voorwaarden en inzicht in data/datastructuren. Steeds koppelen aan een echte maakvraag.
+- De presentatiebibliotheek is optioneel voor docenten/agents die nieuwe visuele werkbladen willen maken.
