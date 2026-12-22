@@ -32,6 +32,13 @@ flowchart TD
   class AS image;
   class SC,OB object;
   class VIS output;
+  click START href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek" "Open op GitHub"
+  click VIS href "https://github.com/Winston435-dash/wilhelminaschool-ict/blob/main/bibliotheek/Cyberlab_Library.pptx" "Open op GitHub"
+  click CAT href "https://github.com/Winston435-dash/wilhelminaschool-ict/blob/main/bibliotheek/library.json" "Open op GitHub"
+  click SC href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek/scenes" "Open op GitHub"
+  click OB href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek/objects" "Open op GitHub"
+  click AS href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek/assets" "Open op GitHub"
+  click CLI href "https://github.com/Winston435-dash/wilhelminaschool-ict/blob/main/bibliotheek/cyberlab-library.py" "Open op GitHub"
 ```
 
 **Kleurenlegenda:** 🟣 paars = overzicht, catalogus en zoek-CLI; 🔵 cyaan = losse afbeeldingen; 🟪 violet = herbruikbare objecten en volledige scènes in JSON; 🟢 mintgroen = bewerkbare PowerPoint-galerij. De kleuren geven de rol van de bestanden aan, niet hun status.

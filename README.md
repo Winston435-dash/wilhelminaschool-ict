@@ -10,6 +10,8 @@ Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit nascho
 
 ### Mappenkaart — hoe zit het pakket in elkaar?
 
+**[Open de interactieve mappenkaart](https://winston435-dash.github.io/wilhelminaschool-ict/#bibliotheek)** — elke box opent de bijbehorende locatie op GitHub. De Mermaid-bron bevat ook de links; GitHub kan klikacties binnen ingesloten diagrammen beperken.
+
 Dit is de volledige mappenstructuur. De kleuren helpen onderscheid te maken tussen lesmateriaal, de herbruikbare bibliotheek, bronnen en de overdracht. Iedere map heeft een eigen README met uitleg. In de tabel onder de kaart staan directe links naar de belangrijkste ingangen.
 
 ```mermaid
@@ -41,6 +43,23 @@ flowchart TD
   class B,A,C,S library;
   class R resource;
   class O,G handover;
+  click ROOT href "https://github.com/Winston435-dash/wilhelminaschool-ict" "Open op GitHub"
+  click L href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen" "Open op GitHub"
+  click L1 href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/01-online-veiligheid" "Open op GitHub"
+  click L2 href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/02-scratch-cyberlab" "Open op GitHub"
+  click L3 href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/03-tekening-naar-sprite" "Open op GitHub"
+  click L4 href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/04-eigen-digitale-werelden" "Open op GitHub"
+  click L5 href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/05-zelfstandig-werken" "Open op GitHub"
+  click V href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/02-scratch-cyberlab/varianten" "Open op GitHub"
+  click I href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/02-scratch-cyberlab/illustraties" "Open op GitHub"
+  click E href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/04-eigen-digitale-werelden/voorbeeld" "Open op GitHub"
+  click B href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek" "Open op GitHub"
+  click A href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek/assets" "Open op GitHub"
+  click C href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek/objects" "Open op GitHub"
+  click S href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek/scenes" "Open op GitHub"
+  click R href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bronnen" "Open op GitHub"
+  click O href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/overdracht" "Open op GitHub"
+  click G href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/overdracht/galerij" "Open op GitHub"
 ```
 
 **Kleurenlegenda**
