@@ -1,5 +1,7 @@
 # Wilhelminaschool | ICT-leerlijn
 
+**[🌐 Open de ICT-leswebsite](https://winston435-dash.github.io/wilhelminaschool-ict/)**
+
 Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit naschoolse ICT-lessen in het najaar van 2026. De kern: leerlingen maken zelf digitale werelden vanuit hun eigen belangstelling. De lessen gebruiken gratis tools en bestaande schoolapparatuur. Een les duurt circa 75 minuten; pas de lengte aan de groep aan.
 
 ![Visuele samenvatting van de vijf stappen](overdracht/Wilhelminaschool-ICT-leerlijn.png)
