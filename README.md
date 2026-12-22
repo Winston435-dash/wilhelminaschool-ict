@@ -8,6 +8,8 @@ Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit nascho
 
 ## Start hier
 
+**Snel naar:** [Mappenkaart](#mappenkaart--hoe-zit-het-pakket-in-elkaar) · [Lesmateriaal](#een-kijkje-in-het-lesmateriaal) · [Digitale geletterdheid](#doorlopende-lijn-digitale-geletterdheid) · [Cyberlab-bibliotheek](#herbruikbare-cyberlab-bibliotheek) · [Werken met een AI-agent](#verder-bouwen-met-een-ai-agent)
+
 ### Mappenkaart — hoe zit het pakket in elkaar?
 
 **[Open de interactieve mappenkaart](https://winston435-dash.github.io/wilhelminaschool-ict/#bibliotheek)** — elke box opent de bijbehorende locatie op GitHub. De Mermaid-bron bevat ook de links; GitHub kan klikacties binnen ingesloten diagrammen beperken.
@@ -97,6 +99,29 @@ flowchart TD
 
 Iedere lesmap bevat een docenthandleiding en agentinstructies. Sommige bevatten ook de **bewerkbare PowerPoint-presentatie en PDF**. De Scratch-les bevat extra PowerPoint-varianten en illustraties. Voor weergave zoals ontworpen zijn de PDF’s beschikbaar; de PowerPoint-export gebruikt Inter en DejaVu Sans. De datum van oorspronkelijk materiaal is de aanmaakdatum, niet noodzakelijk de datum waarop elke opdracht volledig is uitgevoerd.
 
+## Een kijkje in het lesmateriaal
+
+### Presentaties (PDF en PowerPoint)
+
+De drie definitieve PDF-presentaties staan hieronder met een preview van hun eerste dia. Klik op de thumbnail om de volledige PDF te openen. In de lesmappen vind je daarnaast de bewerkbare PowerPoints.
+
+| Online veiligheid | Scratch Cyberlab | Zelfstandig werken |
+| :---: | :---: | :---: |
+| [![Les 1 · Online veiligheid — open PDF](lessen/01-online-veiligheid/Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch-thumbnail.png)](lessen/01-online-veiligheid/Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch.pdf)<br>**Les 1 · Online veiligheid** · 4 dia’s | [![Les 2 · Scratch Cyberlab — open PDF](lessen/02-scratch-cyberlab/Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable-thumbnail.png)](lessen/02-scratch-cyberlab/Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.pdf)<br>**Les 2 · Scratch Cyberlab** · 11 dia’s | [![Les 5 · Zelfstandig werken — open PDF](lessen/05-zelfstandig-werken/les-5-inloggen-en-zip-thumbnail.png)](lessen/05-zelfstandig-werken/les-5-inloggen-en-zip.pdf)<br>**Les 5 · Zelfstandig werken** · 6 dia’s |
+
+### Video’s voor les 3 en 4
+
+Klik op de originele thumbnail om de video op YouTube te openen. In het [lesportaal](https://winston435-dash.github.io/wilhelminaschool-ict/#videos) kun je de video’s ook direct afspelen.
+
+| [Les 3 – Van tekening naar sprite](lessen/03-tekening-naar-sprite/) | [Les 4 – Eigen digitale werelden](lessen/04-eigen-digitale-werelden/) |
+| :---: | :---: |
+| [![Beginners Guide To Scratch](https://i.ytimg.com/vi/D-nW4jvzRr8/hqdefault.jpg)](https://www.youtube.com/watch?v=D-nW4jvzRr8)<br>**Beginners Guide To Scratch** · 15:38 · EN | [![Bestuurbare auto](https://i.ytimg.com/vi/kc5MlWUMqn4/hqdefault.jpg)](https://www.youtube.com/watch?v=kc5MlWUMqn4)<br>**Bestuurbare auto** · 10:29 · NL |
+| [![Wilde dieren challenge](https://i.ytimg.com/vi/zhwT10JBnRk/hqdefault.jpg)](https://www.youtube.com/watch?v=zhwT10JBnRk)<br>**Wilde dieren** · 2:19 · NL | [![Doolhof](https://i.ytimg.com/vi/bHEvDrl7Qn0/hqdefault.jpg)](https://www.youtube.com/watch?v=bHEvDrl7Qn0)<br>**Doolhof** · 5:43 · NL |
+
+### Zelf proberen: Scratch-project
+
+[Open de voorbeeldmap](lessen/04-eigen-digitale-werelden/voorbeeld/): een fictief startproject (`START.sb3`), de uitgewerkte demo (`DEMO.sb3`) en een leerlingopdracht. Het is nieuw oefenmateriaal, niet een openbaar leerlingproject.
+
 ## Doorlopende lijn: digitale geletterdheid
 
 Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekken over **besturingssystemen** (Microsoft, Apple, Linux), **open en closed source**, transparantie en digitale veiligheid. Aan de hand van Minecraft legde de docent uit hoe mensen samen aan softwareprojecten kunnen bouwen op GitHub, en hoe gemeenschappen rond technologie kennis delen, bijvoorbeeld op Discord.
@@ -111,30 +136,11 @@ Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekke
 
 [Arnis — de open-source repository](https://github.com/louis-e/arnis) zet kaart- en hoogtegegevens om naar Minecraft-werelden met echte straten, wijken en gebouwen. Een concreet voorbeeld van hoe samenwerken, open data en creativiteit samenkomen. De [uitgebreide uitleg](overdracht/digitale-geletterdheid.md) plaatst het project in de pedagogische context.
 
-
-## Een kijkje in het lesmateriaal
-
-De drie definitieve PDF-presentaties staan hieronder met een preview van hun eerste dia. Klik op de thumbnail om de volledige PDF te openen. In de lesmappen vind je daarnaast de bewerkbare PowerPoints.
-
-| Online veiligheid | Scratch Cyberlab | Zelfstandig werken |
-| :---: | :---: | :---: |
-| [![Les 1 · Online veiligheid — open PDF](lessen/01-online-veiligheid/Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch-thumbnail.png)](lessen/01-online-veiligheid/Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch.pdf)<br>**Les 1 · Online veiligheid** · 4 dia’s | [![Les 2 · Scratch Cyberlab — open PDF](lessen/02-scratch-cyberlab/Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable-thumbnail.png)](lessen/02-scratch-cyberlab/Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.pdf)<br>**Les 2 · Scratch Cyberlab** · 11 dia’s | [![Les 5 · Zelfstandig werken — open PDF](lessen/05-zelfstandig-werken/les-5-inloggen-en-zip-thumbnail.png)](lessen/05-zelfstandig-werken/les-5-inloggen-en-zip.pdf)<br>**Les 5 · Zelfstandig werken** · 6 dia’s |
-
-### De Cyberlab-beeldtaal
+## Herbruikbare Cyberlab-bibliotheek
 
 ![Cyberlab: een robot die kinderen helpt met creatief programmeren](lessen/02-scratch-cyberlab/illustraties/slide-2.png)
 
-De bewerkbare [vormgevingsbibliotheek](bibliotheek/) en [losse illustraties](lessen/02-scratch-cyberlab/illustraties/) zijn beschikbaar om op deze stijl voort te bouwen.
-
-## Video’s voor les 3 en 4
-
-Klik op de originele thumbnail om de video op YouTube te openen. In het [lesportaal](https://winston435-dash.github.io/wilhelminaschool-ict/#videos) kun je de video’s ook direct afspelen.
-
-| [Les 3 – Van tekening naar sprite](lessen/03-tekening-naar-sprite/) | [Les 4 – Eigen digitale werelden](lessen/04-eigen-digitale-werelden/) |
-| :---: | :---: |
-| [![Beginners Guide To Scratch](https://i.ytimg.com/vi/D-nW4jvzRr8/hqdefault.jpg)](https://www.youtube.com/watch?v=D-nW4jvzRr8)<br>**Beginners Guide To Scratch** · 15:38 · EN | [![Bestuurbare auto](https://i.ytimg.com/vi/kc5MlWUMqn4/hqdefault.jpg)](https://www.youtube.com/watch?v=kc5MlWUMqn4)<br>**Bestuurbare auto** · 10:29 · NL |
-| [![Wilde dieren challenge](https://i.ytimg.com/vi/zhwT10JBnRk/hqdefault.jpg)](https://www.youtube.com/watch?v=zhwT10JBnRk)<br>**Wilde dieren** · 2:19 · NL | [![Doolhof](https://i.ytimg.com/vi/bHEvDrl7Qn0/hqdefault.jpg)](https://www.youtube.com/watch?v=bHEvDrl7Qn0)<br>**Doolhof** · 5:43 · NL |
-
+De [PowerPoint-objectbibliotheek](bibliotheek/Cyberlab_Library.pptx) bevat elf scènes. De bewerkbare [vormgevingsbibliotheek](bibliotheek/) en [losse illustraties](lessen/02-scratch-cyberlab/illustraties/) zijn beschikbaar om op deze stijl voort te bouwen.
 
 ## Verder bouwen met een AI-agent
 
