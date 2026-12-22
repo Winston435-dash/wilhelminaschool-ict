@@ -20,3 +20,10 @@
 | 35–40 | Werk opslaan. |
 
 **Minimum:** één bewegend object. **Basis:** twee sprites bewegen of antwoorden. **Extra:** wijzig zinnen, voeg een geluid of een herhaalblok toe. Laat de overige tijd opstarten, oefenen en werk bespreken. Het fictieve start- en demoproject is op bestandsniveau gecontroleerd; testen in de Scratch-editor blijft aanbevolen voor de eerste les.
+
+## Videotutorials
+
+- [Bestuurbare auto (#3)](https://www.youtube.com/watch?v=kc5MlWUMqn4) — DigiSkillsNL · 10:29 · NL. Bestuur een object en experimenteer met interactie.
+- [Doolhof (#5.1)](https://www.youtube.com/watch?v=bHEvDrl7Qn0) — DigiSkillsNL · 5:43 · NL. Maak een doolhofspel en oefen met de opbouw van een speelwereld.
+
+[Speel de video’s af in het lesportaal](https://winston435-dash.github.io/wilhelminaschool-ict/#videos).

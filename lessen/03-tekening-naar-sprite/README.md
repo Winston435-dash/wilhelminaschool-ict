@@ -14,3 +14,10 @@
 | 70–75 | Vertel welk onderdeel je bewust los hebt gehouden. |
 
 **Minimum:** één los object. **Basis:** twee onafhankelijke sprites. **Extra:** meerdere houdingen of een eigen scène. Combineer kleine decoratieve details; bewaar belangrijke objecten apart. Deel alleen eigen werk met toestemming via de afgesproken schoolomgeving.
+
+## Videotutorials
+
+- [Beginners Guide To Scratch (VERY Simple)](https://www.youtube.com/watch?v=D-nW4jvzRr8) — ZonxScratch · 15:38 · EN. Introductie tot Scratch, sprites, codeblokken en een eenvoudig spel.
+- [Wilde dieren – challenge (#4)](https://www.youtube.com/watch?v=zhwT10JBnRk) — DigiSkillsNL · 2:19 · NL. Een korte creatieve uitdaging na de basis van Scratch.
+
+[Speel de video’s af in het lesportaal](https://winston435-dash.github.io/wilhelminaschool-ict/#videos).

@@ -79,6 +79,10 @@ De drie definitieve PDF-presentaties staan hieronder met een preview van hun eer
 
 De bewerkbare [vormgevingsbibliotheek](bibliotheek/) en [losse illustraties](lessen/02-scratch-cyberlab/illustraties/) zijn beschikbaar om op deze stijl voort te bouwen.
 
+## Video’s voor les 3 en 4
+
+Bekijk de vier Scratch-videotutorials in het [lesportaal](https://winston435-dash.github.io/wilhelminaschool-ict/#videos) of open de links bij [les 3](lessen/03-tekening-naar-sprite/) en [les 4](lessen/04-eigen-digitale-werelden/).
+
 ## Verder bouwen met een AI-agent
 
 Stuur deze repositorylink naar je AI-assistent en gebruik bijvoorbeeld:
