@@ -81,7 +81,13 @@ De bewerkbare [vormgevingsbibliotheek](bibliotheek/) en [losse illustraties](les
 
 ## Video’s voor les 3 en 4
 
-Bekijk de vier Scratch-videotutorials in het [lesportaal](https://winston435-dash.github.io/wilhelminaschool-ict/#videos) of open de links bij [les 3](lessen/03-tekening-naar-sprite/) en [les 4](lessen/04-eigen-digitale-werelden/).
+Klik op de originele thumbnail om de video op YouTube te openen. In het [lesportaal](https://winston435-dash.github.io/wilhelminaschool-ict/#videos) kun je de video’s ook direct afspelen.
+
+| [Les 3 – Van tekening naar sprite](lessen/03-tekening-naar-sprite/) | [Les 4 – Eigen digitale werelden](lessen/04-eigen-digitale-werelden/) |
+| :---: | :---: |
+| [![Beginners Guide To Scratch](https://i.ytimg.com/vi/D-nW4jvzRr8/hqdefault.jpg)](https://www.youtube.com/watch?v=D-nW4jvzRr8)<br>**Beginners Guide To Scratch** · 15:38 · EN | [![Bestuurbare auto](https://i.ytimg.com/vi/kc5MlWUMqn4/hqdefault.jpg)](https://www.youtube.com/watch?v=kc5MlWUMqn4)<br>**Bestuurbare auto** · 10:29 · NL |
+| [![Wilde dieren challenge](https://i.ytimg.com/vi/zhwT10JBnRk/hqdefault.jpg)](https://www.youtube.com/watch?v=zhwT10JBnRk)<br>**Wilde dieren** · 2:19 · NL | [![Doolhof](https://i.ytimg.com/vi/bHEvDrl7Qn0/hqdefault.jpg)](https://www.youtube.com/watch?v=bHEvDrl7Qn0)<br>**Doolhof** · 5:43 · NL |
+
 
 ## Verder bouwen met een AI-agent
 
