@@ -64,6 +64,9 @@ flowchart TD
   class E,F community;
 ```
 
+**Kleurenlegenda:** 🟪 violet = de digitale leefwereld; 🔵 cyaan = technologie en broncode; 🟢 mintgroen = veiligheid en digitale zelfstandigheid; 🩷 roze = samenwerken en gemeenschappen.
+
+
 ## Werkvorm voor de opvolgende docent (voorstel)
 
 Gebruik desgewenst 5–10 minuten van het lesbegin voor één vraag, zonder de maakopdracht te verdringen:

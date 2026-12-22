@@ -43,6 +43,17 @@ flowchart TD
   class O,G handover;
 ```
 
+**Kleurenlegenda**
+
+| Kleur | Betekenis |
+|---|---|
+| 🟣 Paars (startpunt) | Hoofdmap en centrale instructies: README + AGENTS. |
+| 🔵 Cyaan / blauwgroen | Lesmappen, presentaties, opdrachten en oefenmateriaal. |
+| 🟪 Violet | Herbruikbare Cyberlab-bibliotheek: assets, objects en scenes. |
+| 🟢 Mintgroen | Bronnen, tools en vervolgideeën. |
+| 🩷 Roze | Overdracht voor de docent en visuele voorbeelden. |
+
+
 | Ik wil… | Ga naar |
 |---|---|
 | De lessen bekijken of aanpassen | [lessen/](lessen/) |

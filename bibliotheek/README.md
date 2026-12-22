@@ -34,6 +34,9 @@ flowchart TD
   class VIS output;
 ```
 
+**Kleurenlegenda:** 🟣 paars = overzicht, catalogus en zoek-CLI; 🔵 cyaan = losse afbeeldingen; 🟪 violet = herbruikbare objecten en volledige scènes in JSON; 🟢 mintgroen = bewerkbare PowerPoint-galerij. De kleuren geven de rol van de bestanden aan, niet hun status.
+
+
 De stippellijnen betekenen conceptueel hergebruik, **geen automatische import**. De JSON-bestanden wijzigen de presentatie niet vanzelf. Voor visueel kopiëren open je de PowerPoint-galerij; een agent kan de JSON en catalogus inspecteren als referentie.
 
 ## Contents
