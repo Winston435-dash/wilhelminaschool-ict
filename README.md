@@ -2,6 +2,8 @@
 
 Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit naschoolse ICT-lessen in het najaar van 2026. De kern: leerlingen maken zelf digitale werelden vanuit hun eigen belangstelling. De lessen gebruiken gratis tools en bestaande schoolapparatuur. Een les duurt circa 75 minuten; pas de lengte aan de groep aan.
 
+![Visuele samenvatting van de vijf stappen](overdracht/Wilhelminaschool-ICT-leerlijn.png)
+
 ## Start hier
 
 - [Overdracht voor de docent](overdracht/README.md): aanpak, werkvormen, aandachtspunten en een route voor het vervolg.
