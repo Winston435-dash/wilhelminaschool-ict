@@ -20,4 +20,3 @@ Zie [technologie, openheid en gemeenschappen](digitale-geletterdheid.md) voor de
 - Gebruik de drie PDF-presentaties om de route te tonen, en het fictieve voorbeeld in les 4 om een maakopdracht te demonstreren.
 - Laat leerlingen terugkijken op hun eerdere project via de schoolomgeving, als de school dit toestaat. Vraag wie het beheer van leerlingaccounts overneemt en hoe projecten bewaard worden. Deel geen wachtwoorden.
 - Mogelijk vervolg (voorstel): gebeurtenissen en interactie, herhaling, variabelen (score of aantal levens), `als`-voorwaarden en inzicht in data/datastructuren. Steeds koppelen aan een echte maakvraag.
-- De presentatiebibliotheek is optioneel voor docenten/agents die nieuwe visuele werkbladen willen maken.

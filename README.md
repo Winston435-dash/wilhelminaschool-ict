@@ -8,19 +8,18 @@ Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit nascho
 
 ## Start hier
 
-**Snel naar:** [Mappenkaart](#mappenkaart--hoe-zit-het-pakket-in-elkaar) · [Lesmateriaal](#een-kijkje-in-het-lesmateriaal) · [Digitale geletterdheid](#doorlopende-lijn-digitale-geletterdheid) · [Cyberlab-bibliotheek](#herbruikbare-cyberlab-bibliotheek) · [Werken met een AI-agent](#verder-bouwen-met-een-ai-agent)
+**Snel naar:** [Mappenkaart](#mappenkaart--hoe-zit-het-pakket-in-elkaar) · [Lesmateriaal](#een-kijkje-in-het-lesmateriaal) · [Digitale geletterdheid](#doorlopende-lijn-digitale-geletterdheid) · [Werken met een AI-agent](#verder-bouwen-met-een-ai-agent)
 
 ### Mappenkaart — hoe zit het pakket in elkaar?
 
-**[Open de interactieve mappenkaart](https://winston435-dash.github.io/wilhelminaschool-ict/#bibliotheek)** — elke box opent de bijbehorende locatie op GitHub. De Mermaid-bron bevat ook de links; GitHub kan klikacties binnen ingesloten diagrammen beperken.
+**[Open de interactieve mappenkaart](https://winston435-dash.github.io/wilhelminaschool-ict/#interactieve-mappenkaart)** — elk onderdeel opent de bijbehorende locatie op GitHub. De Mermaid-bron bevat ook de links; GitHub kan klikacties binnen ingesloten diagrammen beperken.
 
-Dit is de volledige mappenstructuur. De kleuren helpen onderscheid te maken tussen lesmateriaal, de herbruikbare bibliotheek, bronnen en de overdracht. Iedere map heeft een eigen README met uitleg. In de tabel onder de kaart staan directe links naar de belangrijkste ingangen.
+Dit is de volledige mappenstructuur. De kleuren helpen onderscheid te maken tussen lesmateriaal, bronnen en de overdracht. Iedere map heeft een eigen README met uitleg. In de tabel onder de kaart staan directe links naar de belangrijkste ingangen.
 
 ```mermaid
 flowchart TD
   ROOT["wilhelminaschool-ict/<br/>Startpunt: README + AGENTS"]
   ROOT --> L["lessen/<br/>Lesplannen en lesbestanden"]
-  ROOT --> B["bibliotheek/<br/>Herbruikbare Cyberlab-vormgeving"]
   ROOT --> R["bronnen/<br/>Tools en vervolgideeën"]
   ROOT --> O["overdracht/<br/>Docentstart en visuele samenvatting"]
   L --> L1["01-online-veiligheid/<br/>Afspraken, veiligheid, presentatie"]
@@ -31,18 +30,13 @@ flowchart TD
   L2 --> V["varianten/<br/>Alternatieve presentaties"]
   L2 --> I["illustraties/<br/>Losse lesbeelden"]
   L4 --> E["voorbeeld/<br/>Fictieve SB3-projecten en opdracht"]
-  B --> A["assets/<br/>Bronafbeeldingen"]
-  B --> C["objects/<br/>51 bewerkbare componenten"]
-  B --> S["scenes/<br/>11 volledige composities"]
   O --> G["galerij/<br/>Voorbeelden van lesdia's"]
   classDef root fill:#5b317f,stroke:#b88cff,color:#fff;
   classDef lesson fill:#103c51,stroke:#46dceb,color:#fff;
-  classDef library fill:#492b64,stroke:#bd8cff,color:#fff;
   classDef resource fill:#184f45,stroke:#72e8be,color:#fff;
   classDef handover fill:#643751,stroke:#ff99bd,color:#fff;
   class ROOT root;
   class L,L1,L2,L3,L4,L5,V,I,E lesson;
-  class B,A,C,S library;
   class R resource;
   class O,G handover;
   click ROOT href "https://github.com/Winston435-dash/wilhelminaschool-ict" "Open op GitHub"
@@ -55,10 +49,6 @@ flowchart TD
   click V href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/02-scratch-cyberlab/varianten" "Open op GitHub"
   click I href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/02-scratch-cyberlab/illustraties" "Open op GitHub"
   click E href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/04-eigen-digitale-werelden/voorbeeld" "Open op GitHub"
-  click B href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek" "Open op GitHub"
-  click A href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek/assets" "Open op GitHub"
-  click C href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek/objects" "Open op GitHub"
-  click S href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bibliotheek/scenes" "Open op GitHub"
   click R href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bronnen" "Open op GitHub"
   click O href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/overdracht" "Open op GitHub"
   click G href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/overdracht/galerij" "Open op GitHub"
@@ -70,7 +60,6 @@ flowchart TD
 |---|---|
 | 🟣 Paars (startpunt) | Hoofdmap en centrale instructies: README + AGENTS. |
 | 🔵 Cyaan / blauwgroen | Lesmappen, presentaties, opdrachten en oefenmateriaal. |
-| 🟪 Violet | Herbruikbare Cyberlab-bibliotheek: assets, objects en scenes. |
 | 🟢 Mintgroen | Bronnen, tools en vervolgideeën. |
 | 🩷 Roze | Overdracht voor de docent en visuele voorbeelden. |
 
@@ -80,7 +69,7 @@ flowchart TD
 | De lessen bekijken of aanpassen | [lessen/](lessen/) |
 | Eén presentatie openen op een andere computer | [Les 1](lessen/01-online-veiligheid/), [Les 2](lessen/02-scratch-cyberlab/) of [Les 5](lessen/05-zelfstandig-werken/); open de PDF of bewerk de PowerPoint (.pptx). |
 | Een Scratch-opdracht voordoen | [voorbeeld/](lessen/04-eigen-digitale-werelden/voorbeeld/) |
-| Zelf nieuwe illustraties of kaarten maken | [bibliotheek/](bibliotheek/) en [illustraties/](lessen/02-scratch-cyberlab/illustraties/) |
+| Zelf nieuwe illustraties of kaarten maken | [illustraties/](lessen/02-scratch-cyberlab/illustraties/) |
 | Een AI-agent verder laten bouwen | [AGENTS.md](AGENTS.md) en de AGENTS.md in de gekozen lesmap |
 | De achtergrond en volgende stappen begrijpen | [overdracht/](overdracht/) en [bronnen/](bronnen/) |
 
@@ -95,7 +84,6 @@ flowchart TD
 - [Les 4 — Eigen digitale werelden](lessen/04-eigen-digitale-werelden/README.md): startproject, testen en differentiatie.
 - [Les 5 — Zelfstandig werken](lessen/05-zelfstandig-werken/README.md): inloggen, bestanden uitpakken, Scratch-projecten openen en opslaan.
 - [Bronnen en vervolgideeën](bronnen/README.md).
-- [Cyberlab-objectbibliotheek](bibliotheek/README.md): bewerkbare vormgeving en 51 herbruikbare componenten.
 
 Iedere lesmap bevat een docenthandleiding en agentinstructies. Sommige bevatten ook de **bewerkbare PowerPoint-presentatie en PDF**. De Scratch-les bevat extra PowerPoint-varianten en illustraties. Voor weergave zoals ontworpen zijn de PDF’s beschikbaar; de PowerPoint-export gebruikt Inter en DejaVu Sans. De datum van oorspronkelijk materiaal is de aanmaakdatum, niet noodzakelijk de datum waarop elke opdracht volledig is uitgevoerd.
 
@@ -135,12 +123,6 @@ Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekke
 [![Arnis maakt echte plaatsen in Minecraft](https://i.ytimg.com/vi/kyWeV-o1hDE/hqdefault.jpg)](https://www.youtube.com/watch?v=kyWeV-o1hDE)
 
 [Arnis — de open-source repository](https://github.com/louis-e/arnis) zet kaart- en hoogtegegevens om naar Minecraft-werelden met echte straten, wijken en gebouwen. Een concreet voorbeeld van hoe samenwerken, open data en creativiteit samenkomen. De [uitgebreide uitleg](overdracht/digitale-geletterdheid.md) plaatst het project in de pedagogische context.
-
-## Herbruikbare Cyberlab-bibliotheek
-
-![Cyberlab: een robot die kinderen helpt met creatief programmeren](lessen/02-scratch-cyberlab/illustraties/slide-2.png)
-
-De [PowerPoint-objectbibliotheek](bibliotheek/Cyberlab_Library.pptx) bevat elf scènes. De bewerkbare [vormgevingsbibliotheek](bibliotheek/) en [losse illustraties](lessen/02-scratch-cyberlab/illustraties/) zijn beschikbaar om op deze stijl voort te bouwen.
 
 ## Verder bouwen met een AI-agent
 
