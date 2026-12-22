@@ -5,6 +5,7 @@ Ondersteun een docent die naschoolse ICT-lessen voor groep 6–8 voorbereidt. We
 
 ## Werkwijze
 - Lees README.md, overdracht/README.md en de relevante lesmap. Behoud bestaande presentaties en voeg nieuw materiaal in een eigen map toe.
+- Lees ook `overdracht/digitale-geletterdheid.md`: verbind korte informele gesprekken over technologie, open source, veiligheid en gemeenschappen met de maakles. Presenteer open source niet als automatisch veilig; Minecraft is een analogie voor samenwerken. Discord is alleen een illustratief gespreksonderwerp, geen account of verplichte dienst voor minderjarige leerlingen.
 - Schrijf in eenvoudig Nederlands, met concrete voorbeelden. Eén concept per stap; korte uitleg, samen voordoen, zelf doen, testen en reflecteren.
 - Circa 75 minuten, budget €0; geen nieuwe abonnementen of leerlingaccounts nodig. Gebruik Scratch en andere bestaande gratis hulpmiddelen na controle van beschikbaarheid en schoolbeleid.
 - Lever per nieuwe les: `README.md` (doel, benodigdheden, tijdsindeling, stappen), `AGENTS.md` voor lescontext, een korte leerlingopdracht, minimum/basis/extra en een observeerbare eindcheck. Voeg als zinvol een bewerkbare presentatie en PDF toe.

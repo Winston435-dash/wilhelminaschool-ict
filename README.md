@@ -19,6 +19,14 @@ Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit nascho
 
 Iedere lesmap bevat een docenthandleiding en agentinstructies. Sommige bevatten ook de **bewerkbare PowerPoint-presentatie en PDF**. De Scratch-les bevat extra PowerPoint-varianten en illustraties. Voor weergave zoals ontworpen zijn de PDF’s beschikbaar; de PowerPoint-export gebruikt Inter en DejaVu Sans. De datum van oorspronkelijk materiaal is de aanmaakdatum, niet noodzakelijk de datum waarop elke opdracht volledig is uitgevoerd.
 
+## Doorlopende lijn: digitale geletterdheid
+
+Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekken over **besturingssystemen** (Microsoft, Apple, Linux), **open en closed source**, transparantie en digitale veiligheid. Aan de hand van Minecraft legde de docent uit hoe mensen samen aan softwareprojecten kunnen bouwen op GitHub, en hoe gemeenschappen rond technologie kennis delen, bijvoorbeeld op Discord.
+
+![Digitale geletterdheid in beeld: besturingssystemen, broncode, veiligheid en samenwerken](overdracht/digitale-geletterdheid.png)
+
+[Lees de pedagogische benadering en het begrippenoverzicht](overdracht/digitale-geletterdheid.md). Dit is geen aparte zesde les: het is de verbindende context bij de bestaande maaklessen.
+
 ## Mappenkaart — hoe zit het pakket in elkaar?
 
 Dit is de volledige mappenstructuur. De kleuren helpen onderscheid te maken tussen lesmateriaal, de herbruikbare bibliotheek, bronnen en de overdracht. Iedere map heeft een eigen README met uitleg. In de tabel onder de kaart staan directe links naar de belangrijkste ingangen.

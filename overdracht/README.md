@@ -5,6 +5,10 @@ Het uitgangspunt is een praktische benadering. Start vanuit wat leerlingen graag
 
 De eerdere docent adviseerde een hands-on aanpak: theorie koppelen aan iets dat leerlingen meteen kunnen proberen. Houd de instap klein, toon één voorbeeld en bied verdieping aan wie verder wil. Gebruik bestaande apparatuur en gratis hulpmiddelen.
 
+## Doorlopend thema: digitale geletterdheid
+
+Zie [technologie, openheid en gemeenschappen](digitale-geletterdheid.md) voor de informele lesgesprekken over besturingssystemen, open source, veiligheid, GitHub en Minecraft als herkenbare analogie. Dit is een doorlopende pedagogische benadering, geen aparte les.
+
 ## Leerlijn
 1. Kennismaken, klasafspraken, online veiligheid en digitale interesses.
 2. Scratch: sprite, blok, gebeurtenis, beweging, tekst, geluid.
