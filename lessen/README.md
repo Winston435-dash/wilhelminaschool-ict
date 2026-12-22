@@ -1,6 +1,6 @@
 # Lessen
 
-De vijf lessen vormen een leerlijn van digitale veiligheid naar zelfstandig maken. Per les vind je een handleiding (`README.md`) en instructies voor een AI-assistent (`AGENTS.md`). Sommige mappen hebben PDF/OmaShow-bestanden of aanvullende voorbeelden.
+De vijf lessen vormen een leerlijn van digitale veiligheid naar zelfstandig maken. Per les vind je een handleiding (`README.md`) en instructies voor een AI-assistent (`AGENTS.md`). Sommige mappen hebben PDF/PowerPoint-bestanden of aanvullende voorbeelden.
 
 1. [Online veiligheid](01-online-veiligheid/)
 2. [Scratch Cyberlab](02-scratch-cyberlab/)

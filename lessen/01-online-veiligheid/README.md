@@ -2,7 +2,7 @@
 
 **Doel:** kennismaken, afspraken, herkennen van onveilige online situaties, ideeën voor een digitaal maakproject verzamelen. Groep 6–8; circa 75 minuten als werkvormvoorstel.
 
-[Presentatie (PDF)](Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch.pdf) · [Bewerkbaar (OmaShow)](Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch.omashow)
+[Presentatie (PDF)](Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch.pdf) · [Bewerkbaar (PowerPoint)](Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch.pptx)
 
 | Tijd | Activiteit |
 |---|---|

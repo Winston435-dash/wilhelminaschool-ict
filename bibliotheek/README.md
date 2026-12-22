@@ -1,6 +1,6 @@
 # Cyberlab — herbruikbare objectbibliotheek
 
-An editable OmaShow library extracted from the completed Wilhelminaschool Scratch Cyberlab deck. The source presentation is preserved unchanged; `Cyberlab_Library.omashow` is an independent copy suitable for browsing/copying objects in OmaShow. All 11 original scenes remain editable, including their native shapes, paths, text and embedded images.
+An editable PowerPoint library exported from the completed Wilhelminaschool Scratch Cyberlab deck. The source presentation is preserved unchanged; `Cyberlab_Library.pptx` is an independent copy suitable for browsing/copying objects in PowerPoint. The 11-slide PowerPoint export contains editable shapes, text, images and speaker notes. The original source remains private on the author’s computer. The scene and object JSON files retain their native OmaShow-oriented format.
 
 
 ## In één oogopslag
@@ -9,13 +9,13 @@ Zie de bibliotheek als een bouwdoos:
 - [assets/](assets/): de losse beeldbestanden, zoals een robot, achtergrond of schermafbeelding. Denk aan de **grondstoffen**.
 - [objects/](objects/): bewerkbare groepen in JSON, bijvoorbeeld een leskaart met tekst, kader en vormen. Denk aan **bouwstenen**.
 - [scenes/](scenes/): een volledige dialay-out in JSON met de plaatsing van meerdere objecten. Denk aan een **gebouwd lesbeeld**.
-- [Cyberlab_Library.omashow](Cyberlab_Library.omashow): de kant-en-klare bewerkbare galerij; de eenvoudigste route voor een docent.
+- [Cyberlab_Library.pptx](Cyberlab_Library.pptx): de kant-en-klare bewerkbare galerij; de eenvoudigste route voor een docent.
 - [library.json](library.json): de catalogus met titels, ID's en verwijzingen naar de bestanden. De CLI leest deze index.
 
 ```mermaid
 flowchart TD
   START["BIBLIOTHEEK<br/>README + AGENTS"]
-  START --> VIS["Cyberlab_Library.omashow<br/>Open en kopieer dia's"]
+  START --> VIS["Cyberlab_Library.pptx<br/>Open en kopieer dia's"]
   START --> CAT["library.json<br/>Catalogus voor zoeken"]
   CAT --> SC["scenes/<br/>11 volledige composities"]
   CAT --> OB["objects/<br/>51 componentbundels"]
@@ -34,11 +34,11 @@ flowchart TD
   class VIS output;
 ```
 
-De stippellijnen betekenen conceptueel hergebruik, **geen automatische import**. De JSON-bestanden wijzigen de presentatie niet vanzelf. Voor visueel kopiëren open je de OmaShow-galerij; een agent kan de JSON en catalogus inspecteren als referentie.
+De stippellijnen betekenen conceptueel hergebruik, **geen automatische import**. De JSON-bestanden wijzigen de presentatie niet vanzelf. Voor visueel kopiëren open je de PowerPoint-galerij; een agent kan de JSON en catalogus inspecteren als referentie.
 
 ## Contents
 
-- `Cyberlab_Library.omashow` — editable 11-slide gallery/deck.
+- `Cyberlab_Library.pptx` — editable 11-slide gallery/deck.
 - `scenes/` — slide-by-slide JSON snapshots with all object `id` fields removed and group references normalized.
 - `objects/` — 51 editable grouped component bundles (repeated full-slide background/HUD groups are excluded).
 - `assets/` — media assets referenced by the editable deck.
@@ -56,8 +56,8 @@ De stippellijnen betekenen conceptueel hergebruik, **geen automatische import**.
 ./cyberlab-library.py add "My Badge" --from badge.json --category badges
 ```
 
-`add` accepts either a JSON array of OmaShow objects or `{"objects": [...]}` and strips `id` properties recursively before storing it. `show` prints the complete JSON definition. To use/edit complete compositions visually, open `Cyberlab_Library.omashow` in OmaShow and copy the desired objects or slide into your deck; the JSON snapshots are portable reference/data bundles and do not by themselves alter a deck.
+`add` accepts either a JSON array of OmaShow objects or `{"objects": [...]}` and strips `id` properties recursively before storing it. `show` prints the complete JSON definition. To use/edit complete compositions visually, open `Cyberlab_Library.pptx` in PowerPoint and copy the desired objects or slide into your deck; the JSON snapshots are portable reference/data bundles and do not by themselves alter a deck.
 
 ## Source and validation
 
-Source: `Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.omashow`. The source deck was not modified. The library deck was validated with `omashow inspect` and the original gallery was reviewed. Local validation logs are not included in this public copy.
+Source: `Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.pptx`. The original source deck was not modified. This PowerPoint export was checked for slide count and speaker-note parts. For the original visual layout, the lesson PDFs are also available. Fonts Inter and DejaVu Sans may need to be installed; other fonts may cause visual differences.
