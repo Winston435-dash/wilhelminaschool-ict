@@ -17,6 +17,52 @@ Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit nascho
 
 Iedere lesmap bevat een docenthandleiding en agentinstructies. Sommige bevatten ook de **originele bewerkbare OmaShow-presentatie en PDF**. De Scratch-les bevat extra PowerPoint-varianten en illustraties. De datum van oorspronkelijk materiaal is de aanmaakdatum, niet noodzakelijk de datum waarop elke opdracht volledig is uitgevoerd.
 
+## Mappenkaart — hoe zit het pakket in elkaar?
+
+Dit is de volledige mappenstructuur. De kleuren helpen onderscheid te maken tussen lesmateriaal, de herbruikbare bibliotheek, bronnen en de overdracht. Iedere map heeft een eigen README met uitleg. In de tabel onder de kaart staan directe links naar de belangrijkste ingangen.
+
+```mermaid
+flowchart TD
+  ROOT["wilhelminaschool-ict/<br/>Startpunt: README + AGENTS"]
+  ROOT --> L["lessen/<br/>Lesplannen en lesbestanden"]
+  ROOT --> B["bibliotheek/<br/>Herbruikbare Cyberlab-vormgeving"]
+  ROOT --> R["bronnen/<br/>Tools en vervolgideeën"]
+  ROOT --> O["overdracht/<br/>Docentstart en visuele samenvatting"]
+  L --> L1["01-online-veiligheid/<br/>Afspraken, veiligheid, presentatie"]
+  L --> L2["02-scratch-cyberlab/<br/>Beweging, tekst en geluid"]
+  L --> L3["03-tekening-naar-sprite/<br/>Van eigen idee naar digitaal object"]
+  L --> L4["04-eigen-digitale-werelden/<br/>Startproject en verdieping"]
+  L --> L5["05-zelfstandig-werken/<br/>Inloggen, ZIP en Scratch"]
+  L2 --> V["varianten/<br/>Alternatieve presentaties"]
+  L2 --> I["illustraties/<br/>Losse lesbeelden"]
+  L4 --> E["voorbeeld/<br/>Fictieve SB3-projecten en opdracht"]
+  B --> A["assets/<br/>Bronafbeeldingen"]
+  B --> C["objects/<br/>51 bewerkbare componenten"]
+  B --> S["scenes/<br/>11 volledige composities"]
+  O --> G["galerij/<br/>Voorbeelden van lesdia's"]
+  classDef root fill:#5b317f,stroke:#b88cff,color:#fff;
+  classDef lesson fill:#103c51,stroke:#46dceb,color:#fff;
+  classDef library fill:#492b64,stroke:#bd8cff,color:#fff;
+  classDef resource fill:#184f45,stroke:#72e8be,color:#fff;
+  classDef handover fill:#643751,stroke:#ff99bd,color:#fff;
+  class ROOT root;
+  class L,L1,L2,L3,L4,L5,V,I,E lesson;
+  class B,A,C,S library;
+  class R resource;
+  class O,G handover;
+```
+
+| Ik wil… | Ga naar |
+|---|---|
+| De lessen bekijken of aanpassen | [lessen/](lessen/) |
+| Eén presentatie openen op een andere computer | [Les 1](lessen/01-online-veiligheid/), [Les 2](lessen/02-scratch-cyberlab/) of [Les 5](lessen/05-zelfstandig-werken/); open de PDF of bewerk OmaShow/pptx. |
+| Een Scratch-opdracht voordoen | [voorbeeld/](lessen/04-eigen-digitale-werelden/voorbeeld/) |
+| Zelf nieuwe illustraties of kaarten maken | [bibliotheek/](bibliotheek/) en [illustraties/](lessen/02-scratch-cyberlab/illustraties/) |
+| Een AI-agent verder laten bouwen | [AGENTS.md](AGENTS.md) en de AGENTS.md in de gekozen lesmap |
+| De achtergrond en volgende stappen begrijpen | [overdracht/](overdracht/) en [bronnen/](bronnen/) |
+
+**README.md** legt uit wat er in een map zit en hoe je het gebruikt. **AGENTS.md** is aanvullende werkinstructie voor een AI-assistent. Je hoeft geen code te kunnen lezen om de lessen en beelden te gebruiken.
+
 ## Een kijkje in het lesmateriaal
 
 Een selectie van de werkelijke lesdia's: herkenbare digitale situaties, creatief programmeren en zelfstandig met bestanden werken. Klik op een afbeelding om de volledige presentatie te openen.

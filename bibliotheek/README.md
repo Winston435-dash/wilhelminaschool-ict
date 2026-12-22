@@ -1,6 +1,40 @@
-# Cyberlab reusable object library
+# Cyberlab — herbruikbare objectbibliotheek
 
 An editable OmaShow library extracted from the completed Wilhelminaschool Scratch Cyberlab deck. The source presentation is preserved unchanged; `Cyberlab_Library.omashow` is an independent copy suitable for browsing/copying objects in OmaShow. All 11 original scenes remain editable, including their native shapes, paths, text and embedded images.
+
+
+## In één oogopslag
+
+Zie de bibliotheek als een bouwdoos:
+- [assets/](assets/): de losse beeldbestanden, zoals een robot, achtergrond of schermafbeelding. Denk aan de **grondstoffen**.
+- [objects/](objects/): bewerkbare groepen in JSON, bijvoorbeeld een leskaart met tekst, kader en vormen. Denk aan **bouwstenen**.
+- [scenes/](scenes/): een volledige dialay-out in JSON met de plaatsing van meerdere objecten. Denk aan een **gebouwd lesbeeld**.
+- [Cyberlab_Library.omashow](Cyberlab_Library.omashow): de kant-en-klare bewerkbare galerij; de eenvoudigste route voor een docent.
+- [library.json](library.json): de catalogus met titels, ID's en verwijzingen naar de bestanden. De CLI leest deze index.
+
+```mermaid
+flowchart TD
+  START["BIBLIOTHEEK<br/>README + AGENTS"]
+  START --> VIS["Cyberlab_Library.omashow<br/>Open en kopieer dia's"]
+  START --> CAT["library.json<br/>Catalogus voor zoeken"]
+  CAT --> SC["scenes/<br/>11 volledige composities"]
+  CAT --> OB["objects/<br/>51 componentbundels"]
+  START --> AS["assets/<br/>Losse beeldbestanden"]
+  CLI["cyberlab-library.py<br/>Zoeken en inspecteren"] --> CAT
+  AS -. "Beelden beschikbaar" .-> VIS
+  SC -. "Lay-outs als referentie" .-> VIS
+  OB -. "Onderdelen als referentie" .-> VIS
+  classDef root fill:#5b317f,stroke:#b88cff,color:#fff;
+  classDef image fill:#103c51,stroke:#46dceb,color:#fff;
+  classDef object fill:#492b64,stroke:#bd8cff,color:#fff;
+  classDef output fill:#184f45,stroke:#72e8be,color:#fff;
+  class START,CAT,CLI root;
+  class AS image;
+  class SC,OB object;
+  class VIS output;
+```
+
+De stippellijnen betekenen conceptueel hergebruik, **geen automatische import**. De JSON-bestanden wijzigen de presentatie niet vanzelf. Voor visueel kopiëren open je de OmaShow-galerij; een agent kan de JSON en catalogus inspecteren als referentie.
 
 ## Contents
 
