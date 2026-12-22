@@ -35,6 +35,16 @@ Met een herkenbare analogie uit **Minecraft** maakte de docent GitHub begrijpeli
 
 GitHub is een platform voor het bewaren van bestanden, versiegeschiedenis en samenwerking. Openbare repositories kunnen inzicht geven in hoe een project is opgebouwd; GitHub ondersteunt ook privérepositories en niet elk publiek project is daadwerkelijk open source. **Discord** was een voorbeeld van een andere laag: de gemeenschap waarin mensen ideeën, vragen en kennis uitwisselen rond een game, applicatie of besturingssysteem. Discord zelf is een gesloten communicatiedienst, niet hetzelfde als een open-sourcelicentie. Het voorbeeld is uitsluitend bedoeld als gespreksonderwerp; leerlingen hoeven geen Discord-account te maken of aan een server deel te nemen. Houd leeftijdsgrenzen en schoolregels aan.
 
+### Getoond project: Arnis — echte steden in Minecraft
+
+[![GitHub × Arnis: demonstratie vanuit echte geodata](https://i.ytimg.com/vi/kyWeV-o1hDE/hqdefault.jpg)](https://www.youtube.com/watch?v=kyWeV-o1hDE)
+
+[Arnis op GitHub (louis-e/arnis)](https://github.com/louis-e/arnis) is het open-sourceproject dat tijdens de lessen als concreet voorbeeld is getoond. Arnis gebruikt geodata van OpenStreetMap en hoogtegegevens om echte plaatsen als Minecraft-werelden op te bouwen. Denk aan herkenbare wijken, straten en gebouwen. Het maakt de relatie tussen open data, broncode, creativiteit en een gemeenschap van makers tastbaar. De repository heeft een Apache-2.0-licentie; de gebruikte kaartdata hebben hun eigen voorwaarden.
+
+**Informele gespreksvragen:** wat levert een kaart aan gegevens; wat moet het programma zelf bedenken; wie kan fouten of verbeteringen voorstellen? Open de publieke repository en laat bijvoorbeeld documentatie of de lijst met bijdragen zien zonder te vragen dat leerlingen een account maken.
+
+De video bovenaan is de officiële GitHub-demonstratie en een aanvullend overdrachtsmateriaal; er is niet vastgesteld dat deze specifieke video tijdens de oorspronkelijke lessen is afgespeeld. [Projectwebsite](https://arnismc.com/) · [OpenStreetMap](https://www.openstreetmap.org/).
+
 ```mermaid
 flowchart TD
   A["Digitale leefwereld<br/>Minecraft, apps, computers"] --> B["Besturingssystemen<br/>Windows · macOS · Linux"]

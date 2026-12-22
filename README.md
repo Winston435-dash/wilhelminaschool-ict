@@ -27,6 +27,13 @@ Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekke
 
 [Lees de pedagogische benadering en het begrippenoverzicht](overdracht/digitale-geletterdheid.md). Dit is geen aparte zesde les: het is de verbindende context bij de bestaande maaklessen.
 
+### Getoond voorbeeld: Arnis
+
+[![Arnis maakt echte plaatsen in Minecraft](https://i.ytimg.com/vi/kyWeV-o1hDE/hqdefault.jpg)](https://www.youtube.com/watch?v=kyWeV-o1hDE)
+
+[Arnis — de open-source repository](https://github.com/louis-e/arnis) zet kaart- en hoogtegegevens om naar Minecraft-werelden met echte straten, wijken en gebouwen. Een concreet voorbeeld van hoe samenwerken, open data en creativiteit samenkomen. De [uitgebreide uitleg](overdracht/digitale-geletterdheid.md) plaatst het project in de pedagogische context.
+
+
 ## Mappenkaart — hoe zit het pakket in elkaar?
 
 Dit is de volledige mappenstructuur. De kleuren helpen onderscheid te maken tussen lesmateriaal, de herbruikbare bibliotheek, bronnen en de overdracht. Iedere map heeft een eigen README met uitleg. In de tabel onder de kaart staan directe links naar de belangrijkste ingangen.
