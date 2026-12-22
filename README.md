@@ -65,11 +65,12 @@ flowchart TD
 
 ## Een kijkje in het lesmateriaal
 
-Een selectie van de werkelijke lesdia's: herkenbare digitale situaties, creatief programmeren en zelfstandig met bestanden werken. Klik op een afbeelding om de volledige presentatie te openen.
+Alle vier de PDF-presentaties staan hieronder met een preview van hun eerste dia. Klik op de thumbnail om de volledige PDF te openen. In de lesmappen vind je daarnaast de bewerkbare PowerPoints.
 
-| Online veiligheid | Scratch Cyberlab | Zelfstandig werken |
-| :---: | :---: | :---: |
-| [![Online: wat doe jij?](overdracht/galerij/01-online-veiligheid.png)](lessen/01-online-veiligheid/Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch.pdf) | [![Scratch Cyberlab](overdracht/galerij/02-scratch-beweging.png)](lessen/02-scratch-cyberlab/Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.pdf) | [![Wat is een ZIP-bestand?](overdracht/galerij/05-zip-bestand.png)](lessen/05-zelfstandig-werken/les-5-inloggen-en-zip.pdf) |
+| Presentaties (klik op de afbeelding) | Presentaties (klik op de afbeelding) |
+| :---: | :---: |
+| [![Les 1 · Online veiligheid — open PDF](lessen/01-online-veiligheid/Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch-thumbnail.png)](lessen/01-online-veiligheid/Wilhelminaschool_Intro_ICT_Groep6-8_Automatisch.pdf)<br>**Les 1 · Online veiligheid** · 4 dia’s | [![Les 2 · Scratch Cyberlab — open PDF](lessen/02-scratch-cyberlab/Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable-thumbnail.png)](lessen/02-scratch-cyberlab/Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.pdf)<br>**Les 2 · Scratch Cyberlab** · 11 dia’s |
+| [![Les 2 · Werkversie — open PDF](lessen/02-scratch-cyberlab/varianten/les-2-ict-thumbnail.png)](lessen/02-scratch-cyberlab/varianten/les-2-ict.pdf)<br>**Les 2 · Werkversie** · 11 dia’s | [![Les 5 · Zelfstandig werken — open PDF](lessen/05-zelfstandig-werken/les-5-inloggen-en-zip-thumbnail.png)](lessen/05-zelfstandig-werken/les-5-inloggen-en-zip.pdf)<br>**Les 5 · Zelfstandig werken** · 6 dia’s |
 
 ### De Cyberlab-beeldtaal
 

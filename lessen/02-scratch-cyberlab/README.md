@@ -2,7 +2,9 @@
 
 **Doel:** van idee naar een korte animatie met beweging, tekst en geluid. Groep 6–7, 75 minuten. Open de [Scratch-editor](https://scratch.mit.edu/projects/editor/).
 
-[Presentatie (PDF, 11 dia’s)](Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.pdf) · [Bewerkbaar (PowerPoint)](Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.pptx) · [Andere lesversies](varianten/) · [Losse illustraties](illustraties/)
+[![Les 2 · Scratch Cyberlab — open PDF (11 dia’s)](Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable-thumbnail.png)](Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.pdf)
+
+[Bewerkbaar (PowerPoint)](Wilhelminaschool_ICT_Scratch_Animatie_Groep6-7_Cyber_Editable.pptx) · [Andere lesversies](varianten/) · [Losse illustraties](illustraties/)
 
 | Tijd | Activiteit |
 |---|---|

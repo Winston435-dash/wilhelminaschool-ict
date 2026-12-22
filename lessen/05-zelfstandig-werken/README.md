@@ -2,7 +2,9 @@
 
 **Doel:** leerlingen kunnen de digitale werkruimte zelf openen, een bestand uitpakken en een Scratch-project starten. De originele instappresentatie duurt circa 20 minuten, daarna volgt de opdracht uit les 4.
 
-[Presentatie (PDF, 6 dia’s)](les-5-inloggen-en-zip.pdf) · [Bewerkbaar (PowerPoint)](les-5-inloggen-en-zip.pptx)
+[![Les 5 · Zelfstandig werken — open PDF (6 dia’s)](les-5-inloggen-en-zip-thumbnail.png)](les-5-inloggen-en-zip.pdf)
+
+[Bewerkbaar (PowerPoint)](les-5-inloggen-en-zip.pptx)
 
 - Inloggen op de computer met het eigen schoolaccount. Wachtwoorden geheim houden en uitloggen als je klaar bent. Vraag een leerkracht om hulp als een wachtwoord kwijt is.
 - Naar Scratch gaan en aanmelden via de afgesproken schoolmethode. Niet zelf nieuwe accounts maken als de school al accounts beheert.

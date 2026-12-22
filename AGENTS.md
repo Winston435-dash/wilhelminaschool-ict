@@ -12,4 +12,5 @@ Ondersteun een docent die naschoolse ICT-lessen voor groep 6–8 voorbereidt. We
 - Schrijf heldere bronverwijzingen bij extern materiaal. Controleer actuele links; onderscheid geplande lessen van werkelijk gegeven lessen.
 - Gebruik de bestaande Cyberlab-vormgeving waar passend: donkerblauw, neon-cyaan, paars en heldere kaarten. Leg vakbegrippen rustig uit; bronbestanden blijven bewerkbaar.
 - Lever presentaties aan als **PowerPoint (.pptx) én PDF** zodat ze direct bruikbaar zijn op verschillende computers. Als OmaShow lokaal beschikbaar is, kun je daar ontwerpen en exporteren met `omashow export <bronbestand> --kind pptx --out <bestand.pptx>` en `--kind pdf` voor de PDF. Publiceer geen OmaShow-bronbestanden. Controleer het resultaat, dia-aantallen en waar mogelijk de sprekerstekst.
+- Geef elke nieuw toegevoegde PDF een thumbnail van de eerste pagina en gebruik in de README een aanklikbare afbeelding die naar de PDF verwijst, met een beschrijvende alt-tekst.
 - Test Scratch-bestanden op openen en werking; markeer wat nog niet in de echte editor is getest. Geen claims over klasresultaten zonder bewijs.
