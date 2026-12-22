@@ -17,7 +17,13 @@
 
 ## Videotutorials
 
-- [Beginners Guide To Scratch (VERY Simple)](https://www.youtube.com/watch?v=D-nW4jvzRr8) — ZonxScratch · 15:38 · EN. Introductie tot Scratch, sprites, codeblokken en een eenvoudig spel.
-- [Wilde dieren – challenge (#4)](https://www.youtube.com/watch?v=zhwT10JBnRk) — DigiSkillsNL · 2:19 · NL. Een korte creatieve uitdaging na de basis van Scratch.
+[![Bekijk Beginners Guide To Scratch (VERY Simple)](https://i.ytimg.com/vi/D-nW4jvzRr8/hqdefault.jpg)](https://www.youtube.com/watch?v=D-nW4jvzRr8)
+
+**[Beginners Guide To Scratch (VERY Simple)](https://www.youtube.com/watch?v=D-nW4jvzRr8)** — ZonxScratch · 15:38 · EN. Introductie tot Scratch, sprites, codeblokken en een eenvoudig spel.
+
+[![Bekijk Wilde dieren – challenge (#4)](https://i.ytimg.com/vi/zhwT10JBnRk/hqdefault.jpg)](https://www.youtube.com/watch?v=zhwT10JBnRk)
+
+**[Wilde dieren – challenge (#4)](https://www.youtube.com/watch?v=zhwT10JBnRk)** — DigiSkillsNL · 2:19 · NL. Een korte creatieve uitdaging na de basis van Scratch.
+
 
 [Speel de video’s af in het lesportaal](https://winston435-dash.github.io/wilhelminaschool-ict/#videos).

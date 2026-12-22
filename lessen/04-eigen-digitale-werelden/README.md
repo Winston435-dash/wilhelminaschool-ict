@@ -23,7 +23,13 @@
 
 ## Videotutorials
 
-- [Bestuurbare auto (#3)](https://www.youtube.com/watch?v=kc5MlWUMqn4) — DigiSkillsNL · 10:29 · NL. Bestuur een object en experimenteer met interactie.
-- [Doolhof (#5.1)](https://www.youtube.com/watch?v=bHEvDrl7Qn0) — DigiSkillsNL · 5:43 · NL. Maak een doolhofspel en oefen met de opbouw van een speelwereld.
+[![Bekijk Bestuurbare auto (#3)](https://i.ytimg.com/vi/kc5MlWUMqn4/hqdefault.jpg)](https://www.youtube.com/watch?v=kc5MlWUMqn4)
+
+**[Bestuurbare auto (#3)](https://www.youtube.com/watch?v=kc5MlWUMqn4)** — DigiSkillsNL · 10:29 · NL. Bestuur een object en experimenteer met interactie.
+
+[![Bekijk Doolhof (#5.1)](https://i.ytimg.com/vi/bHEvDrl7Qn0/hqdefault.jpg)](https://www.youtube.com/watch?v=bHEvDrl7Qn0)
+
+**[Doolhof (#5.1)](https://www.youtube.com/watch?v=bHEvDrl7Qn0)** — DigiSkillsNL · 5:43 · NL. Maak een doolhofspel en oefen met de opbouw van een speelwereld.
+
 
 [Speel de video’s af in het lesportaal](https://winston435-dash.github.io/wilhelminaschool-ict/#videos).
