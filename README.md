@@ -8,33 +8,7 @@ Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit nascho
 
 ## Start hier
 
-- [Overdracht voor de docent](overdracht/README.md): aanpak, werkvormen, aandachtspunten en een route voor het vervolg.
-- [Les 1 — Online veiligheid](lessen/01-online-veiligheid/README.md): klasafspraken, online situaties en ideeën verzamelen.
-- [Les 2 — Scratch Cyberlab](lessen/02-scratch-cyberlab/README.md): beweging, tekst, geluid en interactie.
-- [Les 3 — Van tekening naar sprite](lessen/03-tekening-naar-sprite/README.md): eigen vormgeving omzetten in losse digitale objecten.
-- [Les 4 — Eigen digitale werelden](lessen/04-eigen-digitale-werelden/README.md): startproject, testen en differentiatie.
-- [Les 5 — Zelfstandig werken](lessen/05-zelfstandig-werken/README.md): inloggen, bestanden uitpakken, Scratch-projecten openen en opslaan.
-- [Bronnen en vervolgideeën](bronnen/README.md).
-- [Cyberlab-objectbibliotheek](bibliotheek/README.md): bewerkbare vormgeving en 51 herbruikbare componenten.
-
-Iedere lesmap bevat een docenthandleiding en agentinstructies. Sommige bevatten ook de **bewerkbare PowerPoint-presentatie en PDF**. De Scratch-les bevat extra PowerPoint-varianten en illustraties. Voor weergave zoals ontworpen zijn de PDF’s beschikbaar; de PowerPoint-export gebruikt Inter en DejaVu Sans. De datum van oorspronkelijk materiaal is de aanmaakdatum, niet noodzakelijk de datum waarop elke opdracht volledig is uitgevoerd.
-
-## Doorlopende lijn: digitale geletterdheid
-
-Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekken over **besturingssystemen** (Microsoft, Apple, Linux), **open en closed source**, transparantie en digitale veiligheid. Aan de hand van Minecraft legde de docent uit hoe mensen samen aan softwareprojecten kunnen bouwen op GitHub, en hoe gemeenschappen rond technologie kennis delen, bijvoorbeeld op Discord.
-
-![Digitale geletterdheid in beeld: besturingssystemen, broncode, veiligheid en samenwerken](overdracht/digitale-geletterdheid.png)
-
-[Lees de pedagogische benadering en het begrippenoverzicht](overdracht/digitale-geletterdheid.md). Dit is geen aparte zesde les: het is de verbindende context bij de bestaande maaklessen.
-
-### Getoond voorbeeld: Arnis
-
-[![Arnis maakt echte plaatsen in Minecraft](https://i.ytimg.com/vi/kyWeV-o1hDE/hqdefault.jpg)](https://www.youtube.com/watch?v=kyWeV-o1hDE)
-
-[Arnis — de open-source repository](https://github.com/louis-e/arnis) zet kaart- en hoogtegegevens om naar Minecraft-werelden met echte straten, wijken en gebouwen. Een concreet voorbeeld van hoe samenwerken, open data en creativiteit samenkomen. De [uitgebreide uitleg](overdracht/digitale-geletterdheid.md) plaatst het project in de pedagogische context.
-
-
-## Mappenkaart — hoe zit het pakket in elkaar?
+### Mappenkaart — hoe zit het pakket in elkaar?
 
 Dit is de volledige mappenstructuur. De kleuren helpen onderscheid te maken tussen lesmateriaal, de herbruikbare bibliotheek, bronnen en de overdracht. Iedere map heeft een eigen README met uitleg. In de tabel onder de kaart staan directe links naar de belangrijkste ingangen.
 
@@ -79,6 +53,34 @@ flowchart TD
 | De achtergrond en volgende stappen begrijpen | [overdracht/](overdracht/) en [bronnen/](bronnen/) |
 
 **README.md** legt uit wat er in een map zit en hoe je het gebruikt. **AGENTS.md** is aanvullende werkinstructie voor een AI-assistent. Je hoeft geen code te kunnen lezen om de lessen en beelden te gebruiken.
+
+### Direct naar de lessen en materialen
+
+- [Overdracht voor de docent](overdracht/README.md): aanpak, werkvormen, aandachtspunten en een route voor het vervolg.
+- [Les 1 — Online veiligheid](lessen/01-online-veiligheid/README.md): klasafspraken, online situaties en ideeën verzamelen.
+- [Les 2 — Scratch Cyberlab](lessen/02-scratch-cyberlab/README.md): beweging, tekst, geluid en interactie.
+- [Les 3 — Van tekening naar sprite](lessen/03-tekening-naar-sprite/README.md): eigen vormgeving omzetten in losse digitale objecten.
+- [Les 4 — Eigen digitale werelden](lessen/04-eigen-digitale-werelden/README.md): startproject, testen en differentiatie.
+- [Les 5 — Zelfstandig werken](lessen/05-zelfstandig-werken/README.md): inloggen, bestanden uitpakken, Scratch-projecten openen en opslaan.
+- [Bronnen en vervolgideeën](bronnen/README.md).
+- [Cyberlab-objectbibliotheek](bibliotheek/README.md): bewerkbare vormgeving en 51 herbruikbare componenten.
+
+Iedere lesmap bevat een docenthandleiding en agentinstructies. Sommige bevatten ook de **bewerkbare PowerPoint-presentatie en PDF**. De Scratch-les bevat extra PowerPoint-varianten en illustraties. Voor weergave zoals ontworpen zijn de PDF’s beschikbaar; de PowerPoint-export gebruikt Inter en DejaVu Sans. De datum van oorspronkelijk materiaal is de aanmaakdatum, niet noodzakelijk de datum waarop elke opdracht volledig is uitgevoerd.
+
+## Doorlopende lijn: digitale geletterdheid
+
+Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekken over **besturingssystemen** (Microsoft, Apple, Linux), **open en closed source**, transparantie en digitale veiligheid. Aan de hand van Minecraft legde de docent uit hoe mensen samen aan softwareprojecten kunnen bouwen op GitHub, en hoe gemeenschappen rond technologie kennis delen, bijvoorbeeld op Discord.
+
+![Digitale geletterdheid in beeld: besturingssystemen, broncode, veiligheid en samenwerken](overdracht/digitale-geletterdheid.png)
+
+[Lees de pedagogische benadering en het begrippenoverzicht](overdracht/digitale-geletterdheid.md). Dit is geen aparte zesde les: het is de verbindende context bij de bestaande maaklessen.
+
+### Getoond voorbeeld: Arnis
+
+[![Arnis maakt echte plaatsen in Minecraft](https://i.ytimg.com/vi/kyWeV-o1hDE/hqdefault.jpg)](https://www.youtube.com/watch?v=kyWeV-o1hDE)
+
+[Arnis — de open-source repository](https://github.com/louis-e/arnis) zet kaart- en hoogtegegevens om naar Minecraft-werelden met echte straten, wijken en gebouwen. Een concreet voorbeeld van hoe samenwerken, open data en creativiteit samenkomen. De [uitgebreide uitleg](overdracht/digitale-geletterdheid.md) plaatst het project in de pedagogische context.
+
 
 ## Een kijkje in het lesmateriaal
 
