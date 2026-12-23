@@ -1,6 +1,6 @@
-# Data Feminism — portretatlas (docent)
+# Pioniers van de digitale wereld — portretatlas
 
-Deze groeiende atlas is gebaseerd op het aangeleverde eindmateriaal van *Data Feminism*. De atlas bevat 230 gecontroleerde namen, met 228 gestileerde pixel-artportretten en twee expliciet gemarkeerde werkillustraties. De kaarten omvatten zowel technische makers als inhoudelijke contextbronnen. [Open de doorzoekbare galerij op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/#portretten).
+Deze groeiende atlas verenigt 15 historische en hedendaagse pioniers uit [Vrouwen in de computergeschiedenis](../vrouwen-computergeschiedenis.md) met de 230 brongebaseerde *Data Feminism*-kaarten. In totaal: 245 kaarten, 241 gestileerde portretten en vier werkillustraties. De kaarten omvatten zowel technische makers als inhoudelijke contextbronnen. [Open de doorzoekbare galerij op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/#portretten).
 
 ![Eerste portretreeks, zestien makers in leesvolgorde](data-feminism-portretten-01.webp)
 
@@ -365,3 +365,8 @@ Zie het [bronnenregister](bronnenregister.md) voor de volledige audit; verdere k
 | Veerle Miranda | Data & samenleving: OESO-econoom; analyseerde internationaal tijdsbestedingsdata over onbetaald huishoudelijk werk, zorg en vrijwilligerswerk. De geciteerde studie nam non-binaire genders niet mee. | p67 h7 n22 | [Bron](https://www.oecd.org/content/dam/oecd/en/publications/reports/2011/09/cooking-caring-and-volunteering-unpaid-work-around-the-world_g17a1f65/5kghrjm8s142-en.pdf) | [Portret](https://www.capgemini.com/us-en/wp-content/uploads/sites/30/2022/05/Stijn-Broecke_Veerle-Miranda.pdf#page=7) — Capgemini Research Institute, gelabeld portret van OESO-econoom; nieuwe pixel-artillustratie |
 
 De individuele bewerkte portretten van Gloria E. Anzaldúa en Caterina Fake (reeks 16, bovenste rij kolommen 3 en 4) vallen onder [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); de credits staan bij de kaart. De beeldreferenties zijn niet als oorspronkelijke foto’s gekopieerd naar de openbare atlas.
+
+
+## Historische en hedendaagse pioniers
+
+[Bronnen, beeldcredits en de 15 startkaarten](../vrouwen-computergeschiedenis.md).

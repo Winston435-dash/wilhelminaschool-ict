@@ -23,7 +23,7 @@ Dertien historische computerpioniers uit [Women and Computing](https://www.women
 | Jean Bartik | Kathleen McNulty | Betty Holberton |
 | Frances Spence | Marlyn Meltzer | Ruth Teitelbaum |
 
-[Open de interactieve beeldgalerij op de leswebsite](https://winston435-dash.github.io/wilhelminaschool-ict/#vrouwen-computergeschiedenis).
+[Open de interactieve beeldgalerij op de leswebsite](https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/#portretten).
 
 ## De pioniers en hun bijdragen
 
@@ -59,3 +59,4 @@ Voor de docent: [verdieping over data, AI en samenleving](docentverdieping/) met
 ## Gebruik in ICT-les
 
 Bespreek één beeld aan het begin van de les. Vraag: Wat betekende het woord 'computer' vroeger? Waarom kennen we sommige pioniers beter dan anderen? Hoe maken mensen samen technologie? Verbind dit met Scratch (instructies, testen, verbeteren en samenwerken). De portretten zijn illustraties en geen vervanging voor brononderzoek. De historische referentiebeelden zelf worden niet meegeleverd; controleer de hergebruikvoorwaarden bij eventueel openbaar verspreiden van de bronfoto's.
+

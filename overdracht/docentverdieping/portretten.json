@@ -1,5 +1,419 @@
 [
   {
+    "name": "Mary Edwards",
+    "domain": "Computergeschiedenis",
+    "summary": "Berekende astronomische tabellen waarmee zeelieden hun positie konden bepalen.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://kar.kent.ac.uk/62309/1/692691.pdf",
+    "portrait": "https://kar.kent.ac.uk/62309/1/692691.pdf",
+    "credit": "Geen bevestigd portret. Werkillustratie op basis van de historische bron; geen gezicht verzonnen.",
+    "sheet": "../galerij/computerpioniers.webp",
+    "cols": 4,
+    "rows": 2,
+    "row": 0,
+    "col": 0,
+    "status": "Werkillustratie",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://kar.kent.ac.uk/62309/1/692691.pdf"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Nicole-Reine Lepaute",
+    "domain": "Computergeschiedenis",
+    "summary": "Berekende wanneer de komeet van Halley zou terugkeren.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://archives.senat.fr/decouvrir-autrement/les-lettres-dinformation/lettre-dinformation-n25.html",
+    "portrait": "https://archives.senat.fr/decouvrir-autrement/les-lettres-dinformation/lettre-dinformation-n25.html",
+    "credit": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst.",
+    "sheet": "../galerij/computerpioniers.webp",
+    "cols": 4,
+    "rows": 2,
+    "row": 0,
+    "col": 1,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://archives.senat.fr/decouvrir-autrement/les-lettres-dinformation/lettre-dinformation-n25.html"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Ada Lovelace",
+    "domain": "Computergeschiedenis",
+    "summary": "Beschreef hoe je een rekenmachine kon programmeren, ook voor andere soorten informatie.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.npg.org.uk/collections/search/portrait/mw304536/Ada-Lovelace",
+    "portrait": "https://www.npg.org.uk/collections/search/portrait/mw304536/Ada-Lovelace",
+    "credit": "Margaret Sarah Carpenter, 1836, National Portrait Gallery; gestileerde pixel-artillustratie.",
+    "sheet": "../galerij/computerpioniers.webp",
+    "cols": 4,
+    "rows": 2,
+    "row": 0,
+    "col": 2,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.npg.org.uk/collections/search/portrait/mw304536/Ada-Lovelace"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Jean Bartik",
+    "domain": "Computergeschiedenis",
+    "summary": "Programmeerde de ENIAC en hielp de machine met opgeslagen programma’s te werken.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "portrait": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "credit": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst.",
+    "sheet": "../galerij/eniac-pioniers.webp",
+    "cols": 3,
+    "rows": 2,
+    "row": 0,
+    "col": 0,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Kathleen McNulty",
+    "domain": "Computergeschiedenis",
+    "summary": "Een van de zes oorspronkelijke programmeurs van de ENIAC.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "portrait": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "credit": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst.",
+    "sheet": "../galerij/eniac-pioniers.webp",
+    "cols": 3,
+    "rows": 2,
+    "row": 0,
+    "col": 1,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Betty Holberton",
+    "domain": "Computergeschiedenis",
+    "summary": "Programmeerde de ENIAC en werkte later aan programmeertalen en het sorteren van gegevens.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "portrait": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "credit": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst.",
+    "sheet": "../galerij/eniac-pioniers.webp",
+    "cols": 3,
+    "rows": 2,
+    "row": 0,
+    "col": 2,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Frances Spence",
+    "domain": "Computergeschiedenis",
+    "summary": "Maakte deel uit van de eerste programmeurs van de ENIAC.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "portrait": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "credit": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst.",
+    "sheet": "../galerij/eniac-pioniers.webp",
+    "cols": 3,
+    "rows": 2,
+    "row": 1,
+    "col": 0,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Marlyn Meltzer",
+    "domain": "Computergeschiedenis",
+    "summary": "Hielp de ENIAC programmeren en rekenproblemen omzetten in instructies.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "portrait": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "credit": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst.",
+    "sheet": "../galerij/eniac-pioniers.webp",
+    "cols": 3,
+    "rows": 2,
+    "row": 1,
+    "col": 1,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Ruth Teitelbaum",
+    "domain": "Computergeschiedenis",
+    "summary": "Programmeerde de ENIAC en droeg haar kennis over aan andere programmeurs.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "portrait": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "credit": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst.",
+    "sheet": "../galerij/eniac-pioniers.webp",
+    "cols": 3,
+    "rows": 2,
+    "row": 1,
+    "col": 2,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Adele Goldstine",
+    "domain": "Computergeschiedenis",
+    "summary": "Schreef een technische handleiding zodat anderen de ENIAC konden gebruiken.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.amphilsoc.org/blog/goldstines-and-eniac-six",
+    "portrait": "https://www.amphilsoc.org/blog/goldstines-and-eniac-six",
+    "credit": "Beeldreferentie via Mujeres con Ciencia; historische bron American Philosophical Society.",
+    "sheet": "../galerij/computerpioniers.webp",
+    "cols": 4,
+    "rows": 2,
+    "row": 0,
+    "col": 3,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.amphilsoc.org/blog/goldstines-and-eniac-six"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Grace Hopper",
+    "domain": "Computergeschiedenis",
+    "summary": "Ontwikkelde een vroege compiler, die menselijke programma-instructies helpt vertalen naar machinetaal.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.womenshistory.org/stories/articles/women-and-computing",
+    "portrait": "https://www.womenshistory.org/stories/articles/women-and-computing",
+    "credit": "Hagley Digital Archives, foto bij UNIVAC; bron NWHM; gestileerde pixel-artillustratie.",
+    "sheet": "../galerij/computerpioniers.webp",
+    "cols": 4,
+    "rows": 2,
+    "row": 1,
+    "col": 0,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Katherine Johnson",
+    "domain": "Computergeschiedenis",
+    "summary": "Berekende en controleerde de banen van ruimtevluchten bij NASA.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.nasa.gov/image-article/mathematician-katherine-johnson-work/",
+    "portrait": "https://www.nasa.gov/image-article/mathematician-katherine-johnson-work/",
+    "credit": "NASA; historische foto in NWHM-artikel; gestileerde pixel-artillustratie.",
+    "sheet": "../galerij/computerpioniers.webp",
+    "cols": 4,
+    "rows": 2,
+    "row": 1,
+    "col": 1,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.nasa.gov/image-article/mathematician-katherine-johnson-work/"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Kathleen Wicker",
+    "domain": "Computergeschiedenis",
+    "summary": "Werkte in de jaren vijftig met een vroege elektronische computer in de lucht- en ruimtevaart.",
+    "citation": "Women and Computing · National Women’s History Museum (2015)",
+    "source": "https://www.womenshistory.org/stories/articles/women-and-computing",
+    "portrait": "https://www.womenshistory.org/stories/articles/women-and-computing",
+    "credit": "Geen bevestigd portret. Werkillustratie op basis van de historische bron; geen gezicht verzonnen.",
+    "sheet": "../galerij/computerpioniers.webp",
+    "cols": 4,
+    "rows": 2,
+    "row": 1,
+    "col": 2,
+    "status": "Werkillustratie",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Historische bron",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      },
+      {
+        "label": "Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "name": "Meredith Whittaker",
+    "domain": "AI & verantwoording",
+    "summary": "President van Signal. Ze helpt zichtbaar maken wie macht heeft over technologie en gegevens. Met Measurement Lab hielp ze internetprestaties openbaar meetbaar te maken. Signal beschermt privéberichten met versleuteling.",
+    "citation": "AI Now Institute (2017) · Hedendaagse pioniers",
+    "source": "https://signal.org/blog/announcing-signal-president/",
+    "portrait": "https://commons.wikimedia.org/wiki/File:Meredith_Whittaker_-_Republica_2023_02.jpg",
+    "credit": "Kritzolina, Wikimedia Commons, CC BY-SA 4.0; pixel-artbewerking CC BY-SA 4.0.",
+    "sheet": "../galerij/ai-now-pioniers.webp",
+    "cols": 2,
+    "rows": 1,
+    "row": 0,
+    "col": 0,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Signal",
+        "url": "https://signal.org/blog/announcing-signal-president/"
+      },
+      {
+        "label": "Measurement Lab",
+        "url": "https://www.measurementlab.net/about/"
+      },
+      {
+        "label": "AI Now",
+        "url": "https://ainowinstitute.org/contributor/meredith-whittaker"
+      },
+      {
+        "label": "Privacy & open code",
+        "url": "https://support.signal.org/hc/en-us/articles/360007320391-Is-it-private-Can-I-trust-it"
+      },
+      {
+        "label": "AI Now opgericht in 2017",
+        "url": "https://engineering.nyu.edu/news/new-artificial-intelligence-research-institute-launches"
+      }
+    ]
+  },
+  {
+    "name": "Kate Crawford",
+    "domain": "AI & verantwoording",
+    "summary": "Onderzoekt hoe AI wordt gemaakt. Met Vladan Joler laat ze zien hoeveel data, grondstoffen, computers, energie en mensen achter een slimme assistent zitten. Ze onderzoekt ook hoe gegevens bepalen wat AI leert.",
+    "citation": "AI Now Institute (2017) · Hedendaagse pioniers",
+    "source": "https://anatomyof.ai/",
+    "portrait": "https://commons.wikimedia.org/wiki/File:Kate_Crawford_@_SXSW_2019_(46438155835).jpg",
+    "credit": "Ståle Grut/NRKbeta, Wikimedia Commons, CC BY-SA 2.0; pixel-artbewerking CC BY-SA 4.0.",
+    "sheet": "../galerij/ai-now-pioniers.webp",
+    "cols": 2,
+    "rows": 1,
+    "row": 0,
+    "col": 1,
+    "status": "Geïllustreerd",
+    "collection": "pioniers",
+    "links": [
+      {
+        "label": "Anatomy of an AI System",
+        "url": "https://anatomyof.ai/"
+      },
+      {
+        "label": "Knowing Machines",
+        "url": "https://knowingmachines.org/"
+      },
+      {
+        "label": "Calculating Empires",
+        "url": "https://www.calculatingempires.net/"
+      },
+      {
+        "label": "Atlas of AI & projecten",
+        "url": "https://katecrawford.net/home"
+      },
+      {
+        "label": "AI Now opgericht in 2017",
+        "url": "https://engineering.nyu.edu/news/new-artificial-intelligence-research-institute-launches"
+      }
+    ]
+  },
+  {
     "name": "Christine Darden",
     "domain": "Computergeschiedenis",
     "summary": "NASA-rekenaar en ingenieur. Gebruik data en modellen om de luchtstroming rond vliegtuigen beter te begrijpen.",

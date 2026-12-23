@@ -2755,5 +2755,186 @@
     "year": 2011,
     "milestone": "Cooking, Caring and Volunteering: Unpaid Work around the World",
     "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=67"
+  },
+  "Mary Edwards": {
+    "roles": [
+      "Data, statistiek & cartografie",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ]
+  },
+  "Nicole-Reine Lepaute": {
+    "roles": [
+      "Data, statistiek & cartografie",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1759,
+    "milestone": "Voorspelling terugkeer komeet Halley",
+    "milestoneSource": "https://archives.senat.fr/decouvrir-autrement/les-lettres-dinformation/lettre-dinformation-n25.html"
+  },
+  "Ada Lovelace": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1843,
+    "milestone": "Notities over de Analytical Engine",
+    "milestoneSource": "https://www.npg.org.uk/collections/search/portrait/mw304536/Ada-Lovelace"
+  },
+  "Jean Bartik": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1946,
+    "milestone": "ENIAC publiek onthuld",
+    "milestoneSource": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+  },
+  "Kathleen McNulty": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1946,
+    "milestone": "ENIAC publiek onthuld",
+    "milestoneSource": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+  },
+  "Betty Holberton": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1946,
+    "milestone": "ENIAC publiek onthuld",
+    "milestoneSource": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+  },
+  "Frances Spence": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1946,
+    "milestone": "ENIAC publiek onthuld",
+    "milestoneSource": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+  },
+  "Marlyn Meltzer": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1946,
+    "milestone": "ENIAC publiek onthuld",
+    "milestoneSource": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+  },
+  "Ruth Teitelbaum": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1946,
+    "milestone": "ENIAC publiek onthuld",
+    "milestoneSource": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+  },
+  "Adele Goldstine": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1946,
+    "milestone": "Technische handleiding ENIAC",
+    "milestoneSource": "https://www.amphilsoc.org/blog/goldstines-and-eniac-six"
+  },
+  "Grace Hopper": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1952,
+    "milestone": "Vroeg compilersysteem A-0",
+    "milestoneSource": "https://www.womenshistory.org/stories/articles/women-and-computing"
+  },
+  "Katherine Johnson": {
+    "roles": [
+      "Data, statistiek & cartografie",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1962,
+    "milestone": "Baanberekeningen voor Friendship 7",
+    "milestoneSource": "https://www.nasa.gov/image-article/mathematician-katherine-johnson-work/"
+  },
+  "Kathleen Wicker": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geschiedenis en archieven"
+    ]
+  },
+  "Meredith Whittaker": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 2017,
+    "milestone": "Medeoprichting AI Now Institute",
+    "milestoneSource": "https://engineering.nyu.edu/news/new-artificial-intelligence-research-institute-launches"
+  },
+  "Kate Crawford": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Arbeid en infrastructuur",
+      "Bias en discriminatie"
+    ],
+    "year": 2017,
+    "milestone": "Medeoprichting AI Now Institute",
+    "milestoneSource": "https://engineering.nyu.edu/news/new-artificial-intelligence-research-institute-launches"
   }
 }
