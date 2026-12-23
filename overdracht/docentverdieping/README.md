@@ -2,6 +2,10 @@
 
 Deze map is bedoeld voor de docent en diens AI-assistent, **niet als verplichte leerstof voor groep 6–8**. De geselecteerde bronnen helpen de ontwikkelde ICT-leerlijn te verbinden met een bredere geschiedenis van technologie, data en macht. Gebruik de leerlinggalerij voor korte, toegankelijke gesprekken; kies uit deze verdieping wat aansluit bij de leeftijd en vragen van de groep.
 
+## Portretatlas bij Data Feminism
+
+[Open de doorzoekbare docentpagina](https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/) · [Portretatlas in Markdown](portretatlas.md) · [Bronnenregister en audit](bronnenregister.md). De inventarisatie van het aangeleverde eindmateriaal is opgenomen; de portretten worden in gecontroleerde reeksen uitgebreid.
+
 ## Begin hier: drie toegankelijke ingangen
 
 | Bron | Waarom deze bron? | Mogelijke aansluiting |
