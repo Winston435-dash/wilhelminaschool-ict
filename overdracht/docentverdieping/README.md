@@ -6,6 +6,13 @@ Deze map is bedoeld voor de docent en diens AI-assistent, **niet als verplichte 
 
 [Open de doorzoekbare docentpagina](https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/) · [Portretatlas in Markdown](portretatlas.md) · [Bronnenregister en audit](bronnenregister.md). De inventarisatie van het aangeleverde eindmateriaal is opgenomen; de portretten worden in gecontroleerde reeksen uitgebreid.
 
+
+## De aangeleverde PDF
+
+[Download Data Feminism (2020) — noten, beeldcredits en registers (PDF)](Data-Feminism-2020-noten-en-register.pdf). Dit is het door Winston aangeleverde, ongewijzigde eindmateriaal (PDF p. 1–88 plus een blanco slotpagina, boekpagina’s 227–314). Niet het volledige boek. De paginaverwijzingen in de atlas volgen deze bijlage.
+
+Catherine D’Ignazio en Lauren F. Klein, *Data Feminism*, MIT Press, 2020. © 2020 Massachusetts Institute of Technology. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) — delen alleen met naamsvermelding, niet-commercieel en zonder bewerkingen. [Open access editie](https://data-feminism.mitpress.mit.edu/) · [DOI](https://doi.org/10.7551/mitpress/11805.001.0001). De PDF is niet aangepast; het is een uittreksel van het eindmateriaal, geen gewijzigde of volledige editie. SHA-256: `5252d88af9d1c74c71b274a4f5cfcbdbedc870820705cfa40a344e9d35ad4563`.
+
 ## Begin hier: drie toegankelijke ingangen
 
 | Bron | Waarom deze bron? | Mogelijke aansluiting |
