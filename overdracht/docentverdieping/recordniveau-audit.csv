@@ -78,7 +78,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 77,noot,11,237,Introduction,12,Words of Fire Beverly Guy-Sheftall atlas; This Bridge Called My Back Cherríe Moraga/Gloria Anzaldúa atlas; Crunk Feminist Collection Brittney Cooper/Susana Morris/Robin Boylorn atlas.,Beverly Guy-Sheftall; Brittney Cooper; Cherríe Moraga
 78,noot,11,237,Introduction,13,"Sojourner Truth historical activist contextual contributor; check atlas and source if user wants theoretical genealogies; rewritten speech example, no technical claim; Sojourner Truth Project collective.",
 79,noot,11,237,Introduction,14,"Crenshaw two legal essays, atlas.",
-80,noot,11,237,Introduction,15,"Crenshaw TED talk and writings atlas; Say Her Name coauthors Andrea J. Ritchie, Rachel Anspach, Rachel Gilmer new candidates; Luke Harris retained coauthor; AAPF institutional report.",Andrea J. Ritchie; Rachel Gilmer
+80,noot,11,237,Introduction,15,"Crenshaw TED talk and writings atlas; Say Her Name coauthors Andrea J. Ritchie, Rachel Anspach, Rachel Gilmer new candidates; Luke Harris retained coauthor; AAPF institutional report.",Andrea J. Ritchie; Rachel Anspach; Rachel Gilmer
 81,noot,11,237,Introduction,16,Authors' positionality appendix; atlas authors already.,
 82,noot,12,238,Introduction,17,"Robot Hugs comic (pseudonymous artist, respect self-identification); Ashley Crossman explainer context, not primary data practitioner; preserve both citations, no portrait on this credit.",
 83,noot,12,238,Introduction,18,"Definitions, no external credited person.",
@@ -160,7 +160,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 159,noot,22,248,Chapter 1,49,"Mayra Buvinic, Rebecca Furst-Nichols, Gayatri Koolwal and Caroline Criado Perez atlas.",Caroline Criado Perez; Gayatri Koolwal; Mayra Buvinic; Rebecca Furst-Nichols
 160,noot,22,248,Chapter 1,50,Adriana Gallardo atlas.,Adriana Gallardo
 161,noot,22,248,Chapter 1,51,City Boston neighborhood webpage institutional.,
-162,noot,22,248,Chapter 1,52,"AirBeat research: Penn Loh, Standrick Wiggins, David Noiles coauthors; Jodi Sugerman-Brozan new candidate; Cecelia Archibald unresolved profile/portrait at this step.",
+162,noot,22,248,Chapter 1,52,"AirBeat research: Penn Loh, Standrick Wiggins, David Noiles coauthors; Jodi Sugerman-Brozan new candidate; Cecelia Archibald unresolved profile/portrait at this step.",Jodi Sugerman-Brozan
 163,noot,22,248,Chapter 1,53,"Counter-Data: Morgan Currie, Britt Paris, Irene Pasquetto, Jennifer Pierre atlas; Data Activism: Stefania Milan/Lonneke van der Velden atlas; Statactivism Isabelle Bruno new candidate, Emmanuel Didier/Tommaso Vitale coauthors; Civic Technoscience Sara Ann Wylie/Shannon Dosemagen new candidates, Kirk Jalbert/Matt Ratto coauthors.",Isabelle Bruno; Jennifer Pierre; Lonneke van der Velden; Morgan Currie; Sara Ann Wylie; Shannon Dosemagen; Stefania Milan
 164,noot,22,248,Chapter 1,54,Ida B. Wells atlas.,Ida B. Wells
 165,noot,22,248,Chapter 1,55,"Ida B. Wells Society institutional data training; named historical person already atlas, no modern trainers named.",Ida B. Wells
@@ -172,7 +172,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 171,noot,23,249,Chapter 1,61,Marcela Lagarde atlas; commission report context.,Marcela Lagarde
 172,noot,23,249,Chapter 1,62,"Maria Rodriguez-Dominguez pending authorship, identity/portrait unresolved.",
 173,noot,23,249,Chapter 1,63,"Mara Miranda social post activist, no verified additional role; Elizabeth Losh new candidate for hashtag scholarship.",Elizabeth Losh
-174,noot,24,250,Chapter 1,64,"MMIW database Annita Lucchesi new candidate (self-ID/cultural context verify); Changing What Counts Liliana Bounegru new candidate, Jonathan Gray/Danny Lämmerhirt coauthors; MappingBack Network collective; Materializing Exposure Sara Wylie, Elisabeth Wilder, Lourdes Vera, Deborah Thomas, Megan McLaughlin new contributors pending verification; Mapping Indigenous Depth of Place Margaret Wickens Pearce atlas and Renee Pualani Louis new candidate; Wikipedia Heather Ford/Judy Wajcman atlas.",Elisabeth Wilder; Heather Ford; Judy Wajcman; Liliana Bounegru; Margaret Wickens Pearce; Renee Pualani Louis
+174,noot,24,250,Chapter 1,64,"MMIW database Annita Lucchesi new candidate (self-ID/cultural context verify); Changing What Counts Liliana Bounegru new candidate, Jonathan Gray/Danny Lämmerhirt coauthors; MappingBack Network collective; Materializing Exposure Sara Wylie, Elisabeth Wilder, Lourdes Vera, Deborah Thomas, Megan McLaughlin new contributors pending verification; Mapping Indigenous Depth of Place Margaret Wickens Pearce atlas and Renee Pualani Louis new candidate; Wikipedia Heather Ford/Judy Wajcman atlas.",Annita Lucchesi; Elisabeth Wilder; Heather Ford; Judy Wajcman; Liliana Bounegru; Lourdes Vera; Margaret Wickens Pearce; Renee Pualani Louis
 175,noot,24,250,Chapter 1,65,"Jonathan Stray guide, no new confirmed target contributor.",
 176,noot,24,250,Chapter 1,66,Virginia Eubanks atlas.,Virginia Eubanks
 177,noot,24,250,Chapter 1,67,"Author methodological argument, no external creator.",
@@ -183,19 +183,19 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 182,noot,25,251,Chapter 1,72,"Joshua S. Hill reporting infrastructure, no new woman confirmed.",
 183,noot,25,251,Chapter 1,73,"Marie C. Baca data center journalism, context source; no individual technical contribution claim.",
 184,noot,25,251,Chapter 1,74,Rutgers CAWP institutional report; David Hawkings journalism source.,
-185,noot,25,251,Chapter 1,75,"Faces of American Power: Haeyoun Park new data visualization candidate, Josh Keller/Josh Williams coauthors.",
+185,noot,25,251,Chapter 1,75,"Faces of American Power: Haeyoun Park new data visualization candidate, Josh Keller/Josh Williams coauthors.",Haeyoun Park
 186,noot,25,251,Chapter 1,76,Economist anonymous editorial title continued next row.,
 187,noot,25,251,Chapter 1,2017,"Continuation of #186, not a new numbered note: Economist; Michael Haupt article, Neil Perry supercut, no confirmed new woman author.",
 188,noot,25,251,Chapter 1,77,Noam Scheiber and James Vincent reportage; affected transgender users not portrait candidates; Keyes/Stevens/Wernimont paper previously dispositioned #154.,
 189,noot,25,251,Chapter 1,78,"danah boyd and Kate Crawford atlas/learner card; Seeta Gangadharan atlas; Zeynep Tufekci atlas; Shaka McGlotten separate gender-diverse/queer studies source, no woman claim.",Kate Crawford; Zeynep Tufekci; danah boyd
 190,noot,26,252,Chapter 1,79,"Karen A. Scott, Ifeyinwa Asiodu, Monica R. McLemore atlas; Stephanie R. M. Bray unresolved individual profile.",Ifeyinwa Asiodu; Karen A. Scott; Monica R. McLemore
-191,noot,26,252,Chapter 1,80,"NICU research Mihoko Bennett new candidate; Jochen Profit, Jeffrey B. Gould, Benjamin A. Goldstein, David Draper, Ciaran S. Phibbs, Henry C. Lee coauthor credit. Pain bias study Kelly M. Hoffman and Sophie Trawalter new candidate profiles; Jordan R. Axt and M. Norman Oliver coauthors.",Sophie Trawalter
+191,noot,26,252,Chapter 1,80,"NICU research Mihoko Bennett new candidate; Jochen Profit, Jeffrey B. Gould, Benjamin A. Goldstein, David Draper, Ciaran S. Phibbs, Henry C. Lee coauthor credit. Pain bias study Kelly M. Hoffman and Sophie Trawalter new candidate profiles; Jordan R. Axt and M. Norman Oliver coauthors.",Mihoko Bennett; Sophie Trawalter
 192,noot,26,252,Chapter 1,81,Kimberly Seals Allers interview by Catherine D’Ignazio: both atlas.,Catherine D’Ignazio; Kimberly Seals Allers
 193,noot,26,252,Chapter 2,1,Gwendolyn Warren and DGEI group: atlas/collective.,Gwendolyn Warren
 194,noot,27,253,Chapter 2,2,Paul Szewczyk cartographic work and Alex B. Hill blog; no new confirmed woman.,
-195,noot,27,253,Chapter 2,3,"Daniel Aaronson, Daniel Hartley, Bhash Mazumder paper; Emily Badger redlining data journalism new contextual/technical candidate.",
+195,noot,27,253,Chapter 2,3,"Daniel Aaronson, Daniel Hartley, Bhash Mazumder paper; Emily Badger redlining data journalism new contextual/technical candidate.",Emily Badger
 196,noot,27,253,Chapter 2,4,"James Weldon Johnson, James Baldwin, W.E.B. Du Bois, David Roediger historical sources; Toni Morrison and Nell Irvin Painter contextual works, no primary technical maker; consider context not quota.",
-197,noot,27,253,Chapter 2,5,"Christopher Silver chapter; June Manning Thomas and Marsha Ritzdorf editors contextual urban planning, no independent data contribution in note. June new potential substantive research context; Ritzdorf unresolved historical portrait.",
+197,noot,27,253,Chapter 2,5,"Christopher Silver chapter; June Manning Thomas and Marsha Ritzdorf editors contextual urban planning, no independent data contribution in note. June new potential substantive research context; Ritzdorf unresolved historical portrait.",June Manning Thomas
 198,noot,27,253,Chapter 2,6,"Cedric Robinson historical theory; Jodi Melamed atlas; Mikella Hurley atlas credit scoring with Julius Adebayo; racial equity tax policy Erica Williams new policy/data candidate, Michael Leachman/Michael Mitchell/Nicholas Johnson coauthors.",Erica Williams; Jodi Melamed
 199,noot,28,254,Chapter 2,7,"Cheryl I. Harris atlas; Dean Spade and Rori Rohlfs gender-diverse/uncertain contextual contributors, Foucault framework.",Cheryl I. Harris
 200,noot,28,254,Chapter 2,8,"Russell Brandom journalism; Safiya Noble atlas; Allana Akhtar Pokémon Go digital redlining reportage new candidate; S. Zukin, S. Lindeman, L. Hurson paper on online reviews/gentrification, new candidates Sharon Zukin, Scarlett Lindeman, Laurie Hurson (identity, role, photo verify).",Allana Akhtar; Laurie Hurson; Sharon Zukin
@@ -267,7 +267,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 266,noot,36,262,Chapter 2,73,Rubel et al Teaching Mathematics for Spatial Justice — Same as record261.,
 267,noot,36,262,Chapter 2,74,Donna Haraway Staying with the Trouble — Represented.,Donna Haraway
 268,noot,36,262,Chapter 3,1,Alberto Cairo visualization critique source; Periscopic project collective; no new confirmed woman credited here.,
-269,noot,36,262,Chapter 3,2,A Unified Theory of Information Design: Nicole Amare new substantive candidate; Alan Manning coauthor.,
+269,noot,36,262,Chapter 3,2,A Unified Theory of Information Design: Nicole Amare new substantive candidate; Alan Manning coauthor.,Nicole Amare
 270,noot,36,262,Chapter 3,3,"Theodore M. Porter statistics history, no new confirmed woman.",
 271,noot,36,262,Chapter 3,4,Pearson historical context; Jonathan Gray chapter; H. Kennedy (Helen Kennedy atlas) and M. Engebretsen editors; no additional confirmed woman.,Helen Kennedy
 272,noot,36,262,Chapter 3,5,Adam Crymble historical visualization blog.,
@@ -275,12 +275,12 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 274,noot,37,263,Chapter 3,7,Edward Tufte book; Plotly company blog collective.,
 275,noot,37,263,Chapter 3,8,Mushon Zer-Aviv data visualization critique; no new confirmed woman.,
 276,noot,37,263,Chapter 3,9,"Stephanie A. Shields new contextual scholarly candidate (gender/emotion psychology, not computation).",
-277,noot,37,263,Chapter 3,10,"Whitney Battle-Baptiste and Britt Rusert atlas as editors; Laura Bliss journalism on women cartographers new contextual candidate; Shape of History Lauren Klein atlas, Caroline Foster/Erica Pramer/Shivani Negi unresolved, Adam Hayward coauthor; Peabody atlas subject/creator; Data by Design Klein.",Britt Rusert; Whitney Battle-Baptiste
+277,noot,37,263,Chapter 3,10,"Whitney Battle-Baptiste and Britt Rusert atlas as editors; Laura Bliss journalism on women cartographers new contextual candidate; Shape of History Lauren Klein atlas, Caroline Foster/Erica Pramer/Shivani Negi unresolved, Adam Hayward coauthor; Peabody atlas subject/creator; Data by Design Klein.",Britt Rusert; Laura Bliss; Whitney Battle-Baptiste
 278,noot,37,263,Chapter 3,11,Aristotle historical philosophy context.,
 279,noot,37,263,Chapter 3,12,M. Richard Zinman fact-check acknowledgment only.,
 280,noot,37,263,Chapter 3,13,Jessica Hullman atlas; Nicholas Diakopoulos coauthor.,Jessica Hullman
 281,noot,37,263,Chapter 3,14,Jonathan Stray guide; One Report Amanda Cox atlas; Mike Bostock/Shan Carter/Kevin Quealy coauthors.,Amanda Cox
-282,noot,38,264,Chapter 3,15,"Beyond Memorability: Michelle A. Borkin, Zoya Bylinskii, Constance May Bainbridge, Chelsea S. Yeh, Aude Oliva new candidate profiles; Nam Wook Kim, Daniel Borkin, Hanspeter Pfister coauthors. No gender inference; Chelsea identity/portrait not confirmed.",Aude Oliva; Michelle A. Borkin; Zoya Bylinskii
+282,noot,38,264,Chapter 3,15,"Beyond Memorability: Michelle A. Borkin, Zoya Bylinskii, Constance May Bainbridge, Chelsea S. Yeh, Aude Oliva new candidate profiles; Nam Wook Kim, Daniel Borkin, Hanspeter Pfister coauthors. No gender inference; Chelsea identity/portrait not confirmed.",Aude Oliva; Constance May Bainbridge; Michelle A. Borkin; Zoya Bylinskii
 283,noot,38,264,Chapter 3,16,Jonathan Stray repeated.,
 284,noot,38,264,Chapter 3,17,Hullman atlas and Diakopoulos repeated.,
 285,noot,38,264,Chapter 3,18,"Helen Kennedy, Rosemary Lucy Hill, Giorgia Aiello atlas; William Allen coauthor.",Giorgia Aiello; Helen Kennedy; Rosemary Lucy Hill
@@ -301,7 +301,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 300,noot,39,265,Chapter 3,33,"Rachel Krantz THINX reportage; Leila Ettachfini Dame reportage; corporate ad examples, contextual not primary data makers.",
 301,noot,39,265,Chapter 3,34,Robert Kosara/Sarah Cohen/Jérôme Cukier/Martin Wattenberg panel; Sarah Cohen new substantial data visualization journalism profile.,Sarah Cohen
 302,noot,39,265,Chapter 3,35,"Ben Shneiderman interface taxonomy; Details-First paper Timothy Luciani, Andrew Burks, Cassiano Sugiyama, Jonathan Komperda, Georgeta-Elisabeta Marai (new visualization HCI candidate).",
-303,noot,39,265,Chapter 3,36,"Boston Coastline Future Past: Catherine D’Ignazio atlas, Andi Sutton new co-creating data-art candidate.",Catherine D’Ignazio
+303,noot,39,265,Chapter 3,36,"Boston Coastline Future Past: Catherine D’Ignazio atlas, Andi Sutton new co-creating data-art candidate.",Andi Sutton; Catherine D’Ignazio
 304,noot,40,266,Chapter 3,37,"Mikhail Mansion Two Rivers interactive artwork, credited source.",
 305,noot,40,266,Chapter 3,38,"Data Zetu and Khanga Design Challenge collective; Maana Katuli article about project; individual role/identity verify, no artist role inferred from reporting.",
 306,noot,40,266,Chapter 3,39,Teri Rueb atlas (PDF typo Reub).,Teri Rueb
@@ -366,7 +366,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 365,noot,47,273,Chapter 4,40,"Aniruddha Dutta/Raina Roy decolonizing transgender scholarship; Raina Roy identity/current terminology verify, feminist contextual candidate; Qwo-Li Driskill Two-Spirit researcher separate.",
 366,noot,47,273,Chapter 4,41,"Author context, no named source.",
 367,noot,47,273,Chapter 4,42,Aliya Saperstein atlas.,Aliya Saperstein
-368,noot,47,273,Chapter 4,43,"Qwo-Li Driskill separate Two-Spirit; Ann Laura Stoler, Deborah Miranda, Susan Stryker contextual historical/queer research candidates, not technical claims; Aren Z. Aizura and Paisley Currah coeditors.",
+368,noot,47,273,Chapter 4,43,"Qwo-Li Driskill separate Two-Spirit; Ann Laura Stoler, Deborah Miranda, Susan Stryker contextual historical/queer research candidates, not technical claims; Aren Z. Aizura and Paisley Currah coeditors.",Susan Stryker
 369,noot,47,273,Chapter 4,44,"Oliver Haimson tweet, prior source.",
 370,noot,47,273,Chapter 4,45,"Heath Fogg Davis trans scholar source, no woman claim.",
 371,noot,47,273,Chapter 4,46,"FollowBias: J. Nathan Matias, Sarah Szalavitz (new technical coauthor, personal profile unresolved), Ethan Zuckerman; Gender Recognition or Gender Reductionism?: Foad Hamidi, Morgan Klaus Scheuerman (gender-diverse/uncertain, confirm), Stacy M. Branham (new HCI candidate); Os Keyes separate gender-diverse HCI source.",Stacy M. Branham
@@ -381,11 +381,11 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 380,noot,49,275,Chapter 4,55,"Hida Viloria intersex data advocate; keep separate gender-diverse context, verified gender before any gallery classification; Fausto-Sterling atlas.",
 381,noot,49,275,Chapter 4,56,Anna Lauren Hoffmann atlas; Oliver Haimson coauthor.,Anna Lauren Hoffmann
 382,noot,49,275,Chapter 4,57,Hoffmann atlas/Haimson repeat.,
-383,noot,49,275,Chapter 4,58,"Colored Conventions project collective; P. Gabrielle Foreman atlas (PDF Forman), Jim Casey coeditor, Sarah Patterson new digital humanities coeditor candidate.",P. Gabrielle Foreman
+383,noot,49,275,Chapter 4,58,"Colored Conventions project collective; P. Gabrielle Foreman atlas (PDF Forman), Jim Casey coeditor, Sarah Patterson new digital humanities coeditor candidate.",P. Gabrielle Foreman; Sarah Patterson
 384,noot,49,275,Chapter 4,59,CCP corpus institutional resource.,
 385,noot,49,275,Chapter 4,60,CCP teaching partner memo institutional.,
 386,noot,49,275,Chapter 4,61,"Hackathon organizers Tal Achituv, Catherine D’Ignazio atlas, Alexis Hope atlas, Taylor Levy (new design maker, identity verify), Alexandra Metral (new organizer, profile uncertain), David Raymond and Che-Wei Wang; roles distinct.",Alexis Hope; Catherine D’Ignazio
-387,noot,49,275,Chapter 4,62,"Catherine D’Ignazio, Alexis Hope, Becky/Rebecca Michelson atlas; Robyn Churchill new healthcare/design coauthor; Ethan Zuckerman coauthor.",Alexis Hope; Catherine D’Ignazio
+387,noot,49,275,Chapter 4,62,"Catherine D’Ignazio, Alexis Hope, Becky/Rebecca Michelson atlas; Robyn Churchill new healthcare/design coauthor; Ethan Zuckerman coauthor.",Alexis Hope; Catherine D’Ignazio; Robyn Churchill
 388,noot,50,276,Chapter 3,63,"Carol Hanisch contextual foundational essay, portrait unresolved.",
 389,noot,50,276,Chapter 3,64,Alexis Hope/Catherine D’Ignazio/Rebecca Michelson/Jenn Roberts/Kate Krontiris atlas; Josephine/Joey Hoy separate gender-diverse researcher; Ethan Zuckerman coauthor.,Alexis Hope; Catherine D’Ignazio; Jenn Roberts; Kate Krontiris
 390,noot,50,276,Chapter 3,65,Jenn Roberts atlas.,Jenn Roberts
@@ -408,10 +408,10 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 407,noot,51,277,Chapter 5,16,Steve Lohr article.,
 408,noot,52,278,Chapter 5,17,Karl Pearson historical eugenics context; Dean Spade and Rori Rohlfs separate source/identity check.,
 409,noot,52,278,Chapter 5,18,Banu Subramaniam atlas.,Banu Subramaniam
-410,noot,52,278,Chapter 5,19,"David M. Perry article; Eugenic Rubicon: Jacqueline Wernimont atlas, Alexandra Minna Stern new data history/digital project candidate.",Jacqueline Wernimont
+410,noot,52,278,Chapter 5,19,"David M. Perry article; Eugenic Rubicon: Jacqueline Wernimont atlas, Alexandra Minna Stern new data history/digital project candidate.",Alexandra Minna Stern; Jacqueline Wernimont
 411,noot,52,278,Chapter 5,20,Wendy Hui Kyong Chun new critical digital/statistical method contributor.,Wendy Hui Kyong Chun
 412,noot,52,278,Chapter 5,21,Katie Rawson and Lauren Klein atlas (coauthor/editor distinctions); Trevor Muñoz coauthor; Matthew Gold coeditor.,Katie Rawson
-413,noot,52,278,Chapter 5,22,"Yanni Loukissas book; Anne Luther interviewer and digital humanities scholar, new contributor candidate.",
+413,noot,52,278,Chapter 5,22,"Yanni Loukissas book; Anne Luther interviewer and digital humanities scholar, new contributor candidate.",Anne Luther
 414,noot,52,278,Chapter 5,23,Reuben S. Rose-Redwood urban historical data/categorization article.,
 415,noot,52,278,Chapter 5,24,Rose-Redwood repeat.,
 416,noot,52,278,Chapter 5,25,Amazon job ad institutional.,
@@ -501,7 +501,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 500,noot,62,288,Chapter 6,44,Repeat interview 497.,
 501,noot,62,288,Chapter 6,45,"Patricia Hill Collins, Black Feminist Thought, existing.",Patricia Hill Collins
 502,noot,62,288,Chapter 6,46,"Tressie McMillan Cottom, Thick interview; existing.",Tressie McMillan Cottom
-503,noot,63,289,Chapter 6,47,"Mariana Giorgetti Valente, InternetLab anti-hate-speech contextual detection interview by D’Ignazio; substantive new candidate.",
+503,noot,63,289,Chapter 6,47,"Mariana Giorgetti Valente, InternetLab anti-hate-speech contextual detection interview by D’Ignazio; substantive new candidate.",Mariana Giorgetti Valente
 504,noot,63,289,Chapter 6,48,"Catherine D’Ignazio, social work ethics for data science, existing.",Catherine D’Ignazio
 505,noot,63,289,Chapter 6,49,Repeat interview 497.,
 506,noot,63,289,Chapter 6,50,"Fatos Kaba, Angela Solimo, Jasmine Graves, Sarah Glowa-Kollisch, Allison Vise, Ross Macdonald, Anthony Waters et al., prison mental-health disparities; full author list outstanding, verify individual profiles.",
@@ -578,7 +578,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 577,noot,70,296,Chapter 7,48,"Sara Ahmed, Making Feminist Points, existing.",Sara Ahmed
 578,noot,70,296,Chapter 7,49,"Collaborators’ Bill of Rights institutional original; student version Haley Di Pressi, Stephanie Gorman, Miriam Posner, Raphael Sasayama, Tori Schmitt; contributions Roderic Crooks, Megan Driscoll, Amy Earhart, Spencer Keralis, Tiffany Naiman, Todd Presner. Verify substantive DH contributors and identity.",Miriam Posner
 579,noot,70,296,Chapter 7,50,"J. K. Gibson-Graham collective pen name (Julie Graham, Katherine Gibson); Community Economies Collective; Kate Diedrick acknowledgment only, not named author.",Julie Graham; Katherine Gibson
-580,noot,70,296,Chapter 7,51,"Angela Byron, Drupal meeting-component proposal; substantial open-source contributor candidate.",
+580,noot,70,296,Chapter 7,51,"Angela Byron, Drupal meeting-component proposal; substantial open-source contributor candidate.",Angela Byron
 581,noot,70,296,Chapter 7,52,"Benjamin M. Schmidt, MARC data visualization history.",
 582,noot,71,297,Chapter 7,53,"Loukissas cross-reference, no new source.",
 583,noot,71,297,Chapter 7,54,"Amy S. Wharton, Sociology of Emotional Labor, existing.",Amy S. Wharton
@@ -586,7 +586,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 585,noot,71,297,Chapter 7,56,"Guillermina Altomonte and editors Melissa Gregg, Gregory J. Seigworth; both women previously audited.",Guillermina Altomonte; Melissa Gregg
 586,noot,71,297,Chapter 7,57,Enda Brophy and Jamie Woodcock labour editorial.,
 587,noot,71,297,Chapter 7,58,"Sara Ahmed, On Being Included, existing.",Sara Ahmed
-588,noot,71,297,Chapter 7,59,"Mei-Po Kwan feminist GIS, Marianna Pavlovskaya and Kevin St. Martin feminist GIS; substantive technical candidates if not yet published; note continues 589.",Mei-Po Kwan
+588,noot,71,297,Chapter 7,59,"Mei-Po Kwan feminist GIS, Marianna Pavlovskaya and Kevin St. Martin feminist GIS; substantive technical candidates if not yet published; note continues 589.",Marianna Pavlovskaya; Mei-Po Kwan
 589,noot,71,297,Chapter 7,606,"Continuation of 588 page range 583–606; Shannon Mattern acknowledgment, existing; not independent note.",Shannon Mattern
 590,noot,71,297,Chapter 7,60,"V. Rajiv Mehta and Dawn Nafus, Atlas of Caregiving self-tracking study; Nafus substantive new candidate.",Dawn Nafus
 591,noot,71,297,Chapter 7,61,"Giorgia Lupi, Bruises data visualization, existing.",Giorgia Lupi
@@ -595,7 +595,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 594,noot,71,297,Chapter 7,64,Repeat 593.,
 595,noot,71,297,Chapter 7,65,"Mierle Laderman Ukeles, Maintenance Art manifesto, existing.",Mierle Laderman Ukeles
 596,noot,72,298,Chapter 7,66,"Abigail Hunt and Fortunate Machingura, on-demand domestic work study, existing.",Abigail Hunt; Fortunate Machingura
-597,noot,72,298,Chapter 7,67,"Andrew L. Russell and Lee Vinsel, edited by Matthew Wisnioski, Eric S. Hintz, Marie Stettler Kleine; Bethany Nowviskie, Capacity through Care, substantive digital humanities candidate.",
+597,noot,72,298,Chapter 7,67,"Andrew L. Russell and Lee Vinsel, edited by Matthew Wisnioski, Eric S. Hintz, Marie Stettler Kleine; Bethany Nowviskie, Capacity through Care, substantive digital humanities candidate.",Bethany Nowviskie
 598,noot,72,298,Chapter 7,68,Repeat 596.,
 599,noot,72,298,Chapter 7,69,"NDWA Labs Alia platform, institutional credit.",
 600,noot,72,298,Conclusion,1,Google Walkout for Real Change collective statement; no named credits here.,

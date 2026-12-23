@@ -3568,5 +3568,589 @@
       "Bias en discriminatie",
       "Geschiedenis en archieven"
     ]
+  },
+  "Angela Byron": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2018,
+    "milestone": "Drupal issue 2976614",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=70"
+  },
+  "Mariana Giorgetti Valente": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie"
+    ]
+  },
+  "Constance May Bainbridge": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "AI en algoritmen"
+    ],
+    "year": 2016,
+    "milestone": "Beyond Memorability",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=38"
+  },
+  "Rachel Anspach": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2015,
+    "milestone": "Say Her Name",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=11"
+  },
+  "Annita Lucchesi": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Mihoko Bennett": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Zorg en gezondheid",
+      "Bias en discriminatie"
+    ],
+    "year": 2017,
+    "milestone": "Racial/Ethnic Disparity in NICU Quality of Care Delivery",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=26"
+  },
+  "Emily Badger": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "How Redlining’s Racist Effects Lasted for Decades",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=27"
+  },
+  "Alexandra Minna Stern": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Bias en discriminatie"
+    ]
+  },
+  "Haeyoun Park": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Bias en discriminatie"
+    ],
+    "year": 2016,
+    "milestone": "The Faces of American Power",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=25"
+  },
+  "Sarah Patterson": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Marianna Pavlovskaya": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Feministische theorie"
+    ]
+  },
+  "Bethany Nowviskie": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ]
+  },
+  "Laura Bliss": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ],
+    "year": 2016,
+    "milestone": "The Hidden Histories of Maps Made by Women",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=37"
+  },
+  "Anne Luther": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Geschiedenis en archieven"
+    ]
+  },
+  "Andi Sutton": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2018,
+    "milestone": "Boston Coastline: Future Past (bronvermelding)",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=39"
+  },
+  "June Manning Thomas": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Eleanor (Nora) Mattern": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Elizabeth (Liz) Monk": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Julia Marden": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Participatie en gemeenschap",
+      "Datarechten en privacy"
+    ],
+    "year": 2019,
+    "milestone": "Civic Switchboard team",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=65"
+  },
+  "Pamella Lach": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Shaina Destine": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Erin Durham Wright": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Carmen Bolt": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Felicia Arriaga": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Mariana Fossatti": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2019,
+    "milestone": "VisibleWikiWomen",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=67"
+  },
+  "Anasuya Sengupta": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2019,
+    "milestone": "VisibleWikiWomen",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=67"
+  },
+  "Siko Bouterse": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2019,
+    "milestone": "VisibleWikiWomen",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=67"
+  },
+  "Adele Godoy Vrana": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2019,
+    "milestone": "VisibleWikiWomen",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=67"
+  },
+  "Palak Shah": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Anna Bacciarelli": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=73"
+  },
+  "Sonia Angell": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Zorg en gezondheid",
+      "Bias en discriminatie"
+    ],
+    "year": 2015,
+    "milestone": "Disparities in Mental Health Referral and Diagnosis",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=63"
+  },
+  "Lourdes Vera": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Zorg en gezondheid"
+    ],
+    "year": 2017,
+    "milestone": "Materializing Exposure",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=24"
+  },
+  "Malavika Jayaram": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=73"
+  },
+  "Yasodara Córdova": {
+    "roles": [
+      "Engineering & informatica",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=73"
+  },
+  "Jules Gill-Peterson": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Feministische theorie"
+    ],
+    "year": 2018,
+    "milestone": "Histories of the Transgender Child",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=44"
+  },
+  "Susan Stryker": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Feministische theorie"
+    ]
+  },
+  "Deborah A. Miranda": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Feministische theorie"
+    ]
+  },
+  "Larissa Brown Shapiro": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Arbeid en infrastructuur"
+    ]
+  },
+  "Eleanor Tutt": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Participatie en gemeenschap",
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Robyn Churchill": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Zorg en gezondheid",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2016,
+    "milestone": "A Feminist HCI Approach to Designing Postpartum Technologies",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=49"
+  },
+  "Diana J. Nucera": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Participatie en gemeenschap",
+      "Datarechten en privacy"
+    ]
+  },
+  "Fanny Hidvégi": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=73"
+  },
+  "Estelle Massé": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=73"
+  },
+  "Charlotte Moon": {
+    "roles": [
+      "Engineering & informatica",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ],
+    "year": 2003,
+    "milestone": "Survey of Scottish Witchcraft",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=58"
+  },
+  "Louise Yeoman": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ],
+    "year": 2003,
+    "milestone": "Survey of Scottish Witchcraft",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=58"
+  },
+  "Joyce Miller": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ],
+    "year": 2003,
+    "milestone": "Survey of Scottish Witchcraft",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=58"
+  },
+  "Lauren Martin": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ],
+    "year": 2003,
+    "milestone": "Survey of Scottish Witchcraft",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=58"
+  },
+  "Jodi Sugerman-Brozan": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Zorg en gezondheid",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2002,
+    "milestone": "From Asthma to AirBeat",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=22"
+  },
+  "Kathryn L.S. Pettit": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Nicole Amare": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Feministische theorie"
+    ],
+    "year": 2016,
+    "milestone": "A Unified Theory of Information Design",
+    "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=36"
   }
 }
