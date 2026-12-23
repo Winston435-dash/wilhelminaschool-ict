@@ -4152,5 +4152,469 @@
     "year": 2016,
     "milestone": "A Unified Theory of Information Design",
     "milestoneSource": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf#page=36"
+  },
+  "Kelly M. Hoffman": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Zorg en gezondheid"
+    ],
+    "year": 2016,
+    "milestone": "Onderzoek naar raciale vooroordelen bij pijnbeoordeling",
+    "milestoneSource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843483/"
+  },
+  "Miranda Bogen": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — gezamenlijke redactie",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Frederike Kaltheuner": {
+    "roles": [
+      "Recht, beleid & theorie",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "AI en algoritmen"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — stuurgroep",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Maroussia Lévesque": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — gezamenlijke redactie",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Micaela Mantegna": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — gezamenlijke redactie",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Rashida Richardson": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — gezamenlijke redactie",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Maryant Fernández Pérez": {
+    "roles": [
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "AI en algoritmen"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — gezamenlijke redactie",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Taylor Levy": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Zorg en gezondheid",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2014,
+    "milestone": "Make the Breast Pump Not Suck hackathon",
+    "milestoneSource": "https://kanarinka.com/project/mit-breast-pump-hackathon/"
+  },
+  "Rose McDermott": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 2007,
+    "milestone": "WomanStats-schaal familierecht",
+    "milestoneSource": "https://womanstats.org/new/codebook/"
+  },
+  "Arielle Badger Newman": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 2012,
+    "milestone": "WomanStats-schalen voor eigendomsrechten",
+    "milestoneSource": "https://womanstats.org/new/codebook/"
+  },
+  "Claudia Pozo": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Participatie en gemeenschap",
+      "Geschiedenis en archieven"
+    ],
+    "year": 2019,
+    "milestone": "#VisibleWikiWomen campagne",
+    "milestoneSource": "https://meta.wikimedia.org/wiki/Grants:Project/Whose_Knowledge/VisibleWikiWomen2019"
+  },
+  "Andrea Ledesma": {
+    "roles": [
+      "Engineering & informatica",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Candice Lanius": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Journalistiek en onderzoek",
+      "Datarechten en privacy"
+    ]
+  },
+  "Claire Cain Miller": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Kaarten en visualisatie"
+    ],
+    "year": 2018,
+    "milestone": "Interactieve datajournalistiek over inkomensongelijkheid",
+    "milestoneSource": "https://users.ssc.wisc.edu/~gwallace/Papers/Badger%2C%20Miller%2C%20Pearce%2C%20and%20Quealy%20%282018%29.pdf"
+  },
+  "Deborah Thomas (Deb Thomas)": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Zorg en gezondheid"
+    ],
+    "year": 2017,
+    "milestone": "Materializing Exposure",
+    "milestoneSource": "https://estsjournal.org/index.php/ests/article/download/123/105#page=31"
+  },
+  "Alexandra Metral": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Zorg en gezondheid",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2014,
+    "milestone": "Make the Breast Pump Not Suck hackathon",
+    "milestoneSource": "https://kanarinka.com/project/mit-breast-pump-hackathon/"
+  },
+  "Senem Ertan Dilek": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 2015,
+    "milestone": "WomanStats-schaal voor gendergelijkheid",
+    "milestoneSource": "https://womanstats.org/new/codebook/"
+  },
+  "Perpetua Lynne Nielsen": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 2015,
+    "milestone": "WomanStats — statistisch onderzoeksteam",
+    "milestoneSource": "https://womanstats.org/WomanStatsOverview2015.pdf#page=1"
+  },
+  "María Catalina Monroy Hernández": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 2015,
+    "milestone": "WomanStats — onderzoek Latijns-Amerika",
+    "milestoneSource": "https://womanstats.org/WomanStatsOverview2015.pdf#page=1"
+  },
+  "Jessica Meyerson": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Geschiedenis en archieven"
+    ],
+    "year": 2019,
+    "milestone": "Co-directeur The Maintainers",
+    "milestoneSource": "https://themaintainers.org/introducing-jessica-meyerson-our-new-maintainers-co-director/"
+  },
+  "Tiffany Naiman": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Geschiedenis en archieven"
+    ],
+    "year": 2015,
+    "milestone": "Student Collaborators’ Bill of Rights",
+    "milestoneSource": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+  },
+  "Stephanie Parker": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "Google Walkout for Real Change",
+    "milestoneSource": "https://googlewalkout.medium.com/google-employees-and-contractors-participate-in-global-walkout-for-real-change-389c65517843"
+  },
+  "Nontsikelelo Mutiti": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Participatie en gemeenschap",
+      "Geschiedenis en archieven"
+    ]
+  },
+  "Denise Burgher": {
+    "roles": [
+      "Gemeenschap & activisme",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2016,
+    "milestone": "Colored Conventions — transcriptie en outreach",
+    "milestoneSource": "https://www.zooniverse.org/projects/douglassday/transcribe-colored-conventions/about/team"
+  },
+  "Amy Earhart": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Bias en discriminatie"
+    ],
+    "year": 2015,
+    "milestone": "Student Collaborators’ Bill of Rights",
+    "milestoneSource": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+  },
+  "Natasha Duarte": {
+    "roles": [
+      "Recht, beleid & theorie",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — gezamenlijke redactie",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Tanya Clement": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Geschiedenis en archieven"
+    ]
+  },
+  "Haley Di Pressi": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Geschiedenis en archieven"
+    ],
+    "year": 2015,
+    "milestone": "Student Collaborators’ Bill of Rights",
+    "milestoneSource": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+  },
+  "Stephanie Gorman": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Journalistiek & auteurschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 2015,
+    "milestone": "Student Collaborators’ Bill of Rights",
+    "milestoneSource": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+  },
+  "Megan Driscoll": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Geschiedenis en archieven"
+    ],
+    "year": 2015,
+    "milestone": "Student Collaborators’ Bill of Rights",
+    "milestoneSource": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+  },
+  "Tanuja Gupta": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "Google Walkout for Real Change",
+    "milestoneSource": "https://googlewalkout.medium.com/google-employees-and-contractors-participate-in-global-walkout-for-real-change-389c65517843"
+  },
+  "Vivian Y. Lim": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2016,
+    "milestone": "Teaching mathematics for spatial justice",
+    "milestoneSource": "https://cris.iucc.ac.il/en/publications/teaching-mathematics-for-spatial-justice-beyond-a-victory-narrati/"
+  },
+  "Alex N. Press": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur",
+      "Journalistiek en onderzoek"
+    ]
+  },
+  "Sarah Szalavitz": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie"
+    ],
+    "year": 2017,
+    "milestone": "FollowBias",
+    "milestoneSource": "https://dspace.mit.edu/entities/publication/ccfc5f7a-b315-4b4e-84db-101706ed128f"
+  },
+  "Cynthia Wong": {
+    "roles": [
+      "Recht, beleid & theorie",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "AI en algoritmen"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — gezamenlijke redactie",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Raheena Lalani Dahya": {
+    "roles": [
+      "Recht, beleid & theorie",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — gezamenlijke redactie",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Cath Kent": {
+    "roles": [
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Toronto Declaration — gezamenlijke redactie",
+    "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
   }
 }

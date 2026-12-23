@@ -11,7 +11,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 10,beeldcredit,2,228,Figure credits,1.7,"Networked Nation: institution Center for Land Use Interpretation, no named substantive individual.",
 11,beeldcredit,2,228,Figure credits,1.8,Irth: Kimberly Seals Allers atlas; team unnamed.,Kimberly Seals Allers
 12,beeldcredit,2,228,Figure credits,2.1,About the Work in Detroit: Gwendolyn Warren atlas; DGEI collective.,Gwendolyn Warren
-13,beeldcredit,2,228,Figure credits,2.2,"Mapping Inequality: Robert K. Nelson, LaDale Winling, Richard Marciano, Nathan Connolly et al.; editors Nelson, Edward L. Ayers; no new verified woman in explicit credit, authors not fully enumerated (et al.). Hold fuller credit inspection.",
+13,beeldcredit,2,228,Figure credits,2.2,"Mapping Inequality: Robert K. Nelson, LaDale Winling, Richard Marciano, Nathan Connolly et al.; editors Nelson, Edward L. Ayers; no new verified woman in explicit credit, authors not fully enumerated (et al.). Hold fuller credit inspection. Aanvullend geverifieerd en opgenomen (reeks 13): Andrea Ledesma. Zie afsluitende-broncontrole.md.",Andrea Ledesma
 14,beeldcredit,2,228,Figure credits,2.3,"Machine Bias: Julia Angwin and Lauren Kirchner atlas; Jeff Larson, Surya Mattu coauthors retained.",Julia Angwin; Lauren Kirchner
 15,beeldcredit,2,228,Figure credits,2.4,"City Digits project: Brooklyn College, Civic Data Design Lab, Center for Urban Pedagogy; collective credit, no personal maker named here.",
 16,beeldcredit,2,228,Figure credits,2.5,City Digits project same collective credit as #15.,
@@ -172,7 +172,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 171,noot,23,249,Chapter 1,61,Marcela Lagarde atlas; commission report context.,Marcela Lagarde
 172,noot,23,249,Chapter 1,62,"Maria Rodriguez-Dominguez pending authorship, identity/portrait unresolved.",
 173,noot,23,249,Chapter 1,63,"Mara Miranda social post activist, no verified additional role; Elizabeth Losh new candidate for hashtag scholarship.",Elizabeth Losh
-174,noot,24,250,Chapter 1,64,"MMIW database Annita Lucchesi new candidate (self-ID/cultural context verify); Changing What Counts Liliana Bounegru new candidate, Jonathan Gray/Danny Lämmerhirt coauthors; MappingBack Network collective; Materializing Exposure Sara Wylie, Elisabeth Wilder, Lourdes Vera, Deborah Thomas, Megan McLaughlin new contributors pending verification; Mapping Indigenous Depth of Place Margaret Wickens Pearce atlas and Renee Pualani Louis new candidate; Wikipedia Heather Ford/Judy Wajcman atlas.",Annita Lucchesi; Elisabeth Wilder; Heather Ford; Judy Wajcman; Liliana Bounegru; Lourdes Vera; Margaret Wickens Pearce; Renee Pualani Louis
+174,noot,24,250,Chapter 1,64,"MMIW database Annita Lucchesi new candidate (self-ID/cultural context verify); Changing What Counts Liliana Bounegru new candidate, Jonathan Gray/Danny Lämmerhirt coauthors; MappingBack Network collective; Materializing Exposure Sara Wylie, Elisabeth Wilder, Lourdes Vera, Deborah Thomas, Megan McLaughlin new contributors pending verification; Mapping Indigenous Depth of Place Margaret Wickens Pearce atlas and Renee Pualani Louis new candidate; Wikipedia Heather Ford/Judy Wajcman atlas. Aanvullend geverifieerd en opgenomen (reeks 13): Deborah Thomas. Zie afsluitende-broncontrole.md.",Annita Lucchesi; Elisabeth Wilder; Heather Ford; Judy Wajcman; Liliana Bounegru; Lourdes Vera; Margaret Wickens Pearce; Renee Pualani Louis; Deborah Thomas
 175,noot,24,250,Chapter 1,65,"Jonathan Stray guide, no new confirmed target contributor.",
 176,noot,24,250,Chapter 1,66,Virginia Eubanks atlas.,Virginia Eubanks
 177,noot,24,250,Chapter 1,67,"Author methodological argument, no external creator.",
@@ -189,7 +189,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 188,noot,25,251,Chapter 1,77,Noam Scheiber and James Vincent reportage; affected transgender users not portrait candidates; Keyes/Stevens/Wernimont paper previously dispositioned #154.,
 189,noot,25,251,Chapter 1,78,"danah boyd and Kate Crawford atlas/learner card; Seeta Gangadharan atlas; Zeynep Tufekci atlas; Shaka McGlotten separate gender-diverse/queer studies source, no woman claim.",Kate Crawford; Zeynep Tufekci; danah boyd
 190,noot,26,252,Chapter 1,79,"Karen A. Scott, Ifeyinwa Asiodu, Monica R. McLemore atlas; Stephanie R. M. Bray unresolved individual profile.",Ifeyinwa Asiodu; Karen A. Scott; Monica R. McLemore
-191,noot,26,252,Chapter 1,80,"NICU research Mihoko Bennett new candidate; Jochen Profit, Jeffrey B. Gould, Benjamin A. Goldstein, David Draper, Ciaran S. Phibbs, Henry C. Lee coauthor credit. Pain bias study Kelly M. Hoffman and Sophie Trawalter new candidate profiles; Jordan R. Axt and M. Norman Oliver coauthors.",Mihoko Bennett; Sophie Trawalter
+191,noot,26,252,Chapter 1,80,"NICU research Mihoko Bennett new candidate; Jochen Profit, Jeffrey B. Gould, Benjamin A. Goldstein, David Draper, Ciaran S. Phibbs, Henry C. Lee coauthor credit. Pain bias study Kelly M. Hoffman and Sophie Trawalter new candidate profiles; Jordan R. Axt and M. Norman Oliver coauthors. Aanvullend geverifieerd en opgenomen (reeks 13): Kelly M. Hoffman. Zie afsluitende-broncontrole.md.",Mihoko Bennett; Sophie Trawalter; Kelly M. Hoffman
 192,noot,26,252,Chapter 1,81,Kimberly Seals Allers interview by Catherine D’Ignazio: both atlas.,Catherine D’Ignazio; Kimberly Seals Allers
 193,noot,26,252,Chapter 2,1,Gwendolyn Warren and DGEI group: atlas/collective.,Gwendolyn Warren
 194,noot,27,253,Chapter 2,2,Paul Szewczyk cartographic work and Alex B. Hill blog; no new confirmed woman.,
@@ -369,7 +369,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 368,noot,47,273,Chapter 4,43,"Qwo-Li Driskill separate Two-Spirit; Ann Laura Stoler, Deborah Miranda, Susan Stryker contextual historical/queer research candidates, not technical claims; Aren Z. Aizura and Paisley Currah coeditors.",Susan Stryker
 369,noot,47,273,Chapter 4,44,"Oliver Haimson tweet, prior source.",
 370,noot,47,273,Chapter 4,45,"Heath Fogg Davis trans scholar source, no woman claim.",
-371,noot,47,273,Chapter 4,46,"FollowBias: J. Nathan Matias, Sarah Szalavitz (new technical coauthor, personal profile unresolved), Ethan Zuckerman; Gender Recognition or Gender Reductionism?: Foad Hamidi, Morgan Klaus Scheuerman (gender-diverse/uncertain, confirm), Stacy M. Branham (new HCI candidate); Os Keyes separate gender-diverse HCI source.",Stacy M. Branham
+371,noot,47,273,Chapter 4,46,"FollowBias: J. Nathan Matias, Sarah Szalavitz (new technical coauthor, personal profile unresolved), Ethan Zuckerman; Gender Recognition or Gender Reductionism?: Foad Hamidi, Morgan Klaus Scheuerman (gender-diverse/uncertain, confirm), Stacy M. Branham (new HCI candidate); Os Keyes separate gender-diverse HCI source. Aanvullend geverifieerd en opgenomen (reeks 13): Sarah Szalavitz. Zie afsluitende-broncontrole.md.",Stacy M. Branham; Sarah Szalavitz
 372,noot,48,274,Chapter 4,47,Brittney Cooper and Margaret Rhee atlas.,Brittney Cooper; Margaret Rhee
 373,noot,48,274,Chapter 4,48,Claire Cohen atlas; Ellie Kempster unresolved; Patrick Scott coauthor.,Claire Cohen
 374,noot,48,274,Chapter 4,49,Lisa Charlotte Muth (Rost) atlas.,Lisa Charlotte Muth (Rost)
@@ -384,7 +384,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 383,noot,49,275,Chapter 4,58,"Colored Conventions project collective; P. Gabrielle Foreman atlas (PDF Forman), Jim Casey coeditor, Sarah Patterson new digital humanities coeditor candidate.",P. Gabrielle Foreman; Sarah Patterson
 384,noot,49,275,Chapter 4,59,CCP corpus institutional resource.,
 385,noot,49,275,Chapter 4,60,CCP teaching partner memo institutional.,
-386,noot,49,275,Chapter 4,61,"Hackathon organizers Tal Achituv, Catherine D’Ignazio atlas, Alexis Hope atlas, Taylor Levy (new design maker, identity verify), Alexandra Metral (new organizer, profile uncertain), David Raymond and Che-Wei Wang; roles distinct.",Alexis Hope; Catherine D’Ignazio
+386,noot,49,275,Chapter 4,61,"Hackathon organizers Tal Achituv, Catherine D’Ignazio atlas, Alexis Hope atlas, Taylor Levy (new design maker, identity verify), Alexandra Metral (new organizer, profile uncertain), David Raymond and Che-Wei Wang; roles distinct. Aanvullend geverifieerd en opgenomen (reeks 13): Taylor Levy, Alexandra Metral. Zie afsluitende-broncontrole.md.",Alexis Hope; Catherine D’Ignazio; Taylor Levy; Alexandra Metral
 387,noot,49,275,Chapter 4,62,"Catherine D’Ignazio, Alexis Hope, Becky/Rebecca Michelson atlas; Robyn Churchill new healthcare/design coauthor; Ethan Zuckerman coauthor.",Alexis Hope; Catherine D’Ignazio; Robyn Churchill
 388,noot,50,276,Chapter 3,63,"Carol Hanisch contextual foundational essay, portrait unresolved.",
 389,noot,50,276,Chapter 3,64,Alexis Hope/Catherine D’Ignazio/Rebecca Michelson/Jenn Roberts/Kate Krontiris atlas; Josephine/Joey Hoy separate gender-diverse researcher; Ethan Zuckerman coauthor.,Alexis Hope; Catherine D’Ignazio; Jenn Roberts; Kate Krontiris
@@ -507,7 +507,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 506,noot,63,289,Chapter 6,50,"Fatos Kaba, Angela Solimo, Jasmine Graves, Sarah Glowa-Kollisch, Allison Vise, Ross Macdonald, Anthony Waters et al., prison mental-health disparities; full author list outstanding, verify individual profiles.",
 507,noot,63,289,Chapter 6,51,"Eddie Ellis, terminology advocacy.",
 508,noot,63,289,Chapter 6,52,"Pete Vernon, racism terminology journalism.",
-509,noot,63,289,Chapter 6,53,"New York Times interactive report, unnamed here; trace full byline and visual/data credits.",
+509,noot,63,289,Chapter 6,53,"New York Times interactive report, unnamed here; trace full byline and visual/data credits. Aanvullend geverifieerd en opgenomen (reeks 13): Claire Cain Miller. Zie afsluitende-broncontrole.md.",Claire Cain Miller
 510,noot,63,289,Chapter 6,54,"Kimberly Seals Allers, contextual journalism, existing.",Kimberly Seals Allers
 511,noot,64,290,Chapter 6,55,"Authors' own methodological reflection, no new citation.",
 512,noot,64,290,Chapter 6,56,"Gisele S. Craveiro and Andrés M. R. Martano, neighborhood public oversight platform; Craveiro substantive new candidate.",
@@ -519,7 +519,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 518,noot,64,290,Chapter 6,62,"ProPublica school segregation dataset: institutional credit, personal creators not identified here.",
 519,noot,64,290,Chapter 6,63,"WomanStats scope remark, organization.",
 520,noot,64,290,Chapter 6,64,Valerie Hudson interview by D’Ignazio; both existing.,Valerie Hudson
-521,noot,64,290,Chapter 6,65,WomanStats codebook; team credit not named.,
+521,noot,64,290,Chapter 6,65,"WomanStats codebook; team credit not named. Aanvullend geverifieerd en opgenomen (reeks 13): Rose McDermott, Senem Ertan Dilek, Arielle Badger Newman, Perpetua Lynne Nielsen, María Catalina Monroy Hernández. Zie afsluitende-broncontrole.md.",Rose McDermott; Senem Ertan Dilek; Arielle Badger Newman; Perpetua Lynne Nielsen; María Catalina Monroy Hernández
 522,noot,64,290,Chapter 6,66,Repeat 521.,
 523,noot,64,290,Chapter 6,67,"Datasheets for Datasets, repeat full authors 514.",
 524,noot,64,290,Chapter 6,68,"Ricardo Ramírez, Balaji Parthasarathy, Andrew Gordon, infomediation paper.",
@@ -546,7 +546,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 545,noot,67,293,Chapter 7,17,"Jeff Howe, crowdsourcing terminology and reporting.",
 546,noot,67,293,Chapter 7,18,"Ashe Dryden, Programming Diversity, previously audited.",Ashe Dryden
 547,noot,67,293,Chapter 7,19,Benjamin Mako Hill and Aaron Shaw study; Wikimedia Editor Survey institutional source.,
-548,noot,67,293,Chapter 7,20,"Whose Knowledge? #VisibleWikiWomen, collective initiative, named organizer credits not given.",
+548,noot,67,293,Chapter 7,20,"Whose Knowledge? #VisibleWikiWomen, collective initiative, named organizer credits not given. Aanvullend geverifieerd en opgenomen (reeks 13): Claudia Pozo. Zie afsluitende-broncontrole.md.",Claudia Pozo
 549,noot,67,293,Chapter 7,21,"Heather Ford and Judy Wajcman, Wikipedia infrastructure gender gap; previously audited.",Heather Ford; Judy Wajcman
 550,noot,67,293,Chapter 7,22,"Veerle Miranda, OECD unpaid work research, existing.",Veerle Miranda
 551,noot,67,293,Chapter 7,23,"McKenzie Wark, Cognitive Capitalism; existing.",
@@ -573,10 +573,10 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 572,noot,70,296,Chapter 7,44,"Safiya Umoja Noble, Robert Mejia, Brendesha M. Tynes; Noble and Tynes existing.",Safiya Umoja Noble
 573,noot,70,296,Chapter 7,45,"Miranda Banks, Production Studies; existing; note continues record 574.",
 574,noot,70,296,Chapter 7,161,"Continuation of 573 (page range 157–161); Miranda J. Banks, Vicki Mayer and John T. Caldwell; Banks and Mayer existing.",Miranda J. Banks; Vicki Mayer
-575,noot,70,296,Chapter 7,46,"The Maintainers collective, personal credits not named.",
+575,noot,70,296,Chapter 7,46,"The Maintainers collective, personal credits not named. Aanvullend geverifieerd en opgenomen (reeks 13): Jessica Meyerson. Zie afsluitende-broncontrole.md.",Jessica Meyerson
 576,noot,70,296,Chapter 7,47,Kate Crawford and Vladan Joler Anatomy of an AI System; Crawford existing.,Kate Crawford
 577,noot,70,296,Chapter 7,48,"Sara Ahmed, Making Feminist Points, existing.",Sara Ahmed
-578,noot,70,296,Chapter 7,49,"Collaborators’ Bill of Rights institutional original; student version Haley Di Pressi, Stephanie Gorman, Miriam Posner, Raphael Sasayama, Tori Schmitt; contributions Roderic Crooks, Megan Driscoll, Amy Earhart, Spencer Keralis, Tiffany Naiman, Todd Presner. Verify substantive DH contributors and identity.",Miriam Posner
+578,noot,70,296,Chapter 7,49,"Collaborators’ Bill of Rights institutional original; student version Haley Di Pressi, Stephanie Gorman, Miriam Posner, Raphael Sasayama, Tori Schmitt; contributions Roderic Crooks, Megan Driscoll, Amy Earhart, Spencer Keralis, Tiffany Naiman, Todd Presner. Verify substantive DH contributors and identity. Aanvullend geverifieerd en opgenomen (reeks 13): Tanya Clement, Haley Di Pressi, Stephanie Gorman, Megan Driscoll, Amy Earhart, Tiffany Naiman. Zie afsluitende-broncontrole.md.",Miriam Posner; Tanya Clement; Haley Di Pressi; Stephanie Gorman; Megan Driscoll; Amy Earhart; Tiffany Naiman
 579,noot,70,296,Chapter 7,50,"J. K. Gibson-Graham collective pen name (Julie Graham, Katherine Gibson); Community Economies Collective; Kate Diedrick acknowledgment only, not named author.",Julie Graham; Katherine Gibson
 580,noot,70,296,Chapter 7,51,"Angela Byron, Drupal meeting-component proposal; substantial open-source contributor candidate.",Angela Byron
 581,noot,70,296,Chapter 7,52,"Benjamin M. Schmidt, MARC data visualization history.",
@@ -598,7 +598,7 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 597,noot,72,298,Chapter 7,67,"Andrew L. Russell and Lee Vinsel, edited by Matthew Wisnioski, Eric S. Hintz, Marie Stettler Kleine; Bethany Nowviskie, Capacity through Care, substantive digital humanities candidate.",Bethany Nowviskie
 598,noot,72,298,Chapter 7,68,Repeat 596.,
 599,noot,72,298,Chapter 7,69,"NDWA Labs Alia platform, institutional credit.",
-600,noot,72,298,Conclusion,1,Google Walkout for Real Change collective statement; no named credits here.,
+600,noot,72,298,Conclusion,1,"Google Walkout for Real Change collective statement; no named credits here. Aanvullend geverifieerd en opgenomen (reeks 13): Tanuja Gupta, Stephanie Parker. Zie afsluitende-broncontrole.md.",Tanuja Gupta; Stephanie Parker
 601,noot,72,298,Conclusion,2,"Alex Morris Google Walkout reporting, Sam Levin gender pay gap reporting; Morris contextual journalist, verify if unprofiled.",
 602,noot,72,298,Conclusion,3,"Daisuke Wakabayashi and Katie Benner, Google harassment investigation; Benner existing.",Katie Benner
 603,noot,72,298,Conclusion,4,Repeat 602.,
@@ -606,15 +606,15 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 605,noot,72,298,Conclusion,6,Repeat Morris 601.,
 606,noot,72,298,Conclusion,7,"Mar Hicks, history of Google Walkout; previously audited identity, do not assume woman.",
 607,noot,73,299,Conclusion,8,"Moira Weigel, tech-worker organizing, previously audited.",Moira Weigel
-608,noot,73,299,Conclusion,9,"Alex Press, Code Red labor reporting, previously audited.",
+608,noot,73,299,Conclusion,9,"Alex Press, Code Red labor reporting, previously audited. Aanvullend geverifieerd en opgenomen (reeks 13): Alex N. Press. Zie afsluitende-broncontrole.md.",Alex N. Press
 609,noot,73,299,Conclusion,10,"TechWontBuildIt hashtag, collective no named credit.",
 610,noot,73,299,Conclusion,11,Daniel Oberhaus open-source discrimination reporting.,
 611,noot,73,299,Conclusion,12,"Techworker cooperative sites, GitHub hng/tech-coops, Design Action collective; no personal credits named.",
-612,noot,73,299,Conclusion,13,Toronto Declaration collective Amnesty International and Access Now; authorship not specified.,
+612,noot,73,299,Conclusion,13,"Toronto Declaration collective Amnesty International and Access Now; authorship not specified. Aanvullend geverifieerd en opgenomen (reeks 13): Miranda Bogen, Frederike Kaltheuner, Maroussia Lévesque, Micaela Mantegna, Rashida Richardson, Maryant Fernández Pérez, Natasha Duarte, Cynthia Wong, Raheena Lalani Dahya, Cath Kent. Zie afsluitende-broncontrole.md.",Miranda Bogen; Frederike Kaltheuner; Maroussia Lévesque; Micaela Mantegna; Rashida Richardson; Maryant Fernández Pérez; Natasha Duarte; Cynthia Wong; Raheena Lalani Dahya; Cath Kent
 613,noot,73,299,Conclusion,14,Government of Canada institutional open government plan.,
 614,noot,73,299,Conclusion,15,Design Justice Network institutional principles.,
 615,noot,73,299,Conclusion,16,"Una Lee, Generating Shared Principles, substantive design justice candidate; Sasha Costanza-Chock Design Justice, gender-diverse, separate representation.",Una Lee
-616,noot,73,299,Conclusion,17,"Una Lee et al. Design Justice principles, coauthor/collective credits unresolved.",Una Lee
+616,noot,73,299,Conclusion,17,"Una Lee et al. Design Justice principles, coauthor/collective credits unresolved. Aanvullend geverifieerd en opgenomen (reeks 13): Nontsikelelo Mutiti. Zie afsluitende-broncontrole.md.",Una Lee; Nontsikelelo Mutiti
 617,noot,73,299,Conclusion,18,"UCIBrenICS video of Yeshimabeit Milner talk, Milner existing.",Yeshimabeit Milner
 618,noot,74,300,Conclusion,19,Repeat 617.,
 619,noot,74,300,Conclusion,20,Repeat Morris 601.,
@@ -630,4 +630,4 @@ record,type,PDF_pagina,boek_pagina,hoofdstuk,nummer,controle_werk_en_credits,atl
 629,noot,75,301,Conclusion,30,Payal Arora existing; Stefania Milan and Emiliano Treré Big Data from the South(s); Milan substantive candidate if not published; collective workshop source.,Payal Arora; Stefania Milan
 630,noot,75,301,Conclusion,31,"Margaret Mitchell, Simone Wu, Andrew Zaldivar, Parker Barnes, Lucy Vasserman, Ben Hutchinson, Elena Spitzer, Inioluwa Deborah Raji, Timnit Gebru; Model Cards previously audited.",Inioluwa Deborah Raji; Lucy Vasserman; Margaret Mitchell; Timnit Gebru
 631,noot,75,301,Conclusion,32,"Decoding Possibilities project collective credit, creative authors not named here.",
-632,noot,75,301,Our Values and Our Metrics,1,"Jenn Roberts / Versed Education, previously audited; AADHum Initiative and Colored Conventions Project collective values statements, no named individual contributors.",Jenn Roberts
+632,noot,75,301,Our Values and Our Metrics,1,"Jenn Roberts / Versed Education, previously audited; AADHum Initiative and Colored Conventions Project collective values statements, no named individual contributors. Aanvullend geverifieerd en opgenomen (reeks 13): Denise Burgher. Zie afsluitende-broncontrole.md.",Jenn Roberts; Denise Burgher
