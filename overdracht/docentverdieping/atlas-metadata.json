@@ -1,0 +1,735 @@
+{
+  "Christine Darden": {
+    "roles": [
+      "Engineering & informatica",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven"
+    ],
+    "year": 1967,
+    "milestone": "Start als human computer bij NASA Langley",
+    "milestoneSource": "https://www.nasa.gov/image-article/christine-darden-from-human-computer-engineer/"
+  },
+  "Joy Buolamwini": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "Gender Shades"
+  },
+  "Timnit Gebru": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Gender Shades"
+  },
+  "Inioluwa Deborah Raji": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 2019,
+    "milestone": "Model Cards for Model Reporting"
+  },
+  "Safiya Umoja Noble": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Algorithms of Oppression"
+  },
+  "Ruha Benjamin": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Feministische theorie"
+    ],
+    "year": 2019,
+    "milestone": "Race after Technology"
+  },
+  "Stephanie Dinkins": {
+    "roles": [
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2017,
+    "milestone": "Not the Only One"
+  },
+  "Mimi Ọnụọha": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Participatie en gemeenschap"
+    ],
+    "year": 2018,
+    "milestone": "On Missing Data Sets"
+  },
+  "Catherine D’Ignazio": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap",
+      "Feministische theorie"
+    ],
+    "year": 2020,
+    "milestone": "Data Feminism (met Lauren F. Klein)",
+    "milestoneSource": "https://data-feminism.mitpress.mit.edu/"
+  },
+  "Lauren F. Klein": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur",
+      "Feministische theorie"
+    ],
+    "year": 2020,
+    "milestone": "Data Feminism (met Catherine D’Ignazio)",
+    "milestoneSource": "https://data-feminism.mitpress.mit.edu/"
+  },
+  "Margaret Mitchell": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie"
+    ],
+    "year": 2019,
+    "milestone": "Model Cards for Model Reporting"
+  },
+  "María Salguero": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap",
+      "Journalistiek en onderzoek"
+    ]
+  },
+  "Virginia Eubanks": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "Automating Inequality"
+  },
+  "Cathy O’Neil": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie"
+    ],
+    "year": 2016,
+    "milestone": "Weapons of Math Destruction"
+  },
+  "Meredith Broussard": {
+    "roles": [
+      "Journalistiek & auteurschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 2018,
+    "milestone": "Artificial Unintelligence"
+  },
+  "Giorgia Lupi": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Yeshimabeit Milner": {
+    "roles": [
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Kimberly Seals Allers": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Zorg en gezondheid",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Simone Browne": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Datarechten en privacy",
+      "Geschiedenis en archieven"
+    ]
+  },
+  "Tawana Petty": {
+    "roles": [
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Lilly Irani": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Arbeid en infrastructuur"
+    ]
+  },
+  "Patricia Hill Collins": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Feministische theorie"
+    ]
+  },
+  "Kimberlé Crenshaw": {
+    "roles": [
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Feministische theorie"
+    ],
+    "year": 1989,
+    "milestone": "Demarginalizing the Intersection of Race and Sex"
+  },
+  "Mona Chalabi": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Journalistiek & auteurschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Journalistiek en onderzoek"
+    ]
+  },
+  "Jessica Bellamy": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Payal Arora": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Neha Kumar": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Arrianna Marie Planey": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Zorg en gezondheid"
+    ]
+  },
+  "Banu Subramaniam": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur",
+      "Feministische theorie"
+    ]
+  },
+  "Maggie Walter": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Ida B. Wells": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Participatie en gemeenschap",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 1895,
+    "milestone": "A Red Record",
+    "milestoneSource": "https://guides.loc.gov/chronicling-america-ida-wells"
+  },
+  "Tressie McMillan Cottom": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Arbeid en infrastructuur",
+      "Feministische theorie"
+    ]
+  },
+  "Sarah Myers West": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Datarechten en privacy"
+    ],
+    "year": 2019,
+    "milestone": "Discriminating Systems"
+  },
+  "Miriam Posner": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ]
+  },
+  "Adriana Gallardo": {
+    "roles": [
+      "Journalistiek & auteurschap"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Zorg en gezondheid",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 2018,
+    "milestone": "Lost Mothers"
+  },
+  "Shaowen Bardzell": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica",
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Feministische theorie"
+    ],
+    "year": 2010,
+    "milestone": "Feminist HCI: Taking Stock and Outlining an Agenda for Design"
+  },
+  "Seeta Peña Gangadharan": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Gemeenschap & activisme",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Datarechten en privacy",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Marisol Wong-Villacres": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica",
+      "Kunst & ontwerp",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Kiddada Green": {
+    "roles": [
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Zorg en gezondheid",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Gisele da Silva Craveiro": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2014,
+    "milestone": "Caring for My Neighborhood"
+  },
+  "Britt Rusert": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Journalistiek & auteurschap"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Geschiedenis en archieven",
+      "Feministische theorie",
+      "Journalistiek en onderzoek"
+    ]
+  },
+  "Sara Hooker": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "AI en algoritmen"
+    ]
+  },
+  "Joni Seager": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie"
+    ],
+    "year": 2018,
+    "milestone": "The Women’s Atlas (5e editie)"
+  },
+  "Margaret Wickens Pearce": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2018,
+    "milestone": "Coming Home to Indigenous Place Names in Canada"
+  },
+  "Jessica Hullman": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Gwendolyn Warren": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ],
+    "year": 1971,
+    "milestone": "About the Work in Detroit"
+  },
+  "Jennifer Light": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven"
+    ],
+    "year": 1999,
+    "milestone": "When Computers Were Women"
+  },
+  "Mary L. Gray": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 2019,
+    "milestone": "Ghost Work"
+  },
+  "Lisa Gitelman": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Journalistiek & auteurschap"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur"
+    ]
+  },
+  "Heather Krause": {
+    "roles": [
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [],
+    "year": 2017,
+    "milestone": "Data Biographies: Getting to Know Your Data"
+  },
+  "Sorelle Friedler": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Datarechten en privacy"
+    ]
+  },
+  "Lauren Kirchner": {
+    "roles": [
+      "Journalistiek & auteurschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 2016,
+    "milestone": "Machine Bias"
+  },
+  "Sara Ahmed": {
+    "roles": [
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Feministische theorie"
+    ],
+    "year": 2017,
+    "milestone": "Living a Feminist Life"
+  },
+  "Kavita Philip": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur",
+      "Feministische theorie"
+    ]
+  },
+  "Margaret Rhee": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Journalistiek & auteurschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Feministische theorie"
+    ],
+    "year": 2015,
+    "milestone": "Hacking the Black/White Binary"
+  },
+  "Lisa Nakamura": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur",
+      "Feministische theorie"
+    ],
+    "year": 2014,
+    "milestone": "Indigenous Circuits"
+  },
+  "Amanda Cox": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Journalistiek & auteurschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Journalistiek en onderzoek"
+    ]
+  },
+  "Federica Fragapane": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie"
+    ]
+  },
+  "Julia Powles": {
+    "roles": [
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Datarechten en privacy"
+    ]
+  },
+  "Jacqueline Wernimont": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Arbeid en infrastructuur",
+      "Feministische theorie"
+    ],
+    "year": 2018,
+    "milestone": "Numbered Lives"
+  },
+  "Leah Temper": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Kunst & ontwerp",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Stefania Milan": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "Participatie en gemeenschap"
+    ]
+  },
+  "Julia Angwin": {
+    "roles": [
+      "Journalistiek & auteurschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Journalistiek en onderzoek"
+    ],
+    "year": 2016,
+    "milestone": "Machine Bias"
+  },
+  "Monica R. McLemore": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Zorg en gezondheid",
+      "Participatie en gemeenschap",
+      "Feministische theorie"
+    ]
+  }
+}
