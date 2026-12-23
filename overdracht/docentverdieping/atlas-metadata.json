@@ -6246,5 +6246,645 @@
     "year": 2019,
     "milestone": "CPython core team",
     "milestoneSource": "https://discuss.python.org/t/vote-to-promote-cheryl-sabella-as-a-core-developer/862"
+  },
+  "Guido van Rossum": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Python",
+      "open source"
+    ],
+    "year": 1991,
+    "milestone": "Eerste publieke Python-release",
+    "milestoneSource": "https://docs.python.org/3/faq/general.html"
+  },
+  "Alan Turing": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Berekenbaarheid",
+      "algoritmen"
+    ],
+    "year": 1936,
+    "milestone": "Turingmachine",
+    "milestoneSource": "https://www.turing.org.uk/scrapbook/machine.html"
+  },
+  "John von Neumann": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Stored program",
+      "architectuur"
+    ],
+    "year": 1945,
+    "milestone": "Electronic Computer Project",
+    "milestoneSource": "https://www.ias.edu/sites/default/files/library/page/ECP.html"
+  },
+  "Konrad Zuse": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Relais",
+      "binaire computers"
+    ],
+    "year": 1941,
+    "milestone": "Z3",
+    "milestoneSource": "https://www.computerhistory.org/timeline/1941/"
+  },
+  "Tim Berners-Lee": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Web",
+      "HTTP",
+      "hyperlinks"
+    ],
+    "year": 1989,
+    "milestone": "Voorstel World Wide Web",
+    "milestoneSource": "https://home.cern/science/computing/the-birth-of-the-web/"
+  },
+  "Donald Knuth": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Algoritmeanalyse",
+      "TeX"
+    ],
+    "year": 1968,
+    "milestone": "The Art of Computer Programming",
+    "milestoneSource": "https://computerhistory.org/profile/donald-knuth/"
+  },
+  "Dennis Ritchie": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "C",
+      "Unix"
+    ],
+    "year": 1972,
+    "milestone": "C-programmeertaal",
+    "milestoneSource": "https://computerhistory.org/profile/dennis-ritchie/"
+  },
+  "Ken Thompson": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Unix",
+      "B",
+      "Go"
+    ],
+    "year": 1969,
+    "milestone": "Unix",
+    "milestoneSource": "https://computerhistory.org/profile/kenneth-thompson/"
+  },
+  "Edsger W. Dijkstra": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Grafen",
+      "gestructureerd programmeren"
+    ],
+    "year": 1959,
+    "milestone": "Kortste-pad-algoritme gepubliceerd",
+    "milestoneSource": "https://www.cs.utexas.edu/~pingali/CS377P/2020sp/lectures/GraphAlgorithms-quad.pdf"
+  },
+  "Mark Dean": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "ISA-bus",
+      "pc"
+    ],
+    "year": 1981,
+    "milestone": "IBM PC",
+    "milestoneSource": "https://www.ibm.com/history/mark-dean"
+  },
+  "Clarence 'Skip' Ellis": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Groupware",
+      "CSCW"
+    ],
+    "year": 1969,
+    "milestone": "PhD computerwetenschap",
+    "milestoneSource": "https://www.colorado.edu/150/buffs-through-time-based-your-submissions"
+  },
+  "James Gosling": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Java",
+      "virtuele machine"
+    ],
+    "year": 1995,
+    "milestone": "Java publieke release",
+    "milestoneSource": "https://computerhistory.org/profile/james-gosling/"
+  },
+  "Federico Faggin": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Microprocessor",
+      "silicium"
+    ],
+    "year": 1971,
+    "milestone": "Intel 4004",
+    "milestoneSource": "https://computerhistory.org/profile/federico-faggin/"
+  },
+  "Masatoshi Shima": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Microprocessor",
+      "Z80"
+    ],
+    "year": 1971,
+    "milestone": "Intel 4004",
+    "milestoneSource": "https://computerhistory.org/profile/masatoshi-shima/"
+  },
+  "Douglas Engelbart": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Muis",
+      "hypertext",
+      "samenwerking"
+    ],
+    "year": 1968,
+    "milestone": "Mother of All Demos",
+    "milestoneSource": "https://computerhistory.org/profile/doug-engelbart/"
+  },
+  "Maurice Wilkes": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Stored program",
+      "microprogrammeren"
+    ],
+    "year": 1949,
+    "milestone": "EDSAC",
+    "milestoneSource": "https://computerhistory.org/profile/sir-maurice-v-wilkes/"
+  },
+  "Fernando Corbató": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Time sharing",
+      "Multics"
+    ],
+    "year": 1961,
+    "milestone": "CTSS-demonstratie",
+    "milestoneSource": "https://www.csail.mit.edu/news/corbato-named-computer-history-museum-fellow"
+  },
+  "John Backus": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "FORTRAN",
+      "BNF"
+    ],
+    "year": 1957,
+    "milestone": "FORTRAN",
+    "milestoneSource": "https://computerhistory.org/profile/john-backus/"
+  },
+  "Edgar F. Codd": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Databases",
+      "relaties"
+    ],
+    "year": 1970,
+    "milestone": "Relationeel datamodel",
+    "milestoneSource": "https://www.ibm.com/history/edgar-codd"
+  },
+  "Vint Cerf": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "TCP/IP",
+      "internet"
+    ],
+    "year": 1974,
+    "milestone": "TCP-voorstel",
+    "milestoneSource": "https://computerhistory.org/profile/vint-cerf/"
+  },
+  "Robert Kahn": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "TCP/IP",
+      "ARPANET"
+    ],
+    "year": 1974,
+    "milestone": "TCP-voorstel",
+    "milestoneSource": "https://computerhistory.org/profile/robert-kahn/"
+  },
+  "Linus Torvalds": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Linux",
+      "kernel",
+      "open source"
+    ],
+    "year": 1991,
+    "milestone": "Linux-kernel",
+    "milestoneSource": "https://computerhistory.org/profile/linus-torvalds/"
+  },
+  "Richard Stallman": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "GNU",
+      "vrije software"
+    ],
+    "year": 1983,
+    "milestone": "GNU-project aangekondigd",
+    "milestoneSource": "https://www.gnu.org/gnu/initial-announcement.html"
+  },
+  "Bjarne Stroustrup": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "C++",
+      "objectoriëntatie"
+    ],
+    "year": 1985,
+    "milestone": "Eerste commerciële C++-release",
+    "milestoneSource": "https://www.stroustrup.com/iso_release.html"
+  },
+  "Niklaus Wirth": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Pascal",
+      "Modula",
+      "Oberon"
+    ],
+    "year": 1970,
+    "milestone": "Pascal",
+    "milestoneSource": "https://computerhistory.org/profile/niklaus-wirth/"
+  },
+  "Ivan Sutherland": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Interactief tekenen",
+      "CAD"
+    ],
+    "year": 1963,
+    "milestone": "Sketchpad",
+    "milestoneSource": "https://computerhistory.org/profile/ivan-sutherland/"
+  },
+  "Claude Shannon": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Informatietheorie",
+      "digitale logica"
+    ],
+    "year": 1948,
+    "milestone": "Mathematical Theory of Communication",
+    "milestoneSource": "https://www.computerhistory.org/chess/stl-431e1a07de200/"
+  },
+  "Nii Narku Quaynor": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Internet",
+      "Ghana",
+      "African Network Operators Group"
+    ],
+    "year": 1994,
+    "milestone": "Internetprovider in Ghana",
+    "milestoneSource": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/nii-narku-quaynor"
+  },
+  "Luis von Ahn": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Menselijke berekeningen",
+      "crowdsourcing"
+    ],
+    "year": 2007,
+    "milestone": "reCAPTCHA",
+    "milestoneSource": "https://www.cs.cmu.edu/news/2009/google-inc-acquires-carnegie-mellon-spin-recaptcha-inc"
+  },
+  "Manuel Sadosky": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Wetenschappelijke computers",
+      "Argentinië"
+    ],
+    "year": 1961,
+    "milestone": "Clementina in gebruik",
+    "milestoneSource": "https://www.dc.uba.ar/la-serie-clementina/"
+  },
+  "Raj Reddy": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Spraakherkenning",
+      "robotica"
+    ],
+    "year": 1979,
+    "milestone": "Robotics Institute bij CMU",
+    "milestoneSource": "https://computerhistory.org/profile/raj-reddy/"
+  },
+  "Marian Rejewski": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Cryptanalyse",
+      "Polen"
+    ],
+    "year": 1932,
+    "milestone": "Wiskundige analyse Enigma",
+    "milestoneSource": "https://edukacja.ipn.gov.pl/edu/wystawy/biografie-elementarne/160051%2CMarian-Rejewski.html"
+  },
+  "Charles Babbage": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Mechanische rekenmachine",
+      "programmeerbaarheid"
+    ],
+    "year": 1834,
+    "milestone": "Analytical Engine bedacht",
+    "milestoneSource": "https://www.computerhistory.org/babbage/engines/"
+  },
+  "George Boole": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Booleaanse algebra",
+      "digitale logica"
+    ],
+    "year": 1854,
+    "milestone": "Laws of Thought",
+    "milestoneSource": "https://www.ucc.ie/en/heritage/history/people/ucc-staff/professor-george-boole/"
+  },
+  "Sergey A. Lebedev": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Vroege computers",
+      "USSR"
+    ],
+    "year": 1951,
+    "milestone": "MESM",
+    "milestoneSource": "https://www.computer.org/profiles/sergey-lebedev"
+  },
+  "Andrei Petrovich Ershov": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Compilertechniek",
+      "onderwijs"
+    ],
+    "year": 1958,
+    "milestone": "Vroege compilers BESM/STRELA",
+    "milestoneSource": "https://history.computer.org/pioneers/ershov.html"
+  },
+  "Wang Xuan": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Chinese karakters",
+      "digitale typografie"
+    ],
+    "year": 1980,
+    "milestone": "Eerste boek met Chinese laserzetmachine",
+    "milestoneSource": "https://www.icst.pku.edu.cn/english/about_us/history/index.htm"
+  },
+  "An Wang": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geheugen",
+      "ferrietkernen"
+    ],
+    "year": 1949,
+    "milestone": "Patent magnetisch kerngeheugen aangevraagd",
+    "milestoneSource": "https://www.computerhistory.org/tdih/october/21/"
+  },
+  "Ken Sakamura": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Realtime OS",
+      "embedded systemen"
+    ],
+    "year": 1984,
+    "milestone": "TRON-project",
+    "milestoneSource": "https://www.tron.org/tron-project/"
+  },
+  "Andrew Chi-Chih Yao": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Complexiteit",
+      "veilige berekeningen"
+    ],
+    "year": 2000,
+    "milestone": "Turing Award",
+    "milestoneSource": "https://iiis.tsinghua.edu.cn/en/info/1020/2660.htm"
+  },
+  "Alan Emtage": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Internetzoekmachine",
+      "FTP"
+    ],
+    "year": 1990,
+    "milestone": "Archie online",
+    "milestoneSource": "https://www.internethalloffame.org/2018/06/14/alan-emtage-good-and-bad-internet-use/"
+  },
+  "Gerald 'Jerry' Lawson": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Spelcomputers",
+      "cartridges"
+    ],
+    "year": 1976,
+    "milestone": "Fairchild Channel F",
+    "milestoneSource": "https://archive.computerhistory.org/resources/access/text/2012/10/102746515-05-01-acc.pdf#page=190"
+  },
+  "Roy L. Clay Sr.": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Minicomputers",
+      "HP"
+    ],
+    "year": 1966,
+    "milestone": "Software voor HP 2116",
+    "milestoneSource": "https://archive.computerhistory.org/resources/access/text/2020/08/102717266-05-01-acc.pdf"
+  },
+  "Vijay Bhatkar": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Supercomputers",
+      "India"
+    ],
+    "year": 1991,
+    "milestone": "PARAM 8000",
+    "milestoneSource": "https://cdac.in/index.aspx?id=pdf_tech_that"
+  },
+  "Leslie Lamport": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Logische klokken",
+      "verificatie",
+      "LaTeX"
+    ],
+    "year": 1978,
+    "milestone": "Time, Clocks and the Ordering of Events",
+    "milestoneSource": "https://www.microsoft.com/en-us/research/people/lamport/publications/"
+  },
+  "Manuel Blum": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Complexiteit",
+      "cryptografische protocollen"
+    ],
+    "year": 1981,
+    "milestone": "Coin Flipping by Telephone",
+    "milestoneSource": "https://www.cs.cmu.edu/~mblum/research/pdf/coin/"
+  },
+  "Charles W. Bachman": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "DBMS",
+      "informatiearchitectuur"
+    ],
+    "year": 1963,
+    "milestone": "Integrated Data Store",
+    "milestoneSource": "https://computerhistory.org/press-releases/2015-fellows-honorees/"
+  },
+  "Paul Baran": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Pakketgeschakelde netwerken",
+      "redundantie"
+    ],
+    "year": 1964,
+    "milestone": "Distributed Communications",
+    "milestoneSource": "https://computerhistory.org/profile/paul-baran/"
+  },
+  "Mark Shuttleworth": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Ubuntu",
+      "Linux",
+      "vrije software"
+    ],
+    "year": 2004,
+    "milestone": "Ubuntu-project",
+    "milestoneSource": "https://ubuntu.com/about"
+  },
+  "Yukihiro Matsumoto": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Ruby",
+      "open source"
+    ],
+    "year": 1995,
+    "milestone": "Eerste Ruby-release",
+    "milestoneSource": "https://2025.rubyworld-conf.org/guide-book/rwc2025-guide-book.pdf#page=5"
   }
 }

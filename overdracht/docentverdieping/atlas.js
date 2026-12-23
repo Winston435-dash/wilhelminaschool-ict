@@ -29,7 +29,7 @@ function personCard(p,showYear=false){
 function options(control,values){const initial=control.options[0];control.replaceChildren(initial,...[...values].sort((a,b)=>a.localeCompare(b,'nl')).map(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;return o}))}
 function selectedPeople(){return people.filter(p=>saved.has(p.id))}
 function matchesPeriod(p){const v=period.value,y=p.year;if(!v)return true;if(v==='unknown')return !y;if(!y)return false;return v==='pre1980'?y<1980:v==='1980'?y>=1980&&y<2000:v==='2000'?y>=2000&&y<2010:v==='2010'?y>=2010&&y<2020:y>=2020}
-function inCollection(p){return collectionFilter==='all'||(collectionFilter==='pioniers'&&p.collection==='pioniers')||(collectionFilter==='geschiedenis'&&['pioniers','geschiedenis'].includes(p.collection))||(collectionFilter==='data-feminism'&&!p.collection)||(collectionFilter==='fundamenten'&&!!p.foundation)||(collectionFilter==='python'&&p.collection==='python')}
+function inCollection(p){return collectionFilter==='all'||(collectionFilter==='vrouwen'&&p.collection!=='mannen-geschiedenis')||(collectionFilter==='mannen'&&p.collection==='mannen-geschiedenis')||(collectionFilter==='pioniers'&&p.collection==='pioniers')||(collectionFilter==='geschiedenis'&&['pioniers','geschiedenis'].includes(p.collection))||(collectionFilter==='data-feminism'&&!p.collection)||(collectionFilter==='fundamenten'&&!!p.foundation)||(collectionFilter==='python'&&p.collection==='python')}
 function filtered(){
  const words=norm(q.value).trim().split(/\s+/).filter(Boolean);
  const a=people.filter(p=>(view==='selectie'||inCollection(p))&&(view!=='selectie'||saved.has(p.id))&&(!domain||p.domain===domain)&&(!role.value||p.roles.includes(role.value))&&(!topic.value||p.topics.includes(topic.value))&&matchesPeriod(p)&&words.every(w=>p.search.includes(w)));
@@ -43,7 +43,7 @@ function updateTabs(){document.querySelectorAll('.view-tab').forEach(x=>x.setAtt
 function empty(text){grid.innerHTML='<div class="atlas-empty">'+esc(text)+'</div>'}
 function render(){
  if(!loaded)return;
- renderChips();updateTabs();for(const [id,v] of [['pioneer-only','pioniers'],['history-collection','geschiedenis'],['feminism-collection','data-feminism'],['theory-collection','fundamenten'],['python-collection','python'],['all-collection','all']])$('#'+id).setAttribute('aria-pressed',String(collectionFilter===v));const a=filtered();intro.innerHTML='';grid.className='people';
+ renderChips();updateTabs();for(const [id,v] of [['women-collection','vrouwen'],['men-collection','mannen'],['pioneer-only','pioniers'],['history-collection','geschiedenis'],['feminism-collection','data-feminism'],['theory-collection','fundamenten'],['python-collection','python'],['all-collection','all']])$('#'+id).setAttribute('aria-pressed',String(collectionFilter===v));const a=filtered();intro.innerHTML='';grid.className='people';
  results.textContent=a.length+' van '+(view==='selectie'?selectedPeople().length:people.filter(inCollection).length)+' kaarten'+(view==='selectie'?' in je selectie':'');
  if(view==='kenniskaart'){
   const topicCounts=Object.entries(a.flatMap(p=>p.topics).reduce((o,t)=>(o[t]=(o[t]||0)+1,o),{})).sort((a,b)=>b[1]-a[1]);
@@ -57,6 +57,7 @@ function render(){
   const map=new Map();dated.forEach(p=>{if(!map.has(p.year))map.set(p.year,[]);map.get(p.year).push(p)});
   grid.innerHTML=[...map].map(([y,ps])=>'<div class="time-group"><div class="year-label">'+y+'</div><div class="time-cards">'+ps.map(p=>personCard(p,true)).join('')+'</div></div>').join('');return
  }
+ if(view==='galerij'&&collectionFilter==='mannen'){intro.innerHTML='<p class="notice">Deze aparte collectie belicht 50 mannen die aantoonbaar bijdroegen aan computing, software, hardware, internet en AI. De bestaande vrouwenatlas blijft intact. <a href="mannen-computergeschiedenis-bronnen.md">Lees de bronnen</a>.</p>'}
  if(view==='galerij'&&collectionFilter==='python'){intro.innerHTML='<p class="notice">Python is meer dan een programmeertaal: deze 25 makers onderhouden de taal, bouwen data- en websoftware en maken deelname aan open source toegankelijker. <a href="python-bronnen.md">Lees de achtergrond en bronnen van deze collectie</a>.</p>'}
  if(view==='galerij'&&collectionFilter==='fundamenten'){intro.innerHTML='<p class="notice">Deze denkers bouwden de intellectuele infrastructuur voor feminisme en antiracisme waarop digitale onderzoekers en makers voortbouwen. Hun hier aangehaalde bijdrage is theoretisch of maatschappelijk, niet rechtstreeks digitaal. De afbakening geldt voor het beschreven werk, niet voor iemands volledige oeuvre.</p>'}
  if(view==='selectie'){
@@ -118,7 +119,7 @@ document.addEventListener('click',e=>{
  else if(b.matches('[data-open]'))showPerson(b.dataset.open);
  else if(b.matches('[data-save]'))toggleSave(b.dataset.save);
  else if(b.id==='share-detail')share();
- else if(['pioneer-only','history-collection','feminism-collection','theory-collection','python-collection','all-collection'].includes(b.id)){clearFilters();collectionFilter=({'pioneer-only':'pioniers','history-collection':'geschiedenis','feminism-collection':'data-feminism','theory-collection':'fundamenten','python-collection':'python','all-collection':'all'})[b.id];selectView('galerij',true)}
+ else if(['women-collection','men-collection','pioneer-only','history-collection','feminism-collection','theory-collection','python-collection','all-collection'].includes(b.id)){clearFilters();collectionFilter=({'women-collection':'vrouwen','men-collection':'mannen','pioneer-only':'pioniers','history-collection':'geschiedenis','feminism-collection':'data-feminism','theory-collection':'fundamenten','python-collection':'python','all-collection':'all'})[b.id];selectView('galerij',true)}
  else if(b.id==='reset-filter')clearFilters();
  else if(b.id==='print-btn')printSelection();
  else if(b.id==='export-md')downloadMd()
@@ -130,5 +131,5 @@ Promise.all([
 ]).then(([raw,meta])=>{
  people=raw.map((p,index)=>{const m=meta[p.name]||{};const merged={...p,...m,id:p.id||slug(p.name),index,roles:p.roles||m.roles||[],topics:p.topics||m.topics||[],series:Number((p.sheet||'').match(/-(\d+)\.webp$/)?.[1])||0};merged.search=norm([p.name,p.domain,p.summary,p.citation,p.source,merged.foundation,merged.foundation?'theoretische fundamenten feminisme antiracisme':'',...merged.roles,...merged.topics,merged.milestone,merged.year].join(' '));return merged});
  const roles=new Set(people.flatMap(p=>p.roles)),topics=new Set(people.flatMap(p=>p.topics));options(role,roles);options(topic,topics);
- $('#portrait-count').textContent=people.length;loaded=true;render();openHash()
+ $('#portrait-count').textContent=people.length;const start=new URLSearchParams(location.search).get('collectie');if(['vrouwen','mannen'].includes(start))collectionFilter=start;loaded=true;render();openHash()
 }).catch(()=>{results.textContent='Portretten laden niet. Open de Markdown-portretatlas.'});
