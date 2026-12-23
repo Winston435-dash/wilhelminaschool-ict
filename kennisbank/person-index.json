@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ada-lovelace",
+    "name": "Ada Lovelace",
+    "wikidata": "Q7259",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "wiskunde",
+      "programmeren",
+      "computergeschiedenis"
+    ],
+    "profile": "personen/ada-lovelace.html",
+    "markdown": "personen/ada-lovelace.md",
+    "portrait": "portretten/ada-lovelace.webp"
+  },
+  {
+    "id": "joy-buolamwini",
+    "name": "Joy Buolamwini",
+    "wikidata": "Q31359093",
+    "contribution_type": "Directe bijdrage aan AI en algoritmische rechtvaardigheid",
+    "fields": [
+      "AI",
+      "computer vision",
+      "algoritmische audits",
+      "digitale rechtvaardigheid"
+    ],
+    "profile": "personen/joy-buolamwini.html",
+    "markdown": "personen/joy-buolamwini.md",
+    "portrait": "portretten/joy-buolamwini.webp"
+  },
+  {
+    "id": "angela-davis",
+    "name": "Angela Davis",
+    "wikidata": "Q160456",
+    "contribution_type": "Theoretisch fundament · feminisme en antiracisme",
+    "fields": [
+      "zwart feminisme",
+      "antiracisme",
+      "abolitionisme",
+      "arbeid en institutionele macht"
+    ],
+    "profile": "personen/angela-davis.html",
+    "markdown": "personen/angela-davis.md",
+    "portrait": "portretten/angela-davis.webp"
+  }
+]
