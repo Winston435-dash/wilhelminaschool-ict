@@ -731,5 +731,209 @@
       "Participatie en gemeenschap",
       "Feministische theorie"
     ]
+  },
+  "bell hooks": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Feministische theorie",
+      "Bias en discriminatie"
+    ],
+    "year": 1984,
+    "milestone": "Feminist Theory: From Margin to Center"
+  },
+  "Angela Davis": {
+    "roles": [
+      "Recht, beleid & theorie",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Feministische theorie",
+      "Bias en discriminatie",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1972,
+    "milestone": "Reflections on the Black Woman’s Role in the Community of Slaves"
+  },
+  "Chimamanda Ngozi Adichie": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Feministische theorie",
+      "Bias en discriminatie"
+    ],
+    "year": 2012,
+    "milestone": "We Should All Be Feminists (TEDxEuston)"
+  },
+  "Brittney Cooper": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Feministische theorie",
+      "Bias en discriminatie"
+    ],
+    "year": 2015,
+    "milestone": "Hacking the Black/White Binary"
+  },
+  "Christina Sharpe": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Bias en discriminatie",
+      "Feministische theorie"
+    ],
+    "year": 2016,
+    "milestone": "In the Wake: On Blackness and Being"
+  },
+  "Karen A. Scott": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Gemeenschap & activisme",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Zorg en gezondheid",
+      "Bias en discriminatie",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2018,
+    "milestone": "An Inconvenient Truth (mede-auteur)"
+  },
+  "Mayra Buvinic": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Feministische theorie"
+    ],
+    "year": 2014,
+    "milestone": "Mapping Gender Data Gaps"
+  },
+  "Elizabeth Palmer Peabody": {
+    "roles": [
+      "Kunst & ontwerp",
+      "Journalistiek & auteurschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Geschiedenis en archieven",
+      "Kaarten en visualisatie"
+    ],
+    "year": 1856,
+    "milestone": "A Chronological History of the United States"
+  },
+  "danah boyd": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "Bias en discriminatie",
+      "AI en algoritmen"
+    ],
+    "year": 2012,
+    "milestone": "Critical Questions for Big Data"
+  },
+  "Sandra Harding": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Feministische theorie",
+      "Geschiedenis en archieven"
+    ],
+    "year": 1995,
+    "milestone": "Strong Objectivity: A Response to the New Objectivity Question"
+  },
+  "Caroline Criado Perez": {
+    "roles": [
+      "Journalistiek & auteurschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Bias en discriminatie",
+      "Zorg en gezondheid",
+      "Feministische theorie"
+    ],
+    "year": 2019,
+    "milestone": "Invisible Women"
+  },
+  "Donna Haraway": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Feministische theorie",
+      "Geschiedenis en archieven"
+    ],
+    "year": 1988,
+    "milestone": "Situated Knowledges"
+  },
+  "Zeynep Tufekci": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Recht, beleid & theorie"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "AI en algoritmen"
+    ],
+    "year": 2014,
+    "milestone": "Engineering the Public: Big Data, Surveillance and Computational Politics"
+  },
+  "Jenn Wortman Vaughan": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "Datasheets for Datasets (preprint)"
+  },
+  "Hanna Wallach": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy",
+      "Bias en discriminatie"
+    ],
+    "year": 2018,
+    "milestone": "Datasheets for Datasets (preprint)"
+  },
+  "Briana Vecchione": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Bias en discriminatie",
+      "Datarechten en privacy"
+    ],
+    "year": 2018,
+    "milestone": "Datasheets for Datasets (preprint)"
   }
 }
