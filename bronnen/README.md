@@ -35,3 +35,7 @@ Een selectie voor [les 3](../lessen/03-tekening-naar-sprite/) en [les 4](../less
 
 - [Women and Computing — National Women's History Museum](https://www.womenshistory.org/stories/articles/women-and-computing), Sarah McLennan. Over de rol van vrouwen in de ontwikkeling van rekenen en programmeren.
 - [Nederlandse pixel-artportretten en bronnen](../overdracht/vrouwen-computergeschiedenis.md).
+
+## Voor de docent: data en samenleving
+
+- [Docentverdieping](../overdracht/docentverdieping/): *Data Feminism*, AI Now, privacy, AI-infrastructuur, representatie en datawetenschap.

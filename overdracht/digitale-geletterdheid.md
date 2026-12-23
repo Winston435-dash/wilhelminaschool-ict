@@ -69,7 +69,7 @@ flowchart TD
 
 ## Vrouwen in de computergeschiedenis
 
-Het [portrettenoverzicht](vrouwen-computergeschiedenis.md) is nieuw, aanvullend materiaal: dertien pioniers uit het artikel [Women and Computing](https://www.womenshistory.org/stories/articles/women-and-computing). Laat leerlingen ontdekken dat programmeren door mensen is ontwikkeld, en waarom niet alle bijdragen even zichtbaar zijn geworden. De pixel-artgalerij onderscheidt historisch onderbouwde portretten van beelden van werk waarvan geen portret is gevonden.
+Het [portrettenoverzicht](vrouwen-computergeschiedenis.md) bevat dertien historische pioniers uit het artikel [Women and Computing](https://www.womenshistory.org/stories/articles/women-and-computing). Laat leerlingen ontdekken dat programmeren door mensen is ontwikkeld, en waarom niet alle bijdragen even zichtbaar zijn geworden. De pixel-artgalerij onderscheidt historisch onderbouwde portretten van beelden van werk waarvan geen portret is gevonden. Twee hedendaagse onderzoekers, Meredith Whittaker en Kate Crawford, verbinden deze geschiedenis met privacy en AI. [Docentverdieping](docentverdieping/) biedt een bredere leesroute, waaronder *Data Feminism*.
 
 ## Werkvorm voor de opvolgende docent (voorstel)
 

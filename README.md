@@ -31,6 +31,7 @@ flowchart TD
   L2 --> I["illustraties/<br/>Losse lesbeelden"]
   L4 --> E["voorbeeld/<br/>Fictieve SB3-projecten en opdracht"]
   O --> G["galerij/<br/>Voorbeelden van lesdia's"]
+  O --> D["docentverdieping/<br/>Data, AI &amp; samenleving"]
   classDef root fill:#5b317f,stroke:#b88cff,color:#fff;
   classDef lesson fill:#103c51,stroke:#46dceb,color:#fff;
   classDef resource fill:#184f45,stroke:#72e8be,color:#fff;
@@ -38,7 +39,7 @@ flowchart TD
   class ROOT root;
   class L,L1,L2,L3,L4,L5,V,I,E lesson;
   class R resource;
-  class O,G handover;
+  class O,G,D handover;
   click ROOT href "https://github.com/Winston435-dash/wilhelminaschool-ict" "Open op GitHub"
   click L href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen" "Open op GitHub"
   click L1 href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/lessen/01-online-veiligheid" "Open op GitHub"
@@ -52,6 +53,7 @@ flowchart TD
   click R href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/bronnen" "Open op GitHub"
   click O href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/overdracht" "Open op GitHub"
   click G href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/overdracht/galerij" "Open op GitHub"
+  click D href "https://github.com/Winston435-dash/wilhelminaschool-ict/tree/main/overdracht/docentverdieping" "Open op GitHub"
 ```
 
 **Kleurenlegenda**
@@ -127,11 +129,11 @@ Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekke
 
 ### Vrouwen in de computergeschiedenis
 
-Wie heeft computers eigenlijk gemaakt? Dit aanvullende materiaal laat dertien pioniers zien, van menselijke rekenaars tot programmeurs. [Bekijk de interactieve pixel-artgalerij](https://winston435-dash.github.io/wilhelminaschool-ict/#vrouwen-computergeschiedenis) of [lees de korte Nederlandse portretten en bronnen](overdracht/vrouwen-computergeschiedenis.md).
+Wie heeft computers eigenlijk gemaakt? Ontdek vijftien pioniers, van menselijke rekenaars en programmeurs tot hedendaagse AI-onderzoekers. [Bekijk de interactieve pixel-artgalerij](https://winston435-dash.github.io/wilhelminaschool-ict/#vrouwen-computergeschiedenis) of [lees de korte Nederlandse portretten en bronnen](overdracht/vrouwen-computergeschiedenis.md).
 
 [![Historische pixel-artportretten van de zes ENIAC-programmeurs](overdracht/galerij/eniac-pioniers.webp)](overdracht/vrouwen-computergeschiedenis.md)
 
-Bron: [Women and Computing — National Women's History Museum](https://www.womenshistory.org/stories/articles/women-and-computing). Bij twee pioniers zonder geverifieerd portret is hun werk afgebeeld in plaats van hun gezicht.
+De dertien historische pioniers volgen uit het artikel [Women and Computing — National Women's History Museum](https://www.womenshistory.org/stories/articles/women-and-computing). Bij twee pioniers zonder geverifieerd portret is hun werk afgebeeld in plaats van hun gezicht. Meredith Whittaker en Kate Crawford verbinden deze geschiedenis met privacy, open data en de maatschappelijke kant van AI. Voor de docent is er een [aparte verdieping](overdracht/docentverdieping/) over onder meer *Data Feminism*.
 
 ## Verder bouwen met een AI-agent
 
