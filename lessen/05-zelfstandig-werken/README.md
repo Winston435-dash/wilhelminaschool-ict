@@ -1,6 +1,6 @@
 # Les 5 — Inloggen en ZIP uitpakken
 
-**Doel:** leerlingen kunnen de digitale werkruimte zelf openen, een bestand uitpakken en een Scratch-project starten. De originele instappresentatie duurt circa 20 minuten, daarna volgt de opdracht uit les 4.
+**Doel:** leerlingen kunnen de digitale werkruimte zelf openen, een bestand uitpakken en een Scratch-project starten. Lesduur circa 60 minuten: de originele instappresentatie duurt circa 20 minuten, daarna volgt de kernopdracht van circa 40 minuten uit les 4.
 
 [![Les 5 · Zelfstandig werken — open PDF (6 dia’s)](les-5-inloggen-en-zip-thumbnail.png)](les-5-inloggen-en-zip.pdf)
 

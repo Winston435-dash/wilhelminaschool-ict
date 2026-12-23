@@ -9,6 +9,9 @@ De eerdere docent adviseerde een hands-on aanpak: theorie koppelen aan iets dat 
 
 Zie [technologie, openheid en gemeenschappen](digitale-geletterdheid.md) voor de informele lesgesprekken over besturingssystemen, open source, veiligheid, GitHub en Minecraft als herkenbare analogie. Dit is een doorlopende pedagogische benadering, geen aparte les.
 
+## Lesduur
+Richt een les in op circa 60 minuten, inclusief opstarten, maken en afsluiten. De korte gesprekken over digitale geletterdheid vallen binnen de lestijd; reserveer daar zo nodig 5–10 minuten voor en pas de maakopdracht aan.
+
 ## Leerlijn
 1. Kennismaken, klasafspraken, online veiligheid en digitale interesses.
 2. Scratch: sprite, blok, gebeurtenis, beweging, tekst, geluid.

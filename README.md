@@ -2,7 +2,7 @@
 
 **[🌐 Open de ICT-leswebsite](https://winston435-dash.github.io/wilhelminaschool-ict/)**
 
-Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit naschoolse ICT-lessen in het najaar van 2026. De kern: leerlingen maken zelf digitale werelden vanuit hun eigen belangstelling. De lessen gebruiken gratis tools en bestaande schoolapparatuur. Een les duurt circa 75 minuten; pas de lengte aan de groep aan.
+Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit naschoolse ICT-lessen in het najaar van 2026. De kern: leerlingen maken zelf digitale werelden vanuit hun eigen belangstelling. De lessen gebruiken gratis tools en bestaande schoolapparatuur. De standaardduur voor een les is circa 60 minuten; pas de lengte aan de groep aan. De lesplannen zijn daarop afgestemd.
 
 ![Visuele samenvatting van de vijf stappen](overdracht/Wilhelminaschool-ICT-leerlijn.png)
 
@@ -128,7 +128,7 @@ Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekke
 
 Stuur deze repositorylink naar je AI-assistent en gebruik bijvoorbeeld:
 
-> Lees eerst README.md en AGENTS.md. Maak een volgende ICT-les voor groep 6–8, ongeveer 75 minuten, met gratis tools, een praktische maakopdracht, visuele uitleg, minimum/basis/extra en een concrete eindcheck. Bouw voort op de bestaande leerlijn. Maak een nieuwe lesmap en bewaar de bestaande lesmaterialen. Gebruik alleen fictieve voorbeelden, zonder leerlingnamen, foto's of accountgegevens.
+> Lees eerst README.md en AGENTS.md. Maak een volgende ICT-les voor groep 6–8, ongeveer 60 minuten, met gratis tools, een praktische maakopdracht, visuele uitleg, minimum/basis/extra en een concrete eindcheck. Bouw voort op de bestaande leerlijn. Maak een nieuwe lesmap en bewaar de bestaande lesmaterialen. Gebruik alleen fictieve voorbeelden, zonder leerlingnamen, foto's of accountgegevens.
 
 De [AGENTS.md](AGENTS.md) geeft een agent de noodzakelijke context. De agent kan een lokaal kopie van deze repository gebruiken om een lesplan, presentatie of werkblad te maken. Om iets terug te schrijven aan deze repository zijn aparte GitHub-rechten nodig. Maak bij voorkeur een fork of werk lokaal; een link alleen geeft geen schrijfrechten.
 
