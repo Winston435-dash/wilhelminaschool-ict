@@ -40,3 +40,15 @@ Dit zijn aanvullende bronnen die letterlijk in de PDF-noten zijn aangetroffen. Z
 | Sasha Costanza-Chock | p31 h2 n40; p32 h2 n42,n47; p46 h4 n32 | Design Justice, A.I., and Escape from the Matrix of Domination; [eigen bio](https://www.schock.cc/about/); afzonderlijk opnemen met door persoon gekozen non-binaire identiteit |
 
 Deze audit neemt ook relevante niet-binaire onderzoekers mee, maar zonder hen ongevraagd als vrouwen te presenteren. Het blijft een werkdocument, geen volledig geverifieerde persoonsbibliografie; de aparte 632-record-index is de volledige aangeleverde noten- en beeldcreditstructuur.
+
+## Aanvullende bronpersonen uit vierde leesronde (nog geen volledige portretcontrole)
+
+- PDF p10 intro n6: Jennifer C. Nash (*Black Feminism Reimagined*), Vivian M. May (*Intellectual Genealogies, Intersectionality, and Anna Julia Cooper*), Anna Julia Cooper (intellectuele voorloper), P. Gabrielle Foreman (*Activist Sentiments*).
+- PDF p46 h4 n33: Shoshana Magnet en Tara Rodgers (*Stripping for the State: Whole Body Imaging Technologies and the Surveillance of Othered Bodies*), Tara Mulqueen (*Securitizing Gender*, mede-auteur met Paisley Currah).
+- PDF p50 n64: Alexis Hope, Josephine Hoy, Rebecca Michelson, Kate Krontiris (co-auteurs *Hackathons as Participatory Design: Iterating Feminist Utopias*). Jennifer Roberts is elders reeds opgenomen.
+- PDF p66 h7 n10: Stephanie Camp, Jennifer Morgan en Thavolia Glymph (historisch onderzoek naar arbeid, slavernij en racialisering).
+- PDF p69 h7 n39: Marlene NourbeSe Philip (*Zong!*), literaire context voor de behandeling van archiefmateriaal.
+
+## Afhandeling van de oorspronkelijke kandidaatlijst
+
+De 125 zoekvormen zijn teruggebracht tot een overzicht met persoonsnamen, naamvarianten en afzonderlijke statussen. Aliassen: Lauren Klein/Lauren F. Klein, Maria Salguero/María Salguero, Margaret Pearce/Margaret Wickens Pearce, Sarah West Myers/Sarah Myers West, Mary Gray/Mary L. Gray, Gisele S. Craveiro/Gisele da Silva Craveiro, Arrianna Planey/Arrianna Marie Planey, Linda Alcoff/Linda Martín Alcoff, Michaelanne Dye/Michaelanne Thomas, Jacki Oneill/Jacki O’Neill, Mikella Hurley/Mikella (Mikey) Hurley, Seeta Pena Gangadharan/Seeta Peña Gangadharan, Irene Pasquetto/Irene V. Pasquetto, Amy Wisniewski/Amy B. Wisniewski, Jenn Roberts/Jennifer Roberts. Meredith Whittaker en Kate Crawford zijn reeds in de aparte AI Now-serie verwerkt. Serena Williams (p1 fig1.1 en p15–17 h1 n1–2,11–12) is hier onderwerp van het voorbeeld, niet geciteerd als dataonderzoeker of maker; geen technisch pioniersportret wegens die verwijzingen.
