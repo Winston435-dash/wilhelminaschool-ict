@@ -4616,5 +4616,642 @@
     "year": 2018,
     "milestone": "Toronto Declaration — gezamenlijke redactie",
     "milestoneSource": "https://www.torontodeclaration.org/community/creators/"
+  },
+  "Dorothy Vaughan": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Programmeren & software",
+      "Ruimtevaart & rekenwerk"
+    ],
+    "year": 1949,
+    "milestone": "Hoofd van West Area Computers",
+    "milestoneSource": "https://www.nasa.gov/centers-and-facilities/langley/dorothy-j-vaughan/"
+  },
+  "Mary Jackson": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Ruimtevaart & rekenwerk",
+      "Programmeren & software"
+    ],
+    "year": 1958,
+    "milestone": "NASA-ingenieur na werk bij West Area Computers",
+    "milestoneSource": "https://www.nasa.gov/history/mary-w-jackson/"
+  },
+  "Annie Easley": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Programmeren & software",
+      "Ruimtevaart & rekenwerk"
+    ],
+    "year": 1955,
+    "milestone": "Start als menselijke computer bij NACA",
+    "milestoneSource": "https://www.nasa.gov/people/annie-easley/"
+  },
+  "Melba Roy Mouton": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Ruimtevaart & rekenwerk",
+      "Programmeren & software"
+    ],
+    "year": 1961,
+    "milestone": "Hoofd van programmeursteam",
+    "milestoneSource": "https://www.nasa.gov/centers-and-facilities/ames/nasa-ames-astrogram-february-2023/"
+  },
+  "Valerie Thomas": {
+    "roles": [
+      "Engineering & informatica",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Ruimtevaart & rekenwerk",
+      "Beeldverwerking & multimedia"
+    ],
+    "year": 1974,
+    "milestone": "Leidde LACIE-team",
+    "milestoneSource": "https://mynasadata.larc.nasa.gov/stem-career-connections/meet-dr-valerie-l-thomas-landsat-image-processing-specialist"
+  },
+  "Evelyn Boyd Granville": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Ruimtevaart & rekenwerk",
+      "Programmeren & software"
+    ],
+    "year": 1956,
+    "milestone": "IBM-programmeur voor ruimtemissies",
+    "milestoneSource": "https://www.math.buffalo.edu/mad/PEEPS/granville_evelynb.html"
+  },
+  "Gladys West": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Ruimtevaart & rekenwerk",
+      "Kaarten en visualisatie"
+    ],
+    "year": 1986,
+    "milestone": "Publiceerde specificaties voor satellietgegevensverwerking",
+    "milestoneSource": "https://www.spaceforce.mil/Portals/2/Documents/Space_Pioneers/Space_Pioneers_Bios/SF_Space_Pioneers_Bio_West.pdf"
+  },
+  "Frances Allen": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Programmeren & software",
+      "Compilers & programmeertalen"
+    ],
+    "year": 2006,
+    "milestone": "Turing Award voor compileroptimalisatie",
+    "milestoneSource": "https://computerhistory.org/profile/frances-allen/"
+  },
+  "Margaret Hamilton": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Ruimtevaart & rekenwerk",
+      "Programmeren & software"
+    ],
+    "year": 1969,
+    "milestone": "Apollo-boordsoftware",
+    "milestoneSource": "https://computerhistory.org/profile/margaret-hamilton/"
+  },
+  "Barbara Liskov": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Programmeren & software",
+      "Compilers & programmeertalen"
+    ],
+    "year": 2008,
+    "milestone": "Turing Award voor programmeertalen en systeemontwerp",
+    "milestoneSource": "https://computerhistory.org/profile/barbara-liskov/"
+  },
+  "Sophie Wilson": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Hardware & chips",
+      "Programmeren & software"
+    ],
+    "year": 1985,
+    "milestone": "Co-ontwerp ARM-processor",
+    "milestoneSource": "https://computerhistory.org/profile/sophie-wilson/"
+  },
+  "Adele Goldberg": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Compilers & programmeertalen",
+      "Toegankelijkheid & onderwijs"
+    ],
+    "year": 1981,
+    "milestone": "Publicatie en introductie Smalltalk-80",
+    "milestoneSource": "https://computerhistory.org/profile/adele-goldberg/"
+  },
+  "Lynn Conway": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Hardware & chips",
+      "Toegankelijkheid & onderwijs"
+    ],
+    "year": 1978,
+    "milestone": "Onderwijs in nieuwe VLSI-ontwerpmethoden",
+    "milestoneSource": "https://computerhistory.org/profile/lynn-conway/"
+  },
+  "Erna Schneider Hoover": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Internet & netwerken",
+      "Programmeren & software"
+    ],
+    "year": 1971,
+    "milestone": "Patent voor computersysteem voor telefoonschakeling",
+    "milestoneSource": "https://patents.google.com/patent/US3623007A/en"
+  },
+  "Shafi Goldwasser": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Cryptografie & beveiliging",
+      "Datarechten en privacy"
+    ],
+    "year": 1982,
+    "milestone": "Probabilistic Encryption",
+    "milestoneSource": "https://news.mit.edu/2013/goldwasser-and-micali-win-turing-award-0313"
+  },
+  "Fei-Fei Li": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Beeldverwerking & multimedia"
+    ],
+    "year": 2009,
+    "milestone": "ImageNet-dataset gepubliceerd",
+    "milestoneSource": "https://hai.stanford.edu/people/fei-fei-li"
+  },
+  "Karen Spärck Jones": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Programmeren & software"
+    ],
+    "year": 1972,
+    "milestone": "Publiceerde methode voor IDF",
+    "milestoneSource": "https://www.cl.cam.ac.uk/obituaries/sparck-jones/"
+  },
+  "Elizabeth Jake Feinler": {
+    "roles": [
+      "Engineering & informatica",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Internet & netwerken",
+      "Geschiedenis en archieven"
+    ],
+    "year": 1973,
+    "milestone": "Hoofdonderzoeker Network Information Center",
+    "milestoneSource": "https://computerhistory.org/profile/elizabeth-jake-feinler/"
+  },
+  "Mary Allen Wilkes": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Programmeren & software",
+      "Hardware & chips"
+    ],
+    "year": 1965,
+    "milestone": "LAP6 thuis geprogrammeerd",
+    "milestoneSource": "https://www.thehenryford.org/collections/explore/articles/new-acquisition-linc-computer-console"
+  },
+  "Marian Croak": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Internet & netwerken",
+      "Programmeren & software"
+    ],
+    "year": 2005,
+    "milestone": "Tekstbericht-donaties na orkaan Katrina",
+    "milestoneSource": "https://www.invent.org/inductees/marian-croak"
+  },
+  "Ayanna Howard": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Toegankelijkheid & onderwijs"
+    ],
+    "year": 2013,
+    "milestone": "Oprichting Zyrobotics",
+    "milestoneSource": "https://howard.ece.gatech.edu/"
+  },
+  "Chieko Asakawa": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Toegankelijkheid & onderwijs",
+      "Internet & netwerken"
+    ],
+    "year": 1997,
+    "milestone": "Lancering IBM Home Page Reader",
+    "milestoneSource": "https://www.ibm.com/history/chieko-asakawa"
+  },
+  "Radia Perlman": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Internet & netwerken",
+      "Programmeren & software"
+    ],
+    "year": 1985,
+    "milestone": "Spanning Tree Protocol",
+    "milestoneSource": "https://www.internethalloffame.org/inductee/radia-perlman/"
+  },
+  "Funke Opeke": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Internet & netwerken",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 2010,
+    "milestone": "West-Afrikaans MainOne-internetkabelsysteem",
+    "milestoneSource": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/funke-opeke"
+  },
+  "Jean Sammet": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Compilers & programmeertalen",
+      "Programmeren & software"
+    ],
+    "year": 1959,
+    "milestone": "Werkgroep voor COBOL",
+    "milestoneSource": "https://computerhistory.org/profile/jean-sammet/"
+  },
+  "Juliana Rotich": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Internet & netwerken",
+      "Kaarten en visualisatie",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2008,
+    "milestone": "Medeoprichting Ushahidi",
+    "milestoneSource": "https://www.ushahidi.com/about/blog/transitions-juliana-rotich"
+  },
+  "Cecilia Berdichevsky": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Programmeren & software",
+      "Hardware & chips"
+    ],
+    "year": 1961,
+    "milestone": "Programmeerde de Clementina",
+    "milestoneSource": "https://dl.ifip.org/db/conf/ifip3/histedu2006/Berdichevsky06.pdf"
+  },
+  "Rebeca Cherep de Guber": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Toegankelijkheid & onderwijs",
+      "Hardware & chips"
+    ],
+    "year": 1961,
+    "milestone": "Co-leiding installatie Clementina",
+    "milestoneSource": "https://www.uba.ar/ubanoticias/noticias/37"
+  },
+  "Radhika Nagpal": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Hardware & chips"
+    ],
+    "year": 2014,
+    "milestone": "Demonstratie van duizend samenwerkende robots",
+    "milestoneSource": "https://pubmed.ncbi.nlm.nih.gov/25124435/"
+  },
+  "Xiaoyun Wang": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Cryptografie & beveiliging",
+      "Datarechten en privacy"
+    ],
+    "year": 2005,
+    "milestone": "Publicaties over zwakke plekken in cryptografische hashfuncties",
+    "milestoneSource": "https://www.cs.tsinghua.edu.cn/csen/info/1364/4702.htm"
+  },
+  "Lixia Zhang": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Internet & netwerken",
+      "Programmeren & software"
+    ],
+    "year": 2010,
+    "milestone": "Leiding Named Data Networking-project",
+    "milestoneSource": "https://named-data.net/project/participants/first-phase/"
+  },
+  "Jeannette Wing": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Toegankelijkheid & onderwijs",
+      "Programmeren & software"
+    ],
+    "year": 2006,
+    "milestone": "Publiceerde Computational Thinking",
+    "milestoneSource": "https://www.cs.columbia.edu/~wing/"
+  },
+  "Victoria Bajar": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Compilers & programmeertalen",
+      "Toegankelijkheid & onderwijs"
+    ],
+    "year": 1964,
+    "milestone": "Eerste vrouwelijke afgestudeerde Computador Científico",
+    "milestoneSource": "https://boletin.dc.uba.ar/las-mujeres-de-clementina/"
+  },
+  "Muriel Tramis": {
+    "roles": [
+      "Engineering & informatica",
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "Games & digitale kunst",
+      "Programmeren & software"
+    ],
+    "year": 1987,
+    "milestone": "Méwilo",
+    "milestoneSource": "https://www.cnc.fr/jeu-video/actualites/muriel-tramis-pionniere-du-jeu-video---je-ne-me-suis-jamais-pose-la-question-de-la-legitimite_953398"
+  },
+  "Kateryna Yushchenko": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Compilers & programmeertalen",
+      "Programmeren & software"
+    ],
+    "year": 1955,
+    "milestone": "Address-programmeertaal",
+    "milestoneSource": "https://icfcst.kiev.ua/MUSEUM/theoretical.html"
+  },
+  "Mabel Addis": {
+    "roles": [
+      "Engineering & informatica",
+      "Kunst & ontwerp",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Games & digitale kunst",
+      "Toegankelijkheid & onderwijs"
+    ],
+    "year": 1964,
+    "milestone": "Sumerian Game in onderwijs",
+    "milestoneSource": "https://gamechoiceawards.com/pioneer-award/"
+  },
+  "Carol Shaw": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Games & digitale kunst",
+      "Programmeren & software"
+    ],
+    "year": 1978,
+    "milestone": "Ontwikkeling Polo voor Atari",
+    "milestoneSource": "https://www.museumofplay.org/blog/preserving-carol-shaws-trailblazing-video-game-career/"
+  },
+  "Evelyn Berezin": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Hardware & chips",
+      "Programmeren & software"
+    ],
+    "year": 1971,
+    "milestone": "Eerste Redactron-tekstverwerkers geleverd",
+    "milestoneSource": "https://computerhistory.org/profile/evelyn-berezin/"
+  },
+  "Stephanie Shirley": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Programmeren & software",
+      "Arbeid en infrastructuur"
+    ],
+    "year": 1962,
+    "milestone": "Oprichting Freelance Programmers",
+    "milestoneSource": "https://computerhistory.org/profile/dame-stephanie-shirley/"
+  },
+  "Marleen Stikker": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Internet & netwerken",
+      "Participatie en gemeenschap"
+    ],
+    "year": 1994,
+    "milestone": "Opening De Digitale Stad",
+    "milestoneSource": "https://waag.org/nl/article/marleen-stikker-over-25-jaar-digitale-stad-we-moeten-het-internet-heroveren/"
+  },
+  "Latanya Sweeney": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Datarechten en privacy",
+      "Bias en discriminatie"
+    ],
+    "year": 2001,
+    "milestone": "Eerste zwarte vrouw met MIT-doctoraat informatica",
+    "milestoneSource": "https://www.gov.harvard.edu/directory/latanya-sweeney/"
+  },
+  "Rana el Kaliouby": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Beeldverwerking & multimedia"
+    ],
+    "year": 2009,
+    "milestone": "Medeoprichting Affectiva",
+    "milestoneSource": "https://computerhistory.org/profile/rana-el-kaliouby/"
+  },
+  "Dina Katabi": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Internet & netwerken",
+      "Zorg en gezondheid"
+    ],
+    "year": 2013,
+    "milestone": "Onderzoek Wi-Fi-gebaseerde bewegingsdetectie",
+    "milestoneSource": "https://dspace.mit.edu/entities/publication/082e1ad7-e008-4ba8-b573-37c6d7da7c8b"
+  },
+  "Anima Anandkumar": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Programmeren & software"
+    ],
+    "year": 2020,
+    "milestone": "ACM Gordon Bell Special Prize",
+    "milestoneSource": "https://www.eas.caltech.edu/people/anima"
+  },
+  "Nuria Oliver": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "AI en algoritmen",
+      "Datarechten en privacy"
+    ],
+    "year": 1999,
+    "milestone": "Proefschrift over computationele modellen van menselijk gedrag",
+    "milestoneSource": "https://dspace.mit.edu/entities/publication/74c2e17a-da16-4641-8371-325e74e48021"
+  },
+  "Donna M. Auguste": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Programmeren & software",
+      "Hardware & chips"
+    ],
+    "year": 1996,
+    "milestone": "Oprichting Freshwater Software",
+    "milestoneSource": "https://www.cmu.edu/engage/news-stories/alumni-hall-of-honor/bio-auguste"
+  },
+  "Roya Mahboob": {
+    "roles": [
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Toegankelijkheid & onderwijs",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2010,
+    "milestone": "Medeoprichting Afghan Citadel Software",
+    "milestoneSource": "https://digitalcitizenfund.format.com/team"
+  },
+  "Kimberly Bryant": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Toegankelijkheid & onderwijs",
+      "Participatie en gemeenschap"
+    ],
+    "year": 2011,
+    "milestone": "Oprichting Black Girls CODE",
+    "milestoneSource": "https://engineering.vanderbilt.edu/2013/08/16/grads-startup-goal-is-to-become-the-girl-scouts-of-technology/"
+  },
+  "Anne Aaron": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Beeldverwerking & multimedia",
+      "Programmeren & software"
+    ],
+    "year": 2021,
+    "milestone": "Emmy Awards voor teamwerk in videocompressie",
+    "milestoneSource": "https://2026.ieeeicip.org/team-members/anne-aaron/"
+  },
+  "Rieko Kodama": {
+    "roles": [
+      "Engineering & informatica",
+      "Kunst & ontwerp"
+    ],
+    "topics": [
+      "Games & digitale kunst",
+      "Beeldverwerking & multimedia"
+    ],
+    "year": 2019,
+    "milestone": "Game Developers Choice Pioneer Award",
+    "milestoneSource": "https://gdconf.com/article/trailblazing-sega-dev-rieko-kodama-to-be-honored-with-pioneer-award-at-gdc-2019/"
   }
 }
