@@ -11,7 +11,57 @@
     ],
     "profile": "personen/ada-lovelace.html",
     "markdown": "personen/ada-lovelace.md",
-    "portrait": "portretten/ada-lovelace.webp"
+    "portrait": "portretten/ada-lovelace.webp",
+    "birth": "1815-12-10",
+    "death": "1852-11-27",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "vertaler (Q333634)"
+    ],
+    "works": [
+      "Notes on the Analytical Engine (1843)"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ada Lovelace (1815–1852) was een Engelse wiskundige die nadacht over de mogelijkheden van programmeerbare machines, lang voordat elektronische computers bestonden. Zij kreeg wiskundeonderwijs en raakte betrokken bij de ontwerpen van Charles Babbage voor zijn Analytical Engine.[^chm][^nwhm]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1843 publiceerde Lovelace een vertaling van een artikel over de Analytical Engine van Luigi Menabrea. Zij voegde uitvoerige eigen noten toe waarin ze onderzocht hoe een machine bewerkingen volgens regels kon uitvoeren. Ze voorzag bovendien dat een machine niet alleen getallen, maar ook andere symbolisch voorgestelde informatie zou kunnen verwerken, bijvoorbeeld muziek.[^chm]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De Analytical Engine was ontworpen als een programmeerbare machine. Lovelaces inzicht maakte expliciet dat berekening ook representatie en manipulatie van symbolen kon betekenen. Haar werk behoort daardoor tot de vroege geschiedenis van het denken over algemene computers.[^chm][^babbage]"
+      }
+    ],
+    "references": [
+      {
+        "id": "chm",
+        "label": "Computer History Museum, Ada Lovelace",
+        "url": "https://www.computerhistory.org/babbage/adalovelace/"
+      },
+      {
+        "id": "babbage",
+        "label": "Computer History Museum, A Brief History of the Babbage Engines",
+        "url": "https://www.computerhistory.org/babbage/history/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7259 (identiteit, levensdata en beroepen)",
+        "url": "https://www.wikidata.org/wiki/Q7259"
+      },
+      {
+        "id": "image",
+        "label": "National Portrait Gallery, Ada Lovelace, Margaret Sarah Carpenter (1836)",
+        "url": "https://www.npg.org.uk/collections/search/portrait/mw304536/Ada-Lovelace"
+      },
+      {
+        "id": "nwhm",
+        "label": "National Women's History Museum, Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
   },
   {
     "id": "joy-buolamwini",
@@ -26,7 +76,62 @@
     ],
     "profile": "personen/joy-buolamwini.html",
     "markdown": "personen/joy-buolamwini.md",
-    "portrait": "portretten/joy-buolamwini.webp"
+    "portrait": "portretten/joy-buolamwini.webp",
+    "birth": "1989",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "activist (Q15253558)"
+    ],
+    "works": [
+      "Gender Shades (2018)",
+      "Algorithmic Justice League (AJL)"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Joy Buolamwini is een informaticus en kunstenaar die onderzoekt hoe geautomatiseerde systemen mensen ongelijk kunnen behandelen. Tijdens onderzoek naar gezichtstechnologie kwam zij zelf een systeem tegen dat moeite had haar gezicht te detecteren. Zij richtte de Algorithmic Justice League op om onderzoek, kunst en publieke bewustwording rond algoritmische schade met elkaar te verbinden.[^ajl]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Timnit Gebru publiceerde zij in 2018 Gender Shades. Het onderzoek vergeleek drie commerciële systemen voor genderclassificatie van afbeeldingen, met testgroepen naar huidskleur en gender. De systemen presteerden aanzienlijk slechter voor groepen met een donkere huidskleur, met name vrouwen, dan voor mannen met een lichte huidskleur.[^paper]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De studie liet zien waarom een gemiddeld nauwkeurigheidscijfer onvoldoende is: het kan sterke verschillen tussen groepen verbergen. Het onderzoek leverde een praktisch voorbeeld van hoe algoritmische systemen onderzocht en verantwoord kunnen worden, voordat vertrouwen in zulke systemen zonder verdere toetsing gerechtvaardigd is.[^paper]"
+      },
+      {
+        "heading": "Aanvullende broncontext",
+        "text": "Data Feminism gebruikt haar ervaringen en onderzoek om te illustreren hoe ongelijkheden in geautomatiseerde systemen zichtbaar worden en waarom de mensen die schade ondervinden vaak het werk moeten doen om die schade aantoonbaar te maken.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "paper",
+        "label": "Joy Buolamwini en Timnit Gebru, Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification (2018)",
+        "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+      },
+      {
+        "id": "ajl",
+        "label": "Algorithmic Justice League, Mission, Team and Story",
+        "url": "https://www.ajl.org/about"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q31359093 (identiteit, geboortejaar en beroepen)",
+        "url": "https://www.wikidata.org/wiki/Q31359093"
+      },
+      {
+        "id": "image",
+        "label": "Wikimedia Commons, Joy Buolamwini 2018, Niccolò Caranti",
+        "url": "https://commons.wikimedia.org/wiki/File:Joy_Buolamwini,_2018_(cropped).jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D'Ignazio en Lauren F. Klein, Data Feminism (2020), pp. 43–44, 79, 260–261 (boekpaginering); aangeleverde bronneninventaris b04-p43¶248, b04-p44¶262, b04-p79¶542, b04-p260¶1797, b04-p261¶1809",
+        "url": "https://data-feminism.mitpress.mit.edu/"
+      }
+    ]
   },
   {
     "id": "angela-davis",
@@ -41,6 +146,62 @@
     ],
     "profile": "personen/angela-davis.html",
     "markdown": "personen/angela-davis.md",
-    "portrait": "portretten/angela-davis.webp"
+    "portrait": "portretten/angela-davis.webp",
+    "birth": "1944-01-26",
+    "death": null,
+    "occupations": [
+      "filosoof (Q4964182)",
+      "schrijver (Q36180)",
+      "mensenrechtenverdediger (Q1476215)"
+    ],
+    "works": [
+      "Women, Race, & Class (1981)",
+      "Are Prisons Obsolete? (2003)"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Angela Davis is een Amerikaanse filosoof, schrijver en activist. Als emeritus hoogleraar bij UC Santa Cruz is zij bekend om haar onderzoek naar de samenhang van racisme, economische ongelijkheid, gender en het gevangenissysteem. Haar werk is nauw verbonden met collectieve bewegingen voor sociale rechtvaardigheid en gevangenisabolitionisme.[^ucsc][^social]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Women, Race, & Class analyseert Davis hoe de geschiedenis van slavernij, arbeid en racisme de positie van vrouwen verschillend heeft vormgegeven. In haar werk over abolitionisme onderzoekt zij gevangenissen niet als afzonderlijke instellingen, maar als onderdelen van bredere maatschappelijke structuren van geweld en uitsluiting.[^ucsc][^social][^df]"
+      },
+      {
+        "heading": "Betekenis voor de digitale wereld",
+        "text": "Davis is hier opgenomen als theoretisch fundament, niet als computerpionier. Haar analyse biedt een kader om vragen te stellen over digitale surveillance, arbeidsverhoudingen en geautomatiseerde institutionele macht. Deze toepassing op digitale technologie is een interpretatie van haar werk, geen claim dat Davis die technologie zelf ontwikkelde.[^ucsc][^df]"
+      },
+      {
+        "heading": "Aanvullende broncontext",
+        "text": "Data Feminism verwijst onder meer naar haar werk over betaalde en onbetaalde arbeid, economische onderdrukking en staatsgeweld. Dat dient als context voor kritisch onderzoek naar data en macht.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "ucsc",
+        "label": "University of California, Santa Cruz, Angela Davis – campus directory",
+        "url": "https://campusdirectory.ucsc.edu/cd_detail?uid=aydavis"
+      },
+      {
+        "id": "social",
+        "label": "UC Santa Cruz, Abolition. Feminism. Now. Earns National Praise",
+        "url": "https://thi.ucsc.edu/abolition-feminism-now-earns-national-praise/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q160456 (identiteit, geboortejaar en beroepen)",
+        "url": "https://www.wikidata.org/wiki/Q160456"
+      },
+      {
+        "id": "image",
+        "label": "Wikimedia Commons, Angela Davis, Bernard Gotfryd / Library of Congress",
+        "url": "https://commons.wikimedia.org/wiki/File:Angela_Davis_in_a_half-length_portrait_by_Bernard_Gotfryd.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D'Ignazio en Lauren F. Klein, Data Feminism (2020), pp. 192, 195, 286, 306 (boekpaginering); aangeleverde bronneninventaris b01-p192¶1353, b01-p195¶1398, b01-p286¶2047, b01-p306¶2255",
+        "url": "https://data-feminism.mitpress.mit.edu/"
+      }
+    ]
   }
 ]
