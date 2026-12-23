@@ -1,10 +1,10 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. Dit is de proefopzet: **3 van 607** bestaande portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **53 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
-## Proefprofielen
+## Eerste drie proefprofielen
 - [Ada Lovelace](personen/ada-lovelace.md) — Directe computerpionier
 - [Joy Buolamwini](personen/joy-buolamwini.md) — Directe bijdrage aan AI en algoritmische rechtvaardigheid
 - [Angela Davis](personen/angela-davis.md) — Theoretisch fundament · feminisme en antiracisme
@@ -27,3 +27,58 @@ Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. Dit i
 5. Voeg concrete gedocumenteerde relaties toe (mede-auteurschap, samenwerking, projecten); gedeeld thema is geen bewijs dat personen elkaar kenden.
 6. Behoud herkomst van de beeldreferentie; geen nieuw gezicht verzinnen.
 7. Breid uit in batches van 50, controleer profielpagina's, zoekindex, beeldlinks en bronvoetnoten voordat een batch als gereed wordt aangemerkt.
+
+## Reeks 1 — 50 historische vrouwen in computing
+
+- [Dorothy Vaughan](personen/dorothy-vaughan.md) — Q22915129
+- [Mary Jackson](personen/mary-jackson.md) — Q27221300
+- [Annie Easley](personen/annie-easley.md) — Q11586
+- [Melba Roy Mouton](personen/melba-roy-mouton.md) — Q16012481
+- [Valerie Thomas](personen/valerie-thomas.md) — Q21469
+- [Evelyn Boyd Granville](personen/evelyn-boyd-granville.md) — Q3061381
+- [Gladys West](personen/gladys-west.md) — Q48399950
+- [Frances Allen](personen/frances-allen.md) — Q9602
+- [Margaret Hamilton](personen/margaret-hamilton.md) — Q11628
+- [Barbara Liskov](personen/barbara-liskov.md) — Q16080922
+- [Sophie Wilson](personen/sophie-wilson.md) — Q16489
+- [Adele Goldberg](personen/adele-goldberg.md) — Q11605
+- [Lynn Conway](personen/lynn-conway.md) — Q11490
+- [Erna Schneider Hoover](personen/erna-schneider-hoover.md) — Q41624
+- [Shafi Goldwasser](personen/shafi-goldwasser.md) — Q11609
+- [Fei-Fei Li](personen/fei-fei-li.md) — Q18686107
+- [Karen Spärck Jones](personen/karen-sparck-jones.md) — Q14254
+- [Elizabeth Jake Feinler](personen/elizabeth-jake-feinler.md) — Q7534
+- [Mary Allen Wilkes](personen/mary-allen-wilkes.md) — Q16484
+- [Marian Croak](personen/marian-croak.md) — Q57646385
+- [Ayanna Howard](personen/ayanna-howard.md) — Q11644
+- [Chieko Asakawa](personen/chieko-asakawa.md) — Q11557098
+- [Radia Perlman](personen/radia-perlman.md) — Q7558
+- [Funke Opeke](personen/funke-opeke.md) — Q27450115
+- [Jean Sammet](personen/jean-sammet.md) — Q14232
+- [Juliana Rotich](personen/juliana-rotich.md) — Q51700
+- [Cecilia Berdichevsky](personen/cecilia-berdichevsky.md) — Q52282738
+- [Rebeca Cherep de Guber](personen/rebeca-cherep-de-guber.md) — Q60829798
+- [Radhika Nagpal](personen/radhika-nagpal.md) — Q17517256
+- [Xiaoyun Wang](personen/xiaoyun-wang.md) — Q16478
+- [Lixia Zhang](personen/lixia-zhang.md) — Q20111994
+- [Jeannette Wing](personen/jeannette-wing.md) — Q16490
+- [Victoria Bajar](personen/victoria-bajar.md) — Wikidata-match nog niet vastgesteld
+- [Muriel Tramis](personen/muriel-tramis.md) — Q3328133
+- [Kateryna Yushchenko](personen/kateryna-yushchenko.md) — Q16498
+- [Mabel Addis](personen/mabel-addis.md) — Q67436667
+- [Carol Shaw](personen/carol-shaw.md) — Q51741
+- [Evelyn Berezin](personen/evelyn-berezin.md) — Q11431
+- [Stephanie Shirley](personen/stephanie-shirley.md) — Q214661
+- [Marleen Stikker](personen/marleen-stikker.md) — Q13816220
+- [Latanya Sweeney](personen/latanya-sweeney.md) — Q16499775
+- [Rana el Kaliouby](personen/rana-el-kaliouby.md) — Q17465952
+- [Dina Katabi](personen/dina-katabi.md) — Q15995234
+- [Anima Anandkumar](personen/anima-anandkumar.md) — Q29167831
+- [Nuria Oliver](personen/nuria-oliver.md) — Q18720176
+- [Donna M. Auguste](personen/donna-m-auguste.md) — Q10942
+- [Roya Mahboob](personen/roya-mahboob.md) — Q7373553
+- [Kimberly Bryant](personen/kimberly-bryant.md) — Q19609806
+- [Anne Aaron](personen/anne-aaron.md) — Q59327631
+- [Rieko Kodama](personen/rieko-kodama.md) — Q7333106
+
+De reeks bevat 49 geverifieerde Wikidata-identiteiten en één profiel (Victoria Bajar) met geverifieerde primaire bron maar nog geen bevestigde QID. Wikidata is geen autoriteit voor alle biografische details; onzekere/tegenstrijdige data zijn niet overgenomen.

@@ -203,5 +203,2863 @@
         "url": "https://data-feminism.mitpress.mit.edu/"
       }
     ]
+  },
+  {
+    "id": "dorothy-vaughan",
+    "name": "Dorothy Vaughan",
+    "wikidata": "Q22915129",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Wiskunde",
+      "Programmeren",
+      "Ruimtevaart"
+    ],
+    "profile": "personen/dorothy-vaughan.html",
+    "markdown": "personen/dorothy-vaughan.md",
+    "portrait": "portretten/dorothy-vaughan.webp",
+    "birth": "1910",
+    "death": "2008",
+    "occupations": [
+      "informaticus (Q82594)",
+      "programmeur (Q5482740)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "NASA Langley",
+      "FORTRAN",
+      "Scout-programma"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Vaughan begon in 1943 bij NACA, de voorloper van NASA, in de gesegregeerde West Area Computing-afdeling. In 1949 werd zij de eerste zwarte supervisor van NACA en gaf zij leiding aan wiskundige rekenaars.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Toen elektronische computers hun intrede deden, specialiseerde zij zich in FORTRAN. Ze hielp medewerkers hun kennis te ontwikkelen en droeg bij aan het Scout-ruimtevaartprogramma.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar loopbaan laat zien hoe essentieel menselijk rekenwerk was voor de overgang naar digitaal programmeren en hoe belangrijk toegang tot technisch onderwijs daarbij was.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "NASA, Dorothy Vaughan",
+        "url": "https://www.nasa.gov/centers-and-facilities/langley/dorothy-j-vaughan/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q22915129 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q22915129"
+      },
+      {
+        "id": "image",
+        "label": "NASA / Wikimedia Commons, publiek domein (VS); nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Dorothy_Vaughan_2.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "mary-jackson",
+    "name": "Mary Jackson",
+    "wikidata": "Q27221300",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Luchtvaart",
+      "Wiskunde",
+      "Techniek"
+    ],
+    "profile": "personen/mary-jackson.html",
+    "markdown": "personen/mary-jackson.md",
+    "portrait": "portretten/mary-jackson.webp",
+    "birth": "1921",
+    "death": "2005",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "NASA Langley",
+      "Windtunnelonderzoek"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Jackson studeerde wiskunde en natuurwetenschappen aan Hampton Institute. In 1951 begon zij bij NACA's West Area Computers, waar Dorothy Vaughan haar leidinggevende was.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze ging werken aan experimentele gegevens uit windtunnels, volgde aanvullende technische opleidingen en werd in 1958 NASA's eerste zwarte vrouwelijke ingenieur.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk verbindt het verwerken van wetenschappelijke meetdata met luchtvaarttechniek. Later zette zij zich ook in voor de loopbaanmogelijkheden van vrouwen bij NASA.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "NASA, Mary Jackson",
+        "url": "https://www.nasa.gov/history/mary-w-jackson/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q27221300 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q27221300"
+      },
+      {
+        "id": "image",
+        "label": "NASA Langley Research Center; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.nasa.gov/image-article/mary-w-jackson-nasa-langley/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "annie-easley",
+    "name": "Annie Easley",
+    "wikidata": "Q11586",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Programmeren",
+      "Energie",
+      "Ruimtevaart"
+    ],
+    "profile": "personen/annie-easley.html",
+    "markdown": "personen/annie-easley.md",
+    "portrait": "portretten/annie-easley.webp",
+    "birth": null,
+    "death": "2011",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "NASA Lewis",
+      "Centaur",
+      "FORTRAN"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Easley werkte vanaf 1955 bij het Lewis Research Center van NACA. Ze begon als menselijke rekenaar en ontwikkelde zich tijdens haar loopbaan tot programmeur en wiskundige.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij schreef software voor onderzoeksprogramma's, waaronder de Centaur-rakettrap en energieonderzoek, en volgde naast haar baan een wiskundeopleiding.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar carrière maakt duidelijk dat grote wetenschappelijke projecten afhankelijk zijn van mensen die modellen en berekeningen omzetten in betrouwbare software. Ze was daarnaast actief als mentor en adviseur voor gelijke kansen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "NASA, Annie Easley",
+        "url": "https://www.nasa.gov/people/annie-easley/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11586 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11586"
+      },
+      {
+        "id": "image",
+        "label": "NASA; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.nasa.gov/image-article/annie-easley-computer-scientist-mathematician/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "melba-roy-mouton",
+    "name": "Melba Roy Mouton",
+    "wikidata": "Q16012481",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Satellieten",
+      "Wiskunde",
+      "Programmeren"
+    ],
+    "profile": "personen/melba-roy-mouton.html",
+    "markdown": "personen/melba-roy-mouton.md",
+    "portrait": "portretten/melba-roy-mouton.webp",
+    "birth": "1929",
+    "death": "1990",
+    "occupations": [
+      "academicus (Q3400985)",
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "NASA Goddard",
+      "Echo-satellieten"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Mouton was wiskundige en programmeur bij NASA's Goddard Space Flight Center. Haar onderzoek speelde zich af in de vroege periode van kunstmatige satellieten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze leidde rekenwerk waarmee de posities en banen van satellieten, waaronder Echo, konden worden bepaald, en werkte in de afdeling Trajectory and Geodynamics.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Betrouwbare baanberekeningen zijn onmisbaar om satellietgegevens te gebruiken. De naam van een berg bij de zuidpool van de maan eert haar bijdrage aan de ruimtevaart.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "NASA, Melba Roy Mouton",
+        "url": "https://www.nasa.gov/centers-and-facilities/ames/nasa-ames-astrogram-february-2023/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16012481 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16012481"
+      },
+      {
+        "id": "image",
+        "label": "NASA; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.nasa.gov/image-article/melba-roy-mouton-mathematician/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "valerie-thomas",
+    "name": "Valerie Thomas",
+    "wikidata": "Q21469",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Beeldverwerking",
+      "Satellietdata",
+      "Remote sensing"
+    ],
+    "profile": "personen/valerie-thomas.html",
+    "markdown": "personen/valerie-thomas.md",
+    "portrait": "portretten/valerie-thomas.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "natuurkundige (Q169470)",
+      "uitvinder (Q205375)"
+    ],
+    "works": [
+      "Landsat",
+      "LACIE",
+      "Illusion Transmitter"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Thomas werkte bij NASA Goddard aan vroege verwerking van satellietbeelden. Ze ontwikkelde expertise in digitale magneetbanden waarmee Landsat-beelden werden opgeslagen en uitgewisseld.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze leidde de ontwikkeling van beeldverwerkingssystemen en werkte aan het Large Area Crop Inventory Experiment, waarbij satellietbeelden gebruikt werden om landbouwgewassen te volgen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk helpt begrijpen waarom aardobservatie niet alleen om satellieten draait, maar ook om betrouwbare, vergelijkbare digitale gegevens waar onderzoekers analyses mee kunnen maken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "NASA Science, A Face Behind Landsat Images",
+        "url": "https://science.nasa.gov/missions/landsat/a-face-behind-landsat-images-meet-dr-valerie-l-thomas/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q21469 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q21469"
+      },
+      {
+        "id": "image",
+        "label": "NASA; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.nasa.gov/image-article/dr-valerie-l-thomas-face-behind-landsat-images/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "evelyn-boyd-granville",
+    "name": "Evelyn Boyd Granville",
+    "wikidata": "Q3061381",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Wiskunde",
+      "Wetenschappelijk rekenen",
+      "Ruimtevaart"
+    ],
+    "profile": "personen/evelyn-boyd-granville.html",
+    "markdown": "personen/evelyn-boyd-granville.md",
+    "portrait": "portretten/evelyn-boyd-granville.webp",
+    "birth": "1924",
+    "death": "2023",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Vanguard",
+      "Mercury",
+      "IBM"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Granville behaalde in 1949 aan Yale een doctoraat in de wiskunde. Ze was een van de eerste zwarte Amerikaanse vrouwen met zo'n graad.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Bij onder meer IBM ontwikkelde zij programma's voor wetenschappelijk rekenwerk binnen de Amerikaanse ruimteprogramma's Vanguard en Mercury, zoals het berekenen van banen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door wiskundige modellen als computerprogramma uitvoerbaar te maken hielp zij complexe ruimtevaartberekeningen te automatiseren. Haar onderwijsloopbaan maakte die technische kennis ook beschikbaar voor nieuwe generaties.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "University at Buffalo, Mathematicians of the African Diaspora, Evelyn Boyd Granville",
+        "url": "https://www.math.buffalo.edu/mad/PEEPS/granville_evelynb.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q3061381 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q3061381"
+      },
+      {
+        "id": "image",
+        "label": "NIST; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.nist.gov/image/evelyn-boyd-granville-0"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "gladys-west",
+    "name": "Gladys West",
+    "wikidata": "Q48399950",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Geodesie",
+      "Satellietdata",
+      "Navigatie"
+    ],
+    "profile": "personen/gladys-west.html",
+    "markdown": "personen/gladys-west.md",
+    "portrait": "portretten/gladys-west.webp",
+    "birth": "1930",
+    "death": "2026",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "landmeter (Q294126)"
+    ],
+    "works": [
+      "Geodetisch aardmodel",
+      "IBM 7030",
+      "GPS"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "West begon in 1956 als wiskundige bij het Naval Proving Ground in Dahlgren, Virginia. Ze verwerkte en analyseerde satellietgegevens.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze programmeerde de IBM 7030 om de vorm van de aarde met grote precisie te modelleren, met correcties voor onder andere zwaartekracht en getijden. Die modellen droegen bij aan het latere GPS.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De positie die een navigatieapparaat berekent, hangt af van betrouwbare modellen van de aarde. Wests bijdrage maakt de vaak onzichtbare wiskundige infrastructuur daarvan concreet.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "U.S. Navy, Dr. Gladys West Honored with Freedom of the Seas Exploration and Innovation Award",
+        "url": "https://www.navsea.navy.mil/Media/News/Article/3591993/dr-gladys-west-honored-with-freedom-of-the-seas-exploration-and-innovation-award/"
+      },
+      {
+        "id": "death",
+        "label": "Virginia General Assembly, Memorial resolution (2026)",
+        "url": "https://lis.blob.core.windows.net/files/1215357.PDF"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q48399950 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q48399950"
+      },
+      {
+        "id": "image",
+        "label": "U.S. Navy / Wikimedia Commons, publiek domein (VS); uitgesneden uit groepsfoto; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Gladys_West_and_Sam_Smith.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "frances-allen",
+    "name": "Frances Allen",
+    "wikidata": "Q9602",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Compilers",
+      "Programmaoptimalisatie",
+      "Parallel rekenen"
+    ],
+    "profile": "personen/frances-allen.html",
+    "markdown": "personen/frances-allen.md",
+    "portrait": "portretten/frances-allen.webp",
+    "birth": "1932",
+    "death": "2020",
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "IBM Research",
+      "Optimaliserende compilers",
+      "ACM Turing Award"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Allen studeerde wiskunde en trad in 1957 bij IBM in dienst. Ze specialiseerde zich in compilers: programma's die code vertalen naar uitvoerbare instructies.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze onderzocht hoe een compiler de structuur van een programma kan analyseren, berekeningen efficiënt kan ordenen en parallelle hardware beter kan benutten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Veel moderne software hoeft niet handmatig voor elk processortype te worden geoptimaliseerd. Allens onderzoek legde daarvoor belangrijke fundamenten; in 2006 ontving zij als eerste vrouw de Turing Award.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Frances Allen",
+        "url": "https://computerhistory.org/profile/frances-allen/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q9602 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q9602"
+      },
+      {
+        "id": "image",
+        "label": "Dennis Hamilton (orcmid), CC BY 2.0 https://creativecommons.org/licenses/by/2.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:2012-06-16_Turing_100_Programming_Languages_Panel_-_Frances_E._Allen.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "margaret-hamilton",
+    "name": "Margaret Hamilton",
+    "wikidata": "Q11628",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Software-engineering",
+      "Boordsoftware",
+      "Ruimtevaart"
+    ],
+    "profile": "personen/margaret-hamilton.html",
+    "markdown": "personen/margaret-hamilton.md",
+    "portrait": "portretten/margaret-hamilton.webp",
+    "birth": "1936",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)",
+      "ingenieur (Q81096)",
+      "softwareontwikkelaar (Q183888)"
+    ],
+    "works": [
+      "MIT Instrumentation Laboratory",
+      "Apollo"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Hamilton studeerde wiskunde en ontwikkelde eerst software voor onder andere weersvoorspelling bij MIT. Daarna leidde zij het softwareteam voor het Apollo-programma.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar team ontwikkelde software voor de navigatie- en besturingscomputer aan boord, met prioritering van processen en ondersteuning voor herstel bij problemen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De Apollo-missies maakten duidelijk dat betrouwbare software een volwaardige ingenieursdiscipline vereist. Hamilton droeg eraan bij dat ontwerp, testen en foutafhandeling die centrale positie kregen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Margaret Hamilton",
+        "url": "https://computerhistory.org/profile/margaret-hamilton/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11628 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11628"
+      },
+      {
+        "id": "image",
+        "label": "NASA / Wikimedia Commons, publiek domein (VS); nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_in_action.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "barbara-liskov",
+    "name": "Barbara Liskov",
+    "wikidata": "Q16080922",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Programmeertalen",
+      "Softwarearchitectuur",
+      "Gedistribueerde systemen"
+    ],
+    "profile": "personen/barbara-liskov.html",
+    "markdown": "personen/barbara-liskov.md",
+    "portrait": "portretten/barbara-liskov.webp",
+    "birth": "1939",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "CLU",
+      "Data-abstractie",
+      "Modulariteit"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Liskov is een informaticus die bij MIT onderzoek deed naar het ontwerpen van betrouwbare software en programmeertalen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij leidde de ontwikkeling van CLU, waarin data-abstractie een centrale rol kreeg: gebruikers van een onderdeel hoeven niet te weten hoe de gegevens intern zijn opgeslagen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door een duidelijk contract tussen onderdelen te maken kunnen programmeurs grote systemen gemakkelijker onderhouden en veranderen. Haar werk werd een fundament voor moderne modulaire software.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Barbara Liskov",
+        "url": "https://computerhistory.org/profile/barbara-liskov/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16080922 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16080922"
+      },
+      {
+        "id": "image",
+        "label": "Kenneth C. Zirkel, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Barbara_Liskov_computer_scientist_2010.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "sophie-wilson",
+    "name": "Sophie Wilson",
+    "wikidata": "Q16489",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Computerhardware",
+      "Processorarchitectuur",
+      "Programmeertalen"
+    ],
+    "profile": "personen/sophie-wilson.html",
+    "markdown": "personen/sophie-wilson.md",
+    "portrait": "portretten/sophie-wilson.webp",
+    "birth": "1957",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "Acorn",
+      "BBC Micro",
+      "ARM"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wilson studeerde informatica in Cambridge en werkte bij Acorn aan vroege microcomputers. Samen met Steve Furber hielp zij de BBC Micro ontwikkelen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze ontwierp de instructieset van de eerste ARM-processor. De instructieset bepaalt welke handelingen software via de hardware kan uitvoeren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "ARM's relatief eenvoudige architectuur bleek schaalbaar en energiezuinig. De familie van processoren werd later belangrijk voor mobiele en ingebedde computers.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Sophie Wilson",
+        "url": "https://computerhistory.org/profile/sophie-wilson/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16489 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16489"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/sophie-wilson/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "adele-goldberg",
+    "name": "Adele Goldberg",
+    "wikidata": "Q11605",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Objectgeoriënteerd programmeren",
+      "Computeronderwijs",
+      "Gebruikersinterfaces"
+    ],
+    "profile": "personen/adele-goldberg.html",
+    "markdown": "personen/adele-goldberg.md",
+    "portrait": "portretten/adele-goldberg.webp",
+    "birth": "1945",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "programmeur (Q5482740)"
+    ],
+    "works": [
+      "Xerox PARC",
+      "Smalltalk",
+      "Dynabook"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Goldberg werkte bij Xerox PARC aan programmeeromgevingen waarmee mensen computers interactief konden gebruiken en leren programmeren.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Alan Kay, Dan Ingalls en anderen ontwikkelde en verspreidde zij Smalltalk. De programmeeromgeving combineerde objecten, interactie en mogelijkheden voor experimenten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Smalltalk hielp de manier waarop programmeurs over gestructureerde, herbruikbare code denken veranderen. Goldbergs onderwijswerk benadrukte dat die gereedschappen ook voor kinderen toegankelijk konden zijn.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Adele Goldberg",
+        "url": "https://computerhistory.org/profile/adele-goldberg/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11605 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11605"
+      },
+      {
+        "id": "image",
+        "label": "Terry Hancock, CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Adele_Goldberg_(2007).jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "lynn-conway",
+    "name": "Lynn Conway",
+    "wikidata": "Q11490",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Chipontwerp",
+      "Computerarchitectuur",
+      "Onderwijs"
+    ],
+    "profile": "personen/lynn-conway.html",
+    "markdown": "personen/lynn-conway.md",
+    "portrait": "portretten/lynn-conway.webp",
+    "birth": "1938",
+    "death": "2024",
+    "occupations": [
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)",
+      "elektrotechnisch ingenieur (Q1326886)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "IBM",
+      "Xerox PARC",
+      "Mead-Conway VLSI"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Conway studeerde elektrotechniek en droeg bij IBM bij aan computerarchitectuur. Zij zette haar technische loopbaan voort als onderzoeker aan geïntegreerde schakelingen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Carver Mead ontwikkelde ze ontwerpregels en onderwijsmethoden waarmee meer mensen complexe microchips konden ontwerpen. Deze aanpak verbond conceptueel ontwerp met fabricage.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het maakte chipontwerp toegankelijker voor universiteiten en ontwerpers die geen eigen fabriek hadden. Dat veranderde hoe hardwarekennis werd gedeeld en toegepast.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Lynn Conway",
+        "url": "https://computerhistory.org/profile/lynn-conway/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11490 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11490"
+      },
+      {
+        "id": "image",
+        "label": "Charles Rogers, CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Lynn_Conway_July_2006.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "erna-schneider-hoover",
+    "name": "Erna Schneider Hoover",
+    "wikidata": "Q41624",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Telefonie",
+      "Besturingssoftware",
+      "Systeemcontrole"
+    ],
+    "profile": "personen/erna-schneider-hoover.html",
+    "markdown": "personen/erna-schneider-hoover.md",
+    "portrait": "portretten/erna-schneider-hoover.webp",
+    "birth": "1926",
+    "death": null,
+    "occupations": [
+      "uitvinder (Q205375)",
+      "ingenieur (Q81096)",
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "Bell Labs",
+      "US3623007A"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Hoover werkte bij Bell Labs aan geautomatiseerde telefoonschakelsystemen. Haar onderzoek ging over het beheersen van de belasting van een computer die veel oproepen verwerkt.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar patent uit 1971 beschrijft een feedbackmonitor voor een opgeslagen-programmasysteem. De verwerking kan worden aangepast wanneer de belasting te groot wordt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het principe illustreert waarom digitale infrastructuur niet alleen snel moet zijn, maar ook onder druk betrouwbaar moet blijven functioneren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "United States patent US3623007A, Erna Schneider Hoover",
+        "url": "https://patents.google.com/patent/US3623007A/en"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q41624 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q41624"
+      },
+      {
+        "id": "image",
+        "label": "www.invent.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.invent.org/inductees/erna-schneider-hoover"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "shafi-goldwasser",
+    "name": "Shafi Goldwasser",
+    "wikidata": "Q11609",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Cryptografie",
+      "Complexiteitstheorie",
+      "Wiskunde"
+    ],
+    "profile": "personen/shafi-goldwasser.html",
+    "markdown": "personen/shafi-goldwasser.md",
+    "portrait": "portretten/shafi-goldwasser.webp",
+    "birth": "1958",
+    "death": null,
+    "occupations": [
+      "cryptograaf (Q15442776)",
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Probabilistische encryptie",
+      "Zero-knowledge proofs"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Goldwasser is een informaticus en wiskundige die fundamentele vragen onderzoekt over de veiligheid en beperkingen van berekeningen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Silvio Micali ontwikkelde zij theoretische grondslagen voor probabilistische versleuteling. Met andere onderzoekers werkte ze ook aan zero-knowledge proofs, waarbij men iets kan bewijzen zonder alle achterliggende informatie prijs te geven.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze concepten geven cryptografen methoden om veiligheid systematisch te beredeneren in plaats van alleen op geheimhouding te vertrouwen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "MIT News, Shafi Goldwasser",
+        "url": "https://news.mit.edu/2013/goldwasser-and-micali-win-turing-award-0313"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11609 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11609"
+      },
+      {
+        "id": "image",
+        "label": "Weizmann Institute of Science, publiek domein; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Shafi_Goldwasser.JPG"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "fei-fei-li",
+    "name": "Fei-Fei Li",
+    "wikidata": "Q18686107",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "AI",
+      "Computer vision",
+      "Datasets"
+    ],
+    "profile": "personen/fei-fei-li.html",
+    "markdown": "personen/fei-fei-li.md",
+    "portrait": "portretten/fei-fei-li.webp",
+    "birth": "1976",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "wetenschapper (Q901)",
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "Stanford",
+      "ImageNet",
+      "Stanford HAI"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Li studeerde natuurkunde en elektrotechniek en werd onderzoeker in computer vision en machine learning.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met haar team ontwikkelde zij ImageNet, een grote geannoteerde verzameling beelden waarmee onderzoekers modellen konden trainen en systematisch vergelijken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De dataset maakte het belang van trainingsdata en toetsbare benchmarks voor beeldherkenning zichtbaar. Het illustreert ook dat AI niet uitsluitend het product van algoritmen is, maar van gegevens en menselijk werk.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Stanford HAI, Fei-Fei Li",
+        "url": "https://hai.stanford.edu/people/fei-fei-li"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q18686107 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q18686107"
+      },
+      {
+        "id": "image",
+        "label": "hai.stanford.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://hai.stanford.edu/people/fei-fei-li"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "karen-sparck-jones",
+    "name": "Karen Spärck Jones",
+    "wikidata": "Q14254",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Zoektechnologie",
+      "Natuurlijke taal",
+      "Informatiewetenschap"
+    ],
+    "profile": "personen/karen-sparck-jones.html",
+    "markdown": "personen/karen-sparck-jones.md",
+    "portrait": "portretten/karen-sparck-jones.webp",
+    "birth": "1935",
+    "death": "2007",
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)",
+      "taalkundige (Q14467526)"
+    ],
+    "works": [
+      "Cambridge",
+      "Inverse document frequency",
+      "TREC"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Spärck Jones was onderzoeker aan Cambridge en werkte aan natuurlijke taalverwerking en information retrieval.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze formuleerde een methode om woorden te wegen naar hoe vaak ze voorkomen in een verzameling documenten. Een woord dat in weinig documenten voorkomt, kan daardoor meer betekenis krijgen in een zoekopdracht.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dit idee van inverse document frequency werd invloedrijk in zoektechnologie. Ze droeg ook bij aan gestandaardiseerde evaluatie van systemen voor het vinden en verwerken van tekst.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "University of Cambridge, Department of Computer Science and Technology, Karen Spärck Jones",
+        "url": "https://www.cl.cam.ac.uk/obituaries/sparck-jones/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q14254 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q14254"
+      },
+      {
+        "id": "image",
+        "label": "www.cl.cam.ac.uk — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.cl.cam.ac.uk/archive/ksj21/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "elizabeth-jake-feinler",
+    "name": "Elizabeth Jake Feinler",
+    "wikidata": "Q7534",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Netwerken",
+      "Informatiewetenschap",
+      "Internetgeschiedenis"
+    ],
+    "profile": "personen/elizabeth-jake-feinler.html",
+    "markdown": "personen/elizabeth-jake-feinler.md",
+    "portrait": "portretten/elizabeth-jake-feinler.webp",
+    "birth": "1931",
+    "death": null,
+    "occupations": [
+      "informatiewetenschapper (Q1265807)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "SRI",
+      "Network Information Center",
+      "ARPANET"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Feinler sloot zich in 1960 aan bij Stanford Research Institute als informatiewetenschapper en werd een centrale figuur in de informatievoorziening voor vroege netwerken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze leidde de Network Information Centers, waar gebruikers documentatie, adressen en informatie over aangesloten computers konden opzoeken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een netwerk functioneert pas goed wanneer mensen weten welke systemen bestaan en hoe ze bereikbaar zijn. Feinlers werk maakte die informatie-infrastructuur bruikbaar voor de groeiende internetgemeenschap.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Elizabeth Jake Feinler",
+        "url": "https://computerhistory.org/profile/elizabeth-jake-feinler/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7534 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q7534"
+      },
+      {
+        "id": "image",
+        "label": "Elizabeth Feinler, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:ElizabethFeinler-2011.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "mary-allen-wilkes",
+    "name": "Mary Allen Wilkes",
+    "wikidata": "Q16484",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Besturingssystemen",
+      "Software",
+      "Persoonlijke computers"
+    ],
+    "profile": "personen/mary-allen-wilkes.html",
+    "markdown": "personen/mary-allen-wilkes.md",
+    "portrait": "portretten/mary-allen-wilkes.webp",
+    "birth": "1937",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "advocaat (Q40348)"
+    ],
+    "works": [
+      "LINC",
+      "Assembly Program"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wilkes studeerde aan Wellesley College en begon in 1960 als programmeur bij MIT. Ze werd betrokken bij het LINC-computerproject.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze ontwikkelde onderdelen van de software voor deze relatief kleine computer, waarmee wetenschappers zelf interactieve berekeningen en analyses konden uitvoeren. Ze gebruikte de LINC ook thuis.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk toont een vroege verschuiving van centrale rekenmachines naar persoonlijke, interactieve computers waarbij de gebruiker meer controle heeft over het werkproces.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "The Henry Ford, Mary Allen Wilkes",
+        "url": "https://www.thehenryford.org/collections/explore/articles/new-acquisition-linc-computer-console"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16484 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16484"
+      },
+      {
+        "id": "image",
+        "label": "Rex B. Wilkes, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Mary_Allen_Wilkes_-_LINC_at_Home_-_1965.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "marian-croak",
+    "name": "Marian Croak",
+    "wikidata": "Q57646385",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Netwerken",
+      "Telecommunicatie",
+      "Digitale toegankelijkheid"
+    ],
+    "profile": "personen/marian-croak.html",
+    "markdown": "personen/marian-croak.md",
+    "portrait": "portretten/marian-croak.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "leidinggevende (Q978044)"
+    ],
+    "works": [
+      "Bell Labs",
+      "VoIP",
+      "Text-to-donate"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Croak begon in 1982 bij Bell Labs, waar ze onderzocht hoe telecommunicatie het dagelijkse leven kon verbeteren. Ze ging vervolgens aan netwerktechniek werken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met haar team ontwikkelde zij technieken om spraak als digitale data over internet betrouwbaar door te geven. Een ander project maakte donaties via tekstberichten mogelijk.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Voice over IP vormt een belangrijke technische basis voor hedendaagse internetgesprekken en videoconferenties. Haar werk verbindt netwerkinnovatie met toepassingen voor gewone gebruikers.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "National Inventors Hall of Fame, Marian Croak",
+        "url": "https://www.invent.org/inductees/marian-croak"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q57646385 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q57646385"
+      },
+      {
+        "id": "image",
+        "label": "www.invent.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.invent.org/inductees/marian-croak"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "ayanna-howard",
+    "name": "Ayanna Howard",
+    "wikidata": "Q11644",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Robotica",
+      "AI",
+      "Mens-computerinteractie"
+    ],
+    "profile": "personen/ayanna-howard.html",
+    "markdown": "personen/ayanna-howard.md",
+    "portrait": "portretten/ayanna-howard.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)",
+      "roboticist (Q3437279)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Human-centered robotics",
+      "Computer vision"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Howard is een ingenieur en roboticus die onderzoek en onderwijs combineert. Haar werk richt zich op intelligente systemen die veilig en bruikbaar kunnen samenwerken met mensen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze ontwikkelt methoden in kunstmatige intelligentie, computer vision en robotica en onderzoekt hoe robots zich kunnen aanpassen aan uiteenlopende menselijke behoeften.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een belangrijk onderdeel van robotica is niet alleen wat een machine zelfstandig kan, maar hoe die zich gedraagt in een omgeving die door mensen wordt gevormd.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Ayanna Howard, onderzoeksprofiel, Ayanna Howard",
+        "url": "https://howard.ece.gatech.edu/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11644 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11644"
+      },
+      {
+        "id": "image",
+        "label": "engineering.brown.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://engineering.brown.edu/news/2024-07-20/alumni-spotlight-ayanna-howard-93"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "chieko-asakawa",
+    "name": "Chieko Asakawa",
+    "wikidata": "Q11557098",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Toegankelijkheid",
+      "Mens-computerinteractie",
+      "AI"
+    ],
+    "profile": "personen/chieko-asakawa.html",
+    "markdown": "personen/chieko-asakawa.md",
+    "portrait": "portretten/chieko-asakawa.webp",
+    "birth": "1958",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "programmeur (Q5482740)",
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "IBM Home Page Reader",
+      "Webtoegankelijkheid"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Asakawa is een Japanse informaticus die bij IBM werkte aan digitale toegankelijkheid. Haar ervaring met ontoegankelijke informatie motiveerde haar onderzoek.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij hielp de IBM Home Page Reader ontwikkelen, een systeem waarmee webinhoud hoorbaar en navigeerbaar werd gemaakt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De spraakbrowser liet zien dat interfaces kunnen worden ontworpen voor verschillende manieren van waarnemen. Haar latere werk onderzoekt hoe AI mensen met een beperking meer zelfstandigheid kan geven.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "IBM History, Chieko Asakawa",
+        "url": "https://www.ibm.com/history/chieko-asakawa"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11557098 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11557098"
+      },
+      {
+        "id": "image",
+        "label": "National Inventors Hall of Fame, geïdentificeerd referentieportret; individuele fotograaf niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.invent.org/inductees/chieko-asakawa"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "radia-perlman",
+    "name": "Radia Perlman",
+    "wikidata": "Q7558",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Netwerken",
+      "Protocollen",
+      "Ethernet"
+    ],
+    "profile": "personen/radia-perlman.html",
+    "markdown": "personen/radia-perlman.md",
+    "portrait": "portretten/radia-perlman.webp",
+    "birth": "1951",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur telecommunicatie (Q12246069)",
+      "wiskundige (Q170790)",
+      "softwareontwikkelaar (Q183888)"
+    ],
+    "works": [
+      "Spanning Tree Protocol",
+      "IS-IS",
+      "TRILL"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Perlman is een informaticus die zich specialiseerde in de manier waarop computernetwerken gegevens betrouwbaar kunnen doorsturen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar spanning-tree-algoritme maakt het mogelijk om netwerkverbindingen te organiseren zonder dat dataverkeer onbeperkt rond blijft gaan in lussen. Ze werkte ook aan routeringsprotocollen en TRILL.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze technieken helpen grote netwerken robuust en schaalbaar te maken, zelfs wanneer de verbindingen tussen apparaten veranderen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Internet Hall of Fame, Radia Perlman",
+        "url": "https://www.internethalloffame.org/inductee/radia-perlman/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7558 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q7558"
+      },
+      {
+        "id": "image",
+        "label": "www.invent.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.invent.org/inductees/radia-perlman"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "funke-opeke",
+    "name": "Funke Opeke",
+    "wikidata": "Q27450115",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Telecommunicatie",
+      "Internetinfrastructuur",
+      "Ondernemerschap"
+    ],
+    "profile": "personen/funke-opeke.html",
+    "markdown": "personen/funke-opeke.md",
+    "portrait": "portretten/funke-opeke.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "MainOne",
+      "Onderzeese kabel"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Opeke studeerde elektrotechniek in Nigeria en de Verenigde Staten en werkte in telecommunicatie. Ze richtte MainOne op om de digitale infrastructuur in West-Afrika te verbeteren.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Het bedrijf realiseerde een onderzees glasvezelkabelsysteem en bouwde netwerkdiensten in de regio uit.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Toegang tot digitaal onderwijs, communicatie en bedrijvigheid berust voor een groot deel op fysieke verbindingen. Haar werk maakt duidelijk dat de internetinfrastructuur zelf een belangrijk terrein van technologische innovatie is.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Harvard Business School, Baker Library, Funke Opeke",
+        "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/funke-opeke"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q27450115 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q27450115"
+      },
+      {
+        "id": "image",
+        "label": "www.advancedleadership.harvard.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.advancedleadership.harvard.edu/2026-fellows-and-partners/funke-opeke"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "jean-sammet",
+    "name": "Jean Sammet",
+    "wikidata": "Q14232",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Programmeertalen",
+      "Symbolisch rekenen",
+      "Computergeschiedenis"
+    ],
+    "profile": "personen/jean-sammet.html",
+    "markdown": "personen/jean-sammet.md",
+    "portrait": "portretten/jean-sammet.webp",
+    "birth": "1928",
+    "death": "2017",
+    "occupations": [
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "COBOL",
+      "FORMAC",
+      "IBM"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Sammet studeerde wiskunde en werkte vanaf de jaren vijftig in wetenschappelijk programmeren. Zij was betrokken bij de vroege ontwikkeling van programmeertalen en het documenteren van hun geschiedenis.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze maakte deel uit van de COBOL-commissie en leidde bij IBM werk aan FORMAC, bedoeld om symbolische wiskundige berekeningen uit te voeren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk hielp computerprogramma's in voor mensen begrijpelijkere talen uit te drukken. Haar historische documentatie helpt bovendien begrijpen hoe programmeertalen zich ontwikkelden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Jean Sammet",
+        "url": "https://computerhistory.org/profile/jean-sammet/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q14232 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q14232"
+      },
+      {
+        "id": "image",
+        "label": "IEEE Computer Society History, geïdentificeerd historisch referentieportret; individuele fotograaf niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://history.computer.org/sammet.html"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "juliana-rotich",
+    "name": "Juliana Rotich",
+    "wikidata": "Q51700",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Open source",
+      "Crisisdata",
+      "Digitale gemeenschappen"
+    ],
+    "profile": "personen/juliana-rotich.html",
+    "markdown": "personen/juliana-rotich.md",
+    "portrait": "portretten/juliana-rotich.webp",
+    "birth": "1977",
+    "death": null,
+    "occupations": [
+      "sociaal ondernemer (Q12336252)"
+    ],
+    "works": [
+      "Ushahidi"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Rotich is een Keniaanse technologe die betrokken was bij de ontwikkeling van Ushahidi, ontstaan in 2008. Ze werd later directeur van de organisatie.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met medeoprichters ontwikkelde ze een platform waarmee mensen meldingen over gebeurtenissen kunnen verzamelen en op kaarten weergeven.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Ushahidi toont hoe open technologie door gemeenschappen kan worden ingezet om verspreide informatie samen te brengen, onder meer in crisissituaties.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Ushahidi, Juliana Rotich (2015), Juliana Rotich",
+        "url": "https://www.ushahidi.com/about/blog/transitions-juliana-rotich"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q51700 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q51700"
+      },
+      {
+        "id": "image",
+        "label": "World Economic Forum, CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Juliana_Rotich.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "cecilia-berdichevsky",
+    "name": "Cecilia Berdichevsky",
+    "wikidata": "Q52282738",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Programmeren",
+      "Wetenschappelijk rekenen",
+      "Onderwijs"
+    ],
+    "profile": "personen/cecilia-berdichevsky.html",
+    "markdown": "personen/cecilia-berdichevsky.md",
+    "portrait": "portretten/cecilia-berdichevsky.webp",
+    "birth": "1926",
+    "death": "2010",
+    "occupations": [
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "Clementina",
+      "Instituto de Cálculo",
+      "UBA"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Berdichevsky was betrokken bij de opkomst van wetenschappelijke computertechniek in Argentinië. Ze werkte bij het Instituto de Cálculo van de Universidad de Buenos Aires.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze programmeerde voor de Ferranti Mercury-computer, bekend als Clementina, en documenteerde later uit eigen ervaring hoe computeronderwijs in Argentinië ontstond.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk verbindt de introductie van computerapparatuur met de opbouw van lokale kennis, onderwijs en wetenschappelijke toepassingen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Cecilia Berdichevsky, IFIP (2006), Cecilia Berdichevsky",
+        "url": "https://dl.ifip.org/db/conf/ifip3/histedu2006/Berdichevsky06.pdf"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q52282738 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q52282738"
+      },
+      {
+        "id": "image",
+        "label": "www.uba.ar — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.uba.ar/ubaciencia/noticias/61"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "rebeca-cherep-de-guber",
+    "name": "Rebeca Cherep de Guber",
+    "wikidata": "Q60829798",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Wiskunde",
+      "Computeronderwijs",
+      "Programmeren"
+    ],
+    "profile": "personen/rebeca-cherep-de-guber.html",
+    "markdown": "personen/rebeca-cherep-de-guber.md",
+    "portrait": "portretten/rebeca-cherep-de-guber.webp",
+    "birth": "1926",
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "UBA",
+      "Clementina",
+      "Instituto de Cálculo"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Guber studeerde wiskunde in Argentinië en speelde bij de Universidad de Buenos Aires een belangrijke rol in de opbouw van informatica.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij werkte mee aan het rekeninstituut waar Clementina werd gebruikt, leidde nieuwe informatici op en richtte een vroeg Argentijns softwarebedrijf op.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De introductie van een computer wordt pas duurzaam wanneer mensen leren hem te programmeren en gebruiken. Gubers werk hielp deze expertise in Argentinië opbouwen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Universidad de Buenos Aires, Rebeca Cherep de Guber",
+        "url": "https://www.uba.ar/ubanoticias/noticias/37"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q60829798 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q60829798"
+      },
+      {
+        "id": "image",
+        "label": "www.uba.ar — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.uba.ar/ubanoticias/noticias/37"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "radhika-nagpal",
+    "name": "Radhika Nagpal",
+    "wikidata": "Q17517256",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Robotica",
+      "Algoritmen",
+      "Collectieve intelligentie"
+    ],
+    "profile": "personen/radhika-nagpal.html",
+    "markdown": "personen/radhika-nagpal.md",
+    "portrait": "portretten/radhika-nagpal.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)"
+    ],
+    "works": [
+      "Kilobot",
+      "Zelforganiserende zwermen"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Nagpal is onderzoeker in biologisch geïnspireerde robotica. Ze bestudeert hoe groepen eenvoudige robotjes gezamenlijk ingewikkelde taken kunnen uitvoeren.[^bio]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Michael Rubenstein en Alejandro Cornejo demonstreerde ze in 2014 hoe duizend robots zichzelf door lokale interacties tot vormen konden organiseren, zonder centrale aansturing.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dit werk onderzoekt hoe betrouwbare collectieve patronen uit eenvoudige individuele handelingen ontstaan, zelfs als afzonderlijke robots fouten maken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Rubenstein, Cornejo & Nagpal (2014), Programmable self-assembly in a thousand-robot swarm",
+        "url": "https://ssr.princeton.edu/publications/programmable-self-assembly-thousand-robot-swarm"
+      },
+      {
+        "id": "bio",
+        "label": "Princeton Engineering, Radhika Nagpal joins faculty",
+        "url": "https://engineering.princeton.edu/news/2022/07/06/radhika-nagpal-joins-faculty-expanding-research-robotics-and-collective-intelligence"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q17517256 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q17517256"
+      },
+      {
+        "id": "image",
+        "label": "engineering.princeton.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://engineering.princeton.edu/news/2022/07/06/radhika-nagpal-joins-faculty-expanding-research-robotics-and-collective-intelligence"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "xiaoyun-wang",
+    "name": "Xiaoyun Wang",
+    "wikidata": "Q16478",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Cryptografie",
+      "Wiskunde",
+      "Informatiebeveiliging"
+    ],
+    "profile": "personen/xiaoyun-wang.html",
+    "markdown": "personen/xiaoyun-wang.md",
+    "portrait": "portretten/xiaoyun-wang.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "cryptograaf (Q15442776)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "Cryptografische hashfuncties",
+      "Tsinghua"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wang is een wiskundige en cryptografieonderzoeker verbonden aan Tsinghua University. Haar onderzoek richt zich op de betrouwbaarheid van cryptografische algoritmen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij en collega's publiceerden belangrijk onderzoek naar zwakheden in voorheen veelgebruikte hashfuncties, waaronder methoden die digitale gegevens in een vaste lengte omzetten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk laat zien dat cryptografische veiligheid kritisch moet worden geëvalueerd en verbeterd wanneer aannames over de betrouwbaarheid van algoritmen niet meer houdbaar blijken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Tsinghua University, Xiaoyun Wang",
+        "url": "https://www.cs.tsinghua.edu.cn/csen/info/1364/4702.htm"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16478 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16478"
+      },
+      {
+        "id": "image",
+        "label": "www.cs.tsinghua.edu.cn — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.cs.tsinghua.edu.cn/csen/info/1364/4702.htm"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "lixia-zhang",
+    "name": "Lixia Zhang",
+    "wikidata": "Q20111994",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Internetarchitectuur",
+      "Netwerkprotocollen",
+      "Informatiecentristisch netwerken"
+    ],
+    "profile": "personen/lixia-zhang.html",
+    "markdown": "personen/lixia-zhang.md",
+    "portrait": "portretten/lixia-zhang.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "RSVP",
+      "Named Data Networking",
+      "UCLA"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Zhang is een informaticus die onderzoek doet naar internetprotocollen en robuuste netwerkarchitecturen. Ze werkte eerder bij Xerox PARC.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij ontwierp mede het Resource Reservation Protocol en leidt onderzoek naar Named Data Networking, waarbij de naam van de gevraagde data centraal staat in plaats van uitsluitend het netwerkadres.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door gegevens zelf als centraal ontwerpprincipe te nemen kunnen onderzoekers alternatieven verkennen voor de manier waarop informatie over het internet wordt gevonden en verspreid.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "UCLA, Computer science professors inducted into Internet Hall of Fame",
+        "url": "https://newsroom.ucla.edu/dept/faculty/ucla-computer-science-professors-inducted-into-internet-hall-of-fame"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q20111994 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q20111994"
+      },
+      {
+        "id": "image",
+        "label": "newsroom.ucla.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://newsroom.ucla.edu/dept/faculty/ucla-computer-science-professors-inducted-into-internet-hall-of-fame"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "jeannette-wing",
+    "name": "Jeannette Wing",
+    "wikidata": "Q16490",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Informatica",
+      "Computational thinking",
+      "Betrouwbare systemen"
+    ],
+    "profile": "personen/jeannette-wing.html",
+    "markdown": "personen/jeannette-wing.md",
+    "portrait": "portretten/jeannette-wing.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Computational Thinking (2006)",
+      "Columbia University"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wing is een informaticus en onderzoeker die zich bezighoudt met onder andere softwarebetrouwbaarheid en computationeel denken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 2006 publiceerde zij een invloedrijke tekst over computational thinking: het formuleren en oplossen van problemen op manieren die aansluiten bij computationele processen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Die benadering maakte duidelijk dat informatica niet uitsluitend voor computerprogrammeurs interessant is. Het is ook een manier om problemen in andere wetenschappen en in het dagelijks leven systematisch te onderzoeken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Columbia University, Jeannette Wing, Jeannette Wing",
+        "url": "https://www.cs.columbia.edu/~wing/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16490 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16490"
+      },
+      {
+        "id": "image",
+        "label": "World Economic Forum, CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Jeannette_Wing,_Davos_2013.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "victoria-bajar",
+    "name": "Victoria Bajar",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie · geen bevestigde Wikidata-match",
+    "fields": [
+      "Computertaalkunde",
+      "Programmeren",
+      "Onderwijs"
+    ],
+    "profile": "personen/victoria-bajar.html",
+    "markdown": "personen/victoria-bajar.md",
+    "portrait": "portretten/victoria-bajar.webp",
+    "birth": "1942",
+    "death": "2016",
+    "occupations": [],
+    "works": [
+      "UBA",
+      "Clementina",
+      "Autocode"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Bajar werkte bij het Instituto de Cálculo van de Universidad de Buenos Aires in de groep voor computationele taalkunde. In 1964 was zij de eerste afgestudeerde in de nieuwe opleiding Computador Científico.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze leerde Autocode programmeren en maakte deel uit van de nieuwe onderzoeksgemeenschap rond Clementina, waar taal en wetenschappelijk rekenen samenkwamen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar bijdrage laat zien hoe vroeg computationele taalkunde ontstond én hoe de opleiding van computerwetenschappers in Argentinië vorm kreeg.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "UBA, Las mujeres de Clementina, Victoria Bajar",
+        "url": "https://boletin.dc.uba.ar/las-mujeres-de-clementina/"
+      },
+      {
+        "id": "image",
+        "label": "Cátedra Regional UNESCO – FLACSO, geïdentificeerde foto van Victoria Raquel Bajar; fotograaf niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://catunescomujer.org/creencias/pioneras.html"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "muriel-tramis",
+    "name": "Muriel Tramis",
+    "wikidata": "Q3328133",
+    "contribution_type": "Gameontwikkeling en digitale cultuur",
+    "fields": [
+      "Gameontwerp",
+      "Digitale verhalen",
+      "Educatieve games"
+    ],
+    "profile": "personen/muriel-tramis.html",
+    "markdown": "personen/muriel-tramis.md",
+    "portrait": "portretten/muriel-tramis.webp",
+    "birth": "1958",
+    "death": null,
+    "occupations": [
+      "computerspelontwerper (Q18882335)",
+      "elektrotechnisch ingenieur (Q1326886)",
+      "regisseur (Q3455803)"
+    ],
+    "works": [
+      "Coktel Vision",
+      "Méwilo"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Tramis is een ingenieur en gameontwerper uit Martinique. Ze werkte bij Coktel Vision aan onder meer verhalende computerspellen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met andere makers ontwikkelde zij Méwilo en spellen die Caribische geschiedenis, verhalen en cultuur een plaats geven naast educatieve toepassingen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Computerspellen zijn niet alleen technische producten: zij kunnen verschillende historische perspectieven en manieren van vertellen toegankelijk maken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Centre national du cinéma, interview Muriel Tramis, Muriel Tramis",
+        "url": "https://www.cnc.fr/jeu-video/actualites/muriel-tramis-pionniere-du-jeu-video---je-ne-me-suis-jamais-pose-la-question-de-la-legitimite_953398"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q3328133 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q3328133"
+      },
+      {
+        "id": "image",
+        "label": "www.cnc.fr — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.cnc.fr/jeu-video/actualites/muriel-tramis-pionniere-du-jeu-video---je-ne-me-suis-jamais-pose-la-question-de-la-legitimite_953398"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "kateryna-yushchenko",
+    "name": "Kateryna Yushchenko",
+    "wikidata": "Q16498",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Programmeertalen",
+      "Wiskunde",
+      "Computerarchitectuur"
+    ],
+    "profile": "personen/kateryna-yushchenko.html",
+    "markdown": "personen/kateryna-yushchenko.md",
+    "portrait": "portretten/kateryna-yushchenko.webp",
+    "birth": "1919",
+    "death": "2001",
+    "occupations": [
+      "informaticus (Q82594)",
+      "programmeur (Q5482740)",
+      "wetenschapper (Q901)"
+    ],
+    "works": [
+      "Address Programming Language",
+      "Oekraïense informatica"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Yushchenko was een Oekraïense wiskundige die in de vroege periode van elektronische computers onderzoek deed naar programmeren.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze ontwikkelde een Address Programming Language met mechanismen voor indirecte adressering: gegevens kunnen worden gevonden via verwijzingen naar andere locaties in het geheugen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk droeg bij aan het abstraheren van computergeheugen en instructies, zodat programma's op een hoger conceptueel niveau konden worden geschreven.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Museum of Computer Science and Technology in Ukraine, Kateryna Yushchenko",
+        "url": "https://icfcst.kiev.ua/MUSEUM/theoretical.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16498 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16498"
+      },
+      {
+        "id": "image",
+        "label": "Samoylen, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Kateryna_Lohvynivna_Yushchenko.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "mabel-addis",
+    "name": "Mabel Addis",
+    "wikidata": "Q67436667",
+    "contribution_type": "Gameontwikkeling en digitale cultuur",
+    "fields": [
+      "Gameontwerp",
+      "Educatie",
+      "Interactieve verhalen"
+    ],
+    "profile": "personen/mabel-addis.html",
+    "markdown": "personen/mabel-addis.md",
+    "portrait": "portretten/mabel-addis.webp",
+    "birth": "1912",
+    "death": "2004",
+    "occupations": [
+      "schrijver (Q36180)",
+      "spelontwerper (Q3630699)",
+      "onderwijzer (Q37226)"
+    ],
+    "works": [
+      "The Sumerian Game (1964)"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Addis was lerares en ontwerper van een vroege educatieve computersimulatie. Ze werkte aan The Sumerian Game, dat in 1964 verscheen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Leerlingen bestuurden een historische nederzetting door beslissingen te nemen over de economie. Het spel gebruikte tekst en audiovisuele vertelling om informatie en keuzes over te brengen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het maakte economische modellen en interactieve verhalen toegankelijk voor jonge leerlingen. Addis' aanpak laat zien dat gameontwerp al vroeg meer kon inhouden dan score en competitie.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Game Developers Choice Awards, Mabel Addis",
+        "url": "https://gamechoiceawards.com/pioneer-award/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q67436667 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q67436667"
+      },
+      {
+        "id": "image",
+        "label": "Game Developers Choice Awards / Game Developer, historische foto in aankondiging, rechts; fotograaf niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.gamedeveloper.com/marketing/legendary-game-designers-john-romero-and-mabel-addis-honored-at-gdca-2023"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "carol-shaw",
+    "name": "Carol Shaw",
+    "wikidata": "Q51741",
+    "contribution_type": "Gameontwikkeling en digitale cultuur",
+    "fields": [
+      "Gameprogrammeren",
+      "Computergraphics",
+      "Interactief ontwerp"
+    ],
+    "profile": "personen/carol-shaw.html",
+    "markdown": "personen/carol-shaw.md",
+    "portrait": "portretten/carol-shaw.webp",
+    "birth": "1955",
+    "death": null,
+    "occupations": [
+      "ingenieur (Q81096)",
+      "informaticus (Q82594)",
+      "computerspelontwerper (Q18882335)"
+    ],
+    "works": [
+      "Atari",
+      "Activision",
+      "River Raid"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Shaw werkte eind jaren zeventig bij Atari en later bij Activision aan spellen voor spelcomputers.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze ontwierp en programmeerde onder meer 3-D Tic-Tac-Toe en River Raid (1982). Haar archief bevat broncode, ontwerpschetsen en andere documentatie van haar gameontwikkeling.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk is belangrijk voor de geschiedenis van gamesoftware en laat zien dat spelontwerp en programmeren nauw met elkaar verweven waren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "The Strong National Museum of Play, Carol Shaw",
+        "url": "https://www.museumofplay.org/blog/preserving-carol-shaws-trailblazing-video-game-career/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q51741 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q51741"
+      },
+      {
+        "id": "image",
+        "label": "Carolbs2haw, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:1982-11-28_Carol_Shaw_With_River_Raid_Box_(cropped_2).jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "evelyn-berezin",
+    "name": "Evelyn Berezin",
+    "wikidata": "Q11431",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Computerhardware",
+      "Tekstverwerking",
+      "Ondernemerschap"
+    ],
+    "profile": "personen/evelyn-berezin.html",
+    "markdown": "personen/evelyn-berezin.md",
+    "portrait": "portretten/evelyn-berezin.webp",
+    "birth": "1925",
+    "death": "2018",
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "uitvinder (Q205375)",
+      "ondernemer (Q131524)"
+    ],
+    "works": [
+      "Digitale reservering",
+      "Redactron"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Berezin studeerde natuurkunde en ging begin jaren vijftig digitale computers ontwerpen voor specifieke toepassingen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze ontwikkelde onder andere systemen voor digitale reserveringen en richtte Redactron op, een bedrijf dat elektronische tekstverwerkers bouwde.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Die apparaten maakten een deel van het kantoorwerk digitaal en lieten zien dat computers ook buiten laboratoria en grote rekenafdelingen praktische waarde konden hebben.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Evelyn Berezin",
+        "url": "https://computerhistory.org/profile/evelyn-berezin/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11431 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11431"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/blog/2015-computer-history-museum-fellow-awards/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "stephanie-shirley",
+    "name": "Stephanie Shirley",
+    "wikidata": "Q214661",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Softwareontwikkeling",
+      "Ondernemerschap",
+      "Inclusie"
+    ],
+    "profile": "personen/stephanie-shirley.html",
+    "markdown": "personen/stephanie-shirley.md",
+    "portrait": "portretten/stephanie-shirley.webp",
+    "birth": "1933",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "vrouwenrechtenactivist (Q28692502)",
+      "filantroop (Q12362622)",
+      "ondernemer (Q131524)"
+    ],
+    "works": [
+      "Freelance Programmers",
+      "Britse software-industrie"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Shirley richtte in 1962 Freelance Programmers op in het Verenigd Koninkrijk. Zij wilde vrouwen die door zorgverplichtingen moeilijk toegang hadden tot een reguliere baan technisch werk bieden.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Het bedrijf ontwikkelde software met een gedistribueerd team waarvan veel leden vanuit huis werkten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze organisatievorm verbond softwareontwikkeling met een andere inrichting van arbeid en maakte technische loopbanen voor meer vrouwen mogelijk.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Stephanie Shirley",
+        "url": "https://computerhistory.org/profile/dame-stephanie-shirley/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q214661 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q214661"
+      },
+      {
+        "id": "image",
+        "label": "Maximilian Schönherr, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; bewerkte individuele kaart onder dezelfde licentie; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Dame_Stephanie_Shirley_2015.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "marleen-stikker",
+    "name": "Marleen Stikker",
+    "wikidata": "Q13816220",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Digitale cultuur",
+      "Open technologie",
+      "Publieke infrastructuur"
+    ],
+    "profile": "personen/marleen-stikker.html",
+    "markdown": "personen/marleen-stikker.md",
+    "portrait": "portretten/marleen-stikker.webp",
+    "birth": "1962",
+    "death": null,
+    "occupations": [
+      "ontwerper (Q5322166)",
+      "innovator (Q3492227)"
+    ],
+    "works": [
+      "De Digitale Stad",
+      "Waag"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Stikker is een Nederlandse digitale pionier die betrokken was bij de ontwikkeling van De Digitale Stad. Dit project opende in Amsterdam in 1994.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "De Digitale Stad maakte internet toegankelijk als een openbare, virtuele ontmoetingsplek waar inwoners konden communiceren en informatie delen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het initiatief toonde een alternatief voor een uitsluitend commercieel internet: digitale infrastructuur kon ook ontworpen worden rond publiek belang, cultuur en gemeenschap.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Waag, interview Marleen Stikker, Marleen Stikker",
+        "url": "https://waag.org/nl/article/marleen-stikker-over-25-jaar-digitale-stad-we-moeten-het-internet-heroveren/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q13816220 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q13816220"
+      },
+      {
+        "id": "image",
+        "label": "Jimena Gauna, Waag Futurelab 2025; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://waag.org/nl/marleen-stikker/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "latanya-sweeney",
+    "name": "Latanya Sweeney",
+    "wikidata": "Q16499775",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Dataprivacy",
+      "Algoritmische rechtvaardigheid",
+      "Datawetenschap"
+    ],
+    "profile": "personen/latanya-sweeney.html",
+    "markdown": "personen/latanya-sweeney.md",
+    "portrait": "portretten/latanya-sweeney.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Data Privacy Lab",
+      "Datafly"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Sweeney is informaticus en onderzoeker naar de manier waarop digitale gegevens mensen identificeerbaar kunnen maken. Ze richtte het Data Privacy Lab op.[^bio]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar onderzoek naar systemen zoals Datafly liet zien dat het verwijderen van namen uit medische gegevens onvoldoende kan zijn: koppeling met andere datasets kan mensen alsnog herkenbaar maken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Die bevinding is belangrijk voor het ontwerpen van privacyvriendelijke gegevensverwerking en voor het beoordelen van risico's die bij datasets en algoritmen ontstaan.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Harvard Kennedy School, Datafly: A System for Providing Anonymity in Medical Data",
+        "url": "https://www.hks.harvard.edu/publications/datafly-system-providing-anonymity-medical-data"
+      },
+      {
+        "id": "bio",
+        "label": "Harvard Kennedy School, Latanya Sweeney",
+        "url": "https://www.hks.harvard.edu/faculty/latanya-sweeney"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16499775 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16499775"
+      },
+      {
+        "id": "image",
+        "label": "arcticpenguin, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Latanya_Arvette_Sweeney.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "rana-el-kaliouby",
+    "name": "Rana el Kaliouby",
+    "wikidata": "Q17465952",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "AI",
+      "Computer vision",
+      "Mens-computerinteractie"
+    ],
+    "profile": "personen/rana-el-kaliouby.html",
+    "markdown": "personen/rana-el-kaliouby.md",
+    "portrait": "portretten/rana-el-kaliouby.webp",
+    "birth": "1978",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Affectiva",
+      "Affective computing"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "El Kaliouby werkte als onderzoeker bij MIT Media Lab aan technologie die menselijke signalen probeert te verwerken. Ze was medeoprichter van Affectiva.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met collega's ontwikkelde zij beeldanalyse en machine-learningmethoden waarmee systemen expressies en andere zichtbare signalen kunnen classificeren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar onderzoek maakte affective computing bekend. Het stelt ook de vraag hoe verantwoord het is om gedrag of emotie uit uiterlijke signalen af te leiden; classificatie is geen rechtstreeks bewijs van iemands innerlijke toestand.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Rana el Kaliouby",
+        "url": "https://computerhistory.org/profile/rana-el-kaliouby/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q17465952 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q17465952"
+      },
+      {
+        "id": "image",
+        "label": "Cody Glenn / SPORTSFILE / Web Summit, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Rana_el_Kaliouby.jpg"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "dina-katabi",
+    "name": "Dina Katabi",
+    "wikidata": "Q15995234",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Draadloze netwerken",
+      "Signaalverwerking",
+      "Mens-computerinteractie"
+    ],
+    "profile": "personen/dina-katabi.html",
+    "markdown": "personen/dina-katabi.md",
+    "portrait": "portretten/dina-katabi.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "MIT",
+      "See Through Walls with WiFi (2013)"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Katabi onderzoekt draadloze communicatie en de mogelijkheden van digitale signalen. Zij werkte met collega's aan manieren om signalen ook als sensorgegevens te gebruiken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hun onderzoek uit 2013 liet zien dat veranderingen in draadloze signalen kunnen worden gebruikt om beweging waar te nemen. Dit koppelt communicatie-infrastructuur aan detectie.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het principe biedt onder andere mogelijkheden voor contactloze waarneming. Het roept ook vragen op over privacy en over de omstandigheden waaronder deze technologie verantwoord kan worden gebruikt.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "MIT DSpace, oorspronkelijke wetenschappelijke publicatie, Dina Katabi",
+        "url": "https://dspace.mit.edu/entities/publication/082e1ad7-e008-4ba8-b573-37c6d7da7c8b"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q15995234 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q15995234"
+      },
+      {
+        "id": "image",
+        "label": "www.macfound.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.macfound.org/fellows/class-of-2013/dina-katabi"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "anima-anandkumar",
+    "name": "Anima Anandkumar",
+    "wikidata": "Q29167831",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "AI",
+      "Wetenschappelijk rekenen",
+      "Machine learning"
+    ],
+    "profile": "personen/anima-anandkumar.html",
+    "markdown": "personen/anima-anandkumar.md",
+    "portrait": "portretten/anima-anandkumar.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Neural Operators",
+      "Tensormethoden",
+      "Caltech"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Anandkumar is onderzoeker in machine learning en wetenschappelijke modellen. Haar werk richt zich op technieken om complexe natuurkundige verschijnselen computationeel te benaderen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij ontwikkelde onder meer tensormethoden en neurale operatoren waarmee modellen relaties kunnen leren tussen functies, bijvoorbeeld bij vloeistofstroming en materiaalgedrag.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze technieken verbinden AI met wetenschappelijk rekenen en bieden mogelijkheden om rekenintensieve simulaties sneller uit te voeren. Betrouwbare toetsing aan fysische modellen blijft daarbij belangrijk.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Caltech, Engineering and Applied Science, Anima Anandkumar",
+        "url": "https://www.eas.caltech.edu/people/anima"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q29167831 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q29167831"
+      },
+      {
+        "id": "image",
+        "label": "www.cms.caltech.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.cms.caltech.edu/people/anima"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "nuria-oliver",
+    "name": "Nuria Oliver",
+    "wikidata": "Q18720176",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "AI",
+      "Statistische modellen",
+      "Mens-computerinteractie"
+    ],
+    "profile": "personen/nuria-oliver.html",
+    "markdown": "personen/nuria-oliver.md",
+    "portrait": "portretten/nuria-oliver.webp",
+    "birth": "1970",
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "directeur (Q1162163)"
+    ],
+    "works": [
+      "MIT",
+      "Perceptual Intelligence"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Oliver is informaticus die onderzoek doet naar computationele modellen van menselijk gedrag. In 2000 voltooide zij haar onderzoek naar perceptuele intelligentie bij MIT.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar proefschrift onderzoekt statistische methoden waarmee gedrag van individuen en interacties computationeel kunnen worden gemodelleerd.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het werk maakt deel uit van de ontwikkeling van interfaces en AI-systemen die gedrag proberen te interpreteren. Bewuste aandacht voor context is hierbij belangrijk omdat modellen vereenvoudigingen van werkelijke situaties zijn.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "MIT DSpace, oorspronkelijke wetenschappelijke publicatie, Nuria Oliver",
+        "url": "https://dspace.mit.edu/entities/publication/74c2e17a-da16-4641-8371-325e74e48021"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q18720176 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q18720176"
+      },
+      {
+        "id": "image",
+        "label": "ellisalicante.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://ellisalicante.org/people/nuriaoliver/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "donna-m-auguste",
+    "name": "Donna M. Auguste",
+    "wikidata": "Q10942",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Software-engineering",
+      "Mobiele computers",
+      "Ondernemerschap"
+    ],
+    "profile": "personen/donna-m-auguste.html",
+    "markdown": "personen/donna-m-auguste.md",
+    "portrait": "portretten/donna-m-auguste.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "ondernemer (Q131524)",
+      "filantroop (Q12362622)"
+    ],
+    "works": [
+      "Apple Newton",
+      "Freshwater Software"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Auguste was de eerste zwarte Amerikaanse vrouw die toetrad tot het doctoraatsprogramma informatica van Carnegie Mellon. Ze werkte later bij Apple.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Het productteam dat zij leidde ontwikkelde technologie voor de Apple Newton, een vroege digitale assistent, waarna zij Freshwater Software oprichtte.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De Newton staat in de vroege geschiedenis van draagbare computers en software voor dagelijks gebruik. Augustes loopbaan verbindt technisch leiderschap met ondernemerschap.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Carnegie Mellon University, Donna M. Auguste",
+        "url": "https://www.cmu.edu/engage/news-stories/alumni-hall-of-honor/bio-auguste"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q10942 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q10942"
+      },
+      {
+        "id": "image",
+        "label": "Pearson/InformIT, geïdentificeerd auteursportret; fotograaf niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.informit.com/authors/bio/92bc70aa-1aec-43aa-8d9a-4f20fe7675d7"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "roya-mahboob",
+    "name": "Roya Mahboob",
+    "wikidata": "Q7373553",
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Digitale geletterdheid",
+      "Ondernemerschap",
+      "Robotica-onderwijs"
+    ],
+    "profile": "personen/roya-mahboob.html",
+    "markdown": "personen/roya-mahboob.md",
+    "portrait": "portretten/roya-mahboob.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "ondernemer (Q131524)"
+    ],
+    "works": [
+      "Digital Citizen Fund",
+      "Afghan Girls Robotics Team"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Mahboob is een Afghaanse technologieondernemer die digitale en financiële geletterdheid voor vrouwen en meisjes bevordert.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze richtte Digital Citizen Fund op en hielp de Afghan Girls Robotics Team tot stand brengen. De initiatieven verbinden toegang tot computers met praktisch technisch leren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar bijdrage laat zien hoe belangrijk onderwijs, ondersteuning en mogelijkheden om eigen technologieprojecten te ontwikkelen zijn voor deelname aan de digitale wereld.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Digital Citizen Fund, Roya Mahboob",
+        "url": "https://digitalcitizenfund.format.com/team"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7373553 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q7373553"
+      },
+      {
+        "id": "image",
+        "label": "hrf.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://hrf.org/member/roya-mahboob/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "kimberly-bryant",
+    "name": "Kimberly Bryant",
+    "wikidata": "Q19609806",
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Programmeeronderwijs",
+      "Digitale inclusie",
+      "Techniek"
+    ],
+    "profile": "personen/kimberly-bryant.html",
+    "markdown": "personen/kimberly-bryant.md",
+    "portrait": "portretten/kimberly-bryant.webp",
+    "birth": "1967",
+    "death": null,
+    "occupations": [
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Black Girls CODE"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Bryant studeerde elektrotechniek en richtte in 2011 Black Girls CODE in San Francisco op.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "De organisatie ontwikkelde onderwijsprogramma's waarmee meisjes van kleur kennismaken met programmeren en technische beroepen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het initiatief richt zich op een structureel probleem: niet iedereen krijgt op jonge leeftijd dezelfde mogelijkheden om digitale technologie te maken. Door die toegang te verbreden ontstaan nieuwe leer- en loopbaanmogelijkheden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Vanderbilt School of Engineering, Kimberly Bryant",
+        "url": "https://engineering.vanderbilt.edu/2013/08/16/grads-startup-goal-is-to-become-the-girl-scouts-of-technology/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q19609806 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q19609806"
+      },
+      {
+        "id": "image",
+        "label": "White House archive; verifieer fotoherkomst; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://obamawhitehouse.archives.gov/champions/tech-inclusion/kimberly-bryant"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "anne-aaron",
+    "name": "Anne Aaron",
+    "wikidata": "Q59327631",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Videotechnologie",
+      "Compressie",
+      "Netwerksoftware"
+    ],
+    "profile": "personen/anne-aaron.html",
+    "markdown": "personen/anne-aaron.md",
+    "portrait": "portretten/anne-aaron.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Netflix Encoding Tech",
+      "Videostreaming"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Aaron is een ingenieur die werkt aan videocompressie en streamingtechnologie bij Netflix. Zij leidt onderzoek en ontwikkeling rond het coderen van video.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar werk richt zich op het efficiënt overbrengen van beelden bij uiteenlopende apparaten, netwerkcondities en realtimevereisten, inclusief grootschalige live-uitzendingen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Compressie bepaalt in grote mate hoeveel gegevens nodig zijn voor een video en hoe soepel die kan worden afgespeeld. Haar werk maakt de vaak onzichtbare techniek achter streaming begrijpelijk.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "IEEE International Conference on Image Processing, Anne Aaron",
+        "url": "https://2026.ieeeicip.org/team-members/anne-aaron/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q59327631 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q59327631"
+      },
+      {
+        "id": "image",
+        "label": "2026.ieeeicip.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://2026.ieeeicip.org/team-members/anne-aaron/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "rieko-kodama",
+    "name": "Rieko Kodama",
+    "wikidata": "Q7333106",
+    "contribution_type": "Gameontwikkeling en digitale cultuur",
+    "fields": [
+      "Gameontwerp",
+      "Pixel-art",
+      "Computergraphics"
+    ],
+    "profile": "personen/rieko-kodama.html",
+    "markdown": "personen/rieko-kodama.md",
+    "portrait": "portretten/rieko-kodama.webp",
+    "birth": "1963",
+    "death": "2022",
+    "occupations": [
+      "videospelartiest (Q3191582)",
+      "computerspelregisseur (Q63538345)",
+      "computerspelproducer (Q2702296)"
+    ],
+    "works": [
+      "Sega",
+      "Phantasy Star IV",
+      "Skies of Arcadia"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Kodama begon in de jaren tachtig bij Sega als ontwerper van grafische elementen voor spellen en groeide uit tot gameontwikkelaar en producent.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij werkte aan diverse vroege Sega-games, leidde de ontwikkeling van Phantasy Star IV en werkte later als producent aan Skies of Arcadia.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar loopbaan toont hoe visuele kunst, spelregels, verhalen en technische beperkingen samen een digitaal spel vormgeven. Zij werd in 2019 geëerd met de GDC Pioneer Award.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Game Developers Conference, Rieko Kodama",
+        "url": "https://gdconf.com/article/trailblazing-sega-dev-rieko-kodama-to-be-honored-with-pioneer-award-at-gdc-2019/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7333106 — geverifieerde persoon, geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q7333106"
+      },
+      {
+        "id": "image",
+        "label": "SEGA, persfoto beschreven door Rice Digital (ca. 2019); nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://ricedigital.co.uk/in-memory-of-rieko-kodama/"
+      }
+    ],
+    "portrait_status": "Geïllustreerd"
   }
 ]
