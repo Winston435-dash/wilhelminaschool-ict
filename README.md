@@ -124,6 +124,15 @@ Naast de maakopdrachten waren er aan het begin van de lessen informele gesprekke
 
 [Arnis — de open-source repository](https://github.com/louis-e/arnis) zet kaart- en hoogtegegevens om naar Minecraft-werelden met echte straten, wijken en gebouwen. Een concreet voorbeeld van hoe samenwerken, open data en creativiteit samenkomen. De [uitgebreide uitleg](overdracht/digitale-geletterdheid.md) plaatst het project in de pedagogische context.
 
+
+### Vrouwen in de computergeschiedenis
+
+Wie heeft computers eigenlijk gemaakt? Dit aanvullende materiaal laat dertien pioniers zien, van menselijke rekenaars tot programmeurs. [Bekijk de interactieve pixel-artgalerij](https://winston435-dash.github.io/wilhelminaschool-ict/#vrouwen-computergeschiedenis) of [lees de korte Nederlandse portretten en bronnen](overdracht/vrouwen-computergeschiedenis.md).
+
+[![Historische pixel-artportretten van de zes ENIAC-programmeurs](overdracht/galerij/eniac-pioniers.webp)](overdracht/vrouwen-computergeschiedenis.md)
+
+Bron: [Women and Computing — National Women's History Museum](https://www.womenshistory.org/stories/articles/women-and-computing). Bij twee pioniers zonder geverifieerd portret is hun werk afgebeeld in plaats van hun gezicht.
+
 ## Verder bouwen met een AI-agent
 
 Stuur deze repositorylink naar je AI-assistent en gebruik bijvoorbeeld:

@@ -67,6 +67,10 @@ flowchart TD
 **Kleurenlegenda:** 🟪 violet = de digitale leefwereld; 🔵 cyaan = technologie en broncode; 🟢 mintgroen = veiligheid en digitale zelfstandigheid; 🩷 roze = samenwerken en gemeenschappen.
 
 
+## Vrouwen in de computergeschiedenis
+
+Het [portrettenoverzicht](vrouwen-computergeschiedenis.md) is nieuw, aanvullend materiaal: dertien pioniers uit het artikel [Women and Computing](https://www.womenshistory.org/stories/articles/women-and-computing). Laat leerlingen ontdekken dat programmeren door mensen is ontwikkeld, en waarom niet alle bijdragen even zichtbaar zijn geworden. De pixel-artgalerij onderscheidt historisch onderbouwde portretten van beelden van werk waarvan geen portret is gevonden.
+
 ## Werkvorm voor de opvolgende docent (voorstel)
 
 Gebruik desgewenst 5–10 minuten van het lesbegin voor één vraag, zonder de maakopdracht te verdringen:

@@ -30,3 +30,8 @@ Een selectie voor [les 3](../lessen/03-tekening-naar-sprite/) en [les 4](../less
 
 
 [Volledige afspeellijst — Leer games programmeren in Scratch (DigiSkillsNL)](https://www.youtube.com/playlist?list=PLgkn55MCDcBw-JlcDE_P1VzUP-Lt-a0bN).
+
+## Computergeschiedenis
+
+- [Women and Computing — National Women's History Museum](https://www.womenshistory.org/stories/articles/women-and-computing), Sarah McLennan. Over de rol van vrouwen in de ontwikkeling van rekenen en programmeren.
+- [Nederlandse pixel-artportretten en bronnen](../overdracht/vrouwen-computergeschiedenis.md).

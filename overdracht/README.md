@@ -9,6 +9,8 @@ De eerdere docent adviseerde een hands-on aanpak: theorie koppelen aan iets dat 
 
 Zie [technologie, openheid en gemeenschappen](digitale-geletterdheid.md) voor de informele lesgesprekken over besturingssystemen, open source, veiligheid, GitHub en Minecraft als herkenbare analogie. Dit is een doorlopende pedagogische benadering, geen aparte les.
 
+Nieuw aanvullend materiaal: [vrouwen in de computergeschiedenis](vrouwen-computergeschiedenis.md), met korte portretten, historische bronnen en gespreksvragen.
+
 ## Lesduur
 Richt een les in op circa 60 minuten, inclusief opstarten, maken en afsluiten. De korte gesprekken over digitale geletterdheid vallen binnen de lestijd; reserveer daar zo nodig 5–10 minuten voor en pas de maakopdracht aan.
 
