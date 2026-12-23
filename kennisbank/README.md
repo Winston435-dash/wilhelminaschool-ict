@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **103 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **153 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -137,3 +137,58 @@ De reeks bevat 49 geverifieerde Wikidata-identiteiten en één profiel (Victoria
 - [Manuela Veloso](personen/manuela-veloso.md) — Q16118
 
 Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata zijn niet als volledige biografische verificatie opgevat.
+
+## Derde uitbreidingsreeks — oorspronkelijke pioniers, Python en data
+
+- [Mary Edwards](personen/mary-edwards.md) — Q6779387
+- [Nicole-Reine Lepaute](personen/nicole-reine-lepaute.md) — Q266049
+- [Jean Bartik](personen/jean-bartik.md) — Q11428
+- [Kathleen McNulty](personen/kathleen-mcnulty.md) — Q17520
+- [Betty Holberton](personen/betty-holberton.md) — Q11636
+- [Frances Spence](personen/frances-spence.md) — Q51769
+- [Marlyn Meltzer](personen/marlyn-meltzer.md) — Q49245
+- [Ruth Teitelbaum](personen/ruth-teitelbaum.md) — Q52559
+- [Adele Goldstine](personen/adele-goldstine.md) — Q40289
+- [Grace Hopper](personen/grace-hopper.md) — Q11641
+- [Katherine Johnson](personen/katherine-johnson.md) — Q11740
+- [Kathleen Wicker](personen/kathleen-wicker.md) — Wikidata nog niet bevestigd
+- [Meredith Whittaker](personen/meredith-whittaker.md) — Q55433882
+- [Kate Crawford](personen/kate-crawford.md) — Q6375450
+- [Mariatta Wijaya](personen/mariatta-wijaya.md) — Q136627851
+- [Carol Willing](personen/carol-willing.md) — Wikidata nog niet bevestigd
+- [Jessica McKellar](personen/jessica-mckellar.md) — Q19667922
+- [Abigail Mesrenyame Dogbe](personen/abigail-mesrenyame-dogbe.md) — Wikidata nog niet bevestigd
+- [Lynn Root](personen/lynn-root.md) — Wikidata nog niet bevestigd
+- [Alyssa Coghlan](personen/alyssa-coghlan.md) — Wikidata nog niet bevestigd
+- [Joannah Nanjekye](personen/joannah-nanjekye.md) — Q130365607
+- [Marlene Mhangami](personen/marlene-mhangami.md) — Q133844585
+- [Ola Sitarska](personen/ola-sitarska.md) — Wikidata nog niet bevestigd
+- [Ola Sendecka](personen/ola-sendecka.md) — Wikidata nog niet bevestigd
+- [Naomi Ceder](personen/naomi-ceder.md) — Q62050630
+- [Melissa Weber Mendonça](personen/melissa-weber-mendonca.md) — Wikidata nog niet bevestigd
+- [Tania Allard](personen/tania-allard.md) — Wikidata nog niet bevestigd
+- [Ines Montani](personen/ines-montani.md) — Wikidata nog niet bevestigd
+- [Inessa Pawson](personen/inessa-pawson.md) — Wikidata nog niet bevestigd
+- [Wuraola Oyewusi](personen/wuraola-oyewusi.md) — Q137460541
+- [Sarah Abderemane](personen/sarah-abderemane.md) — Wikidata nog niet bevestigd
+- [Sarah Boyce](personen/sarah-boyce.md) — Wikidata nog niet bevestigd
+- [Lisa Roach](personen/lisa-roach.md) — Wikidata nog niet bevestigd
+- [Natalia Bidart](personen/natalia-bidart.md) — Wikidata nog niet bevestigd
+- [Cheuk Ting Ho](personen/cheuk-ting-ho.md) — Wikidata nog niet bevestigd
+- [Audrey M. Roy Greenfeld](personen/audrey-m-roy-greenfeld.md) — Wikidata nog niet bevestigd
+- [Ewa Jodlowska](personen/ewa-jodlowska.md) — Wikidata nog niet bevestigd
+- [Hannah Aizenman](personen/hannah-aizenman.md) — Wikidata nog niet bevestigd
+- [Cheryl Sabella](personen/cheryl-sabella.md) — Wikidata nog niet bevestigd
+- [Christine Darden](personen/christine-darden.md) — Q16105897
+- [Timnit Gebru](personen/timnit-gebru.md) — Q59753117
+- [Inioluwa Deborah Raji](personen/inioluwa-deborah-raji.md) — Q97317434
+- [Safiya Umoja Noble](personen/safiya-umoja-noble.md) — Q54856700
+- [Ruha Benjamin](personen/ruha-benjamin.md) — Q28935115
+- [Stephanie Dinkins](personen/stephanie-dinkins.md) — Q28869335
+- [Mimi Ọnụọha](personen/mimi-onuoha.md) — Q86010342
+- [Catherine D’Ignazio](personen/catherine-dignazio.md) — Q96083446
+- [Lauren F. Klein](personen/lauren-f-klein.md) — Q98502620
+- [Margaret Mitchell](personen/margaret-mitchell.md) — Q50346871
+- [María Salguero](personen/maria-salguero.md) — Q58226910
+
+30 bevestigde Wikidata-koppelingen; 20 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.

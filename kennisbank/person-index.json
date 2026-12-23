@@ -5931,5 +5931,2767 @@
       }
     ],
     "portrait_status": "Geïllustreerd"
+  },
+  {
+    "id": "mary-edwards",
+    "name": "Mary Edwards",
+    "wikidata": "Q6779387",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Astronomie",
+      "Navigatie",
+      "Menselijke rekenaars"
+    ],
+    "profile": "personen/mary-edwards.html",
+    "markdown": "personen/mary-edwards.md",
+    "portrait": "portretten/mary-edwards.webp",
+    "birth": "1750",
+    "death": "1815",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "astronoom (Q11063)",
+      "menselijke computer (Q11202952)"
+    ],
+    "works": [
+      "Nautical Almanac"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Edwards werkte in de achttiende eeuw als betaalde wiskundige rekenaar voor de Britse Board of Longitude. Het rekenwerk vormde een bron van inkomsten voor haar gezin.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met haar dochters maakte zij deel uit van het netwerk dat astronomische tabellen voor de Nautical Almanac berekende.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zeevaarders konden met zulke tabellen hun positie bepalen. Haar geschiedenis herinnert eraan dat computing begon als georganiseerd menselijk werk, lang voor de elektronische computer.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Royal Museums Greenwich onderzoek, University of Kent repository",
+        "url": "https://kar.kent.ac.uk/62309/1/692691.pdf"
+      },
+      {
+        "id": "extra",
+        "label": "National Women’s History Museum, Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q6779387 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q6779387"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd portret. Werkillustratie op basis van de historische bron; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://kar.kent.ac.uk/62309/1/692691.pdf"
+      }
+    ]
+  },
+  {
+    "id": "nicole-reine-lepaute",
+    "name": "Nicole-Reine Lepaute",
+    "wikidata": "Q266049",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Astronomie",
+      "Wiskunde",
+      "Menselijke rekenaars"
+    ],
+    "profile": "personen/nicole-reine-lepaute.html",
+    "markdown": "personen/nicole-reine-lepaute.md",
+    "portrait": "portretten/nicole-reine-lepaute.webp",
+    "birth": "1723",
+    "death": "1788",
+    "occupations": [
+      "astronoom (Q11063)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "Halley",
+      "Éphémérides de l'Académie"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Lepaute was een Franse astronome die in de achttiende eeuw samenwerkte met Jérôme Lalande.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij werkte aan de berekening van de terugkeer van de komeet van Halley in 1759 en publiceerde astronomische tabellen voor de jaren 1774–1784.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk toont dat nauwkeurige voorspellingen berusten op systematische berekeningen en observaties, ook wanneer er nog geen programmeerbare machines beschikbaar zijn.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Nicole-Reine Lepaute — oorspronkelijke project- of instellingsbron",
+        "url": "https://archives.senat.fr/decouvrir-autrement/les-lettres-dinformation/lettre-dinformation-n25.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q266049 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q266049"
+      },
+      {
+        "id": "image",
+        "label": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst. — oorspronkelijke beeldreferentie",
+        "url": "https://archives.senat.fr/decouvrir-autrement/les-lettres-dinformation/lettre-dinformation-n25.html"
+      }
+    ]
+  },
+  {
+    "id": "jean-bartik",
+    "name": "Jean Bartik",
+    "wikidata": "Q11428",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Programmeren",
+      "Computergeschiedenis",
+      "Computerarchitectuur"
+    ],
+    "profile": "personen/jean-bartik.html",
+    "markdown": "personen/jean-bartik.md",
+    "portrait": "portretten/jean-bartik.webp",
+    "birth": "1924",
+    "death": "2011",
+    "occupations": [
+      "programmeur (Q5482740)",
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "technisch schrijver (Q1568338)"
+    ],
+    "works": [
+      "ENIAC",
+      "Stored-program computer"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Bartik studeerde wiskunde in Missouri en ging in 1945 als menselijke rekenaar werken aan de Universiteit van Pennsylvania.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Betty Holberton leidde zij het programmeerwerk aan ENIAC. Later leidde ze een groep die de machine geschikt maakte voor opgeslagen programma-instructies.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een computer die instructies kan opslaan is veel flexibeler dan een systeem dat voor elke berekening opnieuw moet worden ingesteld.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jean Bartik — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11428 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11428"
+      },
+      {
+        "id": "image",
+        "label": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst. — oorspronkelijke beeldreferentie",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      }
+    ]
+  },
+  {
+    "id": "kathleen-mcnulty",
+    "name": "Kathleen McNulty",
+    "wikidata": "Q17520",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Programmeren",
+      "Wiskunde",
+      "Computergeschiedenis"
+    ],
+    "profile": "personen/kathleen-mcnulty.html",
+    "markdown": "personen/kathleen-mcnulty.md",
+    "portrait": "portretten/kathleen-mcnulty.webp",
+    "birth": "1921",
+    "death": "2006",
+    "occupations": [
+      "programmeur (Q5482740)",
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "ENIAC"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "McNulty, ook bekend als Kathleen Antonelli, emigreerde als kind vanuit Ierland naar de Verenigde Staten. Zij behaalde in 1942 haar wiskundediploma.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Na werk als menselijke rekenaar werd zij in 1945 geselecteerd voor het oorspronkelijke ENIAC-programmeerteam. Het team ontwikkelde procedures om de machine in te stellen en berekeningen te controleren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar loopbaan laat zien hoe wiskundig inzicht en praktische kennis van hardware aan de basis stonden van softwareontwikkeling.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Kathleen McNulty — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q17520 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q17520"
+      },
+      {
+        "id": "image",
+        "label": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst. — oorspronkelijke beeldreferentie",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      }
+    ]
+  },
+  {
+    "id": "betty-holberton",
+    "name": "Betty Holberton",
+    "wikidata": "Q11636",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Programmeren",
+      "Debugging",
+      "Programmeertalen"
+    ],
+    "profile": "personen/betty-holberton.html",
+    "markdown": "personen/betty-holberton.md",
+    "portrait": "portretten/betty-holberton.webp",
+    "birth": "1917",
+    "death": "2001",
+    "occupations": [
+      "informaticus (Q82594)",
+      "programmeur (Q5482740)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "ENIAC",
+      "COBOL",
+      "FORTRAN"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Frances Elizabeth Holberton, bekend als Betty Holberton, werkte eerst aan handmatige berekeningen bij de Moore School of Engineering.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij programmeerde ENIAC, ontwikkelde technieken voor het opsporen van fouten met onderbrekingspunten en werkte later aan standaarden voor COBOL en FORTRAN.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Debugging en gemeenschappelijke taalstandaarden maken software beter controleerbaar en overdraagbaar tussen ontwikkelaars.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Betty Holberton — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11636 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11636"
+      },
+      {
+        "id": "image",
+        "label": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst. — oorspronkelijke beeldreferentie",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      }
+    ]
+  },
+  {
+    "id": "frances-spence",
+    "name": "Frances Spence",
+    "wikidata": "Q51769",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Programmeren",
+      "Wiskunde",
+      "Computergeschiedenis"
+    ],
+    "profile": "personen/frances-spence.html",
+    "markdown": "personen/frances-spence.md",
+    "portrait": "portretten/frances-spence.webp",
+    "birth": "1922",
+    "death": "2012",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "ingenieur (Q81096)",
+      "programmeur (Q5482740)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "ENIAC"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Spence studeerde wiskunde en natuurkunde aan Chestnut Hill College, waar zij in 1942 afstudeerde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Na werk als menselijke rekenaar behoorde zij tot de zes oorspronkelijke programmeurs van ENIAC. Het team maakte de logica en werking van een geheel nieuw elektronisch systeem begrijpelijk.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Programmeren was in deze tijd niet eenvoudigweg code typen. Het vereiste begrip van rekenmethoden én van de fysieke machine.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Frances Spence — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q51769 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q51769"
+      },
+      {
+        "id": "image",
+        "label": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst. — oorspronkelijke beeldreferentie",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      }
+    ]
+  },
+  {
+    "id": "marlyn-meltzer",
+    "name": "Marlyn Meltzer",
+    "wikidata": "Q49245",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Programmeren",
+      "Wetenschappelijk rekenen",
+      "Computergeschiedenis"
+    ],
+    "profile": "personen/marlyn-meltzer.html",
+    "markdown": "personen/marlyn-meltzer.md",
+    "portrait": "portretten/marlyn-meltzer.webp",
+    "birth": "1922",
+    "death": "2008",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "ingenieur (Q81096)",
+      "informaticus (Q82594)",
+      "programmeur (Q5482740)"
+    ],
+    "works": [
+      "ENIAC"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Meltzer studeerde in 1942 af aan Temple University. Bij de Moore School of Engineering begon zij met meteorologische berekeningen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij maakte daarna deel uit van de groep menselijke rekenaars die overging op elektronisch programmeren met ENIAC.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk benadrukt de continuïteit tussen het handmatig oplossen van wetenschappelijke problemen en de procedures die een computer daarvoor uitvoert.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Marlyn Meltzer — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q49245 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q49245"
+      },
+      {
+        "id": "image",
+        "label": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst. — oorspronkelijke beeldreferentie",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      }
+    ]
+  },
+  {
+    "id": "ruth-teitelbaum",
+    "name": "Ruth Teitelbaum",
+    "wikidata": "Q52559",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Programmeren",
+      "Wiskunde",
+      "Computergeschiedenis"
+    ],
+    "profile": "personen/ruth-teitelbaum.html",
+    "markdown": "personen/ruth-teitelbaum.md",
+    "portrait": "portretten/ruth-teitelbaum.webp",
+    "birth": "1924",
+    "death": "1986",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "ingenieur (Q81096)",
+      "programmeur (Q5482740)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "ENIAC"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Teitelbaum studeerde wiskunde aan Hunter College en trad vervolgens in dienst bij de Moore School of Engineering.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij was een van de zes oorspronkelijke ENIAC-programmeurs, die de werking van de computer onderzochten en methoden ontwikkelden om berekeningen systematisch in te stellen en te controleren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De ervaring van deze programmeurs werd lange tijd ondergewaardeerd. Hun werk is essentieel om de geschiedenis van computers als meer dan alleen hardwaregeschiedenis te begrijpen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Ruth Teitelbaum — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q52559 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q52559"
+      },
+      {
+        "id": "image",
+        "label": "Historische bronreferentie; bestaande gestileerde pixel-artillustratie. Zie historische bronnenlijst. — oorspronkelijke beeldreferentie",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      }
+    ]
+  },
+  {
+    "id": "adele-goldstine",
+    "name": "Adele Goldstine",
+    "wikidata": "Q40289",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Technische documentatie",
+      "Programmeren",
+      "Computeronderwijs"
+    ],
+    "profile": "personen/adele-goldstine.html",
+    "markdown": "personen/adele-goldstine.md",
+    "portrait": "portretten/adele-goldstine.webp",
+    "birth": "1920",
+    "death": "1964",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "ENIAC operating manual"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Goldstine doceerde aan de Moore School of Engineering en hielp de ENIAC-operators opleiden.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij legde de werkwijze van het programmeerteam vast in een technische handleiding. De documenten maken inzichtelijk hoe kennis over de machine werd gedeeld en opnieuw gebruikt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zonder documentatie blijft technologie afhankelijk van de ervaring van enkele mensen. Haar werk maakt duidelijk waarom overdraagbare kennis fundamenteel is voor computing.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Adele Goldstine — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.amphilsoc.org/blog/goldstines-and-eniac-six"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q40289 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q40289"
+      },
+      {
+        "id": "image",
+        "label": "Beeldreferentie via Mujeres con Ciencia; historische bron American Philosophical Society. — oorspronkelijke beeldreferentie",
+        "url": "https://www.amphilsoc.org/blog/goldstines-and-eniac-six"
+      }
+    ]
+  },
+  {
+    "id": "grace-hopper",
+    "name": "Grace Hopper",
+    "wikidata": "Q11641",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Programmeertalen",
+      "Compilers",
+      "Computergeschiedenis"
+    ],
+    "profile": "personen/grace-hopper.html",
+    "markdown": "personen/grace-hopper.md",
+    "portrait": "portretten/grace-hopper.webp",
+    "birth": "1906",
+    "death": "1992",
+    "occupations": [
+      "wiskundige (Q170790)",
+      "marineofficier (Q10669499)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Harvard Mark I",
+      "UNIVAC",
+      "FLOW-MATIC",
+      "COBOL"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Hopper was wiskundige en officier bij de Amerikaanse marine. Tijdens de Tweede Wereldoorlog programmeerde zij de Harvard Mark I.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Bij UNIVAC werkte zij aan vroege compilers en ontwikkelde zij FLOW-MATIC, dat mede richting gaf aan COBOL, een taal voor zakelijke gegevensverwerking.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een compiler vertaalt instructies naar uitvoerbare code. Hierdoor hoefden programmeurs minder vaak rechtstreeks in de taal van de machine te werken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Grace Hopper — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11641 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11641"
+      },
+      {
+        "id": "image",
+        "label": "Hagley Digital Archives, foto bij UNIVAC; bron NWHM; gestileerde pixel-artillustratie. — oorspronkelijke beeldreferentie",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "id": "katherine-johnson",
+    "name": "Katherine Johnson",
+    "wikidata": "Q11740",
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Wiskunde",
+      "Ruimtevaart",
+      "Wetenschappelijk rekenen"
+    ],
+    "profile": "personen/katherine-johnson.html",
+    "markdown": "personen/katherine-johnson.md",
+    "portrait": "portretten/katherine-johnson.webp",
+    "birth": "1918",
+    "death": "2020",
+    "occupations": [
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "NASA",
+      "Mercury",
+      "Apollo"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Johnson was een Amerikaanse wiskundige die bij NASA en haar voorganger NACA werkte.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij berekende en controleerde trajecten voor bemande ruimtevluchten. Haar berekeningen droegen bij aan het vertrouwen in de overgang naar elektronische rekenmachines.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het controleren van computerresultaten is net zo belangrijk als het automatisch uitvoeren van berekeningen. Haar werk toont de betekenis van menselijke expertise in technische systemen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Katherine Johnson — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.nasa.gov/image-article/mathematician-katherine-johnson-work/"
+      },
+      {
+        "id": "extra",
+        "label": "NASA, Katherine Johnson Biography",
+        "url": "https://www.nasa.gov/history/katherine-johnson-biography/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q11740 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q11740"
+      },
+      {
+        "id": "image",
+        "label": "NASA; historische foto in NWHM-artikel; gestileerde pixel-artillustratie. — oorspronkelijke beeldreferentie",
+        "url": "https://www.nasa.gov/image-article/mathematician-katherine-johnson-work/"
+      }
+    ]
+  },
+  {
+    "id": "kathleen-wicker",
+    "name": "Kathleen Wicker",
+    "wikidata": null,
+    "contribution_type": "Directe computerpionier",
+    "fields": [
+      "Computergeschiedenis",
+      "Menselijke rekenaars",
+      "Elektronisch rekenen"
+    ],
+    "profile": "personen/kathleen-wicker.html",
+    "markdown": "personen/kathleen-wicker.md",
+    "portrait": "portretten/kathleen-wicker.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "NACA/NASA"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wicker werkte in de Amerikaanse lucht- en ruimtevaartsector in de periode waarin elektronische computers hun intrede deden. Over haar levensloop zijn in de geraadpleegde bronnen weinig details beschikbaar.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Een later interview, aangehaald door het National Women's History Museum, beschrijft hoe zij midden jaren vijftig met een vroege elektronische computer ging werken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar herinnering laat de betekenisverschuiving van het woord computer zien: van een beroep voor menselijke rekenaars naar de naam van een machine.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Kathleen Wicker — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd portret. Werkillustratie op basis van de historische bron; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ]
+  },
+  {
+    "id": "meredith-whittaker",
+    "name": "Meredith Whittaker",
+    "wikidata": "Q55433882",
+    "contribution_type": "Directe bijdrage aan AI en algoritmische rechtvaardigheid",
+    "fields": [
+      "Privacy",
+      "AI",
+      "Digitale infrastructuur"
+    ],
+    "profile": "personen/meredith-whittaker.html",
+    "markdown": "personen/meredith-whittaker.md",
+    "portrait": "portretten/meredith-whittaker.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "kunstmatige intelligentie-onderzoeker (Q15976092)",
+      "voorzitter (Q140686)"
+    ],
+    "works": [
+      "Signal",
+      "AI Now Institute",
+      "Measurement Lab"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Whittaker richtte samen met Kate Crawford het AI Now Institute op en werd in september 2022 president van Signal.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar werk verbindt onderzoek naar de macht van technologiebedrijven met de praktijk van privacyvriendelijke communicatie. Signal maakt versleutelde berichten toegankelijk voor gewone gebruikers.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Privacy is niet uitsluitend een individuele keuze, maar hangt ook af van hoe digitale diensten technisch en organisatorisch zijn ingericht.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Meredith Whittaker — oorspronkelijke project- of instellingsbron",
+        "url": "https://signal.org/blog/announcing-signal-president/"
+      },
+      {
+        "id": "extra",
+        "label": "Measurement Lab, About",
+        "url": "https://www.measurementlab.net/about/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q55433882 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q55433882"
+      },
+      {
+        "id": "image",
+        "label": "Kritzolina, Wikimedia Commons, CC BY-SA 4.0; pixel-artbewerking CC BY-SA 4.0. — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Meredith_Whittaker_-_Republica_2023_02.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kate-crawford",
+    "name": "Kate Crawford",
+    "wikidata": "Q6375450",
+    "contribution_type": "Directe bijdrage aan AI en algoritmische rechtvaardigheid",
+    "fields": [
+      "AI",
+      "Data-infrastructuur",
+      "Technologie en samenleving"
+    ],
+    "profile": "personen/kate-crawford.html",
+    "markdown": "personen/kate-crawford.md",
+    "portrait": "portretten/kate-crawford.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "academisch docent (Q1622272)",
+      "schrijver (Q36180)",
+      "wetenschapper (Q901)",
+      "media-expert (Q6386271)"
+    ],
+    "works": [
+      "Anatomy of an AI System",
+      "AI Now Institute",
+      "Atlas of AI"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Crawford is onderzoeker naar de maatschappelijke en materiële voorwaarden van artificiële intelligentie en medeoprichter van AI Now.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Vladan Joler bracht zij in Anatomy of an AI System de infrastructuur achter een slimme luidspreker in kaart, van grondstoffen en arbeid tot data en rekenkracht.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze benadering helpt AI niet als losstaand algoritme te zien, maar als een technisch systeem dat afhankelijk is van mensen, materialen en instituties.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Kate Crawford — oorspronkelijke project- of instellingsbron",
+        "url": "https://anatomyof.ai/"
+      },
+      {
+        "id": "extra",
+        "label": "Kate Crawford, onderzoek en publicaties",
+        "url": "https://katecrawford.net/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q6375450 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q6375450"
+      },
+      {
+        "id": "image",
+        "label": "Ståle Grut/NRKbeta, Wikimedia Commons, CC BY-SA 2.0; pixel-artbewerking CC BY-SA 4.0. — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Kate_Crawford_@_SXSW_2019_(46438155835).jpg"
+      }
+    ]
+  },
+  {
+    "id": "mariatta-wijaya",
+    "name": "Mariatta Wijaya",
+    "wikidata": "Q136627851",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Open source",
+      "Ontwikkelaarsgereedschap"
+    ],
+    "profile": "personen/mariatta-wijaya.html",
+    "markdown": "personen/mariatta-wijaya.md",
+    "portrait": "portretten/mariatta-wijaya.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "CPython",
+      "PyCascades"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wijaya werd in 2017 core developer van CPython en organiseerde mee aan PyCascades.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij heeft geholpen ontwikkelaarsprocessen rond Python te automatiseren en begeleidde nieuwe bijdragers. De PSF erkende haar gemeenschapswerk met een Community Service Award.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Automatisering van terugkerende ontwikkeltaken en goede begeleiding maken het voor meer mensen haalbaar om aan een programmeertaal mee te werken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "pyfound.blogspot.com, Mariatta Wijaya",
+        "url": "https://pyfound.blogspot.com/2019/02/the-north-star-of-pycascades-core.html"
+      },
+      {
+        "id": "extra",
+        "label": "Mariatta Wijaya, persoonlijke projectwebsite",
+        "url": "https://mariatta.ca/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q136627851 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q136627851"
+      },
+      {
+        "id": "image",
+        "label": "pycon-archive.python.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://pycon-archive.python.org/2018/speaker/profile/1/"
+      }
+    ]
+  },
+  {
+    "id": "carol-willing",
+    "name": "Carol Willing",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Jupyter",
+      "Open wetenschap"
+    ],
+    "profile": "personen/carol-willing.html",
+    "markdown": "personen/carol-willing.md",
+    "portrait": "portretten/carol-willing.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "CPython",
+      "Jupyter",
+      "Python Steering Council"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Willing is softwareontwikkelaar en een actieve bijdrager aan Python en Jupyter. In 2019 ontving zij de Frank Willison Award.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij combineerde technisch onderhoud van Jupyter en CPython met deelname aan de Python Steering Council en de gedragscodewerkgroep van de PSF.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Reproduceerbaar onderzoek en open software vereisen betrouwbare gereedschappen én deskundig bestuur van de ontwikkelaarsgemeenschap.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "python.org, Carol Willing",
+        "url": "https://www.python.org/community/awards/frank-willison/"
+      },
+      {
+        "id": "image",
+        "label": "www.pyohio.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.pyohio.org/2026/program/speakers/carol-willing/"
+      }
+    ]
+  },
+  {
+    "id": "jessica-mckellar",
+    "name": "Jessica McKellar",
+    "wikidata": "Q19667922",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Python",
+      "Open source",
+      "Computeronderwijs"
+    ],
+    "profile": "personen/jessica-mckellar.html",
+    "markdown": "personen/jessica-mckellar.md",
+    "portrait": "portretten/jessica-mckellar.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "softwareingenieur (Q1709010)",
+      "auteur (Q482980)",
+      "manager (Q2462658)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Boston Python",
+      "OpenHatch",
+      "PyCon"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "McKellar is softwareontwikkelaar die onder meer voor de PSF en de onderwijsorganisatie OpenHatch actief was.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als organisator van Boston Python en verantwoordelijke voor diversiteitsinitiatieven op PyCon hielp zij programmeren toegankelijk maken met workshops, tutorials en begeleiding.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een technisch ecosysteem groeit niet alleen door betere software, maar ook doordat beginners praktische toegang krijgen tot kennis en ervaren ontwikkelaars.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "python.org, Jessica McKellar",
+        "url": "https://www.python.org/community/awards/frank-willison/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q19667922 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q19667922"
+      },
+      {
+        "id": "image",
+        "label": "PyCon 2013, conferentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://pycon-archive.python.org/2013/speaker/profile/134/"
+      }
+    ]
+  },
+  {
+    "id": "abigail-mesrenyame-dogbe",
+    "name": "Abigail Mesrenyame Dogbe",
+    "wikidata": null,
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Computeronderwijs",
+      "Gemeenschappen"
+    ],
+    "profile": "personen/abigail-mesrenyame-dogbe.html",
+    "markdown": "personen/abigail-mesrenyame-dogbe.md",
+    "portrait": "portretten/abigail-mesrenyame-dogbe.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Python Ghana",
+      "PSF Community Service Award"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Dogbe is actief in de Python-gemeenschap in Ghana. Haar gemeenschapswerk kreeg in 2020 erkenning van de Python Software Foundation.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij ondersteunde lokale onderwijs- en gemeenschapsactiviteiten rond Python, waarmee beginnende programmeurs elkaar en ervaren ontwikkelaars kunnen ontmoeten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Lokale netwerken maken deelname aan open-sourceprojecten minder afhankelijk van toegang tot internationale conferenties of formele opleidingen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "python.org, Abigail Mesrenyame Dogbe",
+        "url": "https://www.python.org/psf/records/board/minutes/2020-06-30/"
+      },
+      {
+        "id": "image",
+        "label": "PyLadiesCon, auteursportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://conference.pyladies.com/authors/abigail-dogbe/"
+      }
+    ]
+  },
+  {
+    "id": "lynn-root",
+    "name": "Lynn Root",
+    "wikidata": null,
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Inclusie",
+      "Open source"
+    ],
+    "profile": "personen/lynn-root.html",
+    "markdown": "personen/lynn-root.md",
+    "portrait": "portretten/lynn-root.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "PyLadies",
+      "Python Software Foundation"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Root is softwareontwikkelaar en was vanaf 2013 bestuurslid van de Python Software Foundation. Zij organiseerde PyLadies in San Francisco.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij gaf Python-workshops in onder meer Brno en Zagreb, begeleidde deelnemers bij conferentievoorstellen en ontwikkelde activiteiten voor nieuwe programmeurs.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door technische kennis én spreekruimte te delen, kan een groep die ondervertegenwoordigd is ook zichtbare invloed krijgen op de ontwikkeling van software.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Python Software Foundation, bestuurskandidatuur 2013",
+        "url": "https://wiki.python.org/moin/PythonSoftwareFoundation/BoardCandidates2013"
+      },
+      {
+        "id": "extra",
+        "label": "Python Software Foundation, bestuurskandidatuur 2015",
+        "url": "https://wiki.python.org/moin/PythonSoftwareFoundation/BoardCandidates2015?action=recall&rev=117"
+      },
+      {
+        "id": "image",
+        "label": "pycon-archive.python.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://pycon-archive.python.org/2025/about/keynote-speakers/"
+      }
+    ]
+  },
+  {
+    "id": "alyssa-coghlan",
+    "name": "Alyssa Coghlan",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Packaging",
+      "Ontwikkelaarsgereedschap"
+    ],
+    "profile": "personen/alyssa-coghlan.html",
+    "markdown": "personen/alyssa-coghlan.md",
+    "portrait": "portretten/alyssa-coghlan.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "CPython",
+      "PEP 453",
+      "venvstacks"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Coghlan is Python-coreontwikkelaar met een achtergrond in de infrastructuur rond softwarepakketten.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij werkte aan de standaardisering van de installatie van Python-pakketten, waaronder PEP 453, die pip beschikbaar maakte bij standaardinstallaties van Python.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een eenvoudig installatieproces verlaagt de drempel om bibliotheken te hergebruiken en voorkomt dat ontwikkelaars voor ieder project opnieuw dezelfde infrastructuur moeten bouwen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "curiousefficiency.org, Alyssa Coghlan",
+        "url": "https://www.curiousefficiency.org/pages/about/"
+      },
+      {
+        "id": "extra",
+        "label": "Python Enhancement Proposal 453",
+        "url": "https://peps.python.org/pep-0453/"
+      },
+      {
+        "id": "image",
+        "label": "www.curiousefficiency.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.curiousefficiency.org/pages/about/"
+      }
+    ]
+  },
+  {
+    "id": "joannah-nanjekye",
+    "name": "Joannah Nanjekye",
+    "wikidata": "Q130365607",
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Programmeertalen",
+      "Open source"
+    ],
+    "profile": "personen/joannah-nanjekye.html",
+    "markdown": "personen/joannah-nanjekye.md",
+    "portrait": "portretten/joannah-nanjekye.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "softwareingenieur (Q1709010)"
+    ],
+    "works": [
+      "CPython",
+      "PyCon Uganda",
+      "PSF"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Nanjekye is onderzoeker en core developer van CPython sinds 2019; zij was van 2021 tot 2023 bestuurslid van de PSF.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Naast haar werk aan de taal hielp zij nieuwe core-bijdragers begeleiden, en in 2023 was zij voorzitter van PyCon Uganda.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het onderhouden van programmeertalen vraagt technische expertise, maar ook een volgende generatie ontwikkelaars die de verantwoordelijkheid kan overnemen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "cs.cmu.edu, Joannah Nanjekye",
+        "url": "https://www.cs.cmu.edu/~jnanjeky/service.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q130365607 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q130365607"
+      },
+      {
+        "id": "image",
+        "label": "Carnegie Mellon University, persoonlijke academische pagina; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.cs.cmu.edu/~jnanjeky/"
+      }
+    ]
+  },
+  {
+    "id": "marlene-mhangami",
+    "name": "Marlene Mhangami",
+    "wikidata": "Q133844585",
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Computeronderwijs",
+      "Gemeenschappen"
+    ],
+    "profile": "personen/marlene-mhangami.html",
+    "markdown": "personen/marlene-mhangami.md",
+    "portrait": "portretten/marlene-mhangami.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "softwareingenieur (Q1709010)",
+      "developer advocate (Q105687895)"
+    ],
+    "works": [
+      "ZimboPy",
+      "PyCon Africa"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Mhangami is softwareontwikkelaar uit Zimbabwe en medeoprichter van ZimboPy, dat meisjes leert programmeren met Python.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij was voorzitter van de eerste continentale PyCon Africa en zette zich als PSF-bestuurslid in voor meertaligheid en meer lokale Python-conferenties.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar initiatieven laten zien dat onderwijs en internationale samenwerking ook buiten de gevestigde technologische centra kunnen groeien.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "python.org, Marlene Mhangami",
+        "url": "https://www.python.org/nominations/elections/2019-python-software-foundation-board/nominees/marlene-mhangami/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q133844585 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q133844585"
+      },
+      {
+        "id": "image",
+        "label": "DjangoCon Europe 2026, sprekersportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://2026.djangocon.eu/speakers/MSY7X7/"
+      }
+    ]
+  },
+  {
+    "id": "ola-sitarska",
+    "name": "Ola Sitarska",
+    "wikidata": null,
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Webontwikkeling",
+      "Computeronderwijs"
+    ],
+    "profile": "personen/ola-sitarska.html",
+    "markdown": "personen/ola-sitarska.md",
+    "portrait": "portretten/ola-sitarska.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Django Girls"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Sitarska richtte in 2014 samen met Ola Sendecka Django Girls op, een initiatief om webprogrammeren toegankelijk te maken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "De organisatie ontwikkelde gratis workshops en stapsgewijze tutorials waarmee beginners hun eigen website in Django kunnen bouwen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Complete, herbruikbare lessen maken het mogelijk om wereldwijd workshops te organiseren zonder dat iedere docent al het materiaal opnieuw hoeft te ontwikkelen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "djangoproject.com, Ola Sitarska",
+        "url": "https://www.djangoproject.com/foundation/prizes/"
+      },
+      {
+        "id": "image",
+        "label": "PyWaw Summit 2015, sprekersportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://summit.pywaw.org/2015/"
+      }
+    ]
+  },
+  {
+    "id": "ola-sendecka",
+    "name": "Ola Sendecka",
+    "wikidata": null,
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Webontwikkeling",
+      "Computeronderwijs"
+    ],
+    "profile": "personen/ola-sendecka.html",
+    "markdown": "personen/ola-sendecka.md",
+    "portrait": "portretten/ola-sendecka.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Django Girls"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Sendecka is medeoprichter van Django Girls, naast Ola Sitarska. Het project ontstond in 2014 vanuit de Django-gemeenschap.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij hielp een lesaanpak ontwikkelen waarin deelnemers met begeleiding een werkende webapplicatie maken en hun eerste ervaring met programmeren opdoen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het combineren van technische tutorials met een ondersteunende gemeenschap maakt de stap van leren naar zelfstandig creëren kleiner.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "djangoproject.com, Ola Sendecka",
+        "url": "https://www.djangoproject.com/foundation/prizes/"
+      },
+      {
+        "id": "image",
+        "label": "PyWaw Summit 2015, sprekersportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://summit.pywaw.org/2015/"
+      }
+    ]
+  },
+  {
+    "id": "naomi-ceder",
+    "name": "Naomi Ceder",
+    "wikidata": "Q62050630",
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Computeronderwijs",
+      "Inclusie"
+    ],
+    "profile": "personen/naomi-ceder.html",
+    "markdown": "personen/naomi-ceder.md",
+    "portrait": "portretten/naomi-ceder.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "softwareingenieur (Q1709010)"
+    ],
+    "works": [
+      "Python Software Foundation",
+      "The Quick Python Book"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ceder is Python-auteur en docent die een belangrijke rol speelde binnen de Python Software Foundation.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Naast haar lesmateriaal draagt zij bij aan initiatieven die deelname aan de Python-gemeenschap toegankelijker maken, en ontving daarvoor een PSF Distinguished Service Award.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Kennisoverdracht en inclusieve besluitvorming zijn manieren om de duurzaamheid en diversiteit van een open-sourcegemeenschap te vergroten.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "python.org, Naomi Ceder",
+        "url": "https://www.python.org/community/awards/psf-distinguished-awards/"
+      },
+      {
+        "id": "extra",
+        "label": "Naomi Ceder, speaker biography",
+        "url": "https://www.naomiceder.tech/pages/speaking/speakerbio/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q62050630 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q62050630"
+      },
+      {
+        "id": "image",
+        "label": "www.naomiceder.tech — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.naomiceder.tech/pages/speaking/speakerbio/"
+      }
+    ]
+  },
+  {
+    "id": "melissa-weber-mendonca",
+    "name": "Melissa Weber Mendonça",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Wetenschappelijk rekenen",
+      "Documentatie"
+    ],
+    "profile": "personen/melissa-weber-mendonca.html",
+    "markdown": "personen/melissa-weber-mendonca.md",
+    "portrait": "portretten/melissa-weber-mendonca.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "NumPy",
+      "SciPy"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Mendonça is bijdrager aan de wetenschappelijke Python-gemeenschap, onder meer bij NumPy.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij is in de NumPy-projectorganisatie betrokken bij onderhoud, documentatie en vertalingen. Deze taken ondersteunen zowel de software als de mensen die deze willen gebruiken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Wetenschappelijke bibliotheken worden pas breed inzetbaar als hun functies betrouwbaar zijn en ook goed beschreven worden voor verschillende gebruikers.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "numpy.org, Melissa Weber Mendonça",
+        "url": "https://numpy.org/teams/"
+      },
+      {
+        "id": "image",
+        "label": "cfp.scipy.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://cfp.scipy.org/2023/speaker/GC8MN9/"
+      }
+    ]
+  },
+  {
+    "id": "tania-allard",
+    "name": "Tania Allard",
+    "wikidata": null,
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Open wetenschap",
+      "Toegankelijkheid"
+    ],
+    "profile": "personen/tania-allard.html",
+    "markdown": "personen/tania-allard.md",
+    "portrait": "portretten/tania-allard.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Quansight Labs",
+      "PyLadies",
+      "PSF User Success"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Allard is actief in wetenschappelijk rekenen en de open-sourcegemeenschap. Haar PSF-kandidatuur uit 2024 beschrijft haar werk bij Quansight Labs en PyLadies.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij hielp de PSF User Success Working Group opzetten, met aandacht voor toegankelijkheid, bruikbaarheid, meertaligheid en de begeleiding van nieuwkomers.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een programma kan technisch goed werken en toch moeilijk bereikbaar zijn. Allard maakt juist de voorwaarden voor bruikbaar en duurzaam open-sourcewerk onderdeel van het ontwerp.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "python.org, Tania Allard",
+        "url": "https://www.python.org/nominations/elections/2024-python-software-foundation-board/nominees/tania-allard/"
+      },
+      {
+        "id": "image",
+        "label": "www.trallard.dev — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.trallard.dev/pensieve/speaker-info/"
+      }
+    ]
+  },
+  {
+    "id": "ines-montani",
+    "name": "Ines Montani",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Taaltechnologie",
+      "Machine learning"
+    ],
+    "profile": "personen/ines-montani.html",
+    "markdown": "personen/ines-montani.md",
+    "portrait": "portretten/ines-montani.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "spaCy",
+      "Prodigy"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Montani is medeoprichter van Explosion, het bedrijf achter de open-source taalverwerkingsbibliotheek spaCy.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij werkte mee aan de ontwikkeling van spaCy en Prodigy, waarmee ontwikkelaars taaldata kunnen annoteren voor het trainen van modellen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Taalmodellen leren van voorbeelden. Gereedschap om die voorbeelden zorgvuldig te maken geeft mensen meer invloed op wat een systeem uiteindelijk leert.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "explosion.ai, Ines Montani",
+        "url": "https://explosion.ai/blog/year-in-review-2017"
+      },
+      {
+        "id": "image",
+        "label": "pycon.de — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://pycon.de/archive/2025/speakers/FZKG9N/"
+      }
+    ]
+  },
+  {
+    "id": "inessa-pawson",
+    "name": "Inessa Pawson",
+    "wikidata": null,
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Python",
+      "Open wetenschap",
+      "Gemeenschappen"
+    ],
+    "profile": "personen/inessa-pawson.html",
+    "markdown": "personen/inessa-pawson.md",
+    "portrait": "portretten/inessa-pawson.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "NumPy",
+      "NumFOCUS",
+      "SciPy"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Pawson is een organisator en bijdrager binnen de wetenschappelijke Python-gemeenschap. Zij ontving in 2024 de NumFOCUS Community Leadership Award.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij is betrokken bij de NumPy Steering Council, de SciPy-conferentie en bijeenkomsten waar onderhouders van verschillende projecten kennis delen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Samenwerking tussen onderhouders helpt voorkomen dat belangrijke wetenschappelijke software afhankelijk blijft van incidenteel vrijwilligerswerk.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "pyopensci.org, Inessa Pawson",
+        "url": "https://www.pyopensci.org/blog/pyopensci-celebrates-inessa-pawson.html"
+      },
+      {
+        "id": "image",
+        "label": "cfp.scipy.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://cfp.scipy.org/scipy2025/speaker/XNBC37/"
+      }
+    ]
+  },
+  {
+    "id": "wuraola-oyewusi",
+    "name": "Wuraola Oyewusi",
+    "wikidata": "Q137460541",
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Datawetenschap",
+      "Inclusie"
+    ],
+    "profile": "personen/wuraola-oyewusi.html",
+    "markdown": "personen/wuraola-oyewusi.md",
+    "portrait": "portretten/wuraola-oyewusi.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)",
+      "onderwijzer (Q37226)",
+      "datawetenschapper (Q29169143)"
+    ],
+    "works": [
+      "pandas gedragscodegroep"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Oyewusi is actief op het snijvlak van datawetenschap en inclusieve digitale gemeenschappen.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij staat in de officiële pandas-projectorganisatie als lid van de groep die de gedragscode onderhoudt en meldingen behandelt.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Veilige en respectvolle samenwerking is een concrete voorwaarde voor bijdragen aan open software. Dit is gemeenschapswerk, geen claim dat zij pandas-core ontwikkelt.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "pandas.pydata.org, Wuraola Oyewusi",
+        "url": "https://pandas.pydata.org/about/team.html"
+      },
+      {
+        "id": "extra",
+        "label": "Wuraola Oyewusi, eigen professionele website",
+        "url": "https://wuraolaoyewusi.com/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q137460541 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q137460541"
+      },
+      {
+        "id": "image",
+        "label": "wuraolaoyewusi.com — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://wuraolaoyewusi.com/"
+      }
+    ]
+  },
+  {
+    "id": "sarah-abderemane",
+    "name": "Sarah Abderemane",
+    "wikidata": null,
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Webontwikkeling",
+      "Mentorschap"
+    ],
+    "profile": "personen/sarah-abderemane.html",
+    "markdown": "personen/sarah-abderemane.md",
+    "portrait": "portretten/sarah-abderemane.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Django",
+      "Djangonaut Space"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Abderemane is bijdrager aan het webframework Django en organisator van Djangonaut Space.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Dit mentorprogramma, waaraan zij met andere Django-bijdragers bouwde, ontving in 2023 de Malcolm Tredinnick Memorial Prize. Het helpt nieuwkomers bijdragen aan het project.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Met begeleiding en gezamenlijke leertrajecten kunnen beginnende programmeurs leren hoe een bestaand open-sourceproject daadwerkelijk onderhouden wordt.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "djangoproject.com, Sarah Abderemane",
+        "url": "https://www.djangoproject.com/weblog/2023/dec/08/2023-malcolm-tredinnick-memorial-prize-awarded-to/"
+      },
+      {
+        "id": "image",
+        "label": "DjangoCon Europe 2023, organisatorenportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://2023.djangocon.eu/organisers/"
+      }
+    ]
+  },
+  {
+    "id": "sarah-boyce",
+    "name": "Sarah Boyce",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Webontwikkeling",
+      "Softwareonderhoud"
+    ],
+    "profile": "personen/sarah-boyce.html",
+    "markdown": "personen/sarah-boyce.md",
+    "portrait": "portretten/sarah-boyce.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Django Fellow",
+      "Djangonaut Space"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Boyce is softwareontwikkelaar en developer advocate die in 2024 werd aangesteld als Django Fellow.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als Fellow ondersteunt zij het dagelijkse onderhoud van Django. Zij is ook betrokken bij het mentorprogramma Djangonaut Space.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een veelgebruikt webframework heeft doorlopend aandacht nodig voor bugs, reviews en de begeleiding van mensen die het willen verbeteren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "djangoproject.com, Sarah Boyce",
+        "url": "https://www.djangoproject.com/weblog/2024/mar/22/welcome-our-new-fellow-sarah-boyce/"
+      },
+      {
+        "id": "image",
+        "label": "djangonaut.space — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://djangonaut.space/comms/2024/10/13/djangonauts-take-flight-welcome-to-session-3/"
+      }
+    ]
+  },
+  {
+    "id": "lisa-roach",
+    "name": "Lisa Roach",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Testen",
+      "Softwareonderhoud"
+    ],
+    "profile": "personen/lisa-roach.html",
+    "markdown": "personen/lisa-roach.md",
+    "portrait": "portretten/lisa-roach.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "CPython",
+      "unittest.mock"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Roach werd in september 2018 verwelkomd als core developer van Python.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij werkte aan AsyncMock, toegevoegd in Python 3.8, waarmee asynchrone functies tijdens het testen kunnen worden nagebootst.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Testgereedschap helpt programmeurs verschillende onderdelen van software afzonderlijk te controleren, ook bij programma's die taken gelijktijdig uitvoeren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "mail.python.org, Lisa Roach",
+        "url": "https://mail.python.org/pipermail/python-committers/2018-September/006073.html"
+      },
+      {
+        "id": "extra",
+        "label": "CPython issue 26467: AsyncMock",
+        "url": "https://bugs.python.org/issue26467"
+      },
+      {
+        "id": "image",
+        "label": "pycon-archive.python.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://pycon-archive.python.org/2018/speaker/profile/824/"
+      }
+    ]
+  },
+  {
+    "id": "natalia-bidart",
+    "name": "Natalia Bidart",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Webontwikkeling",
+      "Softwareonderhoud"
+    ],
+    "profile": "personen/natalia-bidart.html",
+    "markdown": "personen/natalia-bidart.md",
+    "portrait": "portretten/natalia-bidart.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Django Fellow"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Bidart is een Python- en Django-ontwikkelaar die in 2023 tot Django Fellow werd benoemd.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "De positie ondersteunt het structurele onderhoud van Django, waaronder het beoordelen van wijzigingen, onderzoek naar gemelde fouten en kwaliteitsbewaking.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Betaald, consistent onderhoud zorgt ervoor dat een open webframework niet alleen nieuwe functies krijgt, maar ook bruikbaar en betrouwbaar blijft.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "djangoproject.com, Natalia Bidart",
+        "url": "https://www.djangoproject.com/weblog/2023/mar/31/welcome-our-new-fellow-natalia-bidart/"
+      },
+      {
+        "id": "image",
+        "label": "DjangoCon US 2024, geïdentificeerd gestileerd sprekersbeeld; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://2024.djangocon.us/talks/keynote-wednesday/"
+      }
+    ]
+  },
+  {
+    "id": "cheuk-ting-ho",
+    "name": "Cheuk Ting Ho",
+    "wikidata": null,
+    "contribution_type": "Digitale geletterdheid en inclusie",
+    "fields": [
+      "Python",
+      "Datawetenschap",
+      "Onderwijs"
+    ],
+    "profile": "personen/cheuk-ting-ho.html",
+    "markdown": "personen/cheuk-ting-ho.md",
+    "portrait": "portretten/cheuk-ting-ho.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "PyData",
+      "PyCon",
+      "DataKind"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ho is datawetenschapper die technische kennis deelt via gemeenschapsactiviteiten en conferenties.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar PyCon-profiel uit 2019 beschrijft workshops over AI en deep learning, programmeersprints en vrijwilligerswerk bij DataKind.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Praktijkgerichte workshops verbinden datawetenschap met maatschappelijke vragen en geven starters de gelegenheid om aan concrete open-sourceproblemen te werken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "pycon.de, Cheuk Ting Ho",
+        "url": "https://pycon.de/archive/2019/speakers/8EGVC9/"
+      },
+      {
+        "id": "image",
+        "label": "PyCon DE, sprekersportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://pycon.de/archive/2019/speakers/8EGVC9/"
+      }
+    ]
+  },
+  {
+    "id": "audrey-m-roy-greenfeld",
+    "name": "Audrey M. Roy Greenfeld",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Softwareontwikkeling",
+      "Automatisering"
+    ],
+    "profile": "personen/audrey-m-roy-greenfeld.html",
+    "markdown": "personen/audrey-m-roy-greenfeld.md",
+    "portrait": "portretten/audrey-m-roy-greenfeld.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Cookiecutter"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Roy Greenfeld is de oorspronkelijke maker van het open-sourceproject Cookiecutter.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met dit commandoregelgereedschap kunnen gebruikers een project aanmaken op basis van een herbruikbare map- en bestandssjabloon. Daarna kunnen ze de gegenereerde structuur aanpassen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een goed sjabloon helpt teams consistente projecten opzetten, zodat meer tijd overblijft voor de inhoud van de software.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "github.com, Audrey M. Roy Greenfeld",
+        "url": "https://github.com/cookiecutter/cookiecutter"
+      },
+      {
+        "id": "image",
+        "label": "us.pycon.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://us.pycon.org/2013/speaker/profile/76/"
+      }
+    ]
+  },
+  {
+    "id": "ewa-jodlowska",
+    "name": "Ewa Jodlowska",
+    "wikidata": null,
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Python",
+      "Digitale infrastructuur",
+      "Gemeenschappen"
+    ],
+    "profile": "personen/ewa-jodlowska.html",
+    "markdown": "personen/ewa-jodlowska.md",
+    "portrait": "portretten/ewa-jodlowska.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Python Software Foundation"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Jodlowska werkte meer dan tien jaar aan de organisatie van de Python Software Foundation. Haar bijdrage werd in 2024 erkend met een Distinguished Service Award.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij hielp de stichting ontwikkelen van een vrijwilligersorganisatie naar een professionele organisatie met personeel en financiële middelen om ontwikkelaars en lokale initiatieven te ondersteunen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Open software heeft ook organisatorische infrastructuur nodig: mensen die financiering, projecten en samenwerking duurzaam mogelijk maken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "python.org, Ewa Jodlowska",
+        "url": "https://www.python.org/psf/records/board/minutes/2024-12-11/"
+      },
+      {
+        "id": "image",
+        "label": "Opensource.com, auteursportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://dev.opensource.com/users/ejodlowska"
+      }
+    ]
+  },
+  {
+    "id": "hannah-aizenman",
+    "name": "Hannah Aizenman",
+    "wikidata": null,
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Python",
+      "Datavisualisatie",
+      "Gemeenschappen"
+    ],
+    "profile": "personen/hannah-aizenman.html",
+    "markdown": "personen/hannah-aizenman.md",
+    "portrait": "portretten/hannah-aizenman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Matplotlib"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Aizenman is actief binnen Matplotlib, de open Python-bibliotheek voor grafieken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "De officiële projectorganisatie noemt haar als community manager en lid van de gedragscodesubcommissie. Zij helpt de ontwikkelaarsgemeenschap functioneren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Goed toegankelijke wetenschappelijke visualisatie vraagt niet alleen grafische software, maar ook een gemeenschap die gebruikers en bijdragers ondersteunt.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "matplotlib.org, Hannah Aizenman",
+        "url": "https://matplotlib.org/governance/people.html"
+      },
+      {
+        "id": "image",
+        "label": "Werkillustratie van Matplotlib-grafieken, geen geverifieerd portret gebruikt; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://matplotlib.org/governance/people.html"
+      }
+    ]
+  },
+  {
+    "id": "cheryl-sabella",
+    "name": "Cheryl Sabella",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan computing, data of digitale technologie",
+    "fields": [
+      "Python",
+      "Documentatie",
+      "Softwareonderhoud"
+    ],
+    "profile": "personen/cheryl-sabella.html",
+    "markdown": "personen/cheryl-sabella.md",
+    "portrait": "portretten/cheryl-sabella.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "CPython"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Sabella heeft bijgedragen aan de standaardimplementatie van Python. Haar werkzaamheden werden tijdens de voordracht tot core developer in 2019 uitvoerig besproken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij bracht verbeteringen aan in IDLE, de ontwikkelomgeving die bij Python wordt geleverd, en hielp onderhouders gemelde problemen te onderzoeken en te beoordelen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zorgvuldige documentatie en het oplossen van kleine fouten zijn essentieel voor een programmeertaal die door miljoenen mensen kan worden gebruikt.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "discuss.python.org, Cheryl Sabella",
+        "url": "https://discuss.python.org/t/vote-to-promote-cheryl-sabella-as-a-core-developer/862"
+      },
+      {
+        "id": "image",
+        "label": "Werkillustratie van Python-codeonderhoud en documentatie, geen geverifieerd portret gebruikt; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://discuss.python.org/t/vote-to-promote-cheryl-sabella-as-a-core-developer/862"
+      }
+    ]
+  },
+  {
+    "id": "christine-darden",
+    "name": "Christine Darden",
+    "wikidata": "Q16105897",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Wiskunde",
+      "Luchtvaart",
+      "Wetenschappelijk rekenen"
+    ],
+    "profile": "personen/christine-darden.html",
+    "markdown": "personen/christine-darden.md",
+    "portrait": "portretten/christine-darden.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "NASA Langley",
+      "Supersonische aerodynamica"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Darden begon in 1967 als menselijke rekenaar bij NASA Langley, waar zij al kennis van programmeren kon toepassen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij maakte de overstap naar onderzoek aan supersonische aerodynamica en behaalde een doctoraat in engineering. Haar werk koppelde wiskundige modellen en luchtvaartonderzoek.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Darden laat zien hoe rekenwerk een toegang tot technisch onderzoek kan zijn, en waarom erkenning van de mensen achter die berekeningen belangrijk is.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Fig. 0.1 (PDF p. 1), intro noot 2 (p. 9).[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Christine Darden — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.nasa.gov/history/langleys-computers-1935-1970/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16105897 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16105897"
+      },
+      {
+        "id": "image",
+        "label": "NASA, publiek domein — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Christine_Darden_(cropped).jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Fig. 0.1 (PDF p. 1), intro noot 2 (p. 9)",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "timnit-gebru",
+    "name": "Timnit Gebru",
+    "wikidata": "Q59753117",
+    "contribution_type": "Directe bijdrage aan AI en algoritmische rechtvaardigheid",
+    "fields": [
+      "AI",
+      "Computer vision",
+      "Algoritmische rechtvaardigheid"
+    ],
+    "profile": "personen/timnit-gebru.html",
+    "markdown": "personen/timnit-gebru.md",
+    "portrait": "portretten/timnit-gebru.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)",
+      "AI ethicist (Q123574267)",
+      "elektrotechnisch ingenieur (Q1326886)"
+    ],
+    "works": [
+      "Gender Shades"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Gebru is informaticus en onderzoeker naar maatschappelijke risico's van AI-systemen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Joy Buolamwini publiceerde zij in 2018 Gender Shades, een studie waarin commerciële systemen voor automatische genderclassificatie op uiteenlopende groepen werden getest.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door prestaties per groep afzonderlijk te analyseren, kan een onderzoeker problemen ontdekken die in één gemiddeld nauwkeurigheidscijfer verborgen blijven.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: H1 n35 p. 20; H6 n58 p. 64; fig. 8.3 p. 8.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Timnit Gebru — oorspronkelijke project- of instellingsbron",
+        "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q59753117 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q59753117"
+      },
+      {
+        "id": "image",
+        "label": "Kimberly White / TechCrunch (CC BY 2.0) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Timnit_Gebru_crop.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: H1 n35 p. 20; H6 n58 p. 64; fig. 8.3 p. 8",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "inioluwa-deborah-raji",
+    "name": "Inioluwa Deborah Raji",
+    "wikidata": "Q97317434",
+    "contribution_type": "Directe bijdrage aan AI en algoritmische rechtvaardigheid",
+    "fields": [
+      "AI",
+      "Algoritmische audits",
+      "Modeldocumentatie"
+    ],
+    "profile": "personen/inioluwa-deborah-raji.html",
+    "markdown": "personen/inioluwa-deborah-raji.md",
+    "portrait": "portretten/inioluwa-deborah-raji.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "activist (Q15253558)"
+    ],
+    "works": [
+      "Model Cards for Model Reporting"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Raji is informaticus en onderzoeker naar de controleerbaarheid van algoritmische systemen.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij was mede-auteur van Model Cards for Model Reporting, waarin documentatie over het bedoelde gebruik en de gemeten prestaties van machinelearningmodellen wordt voorgesteld.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een modelkaart helpt gebruikers beoordelen of een AI-model geschikt is voor hun situatie en welke geconstateerde beperkingen relevant zijn.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Fig. 8.3 p. 8; conclusie p. 75.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Mitchell et al., Model Cards for Model Reporting (2019)",
+        "url": "https://arxiv.org/abs/1810.03993"
+      },
+      {
+        "id": "extra",
+        "label": "Berkeley Law, gesprek over algoritmische audits",
+        "url": "https://www.law.berkeley.edu/research/bclt/bclt-legal-analysis/the-black-box-on-trial-algorithmic-decisions-due-process-and-the-right-to-contest/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q97317434 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q97317434"
+      },
+      {
+        "id": "image",
+        "label": "Rajiinio (CC BY-SA 4.0) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Deb_Raji.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Fig. 8.3 p. 8; conclusie p. 75",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "safiya-umoja-noble",
+    "name": "Safiya Umoja Noble",
+    "wikidata": "Q54856700",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Zoekmachines",
+      "Informatiewetenschap",
+      "Algoritmische rechtvaardigheid"
+    ],
+    "profile": "personen/safiya-umoja-noble.html",
+    "markdown": "personen/safiya-umoja-noble.md",
+    "portrait": "portretten/safiya-umoja-noble.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "socioloog (Q2306091)",
+      "academisch docent (Q1622272)",
+      "informaticus (Q82594)",
+      "informatiewetenschapper (Q1265807)"
+    ],
+    "works": [
+      "Algorithms of Oppression"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Noble is onderzoeker naar de relatie tussen informatiesystemen, commerciële belangen en racisme.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Algorithms of Oppression analyseert zij hoe zoekmachines maatschappelijke stereotypering kunnen reproduceren in de informatie die ze rangschikken en tonen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zoeken is niet neutraal: welke informatie bovenaan verschijnt wordt mede bepaald door ontwerpkeuzes en maatschappelijke omstandigheden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: H1 n28, p. 19.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Safiya Umoja Noble — oorspronkelijke project- of instellingsbron",
+        "url": "https://nyupress.org/9781479837243/algorithms-of-oppression/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q54856700 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q54856700"
+      },
+      {
+        "id": "image",
+        "label": "Wikimedia Commons (CC BY-SA 4.0; maker op bronpagina) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Safiyah_Noble_at_Essence_Festival_Global_Black_Economic_Forum_2025_5_(cropped).jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: H1 n28, p. 19",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ruha-benjamin",
+    "name": "Ruha Benjamin",
+    "wikidata": "Q28935115",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Technologie en samenleving",
+      "Antiracisme",
+      "STS"
+    ],
+    "profile": "personen/ruha-benjamin.html",
+    "markdown": "personen/ruha-benjamin.md",
+    "portrait": "portretten/ruha-benjamin.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "socioloog (Q2306091)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Race After Technology"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Benjamin is socioloog die onderzoekt hoe wetenschap en technologie verweven zijn met sociale instituties en raciale ongelijkheid.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Race After Technology beschrijft zij hoe geautomatiseerde systemen bestaande ongelijkheid kunnen voortzetten, ook wanneer zij als objectief of efficiënt worden gepresenteerd.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk geeft taal aan vragen die bij digitale systemen vaak onbesproken blijven: wie ontwerpt de technologie, voor wie werkt ze en wie ondervindt haar nadelen?[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Intro n31 p. 14; H2 n17 p. 29.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Ruha Benjamin — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.ruhabenjamin.com/race-after-technology"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q28935115 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q28935115"
+      },
+      {
+        "id": "image",
+        "label": "Data & Society Research Institute (CC BY 3.0) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Ruha_Benjamin,_Databite_124,_2019_(cropped).jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Intro n31 p. 14; H2 n17 p. 29",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "stephanie-dinkins",
+    "name": "Stephanie Dinkins",
+    "wikidata": "Q28869335",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "AI",
+      "Digitale kunst",
+      "Mondelinge geschiedenis"
+    ],
+    "profile": "personen/stephanie-dinkins.html",
+    "markdown": "personen/stephanie-dinkins.md",
+    "portrait": "portretten/stephanie-dinkins.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "kunstenaar (Q483501)",
+      "professor (Q121594)",
+      "fotograaf (Q33231)",
+      "mediakunstenaar (Q7016454)"
+    ],
+    "works": [
+      "Not the Only One"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Dinkins is kunstenaar die onderzoekt hoe kunstmatige intelligentie verbonden is met verhalen, identiteit en gemeenschappen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Not the Only One experimenteert zij met een AI die wordt gevoed door de verhalen van meerdere generaties van een zwarte Amerikaanse familie.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk toont een alternatief voor grootschalige onpersoonlijke datasets: gemeenschappen kunnen zelf meebepalen welke kennis in digitale systemen terechtkomt.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Fig. 0.3 p. 1; intro n41 p. 15.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Stephanie Dinkins — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.stephaniedinkins.com/ntoo.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q28869335 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q28869335"
+      },
+      {
+        "id": "image",
+        "label": "Jay Adams / Independent Curators International — oorspronkelijke beeldreferentie",
+        "url": "https://curatorsintl.org/collaborators/24176-stephanie-dinkins"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Fig. 0.3 p. 1; intro n41 p. 15",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mimi-onuoha",
+    "name": "Mimi Ọnụọha",
+    "wikidata": "Q86010342",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Digitale kunst",
+      "Data",
+      "Datakritiek"
+    ],
+    "profile": "personen/mimi-onuoha.html",
+    "markdown": "personen/mimi-onuoha.md",
+    "portrait": "portretten/mimi-onuoha.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "beeldend kunstenaar (Q3391743)",
+      "kunstenaar (Q483501)"
+    ],
+    "works": [
+      "The Library of Missing Datasets"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ọnụọha is kunstenaar die met data en digitale middelen onderzoekt wat mensen niet kunnen zien in bestaande datasystemen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "The Library of Missing Datasets verzamelt voorbeelden van gegevens die ontbreken, terwijl ze maatschappelijk betekenisvol zouden zijn.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Niet alleen de cijfers in een database verdienen aandacht. Ook de keuze om bepaalde informatie niet te verzamelen kan de manier waarop we de wereld begrijpen beïnvloeden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: H1 n48 p. 22.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Mimi Ọnụọha — oorspronkelijke project- of instellingsbron",
+        "url": "https://github.com/MimiOnuoha/missing-datasets"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q86010342 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q86010342"
+      },
+      {
+        "id": "image",
+        "label": "Princeton Humanities Council, geïdentificeerd portret — oorspronkelijke beeldreferentie",
+        "url": "https://humanities.princeton.edu/event/talk-and-film-screening-with-mimi-onuoha/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: H1 n48 p. 22",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "catherine-dignazio",
+    "name": "Catherine D’Ignazio",
+    "wikidata": "Q96083446",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Datawetenschap",
+      "Stedelijke data",
+      "Datavisualisatie"
+    ],
+    "profile": "personen/catherine-dignazio.html",
+    "markdown": "personen/catherine-dignazio.md",
+    "portrait": "portretten/catherine-dignazio.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "academisch docent (Q1622272)",
+      "informaticus (Q82594)",
+      "kunstenaar (Q483501)",
+      "ontwerper (Q5322166)"
+    ],
+    "works": [
+      "Data + Feminism Lab",
+      "Data Feminism"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "D’Ignazio is onderzoeker in stedelijke wetenschap en planning aan MIT en leidt het Data + Feminism Lab.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij verbindt dataverzameling en computationele methoden met onderzoek naar gender- en raciale rechtvaardigheid; met Lauren Klein schreef zij Data Feminism.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Datatechnieken worden een middel om niet alleen informatie te ordenen, maar ook de machtsverhoudingen rond die informatie bespreekbaar te maken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Auteur; fig. 1.2 p. 1; fig. 6.6 p. 7.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Catherine D’Ignazio — oorspronkelijke project- of instellingsbron",
+        "url": "https://act.mit.edu/about/people/catherine-dignazio/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q96083446 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q96083446"
+      },
+      {
+        "id": "image",
+        "label": "Berta Rosés / MIT ACT — oorspronkelijke beeldreferentie",
+        "url": "https://act.mit.edu/about/people/catherine-dignazio/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Auteur; fig. 1.2 p. 1; fig. 6.6 p. 7",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lauren-f-klein",
+    "name": "Lauren F. Klein",
+    "wikidata": "Q98502620",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Digitale geesteswetenschappen",
+      "Datavisualisatie",
+      "Datageschiedenis"
+    ],
+    "profile": "personen/lauren-f-klein.html",
+    "markdown": "personen/lauren-f-klein.md",
+    "portrait": "portretten/lauren-f-klein.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "anglicist (Q16308156)",
+      "academisch docent (Q1622272)",
+      "wetenschapper (Q901)",
+      "datawetenschapper (Q29169143)"
+    ],
+    "works": [
+      "Digital Humanities Lab",
+      "Data Feminism"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Klein is onderzoeker op het snijvlak van datawetenschap en geesteswetenschappen aan Emory University.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij leidt het Digital Humanities Lab en onderzoekt hoe computationele methoden en visualisatie historische en culturele vragen kunnen verhelderen. Met Catherine D’Ignazio schreef zij Data Feminism.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk verbindt technisch onderzoek met geschiedenis en interpretatie: data krijgen betekenis door de manier waarop ze ontstaan en worden gelezen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Auteur; fig. 3.3 p. 3; fig. 7.1 p. 7.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Lauren F. Klein — oorspronkelijke project- of instellingsbron",
+        "url": "https://lklein.com/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q98502620 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q98502620"
+      },
+      {
+        "id": "image",
+        "label": "Melissa Denae (CC BY-SA 4.0) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Lauren_F._Klein.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Auteur; fig. 3.3 p. 3; fig. 7.1 p. 7",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "margaret-mitchell",
+    "name": "Margaret Mitchell",
+    "wikidata": "Q50346871",
+    "contribution_type": "Directe bijdrage aan AI en algoritmische rechtvaardigheid",
+    "fields": [
+      "AI",
+      "Machine learning",
+      "Modeldocumentatie"
+    ],
+    "profile": "personen/margaret-mitchell.html",
+    "markdown": "personen/margaret-mitchell.md",
+    "portrait": "portretten/margaret-mitchell.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)",
+      "AI ethicist (Q123574267)"
+    ],
+    "works": [
+      "Model Cards for Model Reporting"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Mitchell is onderzoeker op het gebied van machine learning en verantwoord gebruik van AI. [^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij leidde het auteurswerk aan Model Cards for Model Reporting, een voorstel om modellen te vergezellen van documentatie over toepassingsgebied, evaluatie en beperkingen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Met dergelijke documentatie kunnen mensen beter beoordelen wanneer ze de uitkomst van een model moeten vertrouwen en wanneer nader onderzoek nodig is.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Fig. 0.3 p. 1; fig. 8.3 p. 8.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Mitchell et al., Model Cards for Model Reporting (2019)",
+        "url": "https://arxiv.org/abs/1810.03993"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q50346871 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q50346871"
+      },
+      {
+        "id": "image",
+        "label": "AI4LAM, Commons; licentieverificatie bronpagina niet volledig — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:MargaretMitchell2022.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Fig. 0.3 p. 1; fig. 8.3 p. 8",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "maria-salguero",
+    "name": "María Salguero",
+    "wikidata": "Q58226910",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Datajournalistiek",
+      "Cartografie",
+      "Digitale rechtvaardigheid"
+    ],
+    "profile": "personen/maria-salguero.html",
+    "markdown": "personen/maria-salguero.md",
+    "portrait": "portretten/maria-salguero.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "datawetenschapper (Q29169143)",
+      "activist (Q15253558)"
+    ],
+    "works": [
+      "Mapa de los Feminicidios en México"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Salguero is een Mexicaanse geofysicus en activist die haar kennis van gegevens en kaarten inzet voor onderzoek naar gendergerelateerd geweld.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij maakte een kaart die gevallen van feminicide documenteert op basis van nieuwsberichten en aanvullende bronnen. Het project werd een bron voor journalisten en maatschappelijk onderzoek.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door geografie met systematische documentatie te verbinden, maakt zij zichtbaar welke patronen in algemene statistieken verloren kunnen gaan. Dit materiaal is geschikt voor docentverdieping.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Fig. 1.5 p. 2; H1 n57 p. 23.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "María Salguero Bañuelos, Mapa de feminicidios en México (eigen artikel)",
+        "url": "https://tsj-tabasco.gob.mx/destacados/RevistaNexoJuridico/pdf/NJ49.pdf#page=14"
+      },
+      {
+        "id": "extra",
+        "label": "Fundación Carolina, interview met María Salguero",
+        "url": "https://www.fundacioncarolina.es/entrevista-a-maria-salguero/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q58226910 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q58226910"
+      },
+      {
+        "id": "image",
+        "label": "NotimexTV / Wikimedia Commons — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:María_Salguero.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Fig. 1.5 p. 2; H1 n57 p. 23",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
   }
 ]
