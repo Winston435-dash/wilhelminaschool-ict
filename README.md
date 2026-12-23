@@ -1,8 +1,8 @@
-# Wilhelminaschool | ICT-leerlijn
+# Cyberlab – Digitaal leerpakket
 
-**[🌐 Open de ICT-leswebsite](https://winston435-dash.github.io/wilhelminaschool-ict/)**
+**[🌐 Open het digitale leerpakket](https://winston435-dash.github.io/wilhelminaschool-ict/)**
 
-Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit naschoolse ICT-lessen in het najaar van 2026. De kern: leerlingen maken zelf digitale werelden vanuit hun eigen belangstelling. De lessen gebruiken gratis tools en bestaande schoolapparatuur. De standaardduur voor een les is circa 60 minuten; pas de lengte aan de groep aan. De lesplannen zijn daarop afgestemd.
+Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit naschoolse ICT-lessen op de Wilhelminaschool in het najaar van 2026. Het pakket is ook bedoeld voor gebruik in andere onderwijsomgevingen. De kern: leerlingen maken zelf digitale werelden vanuit hun eigen belangstelling. De lessen gebruiken gratis tools en bestaande schoolapparatuur. De standaardduur voor een les is circa 60 minuten; pas de lengte aan de groep aan. De lesplannen zijn daarop afgestemd.
 
 ![Visuele samenvatting van de vijf stappen](overdracht/Wilhelminaschool-ICT-leerlijn.png)
 
@@ -18,7 +18,7 @@ Dit is de volledige mappenstructuur. De kleuren helpen onderscheid te maken tuss
 
 ```mermaid
 flowchart TD
-  ROOT["wilhelminaschool-ict/<br/>Startpunt: README + AGENTS"]
+  ROOT["Cyberlab<br/>Startpunt: README + AGENTS"]
   ROOT --> L["lessen/<br/>Lesplannen en lesbestanden"]
   ROOT --> R["bronnen/<br/>Tools en vervolgideeën"]
   ROOT --> O["overdracht/<br/>Docentstart en visuele samenvatting"]
