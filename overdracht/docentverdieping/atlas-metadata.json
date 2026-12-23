@@ -5901,5 +5901,350 @@
     "year": 1997,
     "milestone": "RoboCup-wereldkampioen met CMUnited",
     "milestoneSource": "https://www.cs.cmu.edu/~mmv/papers/AIMag-cmunited97-submitted.pdf"
+  },
+  "Mariatta Wijaya": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Python",
+      "CPython",
+      "automatisering"
+    ],
+    "year": 2017,
+    "milestone": "CPython core team",
+    "milestoneSource": "https://pyfound.blogspot.com/2019/02/the-north-star-of-pycascades-core.html"
+  },
+  "Carol Willing": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Python",
+      "CPython",
+      "notebooks",
+      "governance"
+    ],
+    "year": 2017,
+    "milestone": "CPython core team",
+    "milestoneSource": "https://www.python.org/community/awards/frank-willison/"
+  },
+  "Jessica McKellar": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Twisted",
+      "OpenHatch"
+    ],
+    "year": 2015,
+    "milestone": "Frank Willison Award",
+    "milestoneSource": "https://www.python.org/community/awards/frank-willison/"
+  },
+  "Abigail Mesrenyame Dogbe": {
+    "roles": [
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Python Ghana",
+      "PyCon Africa"
+    ],
+    "year": 2020,
+    "milestone": "PSF Community Service Award",
+    "milestoneSource": "https://www.python.org/psf/records/board/minutes/2020-06-30/"
+  },
+  "Lynn Root": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "PyLadies",
+      "PSF"
+    ],
+    "year": 2013,
+    "milestone": "PSF-bestuurskandidaat en PyLadies SF",
+    "milestoneSource": "https://wiki.python.org/moin/PythonSoftwareFoundation/BoardCandidates2013"
+  },
+  "Alyssa Coghlan": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Python",
+      "CPython",
+      "pip",
+      "packaging"
+    ],
+    "year": 2014,
+    "milestone": "PEP 453 in Python 3.4",
+    "milestoneSource": "https://www.curiousefficiency.org/pages/about/"
+  },
+  "Joannah Nanjekye": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Python",
+      "CPython",
+      "garbage collection"
+    ],
+    "year": 2019,
+    "milestone": "CPython core team",
+    "milestoneSource": "https://www.cs.cmu.edu/~jnanjeky/service.html"
+  },
+  "Marlene Mhangami": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "ZimboPy",
+      "PyCon Africa"
+    ],
+    "year": 2019,
+    "milestone": "Eerste PyCon Africa",
+    "milestoneSource": "https://www.python.org/nominations/elections/2019-python-software-foundation-board/nominees/marlene-mhangami/"
+  },
+  "Ola Sitarska": {
+    "roles": [
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Django",
+      "onderwijs"
+    ],
+    "year": 2014,
+    "milestone": "Django Girls opgericht",
+    "milestoneSource": "https://www.djangoproject.com/foundation/prizes/"
+  },
+  "Ola Sendecka": {
+    "roles": [
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Django",
+      "onderwijs"
+    ],
+    "year": 2014,
+    "milestone": "Django Girls opgericht",
+    "milestoneSource": "https://www.djangoproject.com/foundation/prizes/"
+  },
+  "Naomi Ceder": {
+    "roles": [
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Trans*Code"
+    ],
+    "year": 2017,
+    "milestone": "PSF-bestuursvoorzitter",
+    "milestoneSource": "https://www.python.org/community/awards/psf-distinguished-awards/"
+  },
+  "Melissa Weber Mendonça": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Python",
+      "NumPy",
+      "SciPy",
+      "documentatie"
+    ],
+    "year": 2023,
+    "milestone": "NumPy/SciPy-onderhoud",
+    "milestoneSource": "https://numpy.org/teams/"
+  },
+  "Tania Allard": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Jupyter",
+      "PyLadies"
+    ],
+    "year": 2024,
+    "milestone": "PSF User Success Working Group",
+    "milestoneSource": "https://www.python.org/nominations/elections/2024-python-software-foundation-board/nominees/tania-allard/"
+  },
+  "Ines Montani": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "spaCy",
+      "NLP"
+    ],
+    "year": 2017,
+    "milestone": "spaCy 2.0 en Prodigy",
+    "milestoneSource": "https://explosion.ai/blog/year-in-review-2017"
+  },
+  "Inessa Pawson": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "NumPy",
+      "open science"
+    ],
+    "year": 2021,
+    "milestone": "NumPy Steering Council",
+    "milestoneSource": "https://www.pyopensci.org/blog/pyopensci-celebrates-inessa-pawson.html"
+  },
+  "Wuraola Oyewusi": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "pandas",
+      "taaltechnologie"
+    ],
+    "year": 2024,
+    "milestone": "AI-geletterdheid in Yorùbá",
+    "milestoneSource": "https://pandas.pydata.org/about/team.html"
+  },
+  "Sarah Abderemane": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Django",
+      "toegankelijkheid"
+    ],
+    "year": 2023,
+    "milestone": "Djangonaut Space",
+    "milestoneSource": "https://www.djangoproject.com/weblog/2023/dec/08/2023-malcolm-tredinnick-memorial-prize-awarded-to/"
+  },
+  "Sarah Boyce": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Django",
+      "onderhoud"
+    ],
+    "year": 2024,
+    "milestone": "Django Fellow",
+    "milestoneSource": "https://www.djangoproject.com/weblog/2024/mar/22/welcome-our-new-fellow-sarah-boyce/"
+  },
+  "Lisa Roach": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Python",
+      "CPython",
+      "unittest.mock"
+    ],
+    "year": 2018,
+    "milestone": "CPython core team",
+    "milestoneSource": "https://mail.python.org/pipermail/python-committers/2018-September/006073.html"
+  },
+  "Natalia Bidart": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Python",
+      "Django",
+      "kwaliteitsbeheer"
+    ],
+    "year": 2023,
+    "milestone": "Django Fellow",
+    "milestoneSource": "https://www.djangoproject.com/weblog/2023/mar/31/welcome-our-new-fellow-natalia-bidart/"
+  },
+  "Cheuk Ting Ho": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "pandas",
+      "scikit-learn",
+      "Humble Data"
+    ],
+    "year": 2019,
+    "milestone": "Python data science-bijdragen",
+    "milestoneSource": "https://pycon.de/archive/2019/speakers/8EGVC9/"
+  },
+  "Audrey M. Roy Greenfeld": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Cookiecutter",
+      "Django",
+      "PyLadies"
+    ],
+    "year": 2013,
+    "milestone": "Cookiecutter",
+    "milestoneSource": "https://github.com/cookiecutter/cookiecutter"
+  },
+  "Ewa Jodlowska": {
+    "roles": [
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "PSF",
+      "financiering",
+      "gemeenschapsinfrastructuur"
+    ],
+    "year": 2024,
+    "milestone": "PSF Distinguished Service Award toegekend",
+    "milestoneSource": "https://www.python.org/psf/records/board/minutes/2024-12-11/"
+  },
+  "Hannah Aizenman": {
+    "roles": [
+      "Engineering & informatica",
+      "Gemeenschap & activisme"
+    ],
+    "topics": [
+      "Python",
+      "Matplotlib",
+      "visualisatie"
+    ],
+    "year": 2016,
+    "milestone": "Matplotlib contributor",
+    "milestoneSource": "https://matplotlib.org/governance/people.html"
+  },
+  "Cheryl Sabella": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Python",
+      "CPython",
+      "documentatie",
+      "bugtriage"
+    ],
+    "year": 2019,
+    "milestone": "CPython core team",
+    "milestoneSource": "https://discuss.python.org/t/vote-to-promote-cheryl-sabella-as-a-core-developer/862"
   }
 }
