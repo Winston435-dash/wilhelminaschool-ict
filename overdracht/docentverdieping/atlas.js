@@ -57,7 +57,7 @@ function render(){
   const map=new Map();dated.forEach(p=>{if(!map.has(p.year))map.set(p.year,[]);map.get(p.year).push(p)});
   grid.innerHTML=[...map].map(([y,ps])=>'<div class="time-group"><div class="year-label">'+y+'</div><div class="time-cards">'+ps.map(p=>personCard(p,true)).join('')+'</div></div>').join('');return
  }
- if(view==='galerij'&&collectionFilter==='mannen'){intro.innerHTML='<p class="notice">Deze aparte collectie belicht 50 mannen die aantoonbaar bijdroegen aan computing, software, hardware, internet en AI. De bestaande vrouwenatlas blijft intact. <a href="mannen-computergeschiedenis-bronnen.md">Lees de bronnen</a>.</p>'}
+ if(view==='galerij'&&collectionFilter==='mannen'){intro.innerHTML='<p class="notice">Deze aparte collectie belicht 100 mannen die aantoonbaar bijdroegen aan computing, software, hardware, internet en AI. De bestaande vrouwenatlas blijft intact. <a href="mannen-computergeschiedenis-bronnen.md">Lees de bronnen</a>.</p>'}
  if(view==='galerij'&&collectionFilter==='python'){intro.innerHTML='<p class="notice">Python is meer dan een programmeertaal: deze 25 makers onderhouden de taal, bouwen data- en websoftware en maken deelname aan open source toegankelijker. <a href="python-bronnen.md">Lees de achtergrond en bronnen van deze collectie</a>.</p>'}
  if(view==='galerij'&&collectionFilter==='fundamenten'){intro.innerHTML='<p class="notice">Deze denkers bouwden de intellectuele infrastructuur voor feminisme en antiracisme waarop digitale onderzoekers en makers voortbouwen. Hun hier aangehaalde bijdrage is theoretisch of maatschappelijk, niet rechtstreeks digitaal. De afbakening geldt voor het beschreven werk, niet voor iemands volledige oeuvre.</p>'}
  if(view==='selectie'){

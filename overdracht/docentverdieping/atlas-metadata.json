@@ -6886,5 +6886,647 @@
     "year": 1995,
     "milestone": "Eerste Ruby-release",
     "milestoneSource": "https://2025.rubyworld-conf.org/guide-book/rwc2025-guide-book.pdf#page=5"
+  },
+  "Robert Noyce": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Silicium",
+      "geïntegreerde schakelingen"
+    ],
+    "year": 1959,
+    "milestone": "Monolithische geïntegreerde schakeling",
+    "milestoneSource": "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/"
+  },
+  "Jack Kilby": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Geïntegreerde schakelingen",
+      "chips"
+    ],
+    "year": 1958,
+    "milestone": "Werkende geïntegreerde schakeling",
+    "milestoneSource": "https://www.ti.com/en-us/about-ti/behind-chip/articles/from-idea-to-invention-the-origin-story-of-the-tiny-chip-that-changed-the-world"
+  },
+  "Donald Davies": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Pakketgeschakelde communicatie"
+    ],
+    "year": 1965,
+    "milestone": "Packet switching",
+    "milestoneSource": "https://www.npl.co.uk/about-us/history/timeline"
+  },
+  "Robert Cailliau": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "World Wide Web",
+      "hypertekst"
+    ],
+    "year": 1990,
+    "milestone": "Webvoorstel met Berners-Lee",
+    "milestoneSource": "https://home.cern/web30-30-year-anniversary-invention-changed-world/"
+  },
+  "John Kemeny": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "BASIC",
+      "onderwijs"
+    ],
+    "year": 1964,
+    "milestone": "BASIC en time sharing",
+    "milestoneSource": "https://www.dartmouth.edu/basicfifty/"
+  },
+  "Thomas E. Kurtz": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "BASIC",
+      "onderwijs"
+    ],
+    "year": 1964,
+    "milestone": "BASIC en time sharing",
+    "milestoneSource": "https://www.dartmouth.edu/basicfifty/"
+  },
+  "David Patterson": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "RISC",
+      "processorarchitectuur"
+    ],
+    "year": 1982,
+    "milestone": "Berkeley RISC-project",
+    "milestoneSource": "https://computerhistory.org/profile/david-patterson/"
+  },
+  "John Hennessy": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "RISC",
+      "MIPS"
+    ],
+    "year": 1981,
+    "milestone": "Stanford RISC-onderzoek",
+    "milestoneSource": "https://computerhistory.org/profile/john-hennessy/"
+  },
+  "Alan Kay": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Smalltalk",
+      "Dynabook"
+    ],
+    "year": 1972,
+    "milestone": "Smalltalk",
+    "milestoneSource": "https://computerhistory.org/blog/smalltalk-at-50/"
+  },
+  "John McCarthy": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Lisp",
+      "symbolische AI"
+    ],
+    "year": 1958,
+    "milestone": "Lisp",
+    "milestoneSource": "https://computerhistory.org/profile/john-mccarthy/"
+  },
+  "Steve Furber": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "ARM",
+      "RISC",
+      "BBC Micro"
+    ],
+    "year": 1985,
+    "milestone": "ARM-processor",
+    "milestoneSource": "https://computerhistory.org/profile/steve-furber/"
+  },
+  "John Warnock": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "PostScript",
+      "digitale publicatie",
+      "PDF"
+    ],
+    "year": 1985,
+    "milestone": "PostScript en desktop publishing",
+    "milestoneSource": "https://computerhistory.org/profile/john-warnock/"
+  },
+  "Charles Geschke": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Adobe",
+      "digitale publicatie"
+    ],
+    "year": 1985,
+    "milestone": "PostScript en desktop publishing",
+    "milestoneSource": "https://computerhistory.org/profile/charles-m-geschke/"
+  },
+  "Michael Stonebraker": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "INGRES",
+      "POSTGRES"
+    ],
+    "year": 1992,
+    "milestone": "ACM Software Award voor INGRES",
+    "milestoneSource": "https://computerhistory.org/profile/michael-stonebraker/"
+  },
+  "Donald D. Chamberlin": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "SQL",
+      "relationele databases"
+    ],
+    "year": 1974,
+    "milestone": "SEQUEL gepubliceerd",
+    "milestoneSource": "https://research.ibm.com/publications/sequel-a-struciured-english-query-language"
+  },
+  "Raymond F. Boyce": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "SQL",
+      "normalisatie"
+    ],
+    "year": 1974,
+    "milestone": "SEQUEL gepubliceerd",
+    "milestoneSource": "https://research.ibm.com/publications/sequel-a-struciured-english-query-language"
+  },
+  "Seymour Papert": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Logo",
+      "constructionisme"
+    ],
+    "year": 1967,
+    "milestone": "Logo",
+    "milestoneSource": "https://el.media.mit.edu/logo-foundation/what_is_logo/history.html"
+  },
+  "Marvin Minsky": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Neurale netwerken",
+      "robotica"
+    ],
+    "year": 1959,
+    "milestone": "MIT AI Lab",
+    "milestoneSource": "https://computerhistory.org/profile/marvin-minsky/"
+  },
+  "Geoffrey Hinton": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Neurale netwerken",
+      "deep learning"
+    ],
+    "year": 1986,
+    "milestone": "Backpropagation-onderzoek",
+    "milestoneSource": "https://www.cs.toronto.edu/~hinton/absps/cogsci14.pdf"
+  },
+  "Yann LeCun": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Convolutionele netwerken",
+      "beeldherkenning"
+    ],
+    "year": 1998,
+    "milestone": "LeNet-5 beschreven",
+    "milestoneSource": "https://cs.nyu.edu/~yann/2010f-G22-2565-001/diglib/lecun-98.pdf"
+  },
+  "Yoshua Bengio": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Taalmodellen",
+      "woordrepresentaties"
+    ],
+    "year": 2003,
+    "milestone": "Neuraal probabilistisch taalmodel",
+    "milestoneSource": "https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf"
+  },
+  "Judea Pearl": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Kansredenering",
+      "causaliteit"
+    ],
+    "year": 2011,
+    "milestone": "Turing Award",
+    "milestoneSource": "https://samueli.ucla.edu/judea-pearl-wins-acm-turing-award-for-contributions-that-transformed-artificial-intelligence/"
+  },
+  "Lotfi A. Zadeh": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Fuzzy logic",
+      "patroonherkenning"
+    ],
+    "year": 1965,
+    "milestone": "Fuzzy Sets",
+    "milestoneSource": "https://people.eecs.berkeley.edu/~pister/publications/FamousPapers/Zadeh65FuzzySets.pdf"
+  },
+  "Vladimir Vapnik": {
+    "roles": [
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Machine learning",
+      "SVM"
+    ],
+    "year": 1995,
+    "milestone": "Support-Vector Networks",
+    "milestoneSource": "https://link.springer.com/content/pdf/10.1007/BF00994018.pdf"
+  },
+  "Kunihiko Fukushima": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Neurale netwerken",
+      "patroonherkenning"
+    ],
+    "year": 1980,
+    "milestone": "Neocognitron",
+    "milestoneSource": "https://doi.org/10.1007/BF00344251"
+  },
+  "Takeo Kanade": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Computer vision",
+      "3D-reconstructie"
+    ],
+    "year": 1981,
+    "milestone": "Driedimensionale vorm uit één beeld",
+    "milestoneSource": "https://publications.ri.cmu.edu/recovery-of-the-three-dimensional-shape-of-an-object-from-a-single-view"
+  },
+  "Edwin Catmull": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "3D-animatie",
+      "rendering"
+    ],
+    "year": 1972,
+    "milestone": "Computeranimatie van een hand",
+    "milestoneSource": "https://computerhistory.org/exhibits/technology-art/"
+  },
+  "Dan Ingalls": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Smalltalk",
+      "bytecode",
+      "graphics"
+    ],
+    "year": 1976,
+    "milestone": "Smalltalk virtuele machine",
+    "milestoneSource": "https://computerhistory.org/profile/dan-ingalls/"
+  },
+  "Jim Clark": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Graphics",
+      "grafische chips"
+    ],
+    "year": 1981,
+    "milestone": "Geometry Engine",
+    "milestoneSource": "https://computerhistory.org/wp-content/uploads/2023/09/2023-annual-report-hr-final.pdf#page=9"
+  },
+  "José Luís Encarnação": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Grafische standaarden",
+      "GKS"
+    ],
+    "year": 1986,
+    "milestone": "Fraunhofer-groep voor computergraphics",
+    "milestoneSource": "https://gi.de/fileadmin/GI/Hauptseite/Ueber_uns/Historie/Programmheft-INFORMATIK1986-2.pdf#page=52"
+  },
+  "Boubakar Barry": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "WACREN",
+      "onderzoeksnetwerken"
+    ],
+    "year": 2006,
+    "milestone": "Afrikaanse universitaire netwerken",
+    "milestoneSource": "https://connect.geant.org/wp-content/uploads/2019/07/CONNECT14.pdf#page=23"
+  },
+  "Herman Chinery-Hesse": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Lokale software",
+      "Ghana"
+    ],
+    "year": 1991,
+    "milestone": "SOFT Company opgericht",
+    "milestoneSource": "https://documents1.worldbank.org/curated/en/786681468336610813/pdf/800870WP0Infor00Box379796B00PUBLIC0.pdf#page=10"
+  },
+  "Jean Hoerni": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Halfgeleiders",
+      "silicium"
+    ],
+    "year": 1959,
+    "milestone": "Planair productieproces",
+    "milestoneSource": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+  },
+  "Carver Mead": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "VLSI",
+      "chipontwerp"
+    ],
+    "year": 1980,
+    "milestone": "Introduction to VLSI Systems",
+    "milestoneSource": "https://www.computerhistory.org/revolution/digital-logic/12/287/1613"
+  },
+  "Steve Wozniak": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Persoonlijke computers",
+      "Apple"
+    ],
+    "year": 1976,
+    "milestone": "Apple I",
+    "milestoneSource": "https://computerhistory.org/profile/steve-wozniak-honorary-council/"
+  },
+  "Louis Pouzin": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Datagrammen",
+      "internet"
+    ],
+    "year": 1973,
+    "milestone": "CYCLADES-demonstratie",
+    "milestoneSource": "https://interstices.info/louis-pouzin-la-tete-dans-les-reseaux/"
+  },
+  "Jon Postel": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "TCP/IP",
+      "RFC",
+      "IANA"
+    ],
+    "year": 1981,
+    "milestone": "RFC 793 TCP",
+    "milestoneSource": "https://www.rfc-editor.org/info/rfc793/"
+  },
+  "Leonard Kleinrock": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Wachtrijtheorie",
+      "pakketnetwerken"
+    ],
+    "year": 1969,
+    "milestone": "Eerste ARPANET-verbinding",
+    "milestoneSource": "https://computerhistory.org/profile/leonard-kleinrock-2/"
+  },
+  "Lawrence Roberts": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "ARPANET",
+      "packet switching"
+    ],
+    "year": 1966,
+    "milestone": "Technisch architect ARPANET",
+    "milestoneSource": "https://computerhistory.org/profile/larry-roberts/"
+  },
+  "J. C. R. Licklider": {
+    "roles": [
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Interactief programmeren",
+      "netwerken"
+    ],
+    "year": 1962,
+    "milestone": "ARPA-computeronderzoek",
+    "milestoneSource": "https://www.computerhistory.org/internethistory/1960s/"
+  },
+  "Theodor Holm 'Ted' Nelson": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Hypertekst",
+      "Xanadu"
+    ],
+    "year": 1965,
+    "milestone": "Hypertext als term gepubliceerd",
+    "milestoneSource": "https://archive.computerhistory.org/resources/access/text/2024/05/102734476-05-0007-acc.pdf#page=81"
+  },
+  "Luiz André Barroso": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Datacenters",
+      "energie-efficiëntie"
+    ],
+    "year": 2009,
+    "milestone": "The Datacenter as a Computer",
+    "milestoneSource": "https://research.google/pubs/the-datacenter-as-a-computer-an-introduction-to-the-design-of-warehouse-scale-machines/"
+  },
+  "Imre Simon": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Automaten",
+      "formele talen"
+    ],
+    "year": 1975,
+    "milestone": "Piecewise testable events",
+    "milestoneSource": "https://www.ime.usp.br/~is/Simon/Publicacoes.html"
+  },
+  "José García Santesmases": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Analoge computers",
+      "Spanje"
+    ],
+    "year": 1954,
+    "milestone": "Elektronische differentiaalanalysator",
+    "milestoneSource": "https://www.ucm.es/cultura//museo-de-informatica-garcia-santesmases-migs"
+  },
+  "Sam Pitroda": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "Digitale schakeling",
+      "India"
+    ],
+    "year": 1984,
+    "milestone": "C-DOT en digitale telefooncentrales",
+    "milestoneSource": "https://www.cdot.in/cdotweb/web/view_timeline.php?lang=en"
+  },
+  "Silvio Micali": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Zero-knowledge proofs",
+      "privacy"
+    ],
+    "year": 1985,
+    "milestone": "Zero-knowledge-onderzoek",
+    "milestoneSource": "https://ocw-preview.odl.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/pages/readings/"
+  },
+  "Whitfield Diffie": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Publieke-sleutelcryptografie"
+    ],
+    "year": 1976,
+    "milestone": "New Directions in Cryptography",
+    "milestoneSource": "https://computerhistory.org/profile/whitfield-diffie/"
+  },
+  "Martin Hellman": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap"
+    ],
+    "topics": [
+      "Publieke-sleutelcryptografie"
+    ],
+    "year": 1976,
+    "milestone": "New Directions in Cryptography",
+    "milestoneSource": "https://computerhistory.org/profile/martin-hellman/"
+  },
+  "Ashok Jhunjhunwala": {
+    "roles": [
+      "Engineering & informatica"
+    ],
+    "topics": [
+      "corDECT",
+      "lokale netwerken",
+      "India"
+    ],
+    "year": 1998,
+    "milestone": "Bhatnagarprijs voor draadloze toegang",
+    "milestoneSource": "https://ssbprize.gov.in/content/Detail.aspx?AID=489"
+  },
+  "Avi Wigderson": {
+    "roles": [
+      "Engineering & informatica",
+      "Onderzoek & wetenschap",
+      "Data, statistiek & cartografie"
+    ],
+    "topics": [
+      "Complexiteit",
+      "willekeur",
+      "parallelle algoritmen"
+    ],
+    "year": 2023,
+    "milestone": "Turing Award",
+    "milestoneSource": "https://www.ias.edu/news/avi-wigderson-2023-acm-am-turing-award"
   }
 }
