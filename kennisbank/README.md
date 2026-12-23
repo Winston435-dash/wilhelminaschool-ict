@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **53 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **103 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -82,3 +82,58 @@ Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De ke
 - [Rieko Kodama](personen/rieko-kodama.md) — Q7333106
 
 De reeks bevat 49 geverifieerde Wikidata-identiteiten en één profiel (Victoria Bajar) met geverifieerde primaire bron maar nog geen bevestigde QID. Wikidata is geen autoriteit voor alle biografische details; onzekere/tegenstrijdige data zijn niet overgenomen.
+
+## Reeks 2 — 50 historische vrouwen in computing
+
+- [Susan Estrada](personen/susan-estrada.md) — Q18246768
+- [Deborah Estrin](personen/deborah-estrin.md) — Q7526
+- [Lisa Su](personen/lisa-su.md) — Q18207172
+- [Dorcas Muthoni](personen/dorcas-muthoni.md) — Q5297566
+- [Ida Rhodes](personen/ida-rhodes.md) — Q5987187
+- [Liane Margarida Rockenbach Tarouco](personen/liane-margarida-rockenbach-tarouco.md) — Q27267650
+- [Elise Gerich](personen/elise-gerich.md) — Q120890796
+- [Yolanda Gil](personen/yolanda-gil.md) — Q52353442
+- [Anne-Marie Eklund Löwinder](personen/anne-marie-eklund-lowinder.md) — Q4946105
+- [Clarisse Sieckenius de Souza](personen/clarisse-sieckenius-de-souza.md) — Q19664303
+- [Julia Lawall](personen/julia-lawall.md) — Q102267545
+- [Alyssa Rosenzweig](personen/alyssa-rosenzweig.md) — Q107548319
+- [Valerie Aurora](personen/valerie-aurora.md) — Q7536
+- [Corinna Cortes](personen/corinna-cortes.md) — Q92916
+- [Lea Verou](personen/lea-verou.md) — Q18638030
+- [Mary Kenneth Keller](personen/mary-kenneth-keller.md) — Q11752
+- [Rediet Abebe](personen/rediet-abebe.md) — Q70252275
+- [Abeba Birhane](personen/abeba-birhane.md) — Q105834628
+- [Éva Tardos](personen/eva-tardos.md) — Q15030
+- [Ellen Ochoa](personen/ellen-ochoa.md) — Q49269
+- [Raquel Urtasun](personen/raquel-urtasun.md) — Q30325390
+- [Telle Whitney](personen/telle-whitney.md) — Q16482
+- [Susan Kare](personen/susan-kare.md) — Q48971
+- [Lisa Gelobter](personen/lisa-gelobter.md) — Q57598631
+- [Mary Lou Jepsen](personen/mary-lou-jepsen.md) — Q41638
+- [Cynthia Breazeal](personen/cynthia-breazeal.md) — Q21585
+- [Katherine Yelick](personen/katherine-yelick.md) — Q16887152
+- [Nadia Magnenat-Thalmann](personen/nadia-magnenat-thalmann.md) — Q3334877
+- [Cynthia Dwork](personen/cynthia-dwork.md) — Q11580
+- [Ruzena Bajcsy](personen/ruzena-bajcsy.md) — Q10959
+- [Daphne Koller](personen/daphne-koller.md) — Q11755
+- [Rebecca Ann Heineman](personen/rebecca-ann-heineman.md) — Q7301768
+- [Margo Seltzer](personen/margo-seltzer.md) — Q14237
+- [Nancy Lynch](personen/nancy-lynch.md) — Q11779
+- [Anita Borg](personen/anita-borg.md) — Q11483
+- [Xia Peisu](personen/xia-peisu.md) — Q9124430
+- [Joan Clarke](personen/joan-clarke.md) — Q15990084
+- [Kavita Bala](personen/kavita-bala.md) — Q70128126
+- [Radhia Cousot](personen/radhia-cousot.md) — Q16930398
+- [Rumman Chowdhury](personen/rumman-chowdhury.md) — Q41241224
+- [Sally Floyd](personen/sally-floyd.md) — Q7541
+- [Mary Coombs](personen/mary-coombs.md) — Q23884035
+- [Dina St Johnston](personen/dina-st-johnston.md) — Q16017926
+- [Elsie Shutt](personen/elsie-shutt.md) — Q28957211
+- [Edith Ranzini](personen/edith-ranzini.md) — Q62082376
+- [Mary Shaw](personen/mary-shaw.md) — Q14241
+- [Hui Huang](personen/hui-huang.md) — Q102415595
+- [Claudia Bauzer Medeiros](personen/claudia-bauzer-medeiros.md) — Q58476528
+- [Gertrude Blanch](personen/gertrude-blanch.md) — Q5553285
+- [Manuela Veloso](personen/manuela-veloso.md) — Q16118
+
+Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata zijn niet als volledige biografische verificatie opgevat.
