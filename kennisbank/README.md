@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **253 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **303 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -302,3 +302,58 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [Samantha Shorey](personen/samantha-shorey.md) — Q104982842
 
 37 bevestigde Wikidata-koppelingen; 13 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Zesde uitbreidingsreeks — data, participatie en historische context
+
+- [Tamika Lewis](personen/tamika-lewis.md) — Wikidata nog niet bevestigd
+- [Morgan Currie](personen/morgan-currie.md) — Q130967288
+- [Britt S. Paris](personen/britt-s-paris.md) — Q140132768
+- [Janet Vertesi](personen/janet-vertesi.md) — Q117270057
+- [Rebecca E. Grinter](personen/rebecca-e-grinter.md) — Q11620
+- [Molly Farrell](personen/molly-farrell.md) — Wikidata nog niet bevestigd
+- [Astra Taylor](personen/astra-taylor.md) — Q4811169
+- [Amanda Montañez](personen/amanda-montanez.md) — Wikidata nog niet bevestigd
+- [Rebecca Furst-Nichols](personen/rebecca-furst-nichols.md) — Wikidata nog niet bevestigd
+- [Jennifer Pierre](personen/jennifer-pierre.md) — Q116163799
+- [Jennifer C. Nash](personen/jennifer-c-nash.md) — Q105063582
+- [Vivian M. May](personen/vivian-m-may.md) — Wikidata nog niet bevestigd
+- [Anna Julia Cooper](personen/anna-julia-cooper.md) — Q977118
+- [P. Gabrielle Foreman](personen/p-gabrielle-foreman.md) — Q114630042
+- [Shoshana Magnet](personen/shoshana-magnet.md) — Q112454559
+- [Tara Rodgers](personen/tara-rodgers.md) — Q17511774
+- [Alexis Hope](personen/alexis-hope.md) — Q63848013
+- [Heather Ford](personen/heather-ford.md) — Q5693836
+- [Rita Raley](personen/rita-raley.md) — Q124661900
+- [Thavolia Glymph](personen/thavolia-glymph.md) — Q48816494
+- [Jennifer L. Morgan](personen/jennifer-l-morgan.md) — Q123859736
+- [M. NourbeSe Philip](personen/m-nourbese-philip.md) — Q15491880
+- [Chandra Talpade Mohanty](personen/chandra-talpade-mohanty.md) — Q1086920
+- [Ana María León](personen/ana-maria-leon.md) — Q130630177
+- [Erum Salam](personen/erum-salam.md) — Wikidata nog niet bevestigd
+- [Aldana Vales](personen/aldana-vales.md) — Wikidata nog niet bevestigd
+- [Kaki King](personen/kaki-king.md) — Q445648
+- [Rebecca (Bex) Michelson](personen/rebecca-bex-michelson.md) — Wikidata nog niet bevestigd
+- [Stephanie M. H. Camp](personen/stephanie-m-h-camp.md) — Q18205777
+- [Tara Mulqueen](personen/tara-mulqueen.md) — Wikidata nog niet bevestigd
+- [Carrie Dyck](personen/carrie-dyck.md) — Wikidata nog niet bevestigd
+- [Marianne Mithun](personen/marianne-mithun.md) — Q4296902
+- [Mignon Duffy](personen/mignon-duffy.md) — Wikidata nog niet bevestigd
+- [Kate Krontiris](personen/kate-krontiris.md) — Wikidata nog niet bevestigd
+- [Amy B. Wisniewski](personen/amy-b-wisniewski.md) — Wikidata nog niet bevestigd
+- [Claire Cohen](personen/claire-cohen.md) — Wikidata nog niet bevestigd
+- [Marianne Maeckelbergh](personen/marianne-maeckelbergh.md) — Wikidata nog niet bevestigd
+- [Katherine Gibson](personen/katherine-gibson.md) — Q100155313
+- [Julie Graham](personen/julie-graham.md) — Wikidata nog niet bevestigd
+- [Jenny Cameron](personen/jenny-cameron.md) — Wikidata nog niet bevestigd
+- [Kelly Dombroski](personen/kelly-dombroski.md) — Q109522998
+- [Eve M. Kahn](personen/eve-m-kahn.md) — Q125209604
+- [Mercedes D’Alessandro](personen/mercedes-dalessandro.md) — Q30099227
+- [Helen Remick](personen/helen-remick.md) — Wikidata nog niet bevestigd
+- [Catherine Hill](personen/catherine-hill.md) — Wikidata nog niet bevestigd
+- [Arlene Kaplan Daniels](personen/arlene-kaplan-daniels.md) — Q22443207
+- [Emily Bhargava](personen/emily-bhargava.md) — Wikidata nog niet bevestigd
+- [Amanda Hobbs](personen/amanda-hobbs.md) — Wikidata nog niet bevestigd
+- [Julia Schaumeier](personen/julia-schaumeier.md) — Wikidata nog niet bevestigd
+- [Coraline Ada Ehmke](personen/coraline-ada-ehmke.md) — Q24192535
+
+28 bevestigde Wikidata-koppelingen; 22 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
