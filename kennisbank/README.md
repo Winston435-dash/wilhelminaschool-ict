@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **553 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **603 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -632,3 +632,58 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [Manuel Blum](personen/manuel-blum.md) — Q92626
 
 46 bevestigde Wikidata-koppelingen; 4 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Twaalfde uitbreidingsreeks — hardware, internet en kunstmatige intelligentie
+
+- [Charles W. Bachman](personen/charles-w-bachman.md) — Q62894
+- [Paul Baran](personen/paul-baran.md) — Q92617
+- [Mark Shuttleworth](personen/mark-shuttleworth.md) — Q227030
+- [Yukihiro Matsumoto](personen/yukihiro-matsumoto.md) — Q92748
+- [Robert Noyce](personen/robert-noyce.md) — Q241735
+- [Jack Kilby](personen/jack-kilby.md) — Q182031
+- [Donald Davies](personen/donald-davies.md) — Q1240482
+- [Robert Cailliau](personen/robert-cailliau.md) — Q92749
+- [John Kemeny](personen/john-kemeny.md) — Q28900
+- [Thomas E. Kurtz](personen/thomas-e-kurtz.md) — Q1387801
+- [David Patterson](personen/david-patterson.md) — Q92851
+- [John Hennessy](personen/john-hennessy.md) — Q92854
+- [Alan Kay](personen/alan-kay.md) — Q92742
+- [John McCarthy](personen/john-mccarthy.md) — Q92739
+- [Steve Furber](personen/steve-furber.md) — Q92776
+- [John Warnock](personen/john-warnock.md) — Q1344392
+- [Charles Geschke](personen/charles-geschke.md) — Q2959209
+- [Michael Stonebraker](personen/michael-stonebraker.md) — Q92758
+- [Donald D. Chamberlin](personen/donald-d-chamberlin.md) — Q93071
+- [Raymond F. Boyce](personen/raymond-f-boyce.md) — Q93007
+- [Seymour Papert](personen/seymour-papert.md) — Q335027
+- [Marvin Minsky](personen/marvin-minsky.md) — Q204815
+- [Geoffrey Hinton](personen/geoffrey-hinton.md) — Q92894
+- [Yann LeCun](personen/yann-lecun.md) — Q3571662
+- [Yoshua Bengio](personen/yoshua-bengio.md) — Q3572699
+- [Judea Pearl](personen/judea-pearl.md) — Q92824
+- [Lotfi A. Zadeh](personen/lotfi-a-zadeh.md) — Q92767
+- [Vladimir Vapnik](personen/vladimir-vapnik.md) — Q983367
+- [Kunihiko Fukushima](personen/kunihiko-fukushima.md) — Q61904879
+- [Takeo Kanade](personen/takeo-kanade.md) — Q92675
+- [Edwin Catmull](personen/edwin-catmull.md) — Q93161
+- [Dan Ingalls](personen/dan-ingalls.md) — Q92772
+- [Jim Clark](personen/jim-clark.md) — Q1373397
+- [José Luís Encarnação](personen/jose-luis-encarnacao.md) — Q93096
+- [Boubakar Barry](personen/boubakar-barry.md) — Wikidata nog niet bevestigd
+- [Herman Chinery-Hesse](personen/herman-chinery-hesse.md) — Q16733622
+- [Jean Hoerni](personen/jean-hoerni.md) — Q952816
+- [Carver Mead](personen/carver-mead.md) — Q62910
+- [Steve Wozniak](personen/steve-wozniak.md) — Q483382
+- [Louis Pouzin](personen/louis-pouzin.md) — Q3083180
+- [Jon Postel](personen/jon-postel.md) — Q92623
+- [Leonard Kleinrock](personen/leonard-kleinrock.md) — Q32338
+- [Lawrence Roberts](personen/lawrence-roberts.md) — Q92935
+- [J. C. R. Licklider](personen/j-c-r-licklider.md) — Q92778
+- [Theodor Holm 'Ted' Nelson](personen/theodor-holm-ted-nelson.md) — Q62852
+- [Luiz André Barroso](personen/luiz-andre-barroso.md) — Q98278101
+- [Imre Simon](personen/imre-simon.md) — Q1791165
+- [José García Santesmases](personen/jose-garcia-santesmases.md) — Q5940029
+- [Sam Pitroda](personen/sam-pitroda.md) — Q3519761
+- [Silvio Micali](personen/silvio-micali.md) — Q93080
+
+49 bevestigde Wikidata-koppelingen; 1 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.

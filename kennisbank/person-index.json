@@ -32950,5 +32950,2784 @@
         "url": "https://www.cs.cmu.edu/pics/prospectivestudents/undergraduate/cos/13672CMUTxt.pdf#page=4"
       }
     ]
+  },
+  {
+    "id": "charles-w-bachman",
+    "name": "Charles W. Bachman",
+    "wikidata": "Q62894",
+    "contribution_type": "Databanken",
+    "fields": [
+      "databasebeheer",
+      "netwerkmodel",
+      "gegevensopslag"
+    ],
+    "profile": "personen/charles-w-bachman.html",
+    "markdown": "personen/charles-w-bachman.md",
+    "portrait": "portretten/charles-w-bachman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Integrated Data Store"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Charles W. Bachman was een Amerikaanse ingenieur en informaticus die computergebruik voor zakelijke gegevensverwerking hielp ontwikkelen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwikkelde Integrated Data Store (IDS), een vroeg databasebeheersysteem waarmee toepassingen gegevens gestructureerd konden opslaan en terugvinden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn werk verlegde de aandacht van losse gegevensbestanden naar het beheer van gedeelde, onderling verbonden gegevens.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Charles W. Bachman — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/press-releases/2015-fellows-honorees/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q62894 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q62894"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/charles-w-bachman/"
+      }
+    ]
+  },
+  {
+    "id": "paul-baran",
+    "name": "Paul Baran",
+    "wikidata": "Q92617",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "pakketgeschakelde netwerken",
+      "communicatie",
+      "netwerkarchitectuur"
+    ],
+    "profile": "personen/paul-baran.html",
+    "markdown": "personen/paul-baran.md",
+    "portrait": "portretten/paul-baran.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "uitvinder (Q205375)",
+      "zakenpersoon (Q43845)",
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Distributed Communications"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Paul Baran was een ingenieur die onderzoek deed naar de structuur van communicatienetwerken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij beschreef een gedistribueerd netwerk waarin berichten in afzonderlijke blokken worden verzonden en verschillende routes kunnen volgen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De mogelijkheid om informatie in pakketten door een netwerk te sturen werd een belangrijk uitgangspunt voor latere digitale communicatiesystemen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Paul Baran — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/paul-baran/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92617 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92617"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/paul-baran/"
+      }
+    ]
+  },
+  {
+    "id": "mark-shuttleworth",
+    "name": "Mark Shuttleworth",
+    "wikidata": "Q227030",
+    "contribution_type": "Open source en gemeenschap",
+    "fields": [
+      "Linux",
+      "Ubuntu",
+      "vrije software"
+    ],
+    "profile": "personen/mark-shuttleworth.html",
+    "markdown": "personen/mark-shuttleworth.md",
+    "portrait": "portretten/mark-shuttleworth.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "ondernemer (Q131524)",
+      "ruimtevaarder (Q11631)",
+      "ingenieur (Q81096)",
+      "uitvinder (Q205375)"
+    ],
+    "works": [
+      "Ubuntu"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Mark Shuttleworth is een Zuid-Afrikaanse ondernemer die de ontwikkeling en verspreiding van vrije software ondersteunde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij initieerde in 2004 met ontwikkelaars uit de Debian-gemeenschap het Ubuntu-project, een Linuxdistributie met nadruk op toegankelijkheid en gebruiksgemak.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een Linuxdistributie brengt veel afzonderlijke vrije softwareprojecten samen tot een bruikbaar systeem voor uiteenlopende gebruikers.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Mark Shuttleworth — oorspronkelijke project- of instellingsbron",
+        "url": "https://ubuntu.com/about"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q227030 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q227030"
+      },
+      {
+        "id": "image",
+        "label": "Martin Schmitt, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Mark_Shuttleworth_by_Martin_Schmitt.jpg"
+      }
+    ]
+  },
+  {
+    "id": "yukihiro-matsumoto",
+    "name": "Yukihiro Matsumoto",
+    "wikidata": "Q92748",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "Ruby",
+      "objectoriëntatie",
+      "open source"
+    ],
+    "profile": "personen/yukihiro-matsumoto.html",
+    "markdown": "personen/yukihiro-matsumoto.md",
+    "portrait": "portretten/yukihiro-matsumoto.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "programmeur (Q5482740)"
+    ],
+    "works": [
+      "Ruby"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Yukihiro Matsumoto is een Japanse programmeur die bij het ontwerpen van talen aandacht besteedde aan de ervaring van degene die programmeert.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwierp Ruby, een flexibele objectgeoriënteerde taal die vanaf 1995 publiek beschikbaar was.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De taal illustreert dat niet alleen de snelheid van een computerprogramma, maar ook leesbaarheid en het gemak waarmee mensen ermee werken belangrijke ontwerpdoelen zijn.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Ruby, About Ruby",
+        "url": "https://www.ruby-lang.org/en/about/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92748 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92748"
+      },
+      {
+        "id": "image",
+        "label": "Yukihiro Matsumoto, publiek domein volgens Commons; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Yukihiro_Matsumoto.JPG"
+      }
+    ]
+  },
+  {
+    "id": "robert-noyce",
+    "name": "Robert Noyce",
+    "wikidata": "Q241735",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "geïntegreerde schakelingen",
+      "halfgeleiders",
+      "micro-elektronica"
+    ],
+    "profile": "personen/robert-noyce.html",
+    "markdown": "personen/robert-noyce.md",
+    "portrait": "portretten/robert-noyce.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "uitvinder (Q205375)",
+      "zakenpersoon (Q43845)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Monolithische geïntegreerde schakeling"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Robert Noyce was een Amerikaanse ingenieur en uitvinder die bij Fairchild Semiconductor en later Intel aan micro-elektronica werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwikkelde een praktisch concept voor een monolithische chip met componenten en elektrische verbindingen op hetzelfde siliciumoppervlak, gebaseerd op het planaire productieproces.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Hierdoor konden geïntegreerde schakelingen met steeds meer onderdelen betrouwbaar en op grote schaal vervaardigd worden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Robert Noyce — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q241735 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q241735"
+      },
+      {
+        "id": "image",
+        "label": "IntelFreePress, CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Robert_Noyce_in_1959_(3x4_cropped).png"
+      }
+    ]
+  },
+  {
+    "id": "jack-kilby",
+    "name": "Jack Kilby",
+    "wikidata": "Q182031",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "geïntegreerde schakelingen",
+      "elektronica",
+      "halfgeleiders"
+    ],
+    "profile": "personen/jack-kilby.html",
+    "markdown": "personen/jack-kilby.md",
+    "portrait": "portretten/jack-kilby.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "uitvinder (Q205375)",
+      "academisch docent (Q1622272)",
+      "informaticus (Q82594)",
+      "fotograaf (Q33231)"
+    ],
+    "works": [
+      "Geïntegreerde schakeling"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Jack Kilby was een Amerikaanse elektrotechnisch ingenieur bij Texas Instruments.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1958 demonstreerde hij een werkende geïntegreerde schakeling waarin verschillende elektronische componenten op eenzelfde stukje halfgeleidermateriaal werden samengebracht.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Integratie vervangt veel afzonderlijke componenten en verbindingen en helpt elektronische apparatuur kleiner en betrouwbaarder te maken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jack Kilby — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.ti.com/en-us/about-ti/behind-chip/articles/from-idea-to-invention-the-origin-story-of-the-tiny-chip-that-changed-the-world"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q182031 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q182031"
+      },
+      {
+        "id": "image",
+        "label": "www.nobelprize.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.nobelprize.org/prizes/physics/2000/kilby/facts/"
+      }
+    ]
+  },
+  {
+    "id": "donald-davies",
+    "name": "Donald Davies",
+    "wikidata": "Q1240482",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "packet switching",
+      "computernetwerken",
+      "communicatie"
+    ],
+    "profile": "personen/donald-davies.html",
+    "markdown": "personen/donald-davies.md",
+    "portrait": "portretten/donald-davies.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "National Physical Laboratory-netwerk"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Donald Davies was een Britse informaticus bij het National Physical Laboratory die nadacht over efficiënte communicatie tussen computers.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwikkelde onafhankelijk van Paul Baran het concept van pakketgeschakelde communicatie en werkte met collega's aan een experimenteel netwerk.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Pakketten maken het mogelijk om infrastructuur tussen verschillende verbindingen te delen, een essentieel principe voor computernetwerken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Donald Davies — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.npl.co.uk/about-us/history/timeline"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q1240482 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q1240482"
+      },
+      {
+        "id": "image",
+        "label": "www.npl.co.uk — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.npl.co.uk/about-us/history/famous/donald-davies"
+      }
+    ]
+  },
+  {
+    "id": "robert-cailliau",
+    "name": "Robert Cailliau",
+    "wikidata": "Q92749",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "World Wide Web",
+      "hypertext",
+      "open standaarden"
+    ],
+    "profile": "personen/robert-cailliau.html",
+    "markdown": "personen/robert-cailliau.md",
+    "portrait": "portretten/robert-cailliau.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "programmeur (Q5482740)",
+      "schrijver (Q36180)"
+    ],
+    "works": [
+      "World Wide Web"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Robert Cailliau is een Belgische ingenieur die bij CERN betrokken raakte bij het ontwikkelen van een hypertextsysteem voor informatie-uitwisseling.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1990 formaliseerde hij met Tim Berners-Lee het voorstel voor het web en ondersteunde hij de verdere ontwikkeling en verspreiding ervan.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het web ontstond door technische standaarden én samenwerking, waardoor informatie op uiteenlopende computers kon worden verbonden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Robert Cailliau — oorspronkelijke project- of instellingsbron",
+        "url": "https://home.cern/web30-30-year-anniversary-invention-changed-world/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92749 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92749"
+      },
+      {
+        "id": "image",
+        "label": "RobertCailliau, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:RobertCailliau-2019-09-04_(cropped).jpg"
+      }
+    ]
+  },
+  {
+    "id": "john-kemeny",
+    "name": "John Kemeny",
+    "wikidata": "Q28900",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "BASIC",
+      "time-sharing",
+      "computeronderwijs"
+    ],
+    "profile": "personen/john-kemeny.html",
+    "markdown": "personen/john-kemeny.md",
+    "portrait": "portretten/john-kemeny.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "econoom (Q188094)"
+    ],
+    "works": [
+      "Dartmouth BASIC"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "John Kemeny was een wiskundige en docent aan Dartmouth College die computers toegankelijk wilde maken voor studenten buiten technische opleidingen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Thomas Kurtz en studenten ontwikkelde hij BASIC en een gedeeld computersysteem waarop gebruikers interactief konden programmeren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Eenvoudige talen en directe toegang tot computers geven beginners de gelegenheid om zelf opdrachten te schrijven en resultaten te onderzoeken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "John Kemeny — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.dartmouth.edu/basicfifty/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q28900 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q28900"
+      },
+      {
+        "id": "image",
+        "label": "president.dartmouth.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://president.dartmouth.edu/people/john-g-kemeny"
+      }
+    ]
+  },
+  {
+    "id": "thomas-e-kurtz",
+    "name": "Thomas E. Kurtz",
+    "wikidata": "Q1387801",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "BASIC",
+      "time-sharing",
+      "computeronderwijs"
+    ],
+    "profile": "personen/thomas-e-kurtz.html",
+    "markdown": "personen/thomas-e-kurtz.md",
+    "portrait": "portretten/thomas-e-kurtz.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)",
+      "statisticus (Q2732142)",
+      "uitvinder (Q205375)"
+    ],
+    "works": [
+      "Dartmouth BASIC"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Thomas E. Kurtz was een Amerikaanse wiskundige en informaticus die computergebruik in het onderwijs bevorderde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met John Kemeny en studenten ontwikkelde hij BASIC en het time-sharing-systeem van Dartmouth College.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De combinatie van een beginnersvriendelijke taal en gedeelde toegang maakte programmeren bereikbaarder voor een brede groep studenten.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Thomas E. Kurtz — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.dartmouth.edu/basicfifty/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q1387801 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q1387801"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/thomas-e-kurtz/"
+      }
+    ]
+  },
+  {
+    "id": "david-patterson",
+    "name": "David Patterson",
+    "wikidata": "Q92851",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "RISC",
+      "processoren",
+      "instructiesets"
+    ],
+    "profile": "personen/david-patterson.html",
+    "markdown": "personen/david-patterson.md",
+    "portrait": "portretten/david-patterson.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "onderzoeker (Q1650915)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Berkeley RISC"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "David Patterson is een Amerikaanse computerwetenschapper die de architectuur van processoren en andere computersystemen onderzoekt.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde het Berkeley RISC-onderzoek, waarin processoren met een eenvoudige instructieset als alternatief voor complexere ontwerpen werden ontwikkeld.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het onderzoek maakt zichtbaar hoe keuzes in instructiesets, hardware en compilers samen de efficiëntie van computerprogramma's bepalen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "David Patterson — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/david-patterson/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92851 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92851"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/david-patterson/"
+      }
+    ]
+  },
+  {
+    "id": "john-hennessy",
+    "name": "John Hennessy",
+    "wikidata": "Q92854",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "RISC",
+      "MIPS",
+      "processoren"
+    ],
+    "profile": "personen/john-hennessy.html",
+    "markdown": "personen/john-hennessy.md",
+    "portrait": "portretten/john-hennessy.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "academisch docent (Q1622272)",
+      "zakenpersoon (Q43845)"
+    ],
+    "works": [
+      "MIPS"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "John Hennessy is een Amerikaanse informaticus die aan Stanford University onderzoek deed naar processorarchitectuur.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde onderzoek naar RISC-processoren en ontwikkelde met collega's de MIPS-architectuur.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze architectuur laat zien hoe een zorgvuldig gekozen instructieset samenwerking tussen hardware en programmeerhulpmiddelen mogelijk maakt.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "John Hennessy — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/john-hennessy/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92854 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92854"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/john-hennessy/"
+      }
+    ]
+  },
+  {
+    "id": "alan-kay",
+    "name": "Alan Kay",
+    "wikidata": "Q92742",
+    "contribution_type": "Mens-computerinteractie",
+    "fields": [
+      "objectoriëntatie",
+      "persoonlijke computers",
+      "leren"
+    ],
+    "profile": "personen/alan-kay.html",
+    "markdown": "personen/alan-kay.md",
+    "portrait": "portretten/alan-kay.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "programmeur (Q5482740)",
+      "jazzmuzikant (Q15981151)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Smalltalk"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Alan Kay is een Amerikaanse informaticus die computers als persoonlijke, interactieve gereedschappen voor denken en leren zag.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Bij Xerox PARC werkte hij met Dan Ingalls, Adele Goldberg en andere teamleden aan Smalltalk, zowel een programmeertaal als een interactieve omgeving.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Smalltalk verbond programmeren met directe grafische interactie. Gebruikers konden niet alleen een programma uitvoeren, maar ook de omgeving zelf onderzoeken en veranderen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Alan Kay — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/blog/smalltalk-at-50/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92742 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92742"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/alan-kay/"
+      }
+    ]
+  },
+  {
+    "id": "john-mccarthy",
+    "name": "John McCarthy",
+    "wikidata": "Q92739",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "Lisp",
+      "symbolische AI",
+      "time-sharing"
+    ],
+    "profile": "personen/john-mccarthy.html",
+    "markdown": "personen/john-mccarthy.md",
+    "portrait": "portretten/john-mccarthy.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Lisp"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "John McCarthy was een Amerikaanse computerwetenschapper die werkte aan symbolische representaties en interactief computergebruik.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwierp Lisp, een taal die goed geschikt was voor het verwerken van symbolen, en hielp onderzoek naar kunstmatige intelligentie als vakgebied organiseren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Lisp werd belangrijk voor het verkennen van programma’s die redeneringen, symbolische structuren en taal konden verwerken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "John McCarthy — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/john-mccarthy/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92739 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92739"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/john-mccarthy/"
+      }
+    ]
+  },
+  {
+    "id": "steve-furber",
+    "name": "Steve Furber",
+    "wikidata": "Q92776",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "ARM",
+      "processoren",
+      "microcomputers"
+    ],
+    "profile": "personen/steve-furber.html",
+    "markdown": "personen/steve-furber.md",
+    "portrait": "portretten/steve-furber.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "ARM-processor"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Steve Furber is een Britse computertechnicus die bij Acorn Computers aan microcomputers werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Sophie Wilson ontwierp hij de vroege ARM-processor, waarbij de hardware en instructieset op elkaar werden afgestemd.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De architectuur groeide uit tot een breed toegepaste basis voor energiezuinige processoren, onder meer in mobiele en ingebouwde apparaten.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Steve Furber — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/steve-furber/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92776 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92776"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/steve-furber/"
+      }
+    ]
+  },
+  {
+    "id": "john-warnock",
+    "name": "John Warnock",
+    "wikidata": "Q1344392",
+    "contribution_type": "Informatieontwerp",
+    "fields": [
+      "PostScript",
+      "PDF",
+      "digitale publicatie"
+    ],
+    "profile": "personen/john-warnock.html",
+    "markdown": "personen/john-warnock.md",
+    "portrait": "portretten/john-warnock.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "ondernemer (Q131524)",
+      "zakenpersoon (Q43845)"
+    ],
+    "works": [
+      "PostScript",
+      "PDF"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "John Warnock was een informaticus en medeoprichter van Adobe die software voor de beschrijving van documenten ontwikkelde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met collega's werkte hij aan PostScript, waarmee tekst en grafische elementen onafhankelijk van specifieke printerhardware konden worden beschreven, en later aan PDF.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Gestandaardiseerde documentbeschrijving helpt ervoor zorgen dat digitale publicaties op verschillende apparaten herkenbaar blijven.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "John Warnock — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/john-warnock/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q1344392 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q1344392"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/john-warnock/"
+      }
+    ]
+  },
+  {
+    "id": "charles-geschke",
+    "name": "Charles Geschke",
+    "wikidata": "Q2959209",
+    "contribution_type": "Informatieontwerp",
+    "fields": [
+      "PostScript",
+      "desktop publishing",
+      "software"
+    ],
+    "profile": "personen/charles-geschke.html",
+    "markdown": "personen/charles-geschke.md",
+    "portrait": "portretten/charles-geschke.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "ondernemer (Q131524)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "softwareontwikkelaar (Q183888)"
+    ],
+    "works": [
+      "PostScript"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Charles Geschke was een Amerikaanse informaticus en medeoprichter van Adobe.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met John Warnock ontwikkelde hij technologie voor PostScript, die digitale paginaopmaak en afdrukken op verschillende systemen toegankelijker maakte.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De combinatie van software voor paginaopmaak en een gestandaardiseerde beschrijving van de pagina veranderde hoe documenten en boeken gemaakt werden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Charles Geschke — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/charles-m-geschke/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q2959209 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q2959209"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/charles-m-geschke/"
+      }
+    ]
+  },
+  {
+    "id": "michael-stonebraker",
+    "name": "Michael Stonebraker",
+    "wikidata": "Q92758",
+    "contribution_type": "Databanken",
+    "fields": [
+      "relationele databases",
+      "INGRES",
+      "POSTGRES"
+    ],
+    "profile": "personen/michael-stonebraker.html",
+    "markdown": "personen/michael-stonebraker.md",
+    "portrait": "portretten/michael-stonebraker.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "INGRES",
+      "POSTGRES"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Michael Stonebraker is een Amerikaanse informaticus die onderzoek doet naar databasesystemen en hun architectuur.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij was architect van INGRES en later POSTGRES, projecten die relationele en uitgebreidere databasefuncties praktisch toepasbaar maakten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door echte databasesystemen te bouwen konden onderzoekers ideeën over query's, opslag en gegevensmodellering in de praktijk onderzoeken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Michael Stonebraker — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/michael-stonebraker/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92758 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92758"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/michael-stonebraker/"
+      }
+    ]
+  },
+  {
+    "id": "donald-d-chamberlin",
+    "name": "Donald D. Chamberlin",
+    "wikidata": "Q93071",
+    "contribution_type": "Databanken",
+    "fields": [
+      "SQL",
+      "relationele databases",
+      "querytalen"
+    ],
+    "profile": "personen/donald-d-chamberlin.html",
+    "markdown": "personen/donald-d-chamberlin.md",
+    "portrait": "portretten/donald-d-chamberlin.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "SEQUEL"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Donald Chamberlin is een Amerikaanse computerwetenschapper die bij IBM werkte aan relationele databases.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1974 publiceerde hij samen met Raymond Boyce SEQUEL, een taal voor het opvragen van gegevens die zich tot SQL ontwikkelde.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een querytaal stelt gebruikers in staat te beschrijven welke gegevens zij nodig hebben zonder elk detail van de opslag of zoekprocedure te programmeren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Donald D. Chamberlin — oorspronkelijke project- of instellingsbron",
+        "url": "https://research.ibm.com/publications/sequel-a-struciured-english-query-language"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q93071 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q93071"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/donald-chamberlin/"
+      }
+    ]
+  },
+  {
+    "id": "raymond-f-boyce",
+    "name": "Raymond F. Boyce",
+    "wikidata": "Q93007",
+    "contribution_type": "Databanken",
+    "fields": [
+      "SQL",
+      "datamodellering",
+      "relationele databases"
+    ],
+    "profile": "personen/raymond-f-boyce.html",
+    "markdown": "personen/raymond-f-boyce.md",
+    "portrait": "portretten/raymond-f-boyce.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "SEQUEL"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Raymond Boyce was een Amerikaanse informaticus bij IBM en werkte aan het relationele datamodel.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Donald Chamberlin beschreef hij SEQUEL, de voorloper van SQL, in een publicatie uit 1974.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De taal maakte relationele gegevens toegankelijker voor programmeurs en onderzoekers en werd een belangrijk fundament van modern databasegebruik.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Raymond F. Boyce — oorspronkelijke project- of instellingsbron",
+        "url": "https://research.ibm.com/publications/sequel-a-struciured-english-query-language"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q93007 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q93007"
+      },
+      {
+        "id": "image",
+        "label": "Aflorzak, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ (geïdentificeerd via IT History Society); nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Raymond_F_Boyce_age_25.png"
+      }
+    ]
+  },
+  {
+    "id": "seymour-papert",
+    "name": "Seymour Papert",
+    "wikidata": "Q335027",
+    "contribution_type": "Computeronderwijs",
+    "fields": [
+      "Logo",
+      "constructionisme",
+      "kinderen en programmeren"
+    ],
+    "profile": "personen/seymour-papert.html",
+    "markdown": "personen/seymour-papert.md",
+    "portrait": "portretten/seymour-papert.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "leerkracht (Q974144)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Logo"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Seymour Papert was een wiskundige en onderwijsonderzoeker die onderzocht hoe kinderen kennis opbouwen door zelf iets te maken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Cynthia Solomon, Wally Feurzeig en collega's ontwikkelde hij Logo, een programmeertaal voor exploratie en leren door experimenteren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Programmeren kan zo een creatief denkproces worden, waarin kinderen ideeën uitproberen, fouten onderzoeken en hun eigen ontwerpen verbeteren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Seymour Papert — oorspronkelijke project- of instellingsbron",
+        "url": "https://el.media.mit.edu/logo-foundation/what_is_logo/history.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q335027 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q335027"
+      },
+      {
+        "id": "image",
+        "label": "news.mit.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://news.mit.edu/2016/seymour-papert-pioneer-of-constructionist-learning-dies-0801"
+      }
+    ]
+  },
+  {
+    "id": "marvin-minsky",
+    "name": "Marvin Minsky",
+    "wikidata": "Q204815",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "neurale netwerken",
+      "symbolische AI",
+      "onderzoek"
+    ],
+    "profile": "personen/marvin-minsky.html",
+    "markdown": "personen/marvin-minsky.md",
+    "portrait": "portretten/marvin-minsky.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)"
+    ],
+    "works": [
+      "MIT AI Lab"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Marvin Minsky was een Amerikaanse informaticus die onderzocht hoe computers taken kunnen uitvoeren die met intelligentie worden geassocieerd.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij bouwde mee aan vroege neurale netwerken en richtte samen met John McCarthy een belangrijk AI-onderzoekslaboratorium bij MIT op.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het laboratorium droeg bij aan de institutionele ontwikkeling van AI, waarin uiteenlopende ideeën over leren en redeneren konden worden onderzocht.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Marvin Minsky — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/marvin-minsky/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q204815 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q204815"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/marvin-minsky/"
+      }
+    ]
+  },
+  {
+    "id": "geoffrey-hinton",
+    "name": "Geoffrey Hinton",
+    "wikidata": "Q92894",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "neurale netwerken",
+      "machine learning",
+      "representatieleren"
+    ],
+    "profile": "personen/geoffrey-hinton.html",
+    "markdown": "personen/geoffrey-hinton.md",
+    "portrait": "portretten/geoffrey-hinton.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)",
+      "academisch docent (Q1622272)",
+      "neurowetenschapper (Q6337803)"
+    ],
+    "works": [
+      "Backpropagation-onderzoek"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Geoffrey Hinton is een computerwetenschapper die onderzocht hoe neurale netwerken interne representaties kunnen leren.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met David Rumelhart en Ronald Williams publiceerde hij invloedrijk onderzoek naar het bijstellen van de verbindingen in meerlagige netwerken op basis van fouten in de uitvoer.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het werk hielp verklaren hoe netwerken complexere eigenschappen van gegevens kunnen leren zonder iedere eigenschap vooraf met de hand te definiëren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Rumelhart, Hinton en Williams, Learning representations by back-propagating errors (1986)",
+        "url": "https://www.nature.com/articles/323533a0"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92894 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92894"
+      },
+      {
+        "id": "image",
+        "label": "www.nobelprize.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/"
+      }
+    ]
+  },
+  {
+    "id": "yann-lecun",
+    "name": "Yann LeCun",
+    "wikidata": "Q3571662",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "convolutionele netwerken",
+      "beeldherkenning",
+      "machine learning"
+    ],
+    "profile": "personen/yann-lecun.html",
+    "markdown": "personen/yann-lecun.md",
+    "portrait": "portretten/yann-lecun.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "softwareingenieur (Q1709010)",
+      "elektrotechnisch ingenieur (Q1326886)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)",
+      "professor (Q121594)"
+    ],
+    "works": [
+      "LeNet-5"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Yann LeCun is een Franse informaticus die werkt aan machine learning en automatische beeldherkenning.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met collega's ontwikkelde en beschreef hij convolutionele netwerken voor het herkennen van handgeschreven tekens, waaronder LeNet-5.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Convoluties maken het mogelijk om patronen op verschillende plekken in een afbeelding te herkennen, wat een belangrijk bouwprincipe van beeldherkenning werd.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Yann LeCun — oorspronkelijke project- of instellingsbron",
+        "url": "https://cs.nyu.edu/~yann/2010f-G22-2565-001/diglib/lecun-98.pdf"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q3571662 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q3571662"
+      },
+      {
+        "id": "image",
+        "label": "engineering.nyu.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://engineering.nyu.edu/news/ai-pioneer-yann-lecun-will-address-class-2026-nyu-tandon-commencement"
+      }
+    ]
+  },
+  {
+    "id": "yoshua-bengio",
+    "name": "Yoshua Bengio",
+    "wikidata": "Q3572699",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "taalmodellen",
+      "neurale netwerken",
+      "representatieleren"
+    ],
+    "profile": "personen/yoshua-bengio.html",
+    "markdown": "personen/yoshua-bengio.md",
+    "portrait": "portretten/yoshua-bengio.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "kunstmatige intelligentie-onderzoeker (Q15976092)",
+      "professor (Q121594)",
+      "informaticus (Q82594)",
+      "informatiewetenschapper (Q1265807)"
+    ],
+    "works": [
+      "A Neural Probabilistic Language Model"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Yoshua Bengio is een Canadese informaticus die onderzoekt hoe neurale netwerken bruikbare representaties van gegevens leren.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 2003 publiceerde hij met collega's een neuraal probabilistisch taalmodel waarin woorden numerieke representaties krijgen die tijdens het leren worden gevormd.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het model maakte het mogelijk om overeenkomsten tussen woorden te benutten en vormde een belangrijke stap in de ontwikkeling van neurale taalverwerking.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Yoshua Bengio — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q3572699 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q3572699"
+      },
+      {
+        "id": "image",
+        "label": "mila.quebec — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://mila.quebec/en/directory/yoshua-bengio"
+      }
+    ]
+  },
+  {
+    "id": "judea-pearl",
+    "name": "Judea Pearl",
+    "wikidata": "Q92824",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "causaliteit",
+      "waarschijnlijkheid",
+      "AI"
+    ],
+    "profile": "personen/judea-pearl.html",
+    "markdown": "personen/judea-pearl.md",
+    "portrait": "portretten/judea-pearl.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "filosoof (Q4964182)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Bayesiaanse netwerken",
+      "causale modellen"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Judea Pearl is een computerwetenschapper die de wiskundige behandeling van onzekerheid en oorzaak-gevolgrelaties onderzocht.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwikkelde methoden voor probabilistisch redeneren en voor het weergeven en analyseren van causale verbanden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een statistisch verband is niet hetzelfde als een oorzakelijk verband. Pearl's onderzoek biedt gereedschappen om dat onderscheid systematisch te onderzoeken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Judea Pearl — oorspronkelijke project- of instellingsbron",
+        "url": "https://samueli.ucla.edu/judea-pearl-wins-acm-turing-award-for-contributions-that-transformed-artificial-intelligence/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92824 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92824"
+      },
+      {
+        "id": "image",
+        "label": "samueli.ucla.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://samueli.ucla.edu/people/judea-pearl/"
+      }
+    ]
+  },
+  {
+    "id": "lotfi-a-zadeh",
+    "name": "Lotfi A. Zadeh",
+    "wikidata": "Q92767",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "fuzzy logic",
+      "wiskunde",
+      "onzekerheid"
+    ],
+    "profile": "personen/lotfi-a-zadeh.html",
+    "markdown": "personen/lotfi-a-zadeh.md",
+    "portrait": "portretten/lotfi-a-zadeh.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "ingenieur (Q81096)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Fuzzy Sets"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Lotfi Zadeh was een wiskundige en computerwetenschapper die systemen onderzocht waarin categorieën niet uitsluitend scherp begrensd zijn.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1965 introduceerde hij fuzzy sets, waarmee iets in uiteenlopende gradaties tot een verzameling kan behoren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze benadering helpt digitale systemen omgaan met begrippen die geen vanzelfsprekende ja-of-neegrens hebben, zoals warm of koud.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Lotfi A. Zadeh — oorspronkelijke project- of instellingsbron",
+        "url": "https://people.eecs.berkeley.edu/~pister/publications/FamousPapers/Zadeh65FuzzySets.pdf"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92767 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92767"
+      },
+      {
+        "id": "image",
+        "label": "Aaron Walburg, Berkeley Engineering; referentieportret; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://engineering.berkeley.edu/news/2017/09/remembering-lotfi-zadeh/"
+      }
+    ]
+  },
+  {
+    "id": "vladimir-vapnik",
+    "name": "Vladimir Vapnik",
+    "wikidata": "Q983367",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "statistisch leren",
+      "classificatie",
+      "machine learning"
+    ],
+    "profile": "personen/vladimir-vapnik.html",
+    "markdown": "personen/vladimir-vapnik.md",
+    "portrait": "portretten/vladimir-vapnik.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "statisticus (Q2732142)"
+    ],
+    "works": [
+      "Support-Vector Networks"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Vladimir Vapnik is een onderzoeker in statistische leertheorie en patroonherkenning.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Corinna Cortes publiceerde hij in 1995 de support-vectormethode voor classificatie, waarin een onderscheid tussen categorieën wordt geleerd uit voorbeelden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De methode illustreert hoe machine learning een voorspellende grens uit data kan leren en hoe generalisatie naar nieuwe voorbeelden kan worden onderzocht.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Vladimir Vapnik — oorspronkelijke project- of instellingsbron",
+        "url": "https://link.springer.com/content/pdf/10.1007/BF00994018.pdf"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q983367 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q983367"
+      },
+      {
+        "id": "image",
+        "label": "cml.rhul.ac.uk — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://cml.rhul.ac.uk/people/vlad/"
+      }
+    ]
+  },
+  {
+    "id": "kunihiko-fukushima",
+    "name": "Kunihiko Fukushima",
+    "wikidata": "Q61904879",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "neurale netwerken",
+      "patroonherkenning",
+      "computer vision"
+    ],
+    "profile": "personen/kunihiko-fukushima.html",
+    "markdown": "personen/kunihiko-fukushima.md",
+    "portrait": "portretten/kunihiko-fukushima.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Neocognitron"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Kunihiko Fukushima is een Japanse onderzoeker naar neurale netwerken en visuele patroonherkenning.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1980 beschreef hij de Neocognitron, een meerlagige architectuur voor het herkennen van patronen ondanks verschuivingen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De architectuur was een belangrijke voorloper van convolutionele neurale netwerken, waarin lokale kenmerken op verschillende posities kunnen worden verwerkt.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Kunihiko Fukushima — oorspronkelijke project- of instellingsbron",
+        "url": "https://doi.org/10.1007/BF00344251"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q61904879 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q61904879"
+      },
+      {
+        "id": "image",
+        "label": "fi.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://fi.edu/en/laureates/kunihiko-fukushima"
+      }
+    ]
+  },
+  {
+    "id": "takeo-kanade",
+    "name": "Takeo Kanade",
+    "wikidata": "Q92675",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "computer vision",
+      "stereo",
+      "3D-reconstructie"
+    ],
+    "profile": "personen/takeo-kanade.html",
+    "markdown": "personen/takeo-kanade.md",
+    "portrait": "portretten/takeo-kanade.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "elektrotechnisch ingenieur (Q1326886)"
+    ],
+    "works": [
+      "Recovery of the Three-Dimensional Shape of an Object from a Single View"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Takeo Kanade is een Japanse informaticus die onderzoekt hoe computers informatie uit afbeeldingen en camerabeelden kunnen afleiden.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij onderzocht onder meer het reconstrueren van driedimensionale objectvorm uit één beeld en ontwikkelde later met collega's methoden voor stereocamera's.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De verwerking van visuele gegevens helpt computers informatie afleiden over ruimtelijke structuur, met toepassingen in beeldanalyse en robotica.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Takeo Kanade — oorspronkelijke project- of instellingsbron",
+        "url": "https://publications.ri.cmu.edu/recovery-of-the-three-dimensional-shape-of-an-object-from-a-single-view"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92675 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92675"
+      },
+      {
+        "id": "image",
+        "label": "www.ri.cmu.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.ri.cmu.edu/ri-faculty/takeo-kanade/"
+      }
+    ]
+  },
+  {
+    "id": "edwin-catmull",
+    "name": "Edwin Catmull",
+    "wikidata": "Q93161",
+    "contribution_type": "Digitale kunst en ontwerp",
+    "fields": [
+      "3D-animatie",
+      "computergraphics",
+      "rendering"
+    ],
+    "profile": "personen/edwin-catmull.html",
+    "markdown": "personen/edwin-catmull.md",
+    "portrait": "portretten/edwin-catmull.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "uitvoerend producent (Q1053574)",
+      "filmregisseur (Q2526255)"
+    ],
+    "works": [
+      "Computeranimatie van een hand",
+      "RenderMan"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Edwin Catmull is een Amerikaanse informaticus die aan de ontwikkeling van digitale 3D-animatie werkte.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij maakte vroeg computergeanimeerd beeld van een hand en droeg later met collega's bij aan de ontwikkeling van RenderMan voor complexe digitale beelden.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn werk verbindt wiskundige modellen en rendering van digitale objecten met artistieke toepassingen in animatiefilms.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Edwin Catmull — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/exhibits/technology-art/"
+      },
+      {
+        "id": "extra",
+        "label": "Computer History Museum, Edwin Catmull",
+        "url": "https://computerhistory.org/profile/edwin-catmull/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q93161 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q93161"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/ed-catmull-2/"
+      }
+    ]
+  },
+  {
+    "id": "dan-ingalls",
+    "name": "Dan Ingalls",
+    "wikidata": "Q92772",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "Smalltalk",
+      "virtuele machines",
+      "grafische interactie"
+    ],
+    "profile": "personen/dan-ingalls.html",
+    "markdown": "personen/dan-ingalls.md",
+    "portrait": "portretten/dan-ingalls.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Smalltalk"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Dan Ingalls is een Amerikaanse computerwetenschapper die bij Xerox PARC aan interactieve programmeeromgevingen werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij speelde een centrale technische rol in de implementatie van Smalltalk, waaronder de virtuele machine en grafische programmatuur.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een soepel werkende uitvoeromgeving maakt het mogelijk om programma's interactief te veranderen en onmiddellijk te zien hoe ze zich gedragen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Dan Ingalls — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/dan-ingalls/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92772 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92772"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/dan-ingalls-2/"
+      }
+    ]
+  },
+  {
+    "id": "jim-clark",
+    "name": "Jim Clark",
+    "wikidata": "Q1373397",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "computergraphics",
+      "3D",
+      "grafische hardware"
+    ],
+    "profile": "personen/jim-clark.html",
+    "markdown": "personen/jim-clark.md",
+    "portrait": "portretten/jim-clark.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "zakenpersoon (Q43845)",
+      "ondernemer (Q131524)"
+    ],
+    "works": [
+      "Geometry Engine"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Jim Clark is een Amerikaanse informaticus en ondernemer die aan gespecialiseerde hardware voor computergraphics werkte.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Marc Hannah werkte hij aan de Geometry Engine, waarmee geometrische berekeningen voor driedimensionale beelden sneller konden worden uitgevoerd.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Gespecialiseerde grafische verwerking maakte interactieve 3D-beelden praktischer en droeg bij aan de opkomst van grafische werkstations.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Graphics workstations",
+        "url": "https://www.computerhistory.org/revolution/computer-graphics-music-and-art/15/219"
+      },
+      {
+        "id": "extra",
+        "label": "Computer History Museum, Trailblazers and Change Agents",
+        "url": "https://computerhistory.org/stories/trailblazers-and-change-agents/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q1373397 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q1373397"
+      },
+      {
+        "id": "image",
+        "label": "cs.stanford.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://cs.stanford.edu/people/eroberts/courses/soco/projects/internet/jimclark.html"
+      }
+    ]
+  },
+  {
+    "id": "jose-luis-encarnacao",
+    "name": "José Luís Encarnação",
+    "wikidata": "Q93096",
+    "contribution_type": "Digitale infrastructuur",
+    "fields": [
+      "computergraphics",
+      "standaarden",
+      "onderzoeksnetwerken"
+    ],
+    "profile": "personen/jose-luis-encarnacao.html",
+    "markdown": "personen/jose-luis-encarnacao.md",
+    "portrait": "portretten/jose-luis-encarnacao.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "academisch docent (Q1622272)",
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Computergraphics bij Fraunhofer"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "José Luís Encarnação is een Portugese informaticus die in Europa onderzoek naar computergraphics en de bijbehorende infrastructuur stimuleerde.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij droeg bij aan de ontwikkeling van grafische standaarden en aan de opbouw van gespecialiseerde onderzoeksinstituten, waaronder de Fraunhofer-groep voor computergraphics.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Gemeenschappelijke standaarden en onderzoeksinfrastructuur maken samenwerking tussen toepassingen, onderzoekers en verschillende computersystemen mogelijk.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Eurographics, Gold Medal 2016, José Luis Encarnação",
+        "url": "https://www.eg.org/wp/eurographics-awards-programme/the-eurographics-gold-medal/eurographics-medal-2016-jose-luis-encarnacao/"
+      },
+      {
+        "id": "extra",
+        "label": "Eurographics, A VLSI Implementation of the Graphics Standard GKS",
+        "url": "https://diglib.eg.org/items/3ae6b61b-756d-4207-989c-08c70cf2acd0"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q93096 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q93096"
+      },
+      {
+        "id": "image",
+        "label": "www.acad-ciencias.pt — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.acad-ciencias.pt/scholars/jose-luis-moreira-da-encarnacao/"
+      }
+    ]
+  },
+  {
+    "id": "boubakar-barry",
+    "name": "Boubakar Barry",
+    "wikidata": null,
+    "contribution_type": "Internet en web",
+    "fields": [
+      "onderzoeksnetwerken",
+      "Afrika",
+      "connectiviteit"
+    ],
+    "profile": "personen/boubakar-barry.html",
+    "markdown": "personen/boubakar-barry.md",
+    "portrait": "portretten/boubakar-barry.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "West and Central African Research and Education Network"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Boubakar Barry werkte aan de ontwikkeling van internetinfrastructuur voor hoger onderwijs en onderzoek in West- en Centraal-Afrika.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij richtte WACREN op en werd de eerste directeur; daarmee hielp hij universiteiten en onderzoeksinstellingen via gezamenlijke netwerken te verbinden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Regionale onderzoeksnetwerken zorgen dat instellingen toegang krijgen tot gezamenlijke gegevensbronnen, kennis en technische samenwerking.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "GÉANT, In memory of Dr Boubakar Barry, WACREN CEO",
+        "url": "https://connect.geant.org/2024/09/20/in-memory-of-dr-boubakar-barry-wacren-ceo"
+      },
+      {
+        "id": "image",
+        "label": "WACREN, benoemde herdenkingsfoto; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://wacren.net/en/news/remembering-dr-boubakar-barry-two-years-on/"
+      }
+    ]
+  },
+  {
+    "id": "herman-chinery-hesse",
+    "name": "Herman Chinery-Hesse",
+    "wikidata": "Q16733622",
+    "contribution_type": "Digitale infrastructuur",
+    "fields": [
+      "softwareontwikkeling",
+      "Ghana",
+      "lokale dienstverlening"
+    ],
+    "profile": "personen/herman-chinery-hesse.html",
+    "markdown": "personen/herman-chinery-hesse.md",
+    "portrait": "portretten/herman-chinery-hesse.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "zakenpersoon (Q43845)"
+    ],
+    "works": [
+      "SOFT Company"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Herman Chinery-Hesse was een Ghanese ondernemer en softwareontwikkelaar die technologie voor lokale markten wilde maken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met zijn bedrijf SOFT ontwikkelde hij software die aansloot bij de behoeften van Ghanese organisaties en bedrijven.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Softwareontwikkeling gaat ook over kennis van plaatselijke omstandigheden. Lokale ontwikkelaars kunnen systemen maken die passen bij de gebruikers voor wie ze bedoeld zijn.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Herman Chinery-Hesse — oorspronkelijke project- of instellingsbron",
+        "url": "https://documents1.worldbank.org/curated/en/786681468336610813/pdf/800870WP0Infor00Box379796B00PUBLIC0.pdf#page=10"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16733622 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16733622"
+      },
+      {
+        "id": "image",
+        "label": "Sandister Tei, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Herman_Chinery-Hesse_(cropped).jpg"
+      }
+    ]
+  },
+  {
+    "id": "jean-hoerni",
+    "name": "Jean Hoerni",
+    "wikidata": "Q952816",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "halfgeleiders",
+      "planair proces",
+      "geïntegreerde schakelingen"
+    ],
+    "profile": "personen/jean-hoerni.html",
+    "markdown": "personen/jean-hoerni.md",
+    "portrait": "portretten/jean-hoerni.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "zakenpersoon (Q43845)",
+      "bergbeklimmer (Q9149093)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Planair productieproces"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Jean Hoerni was een in Zwitserland geboren ingenieur die bij Fairchild Semiconductor werkte aan de vervaardiging van siliciumcomponenten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwikkelde het planaire proces, waarin een beschermende oxidelaag op het siliciumoppervlak een centrale rol speelt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het proces maakte de productie van betrouwbare componenten en monolithische geïntegreerde schakelingen mogelijk, een fundament van de micro-elektronica.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jean Hoerni — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q952816 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q952816"
+      },
+      {
+        "id": "image",
+        "label": "IEEE Spectrum, geïdentificeerd historisch fotoportret (bewerkt in bron); individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://spectrum.ieee.org/the-silicon-dioxide-solution"
+      }
+    ]
+  },
+  {
+    "id": "carver-mead",
+    "name": "Carver Mead",
+    "wikidata": "Q62910",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "VLSI",
+      "chipontwerp",
+      "ontwerpregels"
+    ],
+    "profile": "personen/carver-mead.html",
+    "markdown": "personen/carver-mead.md",
+    "portrait": "portretten/carver-mead.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Introduction to VLSI Systems"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Carver Mead is een Amerikaanse ingenieur en onderzoeker die methoden voor geïntegreerde schakelingen ontwikkelde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Lynn Conway schreef hij een invloedrijk leerboek over VLSI-ontwerp en introduceerde hij een systematische aanpak voor zeer complexe chips.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Ontwerpregels stellen meer ingenieurs en onderzoekers in staat chips te ontwerpen zonder elk fysiek productiedetail zelf te hoeven uitwerken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Carver Mead — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computerhistory.org/revolution/digital-logic/12/287/1613"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q62910 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q62910"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/carver-mead/"
+      }
+    ]
+  },
+  {
+    "id": "steve-wozniak",
+    "name": "Steve Wozniak",
+    "wikidata": "Q483382",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "persoonlijke computers",
+      "elektronica",
+      "Apple"
+    ],
+    "profile": "personen/steve-wozniak.html",
+    "markdown": "personen/steve-wozniak.md",
+    "portrait": "portretten/steve-wozniak.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)",
+      "programmeur (Q5482740)",
+      "zakenpersoon (Q43845)"
+    ],
+    "works": [
+      "Apple I",
+      "Apple II"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Steve Wozniak is een Amerikaanse computertechnicus en medeoprichter van Apple die personal computers ontwikkelde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwierp de Apple I en Apple II, computers die het gebruik en programmeren van computers voor een breder publiek toegankelijk maakten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De personal computer bracht digitale technologie naar individuele gebruikers buiten grote organisaties en onderzoeksinstellingen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Steve Wozniak — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/steve-wozniak-honorary-council/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q483382 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q483382"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/steve-wozniak-honorary-council/"
+      }
+    ]
+  },
+  {
+    "id": "louis-pouzin",
+    "name": "Louis Pouzin",
+    "wikidata": "Q3083180",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "packet switching",
+      "datagrammen",
+      "netwerkarchitectuur"
+    ],
+    "profile": "personen/louis-pouzin.html",
+    "markdown": "personen/louis-pouzin.md",
+    "portrait": "portretten/louis-pouzin.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "CYCLADES"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Louis Pouzin is een Franse informaticus die werkte aan de architectuur van computernetwerken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde het CYCLADES-project, waarin onafhankelijk verzonden gegevenspakketten, datagrammen, gebruikt werden en de eindpunten verantwoordelijkheden droegen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De netwerkideeën van CYCLADES droegen bij aan het latere internetontwerp en maken zichtbaar dat de ontwikkeling internationaal en gezamenlijk was.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Louis Pouzin — oorspronkelijke project- of instellingsbron",
+        "url": "https://interstices.info/louis-pouzin-la-tete-dans-les-reseaux/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q3083180 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q3083180"
+      },
+      {
+        "id": "image",
+        "label": "www.internethalloffame.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.internethalloffame.org/inductee/louis-pouzin/"
+      }
+    ]
+  },
+  {
+    "id": "jon-postel",
+    "name": "Jon Postel",
+    "wikidata": "Q92623",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "open standaarden",
+      "RFC",
+      "internetbeheer"
+    ],
+    "profile": "personen/jon-postel.html",
+    "markdown": "personen/jon-postel.md",
+    "portrait": "portretten/jon-postel.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "RFC 793"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Jon Postel was een Amerikaanse informaticus die aan de technische en organisatorische ontwikkeling van het internet werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij was betrokken bij de redactie van open internetstandaarden en beschreef TCP in RFC 793; ook werkte hij aan de coördinatie van internetnummers.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Gemeenschappelijk gedocumenteerde protocollen en nummering zijn nodig om veel onafhankelijk beheerde netwerken interoperabel te houden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jon Postel — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.rfc-editor.org/info/rfc793/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92623 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92623"
+      },
+      {
+        "id": "image",
+        "label": "www.internethalloffame.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.internethalloffame.org/inductee/jon-postel/"
+      }
+    ]
+  },
+  {
+    "id": "leonard-kleinrock",
+    "name": "Leonard Kleinrock",
+    "wikidata": "Q32338",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "netwerktheorie",
+      "wachtrijtheorie",
+      "ARPANET"
+    ],
+    "profile": "personen/leonard-kleinrock.html",
+    "markdown": "personen/leonard-kleinrock.md",
+    "portrait": "portretten/leonard-kleinrock.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "uitvinder (Q715679)",
+      "professor (Q121594)"
+    ],
+    "works": [
+      "ARPANET"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Leonard Kleinrock is een Amerikaanse computerwetenschapper die wiskundige modellen voor communicatienetwerken ontwikkelde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde het UCLA-team dat deelnam aan de eerste ARPANET-verbinding en onderzocht hoe netwerkverkeer en wachttijden zich gedragen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Wiskundige analyse maakt het mogelijk netwerkcapaciteit te plannen en te begrijpen wat gebeurt wanneer veel gebruikers tegelijk gegevens versturen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Leonard Kleinrock — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/leonard-kleinrock-2/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q32338 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q32338"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/leonard-kleinrock-2/"
+      }
+    ]
+  },
+  {
+    "id": "lawrence-roberts",
+    "name": "Lawrence Roberts",
+    "wikidata": "Q92935",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "ARPANET",
+      "computernetwerken",
+      "packet switching"
+    ],
+    "profile": "personen/lawrence-roberts.html",
+    "markdown": "personen/lawrence-roberts.md",
+    "portrait": "portretten/lawrence-roberts.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "technisch directeur (Q5287861)"
+    ],
+    "works": [
+      "ARPANET"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Lawrence Roberts was een Amerikaanse informaticus die werkte aan het verbinden van computers tot gezamenlijke netwerken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde de technische ontwikkeling van ARPANET, een vroeg pakketgeschakeld computernetwerk dat verschillende onderzoekscomputers met elkaar verbond.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het netwerk vormde een experimentele infrastructuur waarin communicatie tussen verschillende computers praktisch onderzocht kon worden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Lawrence Roberts — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/larry-roberts/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92935 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92935"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/larry-roberts/"
+      }
+    ]
+  },
+  {
+    "id": "j-c-r-licklider",
+    "name": "J. C. R. Licklider",
+    "wikidata": "Q92778",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "interactief computergebruik",
+      "netwerken",
+      "time-sharing"
+    ],
+    "profile": "personen/j-c-r-licklider.html",
+    "markdown": "personen/j-c-r-licklider.md",
+    "portrait": "portretten/j-c-r-licklider.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "psycholoog (Q212980)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "ARPA-computeronderzoek"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "J. C. R. Licklider was een Amerikaanse psycholoog en onderzoeker die computers als interactieve hulpmiddelen voor menselijk denken beschouwde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij stimuleerde bij ARPA onderzoek naar gedeeld computergebruik en netwerken waarmee mensen en computers met elkaar konden communiceren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn visie hielp het onderzoek verschuiven van afzonderlijke rekenopdrachten naar interactieve en verbonden computersystemen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "J. C. R. Licklider — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computerhistory.org/internethistory/1960s/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92778 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92778"
+      },
+      {
+        "id": "image",
+        "label": "DARPA ca. 1963, National Library of Medicine, publiek domein volgens Commons; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_J._C._R._Licklider.jpg"
+      }
+    ]
+  },
+  {
+    "id": "theodor-holm-ted-nelson",
+    "name": "Theodor Holm 'Ted' Nelson",
+    "wikidata": "Q62852",
+    "contribution_type": "Mens-computerinteractie",
+    "fields": [
+      "hypertext",
+      "digitale publicatie",
+      "informatiearchitectuur"
+    ],
+    "profile": "personen/theodor-holm-ted-nelson.html",
+    "markdown": "personen/theodor-holm-ted-nelson.md",
+    "portrait": "portretten/theodor-holm-ted-nelson.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "filosoof (Q4964182)",
+      "socioloog (Q2306091)",
+      "professor (Q121594)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Xanadu"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ted Nelson is een Amerikaanse computerdenker die nadenkt over de manier waarop digitale teksten en ideeën met elkaar verbonden kunnen worden.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij introduceerde de term hypertext en ontwikkelde Xanadu als concept voor een niet-lineair systeem van gekoppelde documenten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Hypertext maakt navigatie tussen ideeën mogelijk zonder een vaste leesvolgorde; de conceptuele vragen over verwijzingen en documentrelaties blijven relevant.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Theodor Holm (Ted) Nelson",
+        "url": "https://www.computerhistory.org/revolution/the-web/20/373/2184"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q62852 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q62852"
+      },
+      {
+        "id": "image",
+        "label": "Gisle Hannemyr, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Ted_Nelson.jpg"
+      }
+    ]
+  },
+  {
+    "id": "luiz-andre-barroso",
+    "name": "Luiz André Barroso",
+    "wikidata": "Q98278101",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "datacenters",
+      "warehouse-scale computing",
+      "energie"
+    ],
+    "profile": "personen/luiz-andre-barroso.html",
+    "markdown": "personen/luiz-andre-barroso.md",
+    "portrait": "portretten/luiz-andre-barroso.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "computertechnicus (Q10272926)",
+      "leidinggevende (Q978044)",
+      "elektrotechnisch ingenieur (Q1326886)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "The Datacenter as a Computer"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Luiz André Barroso was een Braziliaanse computertechnicus die onderzocht hoe grote groepen servers als één samenhangend computersysteem kunnen functioneren.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Urs Hölzle beschreef hij de ontwerpprincipes voor warehouse-scale computers, met aandacht voor schaal, prestaties en energieverbruik.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Cloudtoepassingen draaien niet op één machine maar op omvangrijke fysieke infrastructuur. Zijn werk helpt begrijpen welke ontwerpkeuzes daarachter liggen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Luiz André Barroso — oorspronkelijke project- of instellingsbron",
+        "url": "https://research.google/pubs/the-datacenter-as-a-computer-an-introduction-to-the-design-of-warehouse-scale-machines/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q98278101 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q98278101"
+      },
+      {
+        "id": "image",
+        "label": "www.barroso.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.barroso.org/bio.html"
+      }
+    ]
+  },
+  {
+    "id": "imre-simon",
+    "name": "Imre Simon",
+    "wikidata": "Q1791165",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "automata",
+      "formele talen",
+      "patroonherkenning"
+    ],
+    "profile": "personen/imre-simon.html",
+    "markdown": "personen/imre-simon.md",
+    "portrait": "portretten/imre-simon.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Piecewise testable events"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Imre Simon was een Braziliaanse informaticus en wiskundige die onderzoek deed naar formele talen en automaten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij onderzocht welke patronen eenvoudige abstracte machines kunnen herkennen en ontwikkelde theoretische resultaten over piecewise testable events.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Formele taaltheorie helpt de mogelijkheden en beperkingen begrijpen van modellen waarmee computers symbolen en reeksen verwerken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Imre Simon — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.ime.usp.br/~is/Simon/Publicacoes.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q1791165 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q1791165"
+      },
+      {
+        "id": "image",
+        "label": "www.ime.usp.br — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.ime.usp.br/~is/"
+      }
+    ]
+  },
+  {
+    "id": "jose-garcia-santesmases",
+    "name": "José García Santesmases",
+    "wikidata": "Q5940029",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "analoge computers",
+      "wetenschappelijk rekenen",
+      "elektronica"
+    ],
+    "profile": "personen/jose-garcia-santesmases.html",
+    "markdown": "personen/jose-garcia-santesmases.md",
+    "portrait": "portretten/jose-garcia-santesmases.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Elektronische differentiaalanalysator"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "José García Santesmases was een Spaanse onderzoeker die werkte aan elektronische berekening en wetenschappelijke instrumenten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Tussen 1952 en 1954 ontwikkelde hij met onderzoekers in Madrid een elektronische differentiaalanalysator voor het oplossen van differentiaalvergelijkingen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze instrumenten tonen hoe wetenschappelijke vragen historische computerontwikkeling stimuleerden, ook via analoge en niet alleen digitale technieken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "José García Santesmases — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.ucm.es/cultura//museo-de-informatica-garcia-santesmases-migs"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q5940029 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q5940029"
+      },
+      {
+        "id": "image",
+        "label": "IEEE Computer Society, benoemd historisch portret in biografie; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://history.computer.org/pioneers/pdfs/S/Santemases.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "sam-pitroda",
+    "name": "Sam Pitroda",
+    "wikidata": "Q3519761",
+    "contribution_type": "Digitale infrastructuur",
+    "fields": [
+      "telecommunicatie",
+      "India",
+      "digitale telefooncentrales"
+    ],
+    "profile": "personen/sam-pitroda.html",
+    "markdown": "personen/sam-pitroda.md",
+    "portrait": "portretten/sam-pitroda.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "zakenpersoon (Q43845)",
+      "ondernemer (Q131524)"
+    ],
+    "works": [
+      "C-DOT"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Sam Pitroda is een Indiaas-Amerikaanse ingenieur die betrokken was bij de ontwikkeling van telecommunicatie-infrastructuur in India.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij hielp C-DOT opbouwen en stimuleerde het ontwikkelen van digitale telefooncentrales met lokaal ontwikkelde technologie.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Toegang tot communicatietechnologie vereist infrastructuur die betaalbaar en geschikt is voor de plaatselijke omstandigheden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Sam Pitroda — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.cdot.in/cdotweb/web/view_timeline.php?lang=en"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q3519761 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q3519761"
+      },
+      {
+        "id": "image",
+        "label": "id.iit.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://id.iit.edu/people/sam-pitroda/"
+      }
+    ]
+  },
+  {
+    "id": "silvio-micali",
+    "name": "Silvio Micali",
+    "wikidata": "Q93080",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "cryptografie",
+      "zero knowledge",
+      "wiskunde"
+    ],
+    "profile": "personen/silvio-micali.html",
+    "markdown": "personen/silvio-micali.md",
+    "portrait": "portretten/silvio-micali.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "cryptograaf (Q15442776)",
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Zero-knowledge-onderzoek"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Silvio Micali is een Italiaanse computerwetenschapper die onderzoek doet naar cryptografie en wiskundige bewijzen.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Shafi Goldwasser en Charles Rackoff ontwikkelde hij theorieën waarmee een bewering bewezen kan worden zonder de onderliggende geheime kennis te onthullen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het onderzoek maakt duidelijk dat verificatie en openbaarmaking verschillende zaken zijn, een belangrijk principe voor privacyvriendelijke digitale interacties.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "ACM SIGACT, Gödel Prize 1993: Goldwasser, Micali en Rackoff",
+        "url": "https://2016.sigact.hosting.acm.org/Prizes/Godel/1993.html"
+      },
+      {
+        "id": "extra",
+        "label": "ACM, Turing Award 2012",
+        "url": "https://www.acm.org/binaries/content/assets/press_releases/turing_award_2012.pdf"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q93080 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q93080"
+      },
+      {
+        "id": "image",
+        "label": "www.csail.mit.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.csail.mit.edu/person/silvio-micali"
+      }
+    ]
   }
 ]
