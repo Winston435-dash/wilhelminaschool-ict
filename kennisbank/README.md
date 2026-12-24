@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **203 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **253 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -247,3 +247,58 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [Stefania Milan](personen/stefania-milan.md) — Q116448098
 
 42 bevestigde Wikidata-koppelingen; 8 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Vijfde uitbreidingsreeks — data, kennis en feministische theorie
+
+- [Julia Angwin](personen/julia-angwin.md) — Q43030208
+- [Monica R. McLemore](personen/monica-r-mclemore.md) — Q39066559
+- [bell hooks](personen/bell-hooks.md) — Q259507
+- [Chimamanda Ngozi Adichie](personen/chimamanda-ngozi-adichie.md) — Q230141
+- [Brittney Cooper](personen/brittney-cooper.md) — Q52187077
+- [Christina Sharpe](personen/christina-sharpe.md) — Q58032652
+- [Karen A. Scott](personen/karen-a-scott.md) — Wikidata nog niet bevestigd
+- [Mayra Buvinic](personen/mayra-buvinic.md) — Q139553668
+- [Elizabeth Palmer Peabody](personen/elizabeth-palmer-peabody.md) — Q1331289
+- [danah boyd](personen/danah-boyd.md) — Q5214897
+- [Sandra Harding](personen/sandra-harding.md) — Q469565
+- [Caroline Criado Perez](personen/caroline-criado-perez.md) — Q14945692
+- [Donna Haraway](personen/donna-haraway.md) — Q253407
+- [Zeynep Tufekci](personen/zeynep-tufekci.md) — Q23759736
+- [Jenn Wortman Vaughan](personen/jenn-wortman-vaughan.md) — Q79178899
+- [Hanna Wallach](personen/hanna-wallach.md) — Q44651811
+- [Briana Vecchione](personen/briana-vecchione.md) — Q105592713
+- [Susan Leigh Star](personen/susan-leigh-star.md) — Q3505585
+- [Rena Bivens](personen/rena-bivens.md) — Q57420863
+- [Lize Mogel](personen/lize-mogel.md) — Wikidata nog niet bevestigd
+- [Stefanie Posavec](personen/stefanie-posavec.md) — Q50365047
+- [Kelli Anderson](personen/kelli-anderson.md) — Q23662160
+- [Gayatri Koolwal](personen/gayatri-koolwal.md) — Wikidata nog niet bevestigd
+- [Shannon Mattern](personen/shannon-mattern.md) — Q65553440
+- [Helen Kennedy](personen/helen-kennedy.md) — Wikidata nog niet bevestigd
+- [Michaelanne Thomas](personen/michaelanne-thomas.md) — Q116163814
+- [Morgan G. Ames](personen/morgan-g-ames.md) — Q127382968
+- [Jacki O’Neill](personen/jacki-oneill.md) — Q130853636
+- [Irene V. Pasquetto](personen/irene-v-pasquetto.md) — Q56144047
+- [Amber Thomas](personen/amber-thomas.md) — Wikidata nog niet bevestigd
+- [Ifeyinwa Asiodu](personen/ifeyinwa-asiodu.md) — Q98227631
+- [Lonneke van der Velden](personen/lonneke-van-der-velden.md) — Q130821535
+- [Daniela K. Rosner](personen/daniela-k-rosner.md) — Q101242962
+- [Silvia Federici](personen/silvia-federici.md) — Q597248
+- [Virginia Jackson](personen/virginia-jackson.md) — Q50775224
+- [Anne Fausto-Sterling](personen/anne-fausto-sterling.md) — Q272852
+- [Linda Martín Alcoff](personen/linda-martin-alcoff.md) — Q6551801
+- [Judy Wajcman](personen/judy-wajcman.md) — Q1711168
+- [Moira Weigel](personen/moira-weigel.md) — Q60619778
+- [Ann Oakley](personen/ann-oakley.md) — Q542410
+- [Lucy Vasserman](personen/lucy-vasserman.md) — Wikidata nog niet bevestigd
+- [Mikella (Mikey) Hurley](personen/mikella-mikey-hurley.md) — Wikidata nog niet bevestigd
+- [Christianne Corbett](personen/christianne-corbett.md) — Wikidata nog niet bevestigd
+- [Katie Rawson](personen/katie-rawson.md) — Wikidata nog niet bevestigd
+- [Anna Lauren Hoffmann](personen/anna-lauren-hoffmann.md) — Wikidata nog niet bevestigd
+- [Jodi Melamed](personen/jodi-melamed.md) — Wikidata nog niet bevestigd
+- [Natalie Wreyford](personen/natalie-wreyford.md) — Wikidata nog niet bevestigd
+- [Shelley Cobb](personen/shelley-cobb.md) — Q99625640
+- [Jenn Roberts](personen/jenn-roberts.md) — Wikidata nog niet bevestigd
+- [Samantha Shorey](personen/samantha-shorey.md) — Q104982842
+
+37 bevestigde Wikidata-koppelingen; 13 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
