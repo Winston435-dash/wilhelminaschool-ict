@@ -35729,5 +35729,247 @@
         "url": "https://www.csail.mit.edu/person/silvio-micali"
       }
     ]
+  },
+  {
+    "id": "whitfield-diffie",
+    "name": "Whitfield Diffie",
+    "wikidata": "Q462089",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "cryptografie",
+      "publieke sleutels",
+      "digitale veiligheid"
+    ],
+    "profile": "personen/whitfield-diffie.html",
+    "markdown": "personen/whitfield-diffie.md",
+    "portrait": "portretten/whitfield-diffie.webp",
+    "birth": "1944",
+    "death": null,
+    "occupations": [
+      "cryptograaf (Q15442776)",
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "cryptoloog (Q16390131)"
+    ],
+    "works": [
+      "New Directions in Cryptography"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Whitfield Diffie is een Amerikaanse wiskundige en cryptograaf die na zijn studie aan MIT onder meer bij Stanford werkte. Zijn onderzoek richtte zich op de mogelijkheid om veilig te communiceren zonder vooraf een geheim te moeten delen.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1976 publiceerde hij samen met Martin Hellman het artikel New Directions in Cryptography. Hun werk, in dezelfde periode verbonden met het onderzoek van Ralph Merkle, opende nieuwe mogelijkheden voor het uitwisselen van sleutels via openbare netwerken.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Publieke-sleutelcryptografie helpt veilige digitale communicatie mogelijk te maken, ook wanneer gebruikers elkaar niet persoonlijk kennen. Het is een fundament voor moderne internetbeveiliging.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Whitfield Diffie",
+        "url": "https://computerhistory.org/profile/whitfield-diffie/"
+      },
+      {
+        "id": "extra",
+        "label": "Computer History Museum, Ralph Merkle",
+        "url": "https://computerhistory.org/profile/ralph-merkle/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q462089 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q462089"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/whitfield-diffie/"
+      }
+    ]
+  },
+  {
+    "id": "martin-hellman",
+    "name": "Martin Hellman",
+    "wikidata": "Q476466",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "cryptografie",
+      "sleuteluitwisseling",
+      "privacy"
+    ],
+    "profile": "personen/martin-hellman.html",
+    "markdown": "personen/martin-hellman.md",
+    "portrait": "portretten/martin-hellman.webp",
+    "birth": "1945",
+    "death": null,
+    "occupations": [
+      "cryptograaf (Q15442776)",
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "academicus (Q3400985)"
+    ],
+    "works": [
+      "New Directions in Cryptography"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Martin Hellman is een Amerikaanse elektrotechnisch ingenieur en cryptoloog die aan Stanford University onderzoek deed naar veilige communicatie.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Whitfield Diffie publiceerde hij in 1976 New Directions in Cryptography. Met vroege bijdragen van Ralph Merkle ontstond een nieuwe benadering om gedeelde cryptografische sleutels tot stand te brengen zonder tevoren een geheim uit te wisselen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze benadering maakte het mogelijk om beveiligde communicatie op te bouwen over een openbaar netwerk. Zij behoort tot de wiskundige fundamenten waarop veel internetbeveiliging voortbouwt.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Martin Hellman",
+        "url": "https://computerhistory.org/profile/martin-hellman/"
+      },
+      {
+        "id": "extra",
+        "label": "Computer History Museum, Whitfield Diffie",
+        "url": "https://computerhistory.org/profile/whitfield-diffie/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q476466 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q476466"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/martin-hellman/"
+      }
+    ]
+  },
+  {
+    "id": "ashok-jhunjhunwala",
+    "name": "Ashok Jhunjhunwala",
+    "wikidata": "Q4805741",
+    "contribution_type": "Digitale infrastructuur",
+    "fields": [
+      "telecommunicatie",
+      "draadloze toegang",
+      "digitale inclusie"
+    ],
+    "profile": "personen/ashok-jhunjhunwala.html",
+    "markdown": "personen/ashok-jhunjhunwala.md",
+    "portrait": "portretten/ashok-jhunjhunwala.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "academicus (Q3400985)"
+    ],
+    "works": [
+      "Wireless Local Loop",
+      "TeNeT"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ashok Jhunjhunwala is een Indiase elektrotechnisch onderzoeker en docent die bij IIT Madras werkt aan betaalbare technologie en de praktische toepassing daarvan.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met collega's Bhaskar Ramamurthi en Timothy Gonsalves droeg hij bij aan het Wireless Local Loop-project, dat draadloze technologie inzette waar traditionele telefoonaansluitingen duur of moeilijk aan te leggen waren.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dit project laat zien hoe technische innovatie kan helpen communicatie-infrastructuur beschikbaar te maken voor gemeenschappen die onvoldoende toegang tot bestaande netwerken hebben.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "IIT Madras, Ashok Jhunjhunwala",
+        "url": "https://www.ee.iitm.ac.in/~ashok/"
+      },
+      {
+        "id": "extra",
+        "label": "IIT Madras, Wireless Local Loop, p. 82",
+        "url": "https://icandsr.iitm.ac.in/icsr-docs/files/pdf/IITM_Coffee_Table_Book_2026.pdf#page=82"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q4805741 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q4805741"
+      },
+      {
+        "id": "image",
+        "label": "ioe.iitm.ac.in — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://ioe.iitm.ac.in/people/ashok-jhunjhunwala/"
+      }
+    ]
+  },
+  {
+    "id": "avi-wigderson",
+    "name": "Avi Wigderson",
+    "wikidata": "Q92957",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "complexiteitstheorie",
+      "willekeur",
+      "algoritmen"
+    ],
+    "profile": "personen/avi-wigderson.html",
+    "markdown": "personen/avi-wigderson.md",
+    "portrait": "portretten/avi-wigderson.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Onderzoek naar derandomisatie",
+      "Turing Award 2023"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Avi Wigderson is een Israëlische wiskundige en computerwetenschapper aan het Institute for Advanced Study. Zijn onderzoek gaat over de mogelijkheden en grenzen van efficiënt rekenen.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met collega's onderzocht hij het verband tussen de moeilijkheid van berekeningen en willekeur. Hun theoretische resultaten maken onder bepaalde aannames duidelijk wanneer probabilistische algoritmen door efficiënte deterministische algoritmen kunnen worden vervangen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn onderzoek verdiept ons begrip van welke problemen computers efficiënt kunnen oplossen. Voor zijn fundamentele bijdragen aan de theorie van berekening kreeg hij de Turing Award over 2023.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Institute for Advanced Study, Turing Award 2023",
+        "url": "https://www.ias.edu/news/avi-wigderson-2023-acm-am-turing-award"
+      },
+      {
+        "id": "extra",
+        "label": "Institute for Advanced Study, Avi Wigderson",
+        "url": "https://www.ias.edu/scholars/wigderson"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92957 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92957"
+      },
+      {
+        "id": "image",
+        "label": "C. J. Mozzochi, vrije gebruikstoestemming met naamsvermelding volgens Commons; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Avi_Wigderson_(2005)_(cropped).jpg"
+      }
+    ]
   }
 ]

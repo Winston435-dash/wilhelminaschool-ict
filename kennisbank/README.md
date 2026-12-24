@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **603 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **607 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -14,7 +14,7 @@ Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De ke
 - `personen/<id>.md`: het canonieke, zelfstandig leesbare Markdown-bestand, met YAML-frontmatter en genummerde/gelabelde bronvoetnoten.
 - `personen/<id>.html`: leesbare GitHub Pages-weergave; dezelfde inhoud en voetnoten.
 - `portretten/<id>.webp`: uitsnede van bestaand gecontroleerd atlasportret; werkillustraties als zodanig markeren.
-- `index.html`: ingang met de profielkaarten. Later zoeken/filteren op metadata.
+- `index.html`: ingang met de profielkaarten. Zoeken en filteren op naam, vakgebied, project en Wikidata-ID.
 - `stijl.css`: visuele identiteit.
 - `person-index.json`: machineleesbare index van gepubliceerde profielen en QIDs.
 
@@ -687,3 +687,12 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [Silvio Micali](personen/silvio-micali.md) — Q93080
 
 49 bevestigde Wikidata-koppelingen; 1 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Dertiende en laatste uitbreidingsreeks — cryptografie, netwerktoegang en complexiteit
+
+- [Whitfield Diffie](personen/whitfield-diffie.md) — Q462089
+- [Martin Hellman](personen/martin-hellman.md) — Q476466
+- [Ashok Jhunjhunwala](personen/ashok-jhunjhunwala.md) — Q4805741
+- [Avi Wigderson](personen/avi-wigderson.md) — Q92957
+
+Alle 607 atlasrecords hebben nu een zelfstandige Markdown-notitie en een webprofiel, met bronvoetnoten en bestaand beeld. 431 unieke Wikidata-koppelingen zijn bevestigd; bij 176 profielen is geen betrouwbare koppeling vastgesteld.
