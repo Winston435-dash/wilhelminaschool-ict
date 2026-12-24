@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **353 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **403 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -412,3 +412,58 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [Margot Lee Shetterly](personen/margot-lee-shetterly.md) — Q25999554
 
 33 bevestigde Wikidata-koppelingen; 17 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Achtste uitbreidingsreeks — digitale gemeenschappen, wetenschappelijke data en kennisgeschiedenis
+
+- [Beverly Guy-Sheftall](personen/beverly-guy-sheftall.md) — Q16107330
+- [Gloria E. Anzaldúa](personen/gloria-e-anzaldua.md) — Q3109110
+- [Caterina Fake](personen/caterina-fake.md) — Q37195
+- [Barbara Ehrenreich](personen/barbara-ehrenreich.md) — Q283659
+- [Deirdre English](personen/deirdre-english.md) — Q5252562
+- [Terra Graziani](personen/terra-graziani.md) — Wikidata nog niet bevestigd
+- [Ashe Dryden](personen/ashe-dryden.md) — Wikidata nog niet bevestigd
+- [Amy S. Wharton](personen/amy-s-wharton.md) — Wikidata nog niet bevestigd
+- [Guillermina Altomonte](personen/guillermina-altomonte.md) — Wikidata nog niet bevestigd
+- [Ellen Samuels](personen/ellen-samuels.md) — Q139432429
+- [Mierle Laderman Ukeles](personen/mierle-laderman-ukeles.md) — Q14564647
+- [Abigail Hunt](personen/abigail-hunt.md) — Wikidata nog niet bevestigd
+- [Leah Fessler](personen/leah-fessler.md) — Wikidata nog niet bevestigd
+- [Gloria R. Champine](personen/gloria-r-champine.md) — Wikidata nog niet bevestigd
+- [Susana M. Morris](personen/susana-m-morris.md) — Q136388013
+- [Diana E. H. Russell](personen/diana-e-h-russell.md) — Q5271147
+- [Veerle Miranda](personen/veerle-miranda.md) — Wikidata nog niet bevestigd
+- [Andrea J. Ritchie](personen/andrea-j-ritchie.md) — Q43266701
+- [Rachel Gilmer](personen/rachel-gilmer.md) — Wikidata nog niet bevestigd
+- [Margo J. Anderson](personen/margo-j-anderson.md) — Q42173692
+- [Yasmin Gunaratnam](personen/yasmin-gunaratnam.md) — Q142624296
+- [Sara Ann Wylie](personen/sara-ann-wylie.md) — Wikidata nog niet bevestigd
+- [Shannon Dosemagen](personen/shannon-dosemagen.md) — Wikidata nog niet bevestigd
+- [Jasmine D. Graves](personen/jasmine-d-graves.md) — Wikidata nog niet bevestigd
+- [Elizabeth Losh](personen/elizabeth-losh.md) — Q19564346
+- [Liliana Bounegru](personen/liliana-bounegru.md) — Wikidata nog niet bevestigd
+- [Renee Pualani Louis](personen/renee-pualani-louis.md) — Wikidata nog niet bevestigd
+- [Elisabeth Wilder](personen/elisabeth-wilder.md) — Wikidata nog niet bevestigd
+- [Tiffany Mikell](personen/tiffany-mikell.md) — Wikidata nog niet bevestigd
+- [Sophie Trawalter](personen/sophie-trawalter.md) — Wikidata nog niet bevestigd
+- [Lina Dencik](personen/lina-dencik.md) — Q62860778
+- [Liberty Vittert](personen/liberty-vittert.md) — Q55648047
+- [Mary L. (Missy) Cummings](personen/mary-l-missy-cummings.md) — Q29492
+- [Michelle A. Borkin](personen/michelle-a-borkin.md) — Q23661627
+- [Zoya Bylinskii](personen/zoya-bylinskii.md) — Wikidata nog niet bevestigd
+- [Aude Oliva](personen/aude-oliva.md) — Q58494937
+- [Regan L. Mandryk](personen/regan-l-mandryk.md) — Q48542381
+- [Fiona Fidler](personen/fiona-fidler.md) — Q64878703
+- [Sarah Cohen](personen/sarah-cohen.md) — Q16445452
+- [G. Elisabeta Marai](personen/g-elisabeta-marai.md) — Wikidata nog niet bevestigd
+- [Casey Fiesler](personen/casey-fiesler.md) — Q59752755
+- [Joanna Redden](personen/joanna-redden.md) — Wikidata nog niet bevestigd
+- [Aristea Fotopoulou](personen/aristea-fotopoulou.md) — Wikidata nog niet bevestigd
+- [María Isabel Casas-Cortés](personen/maria-isabel-casas-cortes.md) — Wikidata nog niet bevestigd
+- [Melissa Gregg](personen/melissa-gregg.md) — Wikidata nog niet bevestigd
+- [Beatriz Rodríguez-Labajos](personen/beatriz-rodriguez-labajos.md) — Wikidata nog niet bevestigd
+- [Allana Akhtar](personen/allana-akhtar.md) — Wikidata nog niet bevestigd
+- [Kate Conger](personen/kate-conger.md) — Q130359664
+- [Shirin Ghaffary](personen/shirin-ghaffary.md) — Wikidata nog niet bevestigd
+- [Lauren Michele Jackson](personen/lauren-michele-jackson.md) — Q84056445
+
+24 bevestigde Wikidata-koppelingen; 26 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
