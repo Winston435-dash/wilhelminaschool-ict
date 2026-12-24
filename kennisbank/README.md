@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **503 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **553 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -577,3 +577,58 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [Alex N. Press](personen/alex-n-press.md) — Wikidata nog niet bevestigd
 
 10 bevestigde Wikidata-koppelingen; 40 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Elfde uitbreidingsreeks — digitale rechten en historische computerpioniers
+
+- [Sarah Szalavitz](personen/sarah-szalavitz.md) — Wikidata nog niet bevestigd
+- [Cynthia Wong](personen/cynthia-wong.md) — Wikidata nog niet bevestigd
+- [Raheena Lalani Dahya](personen/raheena-lalani-dahya.md) — Wikidata nog niet bevestigd
+- [Cath Kent](personen/cath-kent.md) — Wikidata nog niet bevestigd
+- [Guido van Rossum](personen/guido-van-rossum.md) — Q30942
+- [Alan Turing](personen/alan-turing.md) — Q7251
+- [John von Neumann](personen/john-von-neumann.md) — Q17455
+- [Konrad Zuse](personen/konrad-zuse.md) — Q60093
+- [Tim Berners-Lee](personen/tim-berners-lee.md) — Q80
+- [Donald Knuth](personen/donald-knuth.md) — Q17457
+- [Dennis Ritchie](personen/dennis-ritchie.md) — Q45575
+- [Ken Thompson](personen/ken-thompson.md) — Q1107006
+- [Edsger W. Dijkstra](personen/edsger-w-dijkstra.md) — Q8556
+- [Mark Dean](personen/mark-dean.md) — Q556544
+- [Clarence 'Skip' Ellis](personen/clarence-skip-ellis.md) — Q5126510
+- [James Gosling](personen/james-gosling.md) — Q92622
+- [Federico Faggin](personen/federico-faggin.md) — Q667095
+- [Masatoshi Shima](personen/masatoshi-shima.md) — Q2414244
+- [Douglas Engelbart](personen/douglas-engelbart.md) — Q92614
+- [Maurice Wilkes](personen/maurice-wilkes.md) — Q62857
+- [Fernando Corbató](personen/fernando-corbato.md) — Q92625
+- [John Backus](personen/john-backus.md) — Q92746
+- [Edgar F. Codd](personen/edgar-f-codd.md) — Q92596
+- [Vint Cerf](personen/vint-cerf.md) — Q92743
+- [Robert Kahn](personen/robert-kahn.md) — Q62843
+- [Linus Torvalds](personen/linus-torvalds.md) — Q34253
+- [Richard Stallman](personen/richard-stallman.md) — Q7439
+- [Bjarne Stroustrup](personen/bjarne-stroustrup.md) — Q92620
+- [Niklaus Wirth](personen/niklaus-wirth.md) — Q92604
+- [Ivan Sutherland](personen/ivan-sutherland.md) — Q62866
+- [Claude Shannon](personen/claude-shannon.md) — Q92760
+- [Nii Narku Quaynor](personen/nii-narku-quaynor.md) — Q7034351
+- [Luis von Ahn](personen/luis-von-ahn.md) — Q92984
+- [Manuel Sadosky](personen/manuel-sadosky.md) — Q1164744
+- [Raj Reddy](personen/raj-reddy.md) — Q92820
+- [Marian Rejewski](personen/marian-rejewski.md) — Q160411
+- [Charles Babbage](personen/charles-babbage.md) — Q46633
+- [George Boole](personen/george-boole.md) — Q134661
+- [Sergey A. Lebedev](personen/sergey-a-lebedev.md) — Q1396305
+- [Andrei Petrovich Ershov](personen/andrei-petrovich-ershov.md) — Q1961494
+- [Wang Xuan](personen/wang-xuan.md) — Q92987
+- [An Wang](personen/an-wang.md) — Q92926
+- [Ken Sakamura](personen/ken-sakamura.md) — Q92874
+- [Andrew Chi-Chih Yao](personen/andrew-chi-chih-yao.md) — Q62888
+- [Alan Emtage](personen/alan-emtage.md) — Q4706583
+- [Gerald 'Jerry' Lawson](personen/gerald-jerry-lawson.md) — Q3249197
+- [Roy L. Clay Sr.](personen/roy-l-clay-sr.md) — Q85858638
+- [Vijay Bhatkar](personen/vijay-bhatkar.md) — Q7929186
+- [Leslie Lamport](personen/leslie-lamport.md) — Q92613
+- [Manuel Blum](personen/manuel-blum.md) — Q92626
+
+46 bevestigde Wikidata-koppelingen; 4 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.

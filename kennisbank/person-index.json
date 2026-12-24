@@ -30156,5 +30156,2799 @@
         "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
       }
     ]
+  },
+  {
+    "id": "sarah-szalavitz",
+    "name": "Sarah Szalavitz",
+    "wikidata": null,
+    "contribution_type": "Mens-computerinteractie",
+    "fields": [
+      "sociale media",
+      "gedragsverandering",
+      "HCI"
+    ],
+    "profile": "personen/sarah-szalavitz.html",
+    "markdown": "personen/sarah-szalavitz.md",
+    "portrait": "portretten/sarah-szalavitz.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "FollowBias"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Sarah Szalavitz werkte mee aan onderzoek naar de rol van digitale netwerken bij de verspreiding van informatie en het gedrag van online gebruikers.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als mede-auteur van FollowBias onderzocht zij met het projectteam hoe een hulpmiddel gebruikers kon wijzen op genderongelijkheid bij het volgen van andere accounts.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Online netwerken beïnvloeden wie zichtbaar wordt. Dit onderzoek maakt ook de keuzes van gebruikers en de vormgeving van de interface onderdeel van de oplossing.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p47 h4 n46.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Sarah Szalavitz — oorspronkelijke project- of instellingsbron",
+        "url": "https://dspace.mit.edu/entities/publication/ccfc5f7a-b315-4b4e-84db-101706ed128f"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://www.yesrepeatnofilm.com/the-filmmakers"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p47 h4 n46",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "cynthia-wong",
+    "name": "Cynthia Wong",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "internetvrijheid",
+      "surveillance",
+      "mensenrechten"
+    ],
+    "profile": "personen/cynthia-wong.html",
+    "markdown": "personen/cynthia-wong.md",
+    "portrait": "portretten/cynthia-wong.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Cynthia Wong onderzocht internetvrijheid en digitale mensenrechten bij Human Rights Watch.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij nam deel aan de gezamenlijke redactie van de Toronto Declaration, waarin bescherming tegen discriminatie bij machine learning centraal staat.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk helpt digitale technologie te beoordelen vanuit de rechten van de mensen die erdoor geraakt worden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Cynthia Wong — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://www.hrw.org/news/2013/07/18/us-increase-transparency-surveillance"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "raheena-lalani-dahya",
+    "name": "Raheena Lalani Dahya",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "technologierecht",
+      "AI-governance",
+      "mediation"
+    ],
+    "profile": "personen/raheena-lalani-dahya.html",
+    "markdown": "personen/raheena-lalani-dahya.md",
+    "portrait": "portretten/raheena-lalani-dahya.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Raheena Lalani Dahya is jurist en was als advocaat betrokken bij gesprekken over mensenrechten en AI.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij nam deel aan de gezamenlijke redactie van de Toronto Declaration, samen met onderzoekers, beleidsmakers en andere juridische deskundigen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Juridische expertise maakt duidelijk dat ook achter geautomatiseerde besluiten verantwoordelijkheden en rechten bestaan.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Raheena Lalani Dahya — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://fdrio.ca/2026-annual-conference/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "cath-kent",
+    "name": "Cath Kent",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "mensenrechten",
+      "big data",
+      "AI-governance"
+    ],
+    "profile": "personen/cath-kent.html",
+    "markdown": "personen/cath-kent.md",
+    "portrait": "portretten/cath-kent.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration",
+      "Human Rights, Big Data and Technology"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Cath Kent werkte als projectmedewerker bij het Human Rights, Big Data and Technology-project van de Universiteit van Essex.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij was een van de deelnemers aan de gezamenlijke redactie van de Toronto Declaration over mensenrechten en machine learning.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De samenwerking brengt onderzoek naar de impact van gegevensverwerking in verbinding met internationaal mensenrechtenbeleid.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Cath Kent — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://www.ibanet.org/document?id=IBA-Human-Rights-Institute-2024-Annual-Review#page=67"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "guido-van-rossum",
+    "name": "Guido van Rossum",
+    "wikidata": "Q30942",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "Python",
+      "open source",
+      "softwaregemeenschap"
+    ],
+    "profile": "personen/guido-van-rossum.html",
+    "markdown": "personen/guido-van-rossum.md",
+    "portrait": "portretten/guido-van-rossum.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "schrijver (Q36180)",
+      "programmeur (Q5482740)"
+    ],
+    "works": [
+      "Python"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Guido van Rossum is een Nederlandse programmeur die bij het Centrum Wiskunde & Informatica aan Python begon. Hij beoogde een taal waarin programma’s relatief gemakkelijk te lezen en schrijven zijn.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "De eerste publieke release verscheen in 1991. Python groeide uit tot een breed toepasbare open-sourcetaal. Van Rossum moedigde in 2015 bovendien de deelname van meer vrouwen aan het kernteam aan en bood begeleiding.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Leesbaarheid verlaagt de drempel om te programmeren. De ontwikkeling van Python laat ook zien dat software en de gemeenschap die eraan werkt elkaar versterken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Guido van Rossum — oorspronkelijke project- of instellingsbron",
+        "url": "https://docs.python.org/3/faq/general.html"
+      },
+      {
+        "id": "extra",
+        "label": "Python Software Foundation, Mariatta Wijaya en mentorschap",
+        "url": "https://pyfound.blogspot.com/2019/02/the-north-star-of-pycascades-core.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q30942 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q30942"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/guido-van-rossum/"
+      }
+    ]
+  },
+  {
+    "id": "alan-turing",
+    "name": "Alan Turing",
+    "wikidata": "Q7251",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "algoritmen",
+      "berekenbaarheid",
+      "computerarchitectuur"
+    ],
+    "profile": "personen/alan-turing.html",
+    "markdown": "personen/alan-turing.md",
+    "portrait": "portretten/alan-turing.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)",
+      "academisch docent (Q1622272)",
+      "cryptograaf (Q15442776)"
+    ],
+    "works": [
+      "Turingmachine",
+      "On Computable Numbers"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Alan Turing was een Britse wiskundige die fundamentele vragen stelde over wat mechanische berekening kan bereiken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1936 beschreef hij een abstract rekenmodel waarin een machine eenvoudige instructies uitvoert op symbolen; een universele machine kan andere zulke machines nabootsen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dit model helpt onderscheiden welke problemen in principe met algoritmen opgelost kunnen worden en welke niet; het is een theoretisch fundament van informatica.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Alan Turing — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.turing.org.uk/scrapbook/machine.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7251 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q7251"
+      },
+      {
+        "id": "image",
+        "label": "Elliott & Fry, 29 maart 1951, publiek domein; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Alan_Turing_(1951).jpg"
+      }
+    ]
+  },
+  {
+    "id": "john-von-neumann",
+    "name": "John von Neumann",
+    "wikidata": "Q17455",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "stored-programcomputer",
+      "wiskunde",
+      "IAS-computer"
+    ],
+    "profile": "personen/john-von-neumann.html",
+    "markdown": "personen/john-von-neumann.md",
+    "portrait": "portretten/john-von-neumann.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "econoom (Q188094)"
+    ],
+    "works": [
+      "Electronic Computer Project"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "John von Neumann was een wiskundige die werkte aan uiteenlopende theoretische en toegepaste problemen, waaronder elektronische berekening.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde het computerproject aan het Institute for Advanced Study. Het team realiseerde een vroege computer waarin programma’s in het geheugen konden worden opgeslagen, samen met gegevens.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het opgeslagen programma maakt een computer flexibel: verschillende taken kunnen met nieuwe instructies worden uitgevoerd zonder de gehele machine opnieuw te bedraden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "John von Neumann — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.ias.edu/sites/default/files/library/page/ECP.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q17455 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q17455"
+      },
+      {
+        "id": "image",
+        "label": "U.S. Department of Energy, 1956, publiek domein; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:HD.3F.191_(11239892036).jpg"
+      }
+    ]
+  },
+  {
+    "id": "konrad-zuse",
+    "name": "Konrad Zuse",
+    "wikidata": "Q60093",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "elektromechanische computers",
+      "binaire rekenkunde",
+      "programmering"
+    ],
+    "profile": "personen/konrad-zuse.html",
+    "markdown": "personen/konrad-zuse.md",
+    "portrait": "portretten/konrad-zuse.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "uitvinder (Q205375)",
+      "ondernemer (Q131524)",
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Z3"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Konrad Zuse was een Duitse ingenieur die experimenteerde met automatische rekenmachines.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1941 bouwde hij de Z3, een programmeerbare elektromechanische computer die binaire berekeningen uitvoerde met relais.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De Z3 toont hoe programmering en geautomatiseerde berekening al voor de komst van volledig elektronische computers concreet gerealiseerd werden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Konrad Zuse — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computerhistory.org/timeline/1941/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q60093 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q60093"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/konrad-zuse/"
+      }
+    ]
+  },
+  {
+    "id": "tim-berners-lee",
+    "name": "Tim Berners-Lee",
+    "wikidata": "Q80",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "World Wide Web",
+      "hypertext",
+      "open standaarden"
+    ],
+    "profile": "personen/tim-berners-lee.html",
+    "markdown": "personen/tim-berners-lee.md",
+    "portrait": "portretten/tim-berners-lee.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "programmeur (Q5482740)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "World Wide Web"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Tim Berners-Lee is een Britse computerwetenschapper die bij CERN een manier bedacht om informatie tussen verschillende computers gemakkelijker toegankelijk te maken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zijn voorstel uit 1989 leidde tot het World Wide Web, met een eerste browser en webserver. CERN stelde de technologie vrij beschikbaar.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het web koppelt documenten via standaarden en hyperlinks, waardoor mensen op verschillende systemen informatie kunnen publiceren en vinden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Tim Berners-Lee — oorspronkelijke project- of instellingsbron",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q80 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q80"
+      },
+      {
+        "id": "image",
+        "label": "Computer History Museum, geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/tim-berners-lee/"
+      }
+    ]
+  },
+  {
+    "id": "donald-knuth",
+    "name": "Donald Knuth",
+    "wikidata": "Q17457",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "algoritmen",
+      "analyse",
+      "digitaal zetten"
+    ],
+    "profile": "personen/donald-knuth.html",
+    "markdown": "personen/donald-knuth.md",
+    "portrait": "portretten/donald-knuth.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "wiskundig historicus (Q17486330)",
+      "schrijver (Q36180)"
+    ],
+    "works": [
+      "The Art of Computer Programming",
+      "TeX"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Donald Knuth is computerwetenschapper die programmering, wiskunde en de analyse van algoritmen met elkaar verbindt.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In The Art of Computer Programming systematiseerde hij veel programmeertechnieken en hun efficiëntie. Ook ontwikkelde hij TeX voor nauwkeurig digitaal zetten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn werk leert programmeurs niet alleen dát een algoritme werkt, maar ook hoe het zich gedraagt en waarom de ene aanpak efficiënter is dan een andere.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Donald Knuth — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/donald-knuth/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q17457 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q17457"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/donald-knuth/"
+      }
+    ]
+  },
+  {
+    "id": "dennis-ritchie",
+    "name": "Dennis Ritchie",
+    "wikidata": "Q45575",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "C",
+      "Unix",
+      "systeemsoftware"
+    ],
+    "profile": "personen/dennis-ritchie.html",
+    "markdown": "personen/dennis-ritchie.md",
+    "portrait": "portretten/dennis-ritchie.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "programmeur (Q5482740)",
+      "schrijver (Q36180)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "C",
+      "Unix"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Dennis Ritchie werkte bij Bell Labs aan programmeertalen en besturingssystemen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwikkelde C, een taal die goed aansluit op de werking van computerhardware, en werkte met Ken Thompson en collega’s aan Unix.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door systeemsoftware in C te schrijven kon Unix gemakkelijker naar andere machines worden overgebracht. Deze combinatie is invloedrijk gebleven in moderne informatica.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Dennis Ritchie — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/dennis-ritchie/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q45575 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q45575"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/dennis-ritchie/"
+      }
+    ]
+  },
+  {
+    "id": "ken-thompson",
+    "name": "Ken Thompson",
+    "wikidata": "Q1107006",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "Unix",
+      "B",
+      "Go"
+    ],
+    "profile": "personen/ken-thompson.html",
+    "markdown": "personen/ken-thompson.md",
+    "portrait": "portretten/ken-thompson.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "programmeur (Q5482740)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Unix",
+      "B",
+      "Go"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ken Thompson is programmeur en onderzoeker die bij Bell Labs aan besturingssystemen werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Dennis Ritchie en andere collega's ontwikkelde hij Unix. Hij werkte ook aan B en later als medeontwerper aan Go.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Unix en zijn gereedschappen hielpen een manier van werken verbreiden waarin kleine programma’s via goed gedefinieerde interfaces met elkaar samenwerken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Ken Thompson — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/kenneth-thompson/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q1107006 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q1107006"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/kenneth-thompson/"
+      }
+    ]
+  },
+  {
+    "id": "edsger-w-dijkstra",
+    "name": "Edsger W. Dijkstra",
+    "wikidata": "Q8556",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "grafen",
+      "algoritmen",
+      "programmeerdiscipline"
+    ],
+    "profile": "personen/edsger-w-dijkstra.html",
+    "markdown": "personen/edsger-w-dijkstra.md",
+    "portrait": "portretten/edsger-w-dijkstra.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Kortste-pad-algoritme"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Edsger W. Dijkstra was een Nederlandse informaticus met een sterke nadruk op wiskundig redeneren over programma’s.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zijn kortste-pad-algoritme, gepubliceerd in 1959, bepaalt efficiënte routes in een graaf met niet-negatieve afstandswaarden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De methode helpt bijvoorbeeld routes in netwerken analyseren. Dijkstra maakte daarnaast duidelijk dat correctheid van software een onderwerp van systematisch onderzoek is.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Edsger W. Dijkstra — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.cs.utexas.edu/~pingali/CS377P/2020sp/lectures/GraphAlgorithms-quad.pdf"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q8556 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q8556"
+      },
+      {
+        "id": "image",
+        "label": "Hamilton Richards, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Edsger_Wybe_Dijkstra.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mark-dean",
+    "name": "Mark Dean",
+    "wikidata": "Q556544",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "persoonlijke computers",
+      "hardware",
+      "uitbreidingsbus"
+    ],
+    "profile": "personen/mark-dean.html",
+    "markdown": "personen/mark-dean.md",
+    "portrait": "portretten/mark-dean.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)"
+    ],
+    "works": [
+      "IBM Personal Computer",
+      "ISA"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Mark Dean is een Amerikaanse computertechnicus die bij IBM werkte aan computerhardware.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij droeg bij aan de IBM PC en aan de architectuur van de ISA-uitbreidingsbus waarmee randapparatuur met de computer kon communiceren.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een uitbreidingsbus maakt een computer aanpasbaar: andere apparaten kunnen op een gemeenschappelijke interface worden aangesloten.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "MIT Lemelson, Mark Dean en Dennis Moeller",
+        "url": "https://lemelson.mit.edu/resources/mark-dean-and-dennis-moeller"
+      },
+      {
+        "id": "extra",
+        "label": "IBM, geschiedenis van de IBM PC",
+        "url": "https://www.ibm.com/history/personal-computer"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q556544 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q556544"
+      },
+      {
+        "id": "image",
+        "label": "University of Tennessee, geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://our.tennessee.edu/2017/mark-dean/"
+      }
+    ]
+  },
+  {
+    "id": "clarence-skip-ellis",
+    "name": "Clarence 'Skip' Ellis",
+    "wikidata": "Q5126510",
+    "contribution_type": "Mens-computerinteractie",
+    "fields": [
+      "computerondersteunde samenwerking",
+      "groepssoftware",
+      "HCI"
+    ],
+    "profile": "personen/clarence-skip-ellis.html",
+    "markdown": "personen/clarence-skip-ellis.md",
+    "portrait": "portretten/clarence-skip-ellis.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Groupware"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Clarence Ellis was een Amerikaanse informaticus en de eerste Afro-Amerikaan die in de VS een doctoraat in computerwetenschap behaalde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Bij Xerox PARC werkte hij aan software waarmee meerdere personen gezamenlijk konden werken en informatie konden delen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn onderzoek hielp de basis leggen voor digitale samenwerking, een centraal onderdeel van hedendaagse document- en ontwerpsystemen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Clarence 'Skip' Ellis — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.colorado.edu/150/buffs-through-time-based-your-submissions"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q5126510 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q5126510"
+      },
+      {
+        "id": "image",
+        "label": "www.colorado.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.colorado.edu/150/buffs-through-time-based-your-submissions"
+      }
+    ]
+  },
+  {
+    "id": "james-gosling",
+    "name": "James Gosling",
+    "wikidata": "Q92622",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "Java",
+      "softwareportabiliteit",
+      "virtuele machines"
+    ],
+    "profile": "personen/james-gosling.html",
+    "markdown": "personen/james-gosling.md",
+    "portrait": "portretten/james-gosling.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "uitvinder (Q205375)",
+      "blogger (Q8246794)",
+      "programmeur (Q5482740)",
+      "schrijver (Q36180)"
+    ],
+    "works": [
+      "Java"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "James Gosling is een Canadese computerwetenschapper die bij Sun Microsystems werkte aan nieuwe programmeertechnologie.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwikkelde met collega's Java, een taal en uitvoeromgeving bedoeld om programma’s op verschillende computersystemen te kunnen laten draaien.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Java maakte de scheiding tussen de programmacode en de onderliggende machine toegankelijker voor veel softwareontwikkelaars.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "James Gosling — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/james-gosling/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92622 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92622"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/james-gosling/"
+      }
+    ]
+  },
+  {
+    "id": "federico-faggin",
+    "name": "Federico Faggin",
+    "wikidata": "Q667095",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "microprocessoren",
+      "halfgeleiders",
+      "chipontwerp"
+    ],
+    "profile": "personen/federico-faggin.html",
+    "markdown": "personen/federico-faggin.md",
+    "portrait": "portretten/federico-faggin.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "uitvinder (Q205375)",
+      "informaticus (Q82594)",
+      "elektrotechnisch ingenieur (Q1326886)"
+    ],
+    "works": [
+      "Intel 4004",
+      "MCS-4"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Federico Faggin is een Italiaans-Amerikaanse ingenieur die aan geïntegreerde schakelingen en microprocessors werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde het chipontwerp van de MCS-4-familie; samen met zijn collega's maakte hij de Intel 4004 realiseerbaar als één commerciële processorschakeling.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De microprocessor bracht de centrale rekenfuncties samen op één chip en maakte veel kleinere programmeerbare apparaten mogelijk.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Federico Faggin — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/federico-faggin/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q667095 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q667095"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/federico-faggin/"
+      }
+    ]
+  },
+  {
+    "id": "masatoshi-shima",
+    "name": "Masatoshi Shima",
+    "wikidata": "Q2414244",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "microprocessoren",
+      "elektronica",
+      "chipontwerp"
+    ],
+    "profile": "personen/masatoshi-shima.html",
+    "markdown": "personen/masatoshi-shima.md",
+    "portrait": "portretten/masatoshi-shima.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "scheikundige (Q593644)",
+      "ingenieur (Q81096)",
+      "academisch docent (Q1622272)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Intel 4004",
+      "Z80"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Masatoshi Shima is een Japanse ingenieur die een belangrijke rol speelde in de vroege microprocessortechniek.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij werkte met Ted Hoff en Stanley Mazor aan de specificaties van de Intel 4004 en met Federico Faggin aan het ontwerp; later werkte hij ook aan de Z80.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De ontwikkeling van deze processoren laat zien hoe ontwerp en implementatie door verschillende deskundigen gezamenlijk tot stand komen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Masatoshi Shima — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/masatoshi-shima/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q2414244 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q2414244"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/masatoshi-shima/"
+      }
+    ]
+  },
+  {
+    "id": "douglas-engelbart",
+    "name": "Douglas Engelbart",
+    "wikidata": "Q92614",
+    "contribution_type": "Mens-computerinteractie",
+    "fields": [
+      "hypertext",
+      "interactie",
+      "collaborative computing"
+    ],
+    "profile": "personen/douglas-engelbart.html",
+    "markdown": "personen/douglas-engelbart.md",
+    "portrait": "portretten/douglas-engelbart.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "uitvinder (Q205375)",
+      "ingenieur (Q81096)",
+      "professor (Q121594)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "NLS",
+      "Mother of All Demos"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Douglas Engelbart was een Amerikaanse ingenieur die computers zag als gereedschappen om het menselijk denk- en samenwerkingsvermogen te versterken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Tijdens de demonstratie van 1968 toonde zijn team bij SRI onder andere een computermuis, interactieve tekstbewerking, hypertext en samenwerking op afstand.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Veel alledaagse digitale interacties werden hier als samenhangend systeem zichtbaar, lang voordat zulke apparaten algemeen beschikbaar waren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Douglas Engelbart — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/doug-engelbart/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92614 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92614"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/doug-engelbart/"
+      }
+    ]
+  },
+  {
+    "id": "maurice-wilkes",
+    "name": "Maurice Wilkes",
+    "wikidata": "Q62857",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "stored-programcomputer",
+      "microprogrammering",
+      "EDSAC"
+    ],
+    "profile": "personen/maurice-wilkes.html",
+    "markdown": "personen/maurice-wilkes.md",
+    "portrait": "portretten/maurice-wilkes.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "EDSAC"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Maurice Wilkes was een Britse computerpionier die aan de Universiteit van Cambridge werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde de bouw van EDSAC, een vroege praktische elektronische computer met programma’s in het geheugen, en introduceerde later microprogrammering.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn werk hielp digitale machines zowel praktisch inzetbaar als beter ontwerpbaar te maken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Maurice Wilkes — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/sir-maurice-v-wilkes/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q62857 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q62857"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/sir-maurice-v-wilkes/"
+      }
+    ]
+  },
+  {
+    "id": "fernando-corbato",
+    "name": "Fernando Corbató",
+    "wikidata": "Q92625",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "time-sharing",
+      "besturingssystemen",
+      "terminals"
+    ],
+    "profile": "personen/fernando-corbato.html",
+    "markdown": "personen/fernando-corbato.md",
+    "portrait": "portretten/fernando-corbato.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "CTSS",
+      "Multics"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Fernando Corbató was een Amerikaanse informaticus die bij MIT werkte aan besturingssystemen voor gedeeld computergebruik.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde de ontwikkeling van time-sharing-systemen zoals CTSS, waardoor verschillende gebruikers vanaf terminals tegelijk met dezelfde computer konden werken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De computer veranderde daarmee van een machine voor afzonderlijke rekenopdrachten in een interactief systeem voor gebruikers.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Fernando Corbató — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.csail.mit.edu/news/corbato-named-computer-history-museum-fellow"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92625 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92625"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/fernando-corbato/"
+      }
+    ]
+  },
+  {
+    "id": "john-backus",
+    "name": "John Backus",
+    "wikidata": "Q92746",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "FORTRAN",
+      "compilers",
+      "wetenschappelijk rekenen"
+    ],
+    "profile": "personen/john-backus.html",
+    "markdown": "personen/john-backus.md",
+    "portrait": "portretten/john-backus.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "FORTRAN"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "John Backus was een Amerikaanse informaticus bij IBM die werkte aan programmeertalen en automatische vertaling van programma’s.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zijn team ontwikkelde FORTRAN, waarmee wetenschappers berekeningen in een taal konden schrijven die dichter bij wiskundige uitdrukkingen stond dan machinecode.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Hogere programmeertalen maken complexe berekeningen toegankelijker; compilers nemen de vertaling naar machine-instructies over.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "John Backus — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/john-backus/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92746 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92746"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/john-backus/"
+      }
+    ]
+  },
+  {
+    "id": "edgar-f-codd",
+    "name": "Edgar F. Codd",
+    "wikidata": "Q92596",
+    "contribution_type": "Databanken",
+    "fields": [
+      "relationele databases",
+      "datamodellering",
+      "gegevensopvraging"
+    ],
+    "profile": "personen/edgar-f-codd.html",
+    "markdown": "personen/edgar-f-codd.md",
+    "portrait": "portretten/edgar-f-codd.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "wiskundige (Q170790)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Relationeel datamodel"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Edgar F. Codd was een informaticus bij IBM die wiskundige principes toepaste op het organiseren en opvragen van gegevens.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1970 publiceerde hij het relationele model, waarin gegevens als relaties worden beschreven en los van de fysieke opslagstructuur kunnen worden opgevraagd.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dit model ligt aan de basis van veel databases: het scheidt de betekenis van gegevens van hun opslag en maakt systematische bevraging mogelijk.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "IEEE Computer Society, Edgar Codd",
+        "url": "https://www.computer.org/profiles/edgar-codd"
+      },
+      {
+        "id": "extra",
+        "label": "IBM, geschiedenis van relationele databases",
+        "url": "https://www.ibm.com/history/relational-database"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92596 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92596"
+      },
+      {
+        "id": "image",
+        "label": "IEEE Computer Society, geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.computer.org/profiles/edgar-codd"
+      }
+    ]
+  },
+  {
+    "id": "vint-cerf",
+    "name": "Vint Cerf",
+    "wikidata": "Q92743",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "netwerkprotocollen",
+      "TCP/IP",
+      "internetarchitectuur"
+    ],
+    "profile": "personen/vint-cerf.html",
+    "markdown": "personen/vint-cerf.md",
+    "portrait": "portretten/vint-cerf.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "academisch docent (Q1622272)",
+      "technologie-evangelist (Q139648)"
+    ],
+    "works": [
+      "TCP/IP"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Vint Cerf is een Amerikaanse informaticus die meewerkte aan de ontwikkeling van het internet.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Robert Kahn ontwikkelde hij een protocolarchitectuur waarmee verschillende pakketgeschakelde netwerken met elkaar gegevens konden uitwisselen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het internet kan uit verschillende netwerken bestaan juist doordat ze gemeenschappelijke protocollen gebruiken, ongeacht hun fysieke infrastructuur.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Vint Cerf — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/vint-cerf/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92743 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92743"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/vint-cerf/"
+      }
+    ]
+  },
+  {
+    "id": "robert-kahn",
+    "name": "Robert Kahn",
+    "wikidata": "Q62843",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "netwerkarchitectuur",
+      "TCP/IP",
+      "pakketgeschakelde netwerken"
+    ],
+    "profile": "personen/robert-kahn.html",
+    "markdown": "personen/robert-kahn.md",
+    "portrait": "portretten/robert-kahn.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)",
+      "elektrotechnisch ingenieur (Q1326886)",
+      "uitvinder (Q715679)"
+    ],
+    "works": [
+      "TCP/IP"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Robert Kahn is een Amerikaanse ingenieur en informaticus die onderzoek deed naar computernetwerken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Vint Cerf ontwikkelde hij een open netwerkarchitectuur waarin uiteenlopende netwerken interoperabel konden worden gemaakt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De architectuur maakt het mogelijk om netwerken te verbinden zonder dat ieder netwerk dezelfde interne technologie hoeft te gebruiken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Robert Kahn — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/robert-kahn/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q62843 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q62843"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/robert-kahn/"
+      }
+    ]
+  },
+  {
+    "id": "linus-torvalds",
+    "name": "Linus Torvalds",
+    "wikidata": "Q34253",
+    "contribution_type": "Open source en gemeenschap",
+    "fields": [
+      "Linux",
+      "besturingssysteemkern",
+      "samenwerking"
+    ],
+    "profile": "personen/linus-torvalds.html",
+    "markdown": "personen/linus-torvalds.md",
+    "portrait": "portretten/linus-torvalds.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "programmeur (Q5482740)",
+      "softwareontwikkelaar (Q183888)",
+      "schrijver (Q36180)",
+      "uitvinder (Q205375)"
+    ],
+    "works": [
+      "Linux-kernel"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Linus Torvalds is een Finse programmeur die in 1991 begon aan een nieuwe besturingssysteemkern.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij maakte de Linux-kernel openbaar en organiseerde de verdere ontwikkeling met bijdragen van programmeurs verspreid over de wereld.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De kernel beheert onder andere processen, geheugen en apparaten. De gezamenlijke ontwikkeling van Linux illustreert hoe grootschalige vrije software kan ontstaan.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Linus Torvalds — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/linus-torvalds/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q34253 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q34253"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/linus-torvalds/"
+      }
+    ]
+  },
+  {
+    "id": "richard-stallman",
+    "name": "Richard Stallman",
+    "wikidata": "Q7439",
+    "contribution_type": "Open source en gemeenschap",
+    "fields": [
+      "vrije software",
+      "GNU",
+      "softwarevrijheid"
+    ],
+    "profile": "personen/richard-stallman.html",
+    "markdown": "personen/richard-stallman.md",
+    "portrait": "portretten/richard-stallman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "programmeur (Q5482740)",
+      "blogger (Q8246794)",
+      "ingenieur (Q81096)",
+      "uitvinder (Q205375)"
+    ],
+    "works": [
+      "GNU-project"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Richard Stallman is programmeur en initiatiefnemer van de vrije-softwarebeweging.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In 1983 kondigde hij GNU aan, een vrij Unix-compatibel systeem; onderdelen van GNU worden veelal gebruikt samen met de Linux-kernel.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het GNU-project stelt vragen over wie software mag gebruiken, bestuderen, aanpassen en delen, en maakte die vrijheden onderdeel van de softwarepraktijk.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "GNU, oorspronkelijke aankondiging (1983)",
+        "url": "https://www.gnu.org/gnu/initial-announcement.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7439 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q7439"
+      },
+      {
+        "id": "image",
+        "label": "Ruben Rodriguez, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Richard_Stallman_at_LibrePlanet_2019.jpg"
+      }
+    ]
+  },
+  {
+    "id": "bjarne-stroustrup",
+    "name": "Bjarne Stroustrup",
+    "wikidata": "Q92620",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "C++",
+      "abstractie",
+      "systeemsoftware"
+    ],
+    "profile": "personen/bjarne-stroustrup.html",
+    "markdown": "personen/bjarne-stroustrup.md",
+    "portrait": "portretten/bjarne-stroustrup.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "programmeur (Q5482740)",
+      "schrijver (Q36180)"
+    ],
+    "works": [
+      "C++"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Bjarne Stroustrup is een Deense informaticus die aan Bell Labs werkte aan programmeertalen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwierp C++ als een uitbreiding van de mogelijkheden van C, met onder meer abstracties voor het structureren van grotere programma’s.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "C++ combineert controle over computerbronnen met mogelijkheden voor herbruikbare software, waardoor de taal bruikbaar is voor uiteenlopende systeemtoepassingen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Bjarne Stroustrup — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.stroustrup.com/iso_release.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92620 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92620"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/bjarne-stroustrup/"
+      }
+    ]
+  },
+  {
+    "id": "niklaus-wirth",
+    "name": "Niklaus Wirth",
+    "wikidata": "Q92604",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "Pascal",
+      "Modula-2",
+      "Oberon"
+    ],
+    "profile": "personen/niklaus-wirth.html",
+    "markdown": "personen/niklaus-wirth.md",
+    "portrait": "portretten/niklaus-wirth.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "programmeur (Q5482740)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Pascal",
+      "Modula-2",
+      "Oberon"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Niklaus Wirth was een Zwitserse informaticus die de eenvoud en duidelijkheid van programmeertalen centraal stelde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij ontwierp Pascal en later Modula-2 en Oberon, talen die programmeren met gestructureerde, overzichtelijke constructies ondersteunen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Duidelijke taalstructuren helpen programmeurs complexe systemen op te delen en na te gaan of programma’s doen wat bedoeld is.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Niklaus Wirth — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/niklaus-wirth/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92604 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92604"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/niklaus-wirth/"
+      }
+    ]
+  },
+  {
+    "id": "ivan-sutherland",
+    "name": "Ivan Sutherland",
+    "wikidata": "Q62866",
+    "contribution_type": "Mens-computerinteractie",
+    "fields": [
+      "computergraphics",
+      "interactief tekenen",
+      "grafische interfaces"
+    ],
+    "profile": "personen/ivan-sutherland.html",
+    "markdown": "personen/ivan-sutherland.md",
+    "portrait": "portretten/ivan-sutherland.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)",
+      "programmeur (Q5482740)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Sketchpad"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ivan Sutherland is een Amerikaanse computerwetenschapper die een vroege vorm van interactieve computergraphics ontwikkelde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Sketchpad konden gebruikers geometrische figuren tekenen en aanpassen op een scherm, waarbij onderlinge relaties en geometrische beperkingen behouden konden blijven.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Sketchpad is een belangrijk voorbeeld van hoe directe grafische interactie computers toegankelijk maakte voor ontwerpers en andere gebruikers.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Ivan Sutherland — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/ivan-sutherland/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q62866 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q62866"
+      },
+      {
+        "id": "image",
+        "label": "computerhistory.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/ivan-sutherland/"
+      }
+    ]
+  },
+  {
+    "id": "claude-shannon",
+    "name": "Claude Shannon",
+    "wikidata": "Q92760",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "informatietheorie",
+      "logische schakelingen",
+      "communicatie"
+    ],
+    "profile": "personen/claude-shannon.html",
+    "markdown": "personen/claude-shannon.md",
+    "portrait": "portretten/claude-shannon.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "cryptograaf (Q15442776)",
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)"
+    ],
+    "works": [
+      "A Mathematical Theory of Communication"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Claude Shannon was een Amerikaanse wiskundige en ingenieur die logica en communicatie wiskundig onderzocht.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij liet zien hoe logische bewerkingen in schakelingen toepasbaar zijn en ontwikkelde in 1948 een theorie waarmee informatie en communicatie gekwantificeerd konden worden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn werk helpt verklaren hoe digitale informatie kan worden weergegeven, verzonden en verwerkt ondanks beperkingen van communicatiekanalen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Computer History Museum, Boolean logic and information theory",
+        "url": "https://www.computerhistory.org/revolution/digital-logic/12/269"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92760 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92760"
+      },
+      {
+        "id": "image",
+        "label": "MIT Photo Service, MIT Museum 1958, publiek domein volgens Commons; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Claude_Shannon_1958_MIT_portrait_cropped.jpg"
+      }
+    ]
+  },
+  {
+    "id": "nii-narku-quaynor",
+    "name": "Nii Narku Quaynor",
+    "wikidata": "Q7034351",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "internetinfrastructuur",
+      "Afrika",
+      "netwerkontwikkeling"
+    ],
+    "profile": "personen/nii-narku-quaynor.html",
+    "markdown": "personen/nii-narku-quaynor.md",
+    "portrait": "portretten/nii-narku-quaynor.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Internetontwikkeling in Ghana"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Nii Narku Quaynor is een Ghanese informaticus en internetpionier.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij droeg bij aan de opbouw van vroege internetverbindingen in West-Afrika en aan de uitwisseling van technische kennis voor internetontwikkeling op het continent.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Internettoegang vraagt lokale infrastructuur en expertise, niet alleen wereldwijde standaarden. Quaynors werk maakt die regionale ontwikkeling zichtbaar.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Nii Narku Quaynor — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/nii-narku-quaynor"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7034351 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q7034351"
+      },
+      {
+        "id": "image",
+        "label": "www.internethalloffame.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.internethalloffame.org/inductee/nii-quaynor/"
+      }
+    ]
+  },
+  {
+    "id": "luis-von-ahn",
+    "name": "Luis von Ahn",
+    "wikidata": "Q92984",
+    "contribution_type": "Mens-computerinteractie",
+    "fields": [
+      "menselijke berekening",
+      "digitalisering",
+      "webdiensten"
+    ],
+    "profile": "personen/luis-von-ahn.html",
+    "markdown": "personen/luis-von-ahn.md",
+    "portrait": "portretten/luis-von-ahn.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "reCAPTCHA"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Luis von Ahn is een Guatemalteekse computerwetenschapper die onderzocht hoe mensen en computers gezamenlijk problemen kunnen oplossen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met zijn onderzoeksteam ontwikkelde hij reCAPTCHA, waarbij antwoorden van gebruikers ook konden worden benut bij het digitaliseren van tekst.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De toepassing laat zien hoe menselijke bijdragen en automatisering elkaar kunnen aanvullen, en roept vragen op over de waarde van gebruikersarbeid.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Luis von Ahn — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.cs.cmu.edu/news/2009/google-inc-acquires-carnegie-mellon-spin-recaptcha-inc"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92984 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92984"
+      },
+      {
+        "id": "image",
+        "label": "www.cmu.edu — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.cmu.edu/engage/news-stories/alumni-hall-of-honor/bio-ahn"
+      }
+    ]
+  },
+  {
+    "id": "manuel-sadosky",
+    "name": "Manuel Sadosky",
+    "wikidata": "Q1164744",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "wetenschappelijk rekenen",
+      "Argentinië",
+      "computeronderwijs"
+    ],
+    "profile": "personen/manuel-sadosky.html",
+    "markdown": "personen/manuel-sadosky.md",
+    "portrait": "portretten/manuel-sadosky.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "ambtenaar (Q212238)"
+    ],
+    "works": [
+      "Clementina"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Manuel Sadosky was een Argentijnse wiskundige die de ontwikkeling van informatica en wetenschappelijk rekenen in Argentinië stimuleerde.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij initieerde met collega's aan de Universiteit van Buenos Aires het Clementina-project, waardoor een elektronische computer beschikbaar kwam voor onderzoek.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het project maakte nationale kennisopbouw en opleiding mogelijk en laat zien dat computergeschiedenis zich niet beperkt tot Noord-Amerika en West-Europa.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Manuel Sadosky — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.dc.uba.ar/la-serie-clementina/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q1164744 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q1164744"
+      },
+      {
+        "id": "image",
+        "label": "Universidad de Buenos Aires, geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.dc.uba.ar/clementina50/sadosky-por-sadosky-2/"
+      }
+    ]
+  },
+  {
+    "id": "raj-reddy",
+    "name": "Raj Reddy",
+    "wikidata": "Q92820",
+    "contribution_type": "Kunstmatige intelligentie",
+    "fields": [
+      "spraakherkenning",
+      "robotica",
+      "AI-onderzoek"
+    ],
+    "profile": "personen/raj-reddy.html",
+    "markdown": "personen/raj-reddy.md",
+    "portrait": "portretten/raj-reddy.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "kunstmatige intelligentie-onderzoeker (Q15976092)"
+    ],
+    "works": [
+      "Robotics Institute"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Raj Reddy is een Indiaas-Amerikaanse computerwetenschapper die werkte aan kunstmatige intelligentie en de verwerking van gesproken taal.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij pionierde in spraakherkenning en richtte aan Carnegie Mellon University het Robotics Institute op, waar AI en robotica systematisch werden ontwikkeld.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Spraakherkenning opent een andere manier om met computers te communiceren; onderzoeksinstituten helpen zulke technologieën verder te brengen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Raj Reddy — oorspronkelijke project- of instellingsbron",
+        "url": "https://computerhistory.org/profile/raj-reddy/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92820 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92820"
+      },
+      {
+        "id": "image",
+        "label": "Debramtobin, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:RRCMU1998.jpg"
+      }
+    ]
+  },
+  {
+    "id": "marian-rejewski",
+    "name": "Marian Rejewski",
+    "wikidata": "Q160411",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "wiskunde",
+      "cryptanalyse",
+      "geschiedenis"
+    ],
+    "profile": "personen/marian-rejewski.html",
+    "markdown": "personen/marian-rejewski.md",
+    "portrait": "portretten/marian-rejewski.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "cryptoloog (Q16390131)",
+      "uitvinder (Q205375)"
+    ],
+    "works": [
+      "Historische Enigma-cryptanalyse"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Marian Rejewski was een Poolse wiskundige die in de jaren dertig aan cryptanalyse werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Henryk Zygalski en Jerzy Różycki droeg hij bij aan wiskundige analyse van de historische Enigma-code.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze geschiedenis illustreert hoe abstract wiskundig denken bijdroeg aan het begrijpen van complexe codering en de ontwikkeling van mechanische berekening.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Instytut Pamięci Narodowej, Marian Rejewski",
+        "url": "https://edukacja.ipn.gov.pl/edu/wystawy/biografie-elementarne/160051%2CMarian-Rejewski.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q160411 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q160411"
+      },
+      {
+        "id": "image",
+        "label": "Onbekende fotograaf, ca. 1943–1944, publiek domein volgens Commons; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Marian_Rejewski.jpg"
+      }
+    ]
+  },
+  {
+    "id": "charles-babbage",
+    "name": "Charles Babbage",
+    "wikidata": "Q46633",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "mechanische rekenmachines",
+      "programmering",
+      "geheugen"
+    ],
+    "profile": "personen/charles-babbage.html",
+    "markdown": "personen/charles-babbage.md",
+    "portrait": "portretten/charles-babbage.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)",
+      "econoom (Q188094)"
+    ],
+    "works": [
+      "Analytical Engine"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Charles Babbage was een Britse wiskundige en uitvinder die mechanische machines voor automatische berekening ontwierp.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zijn Analytical Engine omvatte afzonderlijke onderdelen voor opslag en verwerking en was bedoeld om verschillende berekeningen via instructies uit te voeren. Het volledige ontwerp werd tijdens zijn leven niet gebouwd.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het ontwerp is interessant omdat het kenmerken van latere programmeerbare computers conceptueel samenbracht, lang voordat elektronische computers bestonden.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Charles Babbage — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computerhistory.org/babbage/engines/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q46633 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q46633"
+      },
+      {
+        "id": "image",
+        "label": "Antoine Claudet, National Portrait Gallery, publiek domein; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Charles_Babbage_(by_Antoine_Claudet).jpg"
+      }
+    ]
+  },
+  {
+    "id": "george-boole",
+    "name": "George Boole",
+    "wikidata": "Q134661",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "logica",
+      "algebra",
+      "wiskunde"
+    ],
+    "profile": "personen/george-boole.html",
+    "markdown": "personen/george-boole.md",
+    "portrait": "portretten/george-boole.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "filosoof (Q4964182)",
+      "logicus (Q14565331)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "The Laws of Thought"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "George Boole was een Britse wiskundige die logische redeneringen met algebraïsche methoden beschreef.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In The Laws of Thought werkte hij de wiskundige behandeling van logica uit. Veel later werd deze logica een fundament voor digitale schakelingen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Digitale computers gebruiken logische operaties om beslissingen en berekeningen met binaire waarden te realiseren; Boole hielp de wiskundige basis daarvoor leggen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "George Boole — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.ucc.ie/en/heritage/history/people/ucc-staff/professor-george-boole/"
+      },
+      {
+        "id": "extra",
+        "label": "Computer History Museum, Boolean logic",
+        "url": "https://www.computerhistory.org/revolution/digital-logic/12/269"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q134661 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q134661"
+      },
+      {
+        "id": "image",
+        "label": "Illustrated London News, 21 januari 1865, onbekende maker, publiek domein; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_George_Boole.png"
+      }
+    ]
+  },
+  {
+    "id": "sergey-a-lebedev",
+    "name": "Sergey A. Lebedev",
+    "wikidata": "Q1396305",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "elektronische computers",
+      "Sovjet-Unie",
+      "wetenschappelijk rekenen"
+    ],
+    "profile": "personen/sergey-a-lebedev.html",
+    "markdown": "personen/sergey-a-lebedev.md",
+    "portrait": "portretten/sergey-a-lebedev.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)",
+      "academisch docent (Q1622272)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "MESM"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Sergey Lebedev was een ingenieur en computerpionier die in de Sovjet-Unie aan elektronische rekenmachines werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde de ontwikkeling van MESM, een vroege elektronische computer, en werkte later aan snellere computersystemen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn werk toont dat elektronische computertechniek in verschillende onderzoekscontexten onafhankelijk tot ontwikkeling kwam.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Sergey A. Lebedev — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computer.org/profiles/sergey-lebedev"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q1396305 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q1396305"
+      },
+      {
+        "id": "image",
+        "label": "www.computer.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.computer.org/profiles/sergey-lebedev"
+      }
+    ]
+  },
+  {
+    "id": "andrei-petrovich-ershov",
+    "name": "Andrei Petrovich Ershov",
+    "wikidata": "Q1961494",
+    "contribution_type": "Programmeertalen",
+    "fields": [
+      "compilers",
+      "computeronderwijs",
+      "programmering"
+    ],
+    "profile": "personen/andrei-petrovich-ershov.html",
+    "markdown": "personen/andrei-petrovich-ershov.md",
+    "portrait": "portretten/andrei-petrovich-ershov.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "ingenieur (Q81096)",
+      "wiskundige (Q170790)"
+    ],
+    "works": [
+      "Programmeersystemen voor BESM en STRELA"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Andrei Ershov was een Sovjet-informaticus die aan programmeersystemen en computeronderwijs werkte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij droeg bij aan vroege compilers voor Sovjetcomputers en bevorderde onderwijs waarin programmeren een plaats kreeg.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Compilers en onderwijs verbinden de technische werking van een computer met de vaardigheden die mensen nodig hebben om deze te gebruiken.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Andrei Petrovich Ershov — oorspronkelijke project- of instellingsbron",
+        "url": "https://history.computer.org/pioneers/ershov.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q1961494 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q1961494"
+      },
+      {
+        "id": "image",
+        "label": "Archieffoto 1969, fig. 1 in CEUR-publicatie; fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://ceur-ws.org/Vol-2784/rpaper15.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "wang-xuan",
+    "name": "Wang Xuan",
+    "wikidata": "Q92987",
+    "contribution_type": "Digitale infrastructuur",
+    "fields": [
+      "Chinese typografie",
+      "digitaal zetten",
+      "laserzetmachine"
+    ],
+    "profile": "personen/wang-xuan.html",
+    "markdown": "personen/wang-xuan.md",
+    "portrait": "portretten/wang-xuan.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "uitvinder (Q205375)",
+      "academisch docent (Q1622272)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Chinese laserzetmachine"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wang Xuan was een Chinese computerwetenschapper die werkte aan digitale technologie voor het publiceren van Chinese tekst.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met zijn team aan Peking University ontwikkelde hij technieken om grote aantallen Chinese karakters digitaal op te slaan en efficiënt met lasertechniek te zetten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De technologie maakte duidelijk dat computersystemen moeten aansluiten bij verschillende schriftsystemen en niet alleen bij het Latijnse alfabet.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Peking University, Wang Xuan: Exploring the way of independent innovation",
+        "url": "https://english.pku.edu.cn/news_events/news/people/8889.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92987 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92987"
+      },
+      {
+        "id": "image",
+        "label": "Chinese Academy of Engineering, benoemd historisch portret in biografische publicatie; fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.cae.cn/cae/html/files/2013-04/10/20130410150315351649864.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "an-wang",
+    "name": "An Wang",
+    "wikidata": "Q92926",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "magnetisch geheugen",
+      "schakelingen",
+      "hardware"
+    ],
+    "profile": "personen/an-wang.html",
+    "markdown": "personen/an-wang.md",
+    "portrait": "portretten/an-wang.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "uitvinder (Q205375)",
+      "zakenpersoon (Q43845)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Magnetische logische schakelingen"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "An Wang was een Chinees-Amerikaanse ingenieur die onderzoek deed naar magnetische schakelingen en opslag van informatie.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Way-Dong Woo onderzocht hij magnetische logische schakelingen die bijdroegen aan het ontstaan van kerngeheugen; daarnaast waren andere onderzoekers betrokken bij die ontwikkeling.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Kerngeheugen maakte informatieopslag mogelijk die beter aansloot op de snelle werking van elektronische computers, vóór moderne halfgeleidergeheugens.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "An Wang — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.computerhistory.org/tdih/october/21/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92926 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92926"
+      },
+      {
+        "id": "image",
+        "label": "Onbekende fotograaf, Bettmann Archive, 1979, publiek domein in VS volgens Commons; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:An_Wang_in_1979.jpg"
+      }
+    ]
+  },
+  {
+    "id": "ken-sakamura",
+    "name": "Ken Sakamura",
+    "wikidata": "Q92874",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "embedded systemen",
+      "realtimebesturingssystemen",
+      "architectuur"
+    ],
+    "profile": "personen/ken-sakamura.html",
+    "markdown": "personen/ken-sakamura.md",
+    "portrait": "portretten/ken-sakamura.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)",
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "TRON"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ken Sakamura is een Japanse computerwetenschapper die computerarchitecturen voor ingebouwde elektronica onderzocht.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij initieerde het TRON-project, waarin gezamenlijk open architecturen en realtimebesturingssystemen werden ontwikkeld.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Veel computers zitten onzichtbaar in apparaten. Realtimebesturing zorgt dat zulke systemen binnen de benodigde tijd op gebeurtenissen kunnen reageren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Ken Sakamura — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.tron.org/tron-project/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92874 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92874"
+      },
+      {
+        "id": "image",
+        "label": "YRP Ubiquitous Networking Laboratory, geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www2.ubin.jp/en/overview/greeting/director-biography/"
+      }
+    ]
+  },
+  {
+    "id": "andrew-chi-chih-yao",
+    "name": "Andrew Chi-Chih Yao",
+    "wikidata": "Q62888",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "communicatiecomplexiteit",
+      "cryptografie",
+      "kwantumcommunicatie"
+    ],
+    "profile": "personen/andrew-chi-chih-yao.html",
+    "markdown": "personen/andrew-chi-chih-yao.md",
+    "portrait": "portretten/andrew-chi-chih-yao.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Communicatiecomplexiteit"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Andrew Chi-Chih Yao is een Chinees-Amerikaanse computerwetenschapper die fundamenteel onderzoek doet naar berekening en communicatie.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leverde belangrijke bijdragen aan communicatiecomplexiteit, pseudowillekeurigheid, cryptografie en kwantumcommunicatie.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zijn theorieën helpen begrijpen hoeveel informatie en rekenwerk nodig zijn voor een taak, ook wanneer verschillende partijen de berekening uitvoeren.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Andrew Chi-Chih Yao — oorspronkelijke project- of instellingsbron",
+        "url": "https://iiis.tsinghua.edu.cn/en/info/1020/2660.htm"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q62888 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q62888"
+      },
+      {
+        "id": "image",
+        "label": "Renate Schmid, Oberwolfach Photo Collection, CC BY-SA 2.0 DE https://creativecommons.org/licenses/by-sa/2.0/de/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Andrew_Yao_MFO_(cropped).jpg"
+      }
+    ]
+  },
+  {
+    "id": "alan-emtage",
+    "name": "Alan Emtage",
+    "wikidata": "Q4706583",
+    "contribution_type": "Internet en web",
+    "fields": [
+      "zoekmachines",
+      "FTP",
+      "informatieontsluiting"
+    ],
+    "profile": "personen/alan-emtage.html",
+    "markdown": "personen/alan-emtage.md",
+    "portrait": "portretten/alan-emtage.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Archie"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Alan Emtage is een Barbadiaanse computerwetenschapper die tijdens zijn werk aan McGill University manieren zocht om bestanden op het internet te vinden.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij bouwde Archie, een vroege zoekmachine die bestandsinformatie van publieke FTP-servers indexeerde.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zoeken is een essentieel onderdeel van digitale toegang. Archie toont dat zoektechnologie al vóór de algemene verspreiding van het web bestond.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Alan Emtage — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.internethalloffame.org/2018/06/14/alan-emtage-good-and-bad-internet-use/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q4706583 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q4706583"
+      },
+      {
+        "id": "image",
+        "label": "www.internethalloffame.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.internethalloffame.org/inductee/alan-emtage/"
+      }
+    ]
+  },
+  {
+    "id": "gerald-jerry-lawson",
+    "name": "Gerald 'Jerry' Lawson",
+    "wikidata": "Q3249197",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "gameconsoles",
+      "cartridges",
+      "elektronica"
+    ],
+    "profile": "personen/gerald-jerry-lawson.html",
+    "markdown": "personen/gerald-jerry-lawson.md",
+    "portrait": "portretten/gerald-jerry-lawson.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "zakenpersoon (Q43845)",
+      "uitvinder (Q205375)"
+    ],
+    "works": [
+      "Fairchild Channel F"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Gerald Lawson was een Amerikaanse elektronica-ingenieur die werkte aan de ontwikkeling van videogameconsoles.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde het technische ontwikkelwerk voor de Fairchild Channel F, een vroege thuisconsole met verwisselbare spelcartridges.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Verwisselbare cartridges betekenden dat eenzelfde console verschillende spellen kon gebruiken zonder nieuwe hardware aan te schaffen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Gerald 'Jerry' Lawson — oorspronkelijke project- of instellingsbron",
+        "url": "https://archive.computerhistory.org/resources/access/text/2012/10/102746515-05-01-acc.pdf#page=190"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q3249197 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q3249197"
+      },
+      {
+        "id": "image",
+        "label": "The Strong National Museum of Play via Black Enterprise december 1982, geïdentificeerd referentieportret; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.lemelson.org/gerald-jerry-lawson/"
+      }
+    ]
+  },
+  {
+    "id": "roy-l-clay-sr",
+    "name": "Roy L. Clay Sr.",
+    "wikidata": "Q85858638",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "minicomputers",
+      "besturingssystemen",
+      "softwareontwikkeling"
+    ],
+    "profile": "personen/roy-l-clay-sr.html",
+    "markdown": "personen/roy-l-clay-sr.md",
+    "portrait": "portretten/roy-l-clay-sr.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "ingenieur (Q81096)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "HP 2116"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Roy L. Clay Sr. was een Amerikaanse programmeur en leidinggevende die werkte aan de opbouw van computersystemen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij bouwde het softwareteam op dat software voor de HP 2116 ontwikkelde, waaronder besturingssoftware en toepassingen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een computer wordt pas bruikbaar door de software die gebruikers en apparaten met elkaar verbindt; zijn bijdrage maakt dit teamwerk zichtbaar.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Roy L. Clay Sr. — oorspronkelijke project- of instellingsbron",
+        "url": "https://archive.computerhistory.org/resources/access/text/2020/08/102717266-05-01-acc.pdf"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q85858638 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q85858638"
+      },
+      {
+        "id": "image",
+        "label": "svec.org — geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://svec.org/employees/mr-roy-l-clay-sr-2003/"
+      }
+    ]
+  },
+  {
+    "id": "vijay-bhatkar",
+    "name": "Vijay Bhatkar",
+    "wikidata": "Q7929186",
+    "contribution_type": "Computerarchitectuur",
+    "fields": [
+      "supercomputers",
+      "parallel rekenen",
+      "India"
+    ],
+    "profile": "personen/vijay-bhatkar.html",
+    "markdown": "personen/vijay-bhatkar.md",
+    "portrait": "portretten/vijay-bhatkar.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "PARAM 8000"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Vijay Bhatkar is een Indiase computerwetenschapper die betrokken was bij de opbouw van nationale supercomputertechnologie.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Hij leidde het C-DAC-team dat PARAM 8000 ontwikkelde, een belangrijke stap in de ontwikkeling van Indiase supercomputers.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Supercomputerinfrastructuur ondersteunt wetenschappelijke berekeningen en laat zien dat regionale technische kennis onafhankelijk kan worden opgebouwd.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Vijay Bhatkar — oorspronkelijke project- of instellingsbron",
+        "url": "https://cdac.in/index.aspx?id=pdf_tech_that"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7929186 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q7929186"
+      },
+      {
+        "id": "image",
+        "label": "Nachiketas, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Vijay_Bhatkar_Portrait_Photo.jpg"
+      }
+    ]
+  },
+  {
+    "id": "leslie-lamport",
+    "name": "Leslie Lamport",
+    "wikidata": "Q92613",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "gedistribueerde systemen",
+      "logische tijd",
+      "documenttechnologie"
+    ],
+    "profile": "personen/leslie-lamport.html",
+    "markdown": "personen/leslie-lamport.md",
+    "portrait": "portretten/leslie-lamport.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "informaticus (Q82594)",
+      "programmeur (Q5482740)",
+      "ingenieur (Q81096)"
+    ],
+    "works": [
+      "Time, Clocks and the Ordering of Events",
+      "LaTeX"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Leslie Lamport is een Amerikaanse computerwetenschapper die onder andere onderzocht hoe computers betrouwbaar kunnen samenwerken wanneer ze niet dezelfde klok delen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In zijn invloedrijke artikel uit 1978 beschreef hij hoe gebeurtenissen in gedistribueerde systemen logisch geordend kunnen worden. Ook ontwikkelde hij LaTeX.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Netwerkdiensten bestaan uit samenwerkende computers. Het ordenen van gebeurtenissen is cruciaal om hun gedrag te begrijpen en betrouwbare software te ontwerpen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Leslie Lamport — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.microsoft.com/en-us/research/people/lamport/publications/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92613 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92613"
+      },
+      {
+        "id": "image",
+        "label": "Computer History Museum, geïdentificeerd referentieportret; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://computerhistory.org/profile/leslie-lamport/"
+      }
+    ]
+  },
+  {
+    "id": "manuel-blum",
+    "name": "Manuel Blum",
+    "wikidata": "Q92626",
+    "contribution_type": "Theoretische informatica",
+    "fields": [
+      "complexiteit",
+      "cryptografie",
+      "algoritmen"
+    ],
+    "profile": "personen/manuel-blum.html",
+    "markdown": "personen/manuel-blum.md",
+    "portrait": "portretten/manuel-blum.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Coin Flipping by Telephone"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Manuel Blum is computerwetenschapper die wiskundige vragen over berekening, complexiteit en cryptografie onderzocht.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zijn onderzoek naar gezamenlijk willekeurige keuzes op afstand onderzocht hoe partijen zonder wederzijds vertrouwen toch een uitkomst kunnen overeenkomen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dit soort onderzoek helpt inzicht geven in de voorwaarden waaronder digitale interacties betrouwbaar kunnen zijn, ook als partijen elkaar niet kennen.[^primary]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Manuel Blum — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.cs.cmu.edu/~mblum/research/pdf/coin/"
+      },
+      {
+        "id": "extra",
+        "label": "ACM, Turing Award oral history",
+        "url": "https://amturing.acm.org/pdf/BlumTuringTranscript.pdf"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q92626 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q92626"
+      },
+      {
+        "id": "image",
+        "label": "Carnegie Mellon University, benoemd portret brochure; individuele fotograaf/licentie niet vermeld; nieuwe gestileerde pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.cs.cmu.edu/pics/prospectivestudents/undergraduate/cos/13672CMUTxt.pdf#page=4"
+      }
+    ]
   }
 ]
