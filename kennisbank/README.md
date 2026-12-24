@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **303 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **353 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -357,3 +357,58 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [Coraline Ada Ehmke](personen/coraline-ada-ehmke.md) — Q24192535
 
 28 bevestigde Wikidata-koppelingen; 22 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Zevende uitbreidingsreeks — digitale rechtvaardigheid, ontwerp en onderzoeksjournalistiek
+
+- [Anita Gurumurthy](personen/anita-gurumurthy.md) — Q113488131
+- [Marcela Lagarde](personen/marcela-lagarde.md) — Q2840384
+- [Cheryl I. Harris](personen/cheryl-i-harris.md) — Q96019261
+- [Nadya A. Fouad](personen/nadya-a-fouad.md) — Q103018476
+- [Dawn Nafus](personen/dawn-nafus.md) — Q124795406
+- [Mei-Po Kwan](personen/mei-po-kwan.md) — Q39896368
+- [Tahu Kukutai](personen/tahu-kukutai.md) — Q64624861
+- [Jessica Marie Johnson](personen/jessica-marie-johnson.md) — Q114036406
+- [Whitney Battle-Baptiste](personen/whitney-battle-baptiste.md) — Q47035414
+- [Grettel Navas Obando](personen/grettel-navas-obando.md) — Wikidata nog niet bevestigd
+- [Una Lee](personen/una-lee.md) — Wikidata nog niet bevestigd
+- [Amanda Meng](personen/amanda-meng.md) — Q130818409
+- [Ellen Zegura](personen/ellen-zegura.md) — Q20675789
+- [Londa Schiebinger](personen/londa-schiebinger.md) — Q538238
+- [Sarah Williams](personen/sarah-williams.md) — Wikidata nog niet bevestigd
+- [Lisa Charlotte Muth (Rost)](personen/lisa-charlotte-muth-rost.md) — Wikidata nog niet bevestigd
+- [Manissa Maharawal](personen/manissa-maharawal.md) — Wikidata nog niet bevestigd
+- [Meredith D. Clark](personen/meredith-d-clark.md) — Q106620097
+- [Mary Poovey](personen/mary-poovey.md) — Q5839313
+- [Danielle Brown](personen/danielle-brown.md) — Wikidata nog niet bevestigd
+- [Rosemary Lucy Hill](personen/rosemary-lucy-hill.md) — Q61163654
+- [Giorgia Aiello](personen/giorgia-aiello.md) — Q112058576
+- [Evelyn Fox Keller](personen/evelyn-fox-keller.md) — Q239131
+- [Teri Rueb](personen/teri-rueb.md) — Q124444473
+- [Annina Rüst](personen/annina-rust.md) — Wikidata nog niet bevestigd
+- [Aliya Saperstein](personen/aliya-saperstein.md) — Wikidata nog niet bevestigd
+- [Johanna Drucker](personen/johanna-drucker.md) — Q6216361
+- [Denice Ross](personen/denice-ross.md) — Wikidata nog niet bevestigd
+- [Daniela Del Bene](personen/daniela-del-bene.md) — Wikidata nog niet bevestigd
+- [Christine L. Borgman](personen/christine-l-borgman.md) — Q5111094
+- [Katja Mayer](personen/katja-mayer.md) — Wikidata nog niet bevestigd
+- [Valerie Hudson](personen/valerie-hudson.md) — Q7911302
+- [Tiziana Terranova](personen/tiziana-terranova.md) — Q21055393
+- [Sally Kestin](personen/sally-kestin.md) — Wikidata nog niet bevestigd
+- [Cherríe Moraga](personen/cherrie-moraga.md) — Q5092562
+- [Robin M. Boylorn](personen/robin-m-boylorn.md) — Wikidata nog niet bevestigd
+- [Nina Martin](personen/nina-martin.md) — Q49697882
+- [Robin Fields](personen/robin-fields.md) — Q7352387
+- [Lisa K. Bates](personen/lisa-k-bates.md) — Wikidata nog niet bevestigd
+- [Daniela Aiello](personen/daniela-aiello.md) — Wikidata nog niet bevestigd
+- [Fortunate Machingura](personen/fortunate-machingura.md) — Wikidata nog niet bevestigd
+- [Gretchen Purser](personen/gretchen-purser.md) — Q123148417
+- [Miranda J. Banks](personen/miranda-j-banks.md) — Q112500306
+- [Arlie Russell Hochschild](personen/arlie-russell-hochschild.md) — Q531128
+- [Katie Benner](personen/katie-benner.md) — Q100287047
+- [Renee Montagne](personen/renee-montagne.md) — Q7313849
+- [Julia Carrie Wong](personen/julia-carrie-wong.md) — Q98225866
+- [Kristy Holtfreter](personen/kristy-holtfreter.md) — Q100231211
+- [Amy Hawkins](personen/amy-hawkins.md) — Wikidata nog niet bevestigd
+- [Margot Lee Shetterly](personen/margot-lee-shetterly.md) — Q25999554
+
+33 bevestigde Wikidata-koppelingen; 17 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
