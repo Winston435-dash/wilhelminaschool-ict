@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **453 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **503 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -522,3 +522,58 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [Malavika Jayaram](personen/malavika-jayaram.md) — Q90100958
 
 26 bevestigde Wikidata-koppelingen; 24 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Tiende uitbreidingsreeks — digitaal ontwerp, rechten en onderzoek
+
+- [Yasodara Córdova](personen/yasodara-cordova.md) — Q41187149
+- [Jules Gill-Peterson](personen/jules-gill-peterson.md) — Q106288014
+- [Susan Stryker](personen/susan-stryker.md) — Q7648438
+- [Deborah A. Miranda](personen/deborah-a-miranda.md) — Q5248155
+- [Larissa Brown Shapiro](personen/larissa-brown-shapiro.md) — Wikidata nog niet bevestigd
+- [Eleanor Tutt](personen/eleanor-tutt.md) — Wikidata nog niet bevestigd
+- [Robyn Churchill](personen/robyn-churchill.md) — Wikidata nog niet bevestigd
+- [Diana J. Nucera](personen/diana-j-nucera.md) — Wikidata nog niet bevestigd
+- [Fanny Hidvégi](personen/fanny-hidvegi.md) — Wikidata nog niet bevestigd
+- [Estelle Massé](personen/estelle-masse.md) — Wikidata nog niet bevestigd
+- [Charlotte Moon](personen/charlotte-moon.md) — Wikidata nog niet bevestigd
+- [Louise Yeoman](personen/louise-yeoman.md) — Q103824328
+- [Joyce Miller](personen/joyce-miller.md) — Wikidata nog niet bevestigd
+- [Lauren Martin](personen/lauren-martin.md) — Wikidata nog niet bevestigd
+- [Jodi Sugerman-Brozan](personen/jodi-sugerman-brozan.md) — Wikidata nog niet bevestigd
+- [Kathryn L.S. Pettit](personen/kathryn-l-s-pettit.md) — Wikidata nog niet bevestigd
+- [Nicole Amare](personen/nicole-amare.md) — Wikidata nog niet bevestigd
+- [Kelly M. Hoffman](personen/kelly-m-hoffman.md) — Wikidata nog niet bevestigd
+- [Miranda Bogen](personen/miranda-bogen.md) — Wikidata nog niet bevestigd
+- [Frederike Kaltheuner](personen/frederike-kaltheuner.md) — Wikidata nog niet bevestigd
+- [Maroussia Lévesque](personen/maroussia-levesque.md) — Q111967484
+- [Micaela Mantegna](personen/micaela-mantegna.md) — Wikidata nog niet bevestigd
+- [Rashida Richardson](personen/rashida-richardson.md) — Q104834592
+- [Maryant Fernández Pérez](personen/maryant-fernandez-perez.md) — Wikidata nog niet bevestigd
+- [Taylor Levy](personen/taylor-levy.md) — Q124539181
+- [Rose McDermott](personen/rose-mcdermott.md) — Q27986311
+- [Arielle Badger Newman](personen/arielle-badger-newman.md) — Wikidata nog niet bevestigd
+- [Claudia Pozo](personen/claudia-pozo.md) — Wikidata nog niet bevestigd
+- [Andrea Ledesma](personen/andrea-ledesma.md) — Wikidata nog niet bevestigd
+- [Candice Lanius](personen/candice-lanius.md) — Wikidata nog niet bevestigd
+- [Claire Cain Miller](personen/claire-cain-miller.md) — Wikidata nog niet bevestigd
+- [Deborah Thomas (Deb Thomas)](personen/deborah-thomas-deb-thomas.md) — Wikidata nog niet bevestigd
+- [Alexandra Metral](personen/alexandra-metral.md) — Wikidata nog niet bevestigd
+- [Senem Ertan Dilek](personen/senem-ertan-dilek.md) — Wikidata nog niet bevestigd
+- [Perpetua Lynne Nielsen](personen/perpetua-lynne-nielsen.md) — Wikidata nog niet bevestigd
+- [María Catalina Monroy Hernández](personen/maria-catalina-monroy-hernandez.md) — Wikidata nog niet bevestigd
+- [Jessica Meyerson](personen/jessica-meyerson.md) — Wikidata nog niet bevestigd
+- [Tiffany Naiman](personen/tiffany-naiman.md) — Wikidata nog niet bevestigd
+- [Stephanie Parker](personen/stephanie-parker.md) — Wikidata nog niet bevestigd
+- [Nontsikelelo Mutiti](personen/nontsikelelo-mutiti.md) — Q60463717
+- [Denise Burgher](personen/denise-burgher.md) — Wikidata nog niet bevestigd
+- [Amy Earhart](personen/amy-earhart.md) — Wikidata nog niet bevestigd
+- [Natasha Duarte](personen/natasha-duarte.md) — Wikidata nog niet bevestigd
+- [Tanya Clement](personen/tanya-clement.md) — Wikidata nog niet bevestigd
+- [Haley Di Pressi](personen/haley-di-pressi.md) — Wikidata nog niet bevestigd
+- [Stephanie Gorman](personen/stephanie-gorman.md) — Wikidata nog niet bevestigd
+- [Megan Driscoll](personen/megan-driscoll.md) — Wikidata nog niet bevestigd
+- [Tanuja Gupta](personen/tanuja-gupta.md) — Wikidata nog niet bevestigd
+- [Vivian Y. Lim](personen/vivian-y-lim.md) — Wikidata nog niet bevestigd
+- [Alex N. Press](personen/alex-n-press.md) — Wikidata nog niet bevestigd
+
+10 bevestigde Wikidata-koppelingen; 40 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.

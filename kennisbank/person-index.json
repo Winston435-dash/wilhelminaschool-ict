@@ -27287,5 +27287,2874 @@
         "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
       }
     ]
+  },
+  {
+    "id": "yasodara-cordova",
+    "name": "Yasodara Córdova",
+    "wikidata": "Q41187149",
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "civic tech",
+      "AI-governance",
+      "publieke software"
+    ],
+    "profile": "personen/yasodara-cordova.html",
+    "markdown": "personen/yasodara-cordova.md",
+    "portrait": "portretten/yasodara-cordova.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "ontwerper (Q5322166)"
+    ],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Yasodara Córdova werkt op het kruispunt van digitale technologie, publieke dienstverlening en burgerparticipatie. Ze benadert software als onderdeel van publieke infrastructuur, niet alleen als commercieel product.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze nam deel aan de stuurgroep van de Toronto Declaration, waarin mensenrechten en non-discriminatie bij machine learning centraal staan.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk verbindt digitale systemen met de vraag wie toegang heeft tot publieke diensten en wie invloed heeft op technische keuzes.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Yasodara Córdova — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q41187149 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q41187149"
+      },
+      {
+        "id": "image",
+        "label": "World Bank profile explicitly named; photographer/licence not established; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://blogs.worldbank.org/en/team/y/yasodara-cordova"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jules-gill-peterson",
+    "name": "Jules Gill-Peterson",
+    "wikidata": "Q106288014",
+    "contribution_type": "Theoretische fundamenten",
+    "fields": [
+      "transgendergeschiedenis",
+      "medische geschiedenis",
+      "genderclassificatie"
+    ],
+    "profile": "personen/jules-gill-peterson.html",
+    "markdown": "personen/jules-gill-peterson.md",
+    "portrait": "portretten/jules-gill-peterson.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "historicus (Q201788)",
+      "schrijver (Q36180)",
+      "professor (Q121594)",
+      "podcaster (Q15077007)"
+    ],
+    "works": [
+      "Histories of the Transgender Child"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Jules Gill-Peterson is historicus van transgendergeschiedenis en onderzoekt hoe medische instituties de levens van transgender kinderen hebben gevormd.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar onderzoek reconstrueert de geschiedenis van medische kennis en de categorieën waarmee kinderen werden beschreven.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dit historische perspectief helpt begrijpen dat gendercategorieën in databestanden niet neutraal of tijdloos zijn; het gaat hier om intellectuele context, niet om softwareontwikkeling.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p44 h4 n16.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jules Gill-Peterson — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.radcliffe.harvard.edu/people/jules-gill-peterson"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q106288014 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q106288014"
+      },
+      {
+        "id": "image",
+        "label": "Harvard Radcliffe Institute, geïdentificeerd referentieportret; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.radcliffe.harvard.edu/people/jules-gill-peterson"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p44 h4 n16",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "susan-stryker",
+    "name": "Susan Stryker",
+    "wikidata": "Q7648438",
+    "contribution_type": "Theoretische fundamenten",
+    "fields": [
+      "transgendergeschiedenis",
+      "genderstudies",
+      "classificatie"
+    ],
+    "profile": "personen/susan-stryker.html",
+    "markdown": "personen/susan-stryker.md",
+    "portrait": "portretten/susan-stryker.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "historicus (Q201788)",
+      "filmregisseur (Q2526255)",
+      "filmproducent (Q3282637)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Transgender Studies"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Susan Stryker is historicus en onderzoeker in transgenderstudies. Haar werk maakt de geschiedenis van trans gemeenschappen en hun verhouding tot instituties zichtbaar.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Door historisch onderzoek en redactioneel werk binnen transgenderstudies heeft ze bijgedragen aan een eigen onderzoeksveld.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Wie gendergegevens verzamelt, moet begrijpen hoe classificaties ontstaan en wie erdoor wordt uitgesloten. Strykers werk biedt daarvoor historische context.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p47 h4 n43.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Susan Stryker — oorspronkelijke project- of instellingsbron",
+        "url": "https://shc.stanford.edu/stanford-humanities-center/about/people/susan-stryker"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q7648438 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q7648438"
+      },
+      {
+        "id": "image",
+        "label": "shc.stanford.edu — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://shc.stanford.edu/stanford-humanities-center/about/people/susan-stryker"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p47 h4 n43",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "deborah-a-miranda",
+    "name": "Deborah A. Miranda",
+    "wikidata": "Q5248155",
+    "contribution_type": "Theoretische fundamenten",
+    "fields": [
+      "inheemse geschiedenis",
+      "kolonialisme",
+      "gender"
+    ],
+    "profile": "personen/deborah-a-miranda.html",
+    "markdown": "personen/deborah-a-miranda.md",
+    "portrait": "portretten/deborah-a-miranda.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "dichter (Q49757)",
+      "schrijver (Q36180)"
+    ],
+    "works": [
+      "Koloniale genderclassificatie"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Deborah A. Miranda is schrijver en onderzoeker van inheemse geschiedenis, literatuur en koloniale machtsverhoudingen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze onderzoekt hoe koloniale opvattingen over gender verbonden waren met geweld tegen inheemse genderdiverse mensen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk helpt voorkomen dat ogenschijnlijk universele datacategorieën koloniale aannames herhalen. Het is een theoretische en historische bijdrage.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p47 h4 n43.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Deborah A. Miranda — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.wlu.edu/profile/miranda-deborah-a"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q5248155 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q5248155"
+      },
+      {
+        "id": "image",
+        "label": "www.wlu.edu — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.wlu.edu/profile/miranda-deborah-a"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p47 h4 n43",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "larissa-brown-shapiro",
+    "name": "Larissa Brown Shapiro",
+    "wikidata": null,
+    "contribution_type": "Open source en gemeenschap",
+    "fields": [
+      "softwareontwikkeling",
+      "code review",
+      "genderbias"
+    ],
+    "profile": "personen/larissa-brown-shapiro.html",
+    "markdown": "personen/larissa-brown-shapiro.md",
+    "portrait": "portretten/larissa-brown-shapiro.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Mozilla — gender bias in code reviews"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Larissa Brown Shapiro was hoofd diversiteit en inclusie bij Mozilla. Haar werk rond open-sourcegemeenschappen bracht ook de sociale kant van softwareontwikkeling in beeld.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In een Mozilla-publicatie besprak ze genderbias in de beoordeling van codebijdragen. Dat is een reflectie op het beoordelingsproces, niet een claim dat zij de besproken extensie bouwde.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een open repository betekent niet automatisch gelijke behandeling: de mensen die wijzigingen beoordelen bepalen mede wie kan bijdragen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p65 h7 n1.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Larissa Brown Shapiro — oorspronkelijke project- of instellingsbron",
+        "url": "https://blog.mozilla.org/en/mozilla/gender-bias-code-reviews/"
+      },
+      {
+        "id": "image",
+        "label": "www.usenix.org — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.usenix.org/conference/lisa15/speaker-or-organizer/larissa-brown-shapiro-senior-engineering-program-manager"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p65 h7 n1",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "eleanor-tutt",
+    "name": "Eleanor Tutt",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "open data",
+      "lokale data",
+      "datageletterdheid"
+    ],
+    "profile": "personen/eleanor-tutt.html",
+    "markdown": "personen/eleanor-tutt.md",
+    "portrait": "portretten/eleanor-tutt.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Civic Switchboard"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Eleanor Tutt werkte binnen lokale publieke datanetwerken en was betrokken bij Civic Switchboard.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "De gezamenlijke Civic Switchboard-gids ondersteunt bibliotheken en andere lokale partijen bij het ontwikkelen van vaardigheden en samenwerkingen rond open data.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Publieke data hebben pas waarde als mensen weten waar ze die vinden, hoe ze die lezen en welke beperkingen ze hebben.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p65 h6 n72.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Eleanor Tutt — oorspronkelijke project- of instellingsbron",
+        "url": "https://civic-switchboard.gitbook.io/guide/about"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://civic-switchboard.gitbook.io/guide/about"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p65 h6 n72",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "robyn-churchill",
+    "name": "Robyn Churchill",
+    "wikidata": null,
+    "contribution_type": "Mens-computerinteractie",
+    "fields": [
+      "zorg",
+      "participatief ontwerp",
+      "HCI"
+    ],
+    "profile": "personen/robyn-churchill.html",
+    "markdown": "personen/robyn-churchill.md",
+    "portrait": "portretten/robyn-churchill.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Onderzoek naar postpartumtechnologie"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Robyn Churchill is verloskundige en droeg haar kennis van zorg en ervaringen van ouders bij aan onderzoek naar technologie voor de periode na een geboorte.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als coauteur werkte ze mee aan participatief onderzoek naar het ontwerpen van postpartumtechnologieën vanuit behoeften van ouders.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar betrokkenheid laat zien waarom zorgkennis en ervaringen van gebruikers van belang zijn bij ontwerp van digitale hulpmiddelen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p49 h4 n62.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Robyn Churchill — oorspronkelijke project- of instellingsbron",
+        "url": "https://dspace.mit.edu/entities/publication/9b3f8e05-da42-4ad7-912f-5046a25fa41c"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://dspace.mit.edu/entities/publication/9b3f8e05-da42-4ad7-912f-5046a25fa41c"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p49 h4 n62",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "diana-j-nucera",
+    "name": "Diana J. Nucera",
+    "wikidata": null,
+    "contribution_type": "Open source en gemeenschap",
+    "fields": [
+      "gemeenschapsnetwerken",
+      "digitale infrastructuur",
+      "media"
+    ],
+    "profile": "personen/diana-j-nucera.html",
+    "markdown": "personen/diana-j-nucera.md",
+    "portrait": "portretten/diana-j-nucera.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Detroit Community Technology Project",
+      "Digital Defense Playbook"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Diana J. Nucera werkt aan gemeenschapsgerichte technologie, met een nadruk op de toegang tot communicatienetwerken en kennis.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze was verbonden aan het Detroit Community Technology Project en wordt als samenwerkingspartner genoemd in het Digital Defense Playbook.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het werk maakt digitale infrastructuur begrijpelijk als iets dat bewoners zelf kunnen organiseren en onderhouden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p33 h2 n55.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Diana J. Nucera — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.odbproject.org/wp-content/uploads/2019/03/ODB_DDP_HighRes_Spreads.pdf#page=6"
+      },
+      {
+        "id": "image",
+        "label": "SSRC Just Tech expressly labeled profile picture; photographer/licence not established; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://just-tech.ssrc.org/articles/media-making-pedagogies-for-empowerment-social-change-an-interview-with-diana-j-nucera/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p33 h2 n55",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "fanny-hidvegi",
+    "name": "Fanny Hidvégi",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "mensenrechten",
+      "AI-governance",
+      "algoritmen"
+    ],
+    "profile": "personen/fanny-hidvegi.html",
+    "markdown": "personen/fanny-hidvegi.md",
+    "portrait": "portretten/fanny-hidvegi.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Fanny Hidvégi werkt aan digitale rechten en mensenrechten in technologiebeleid.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze is een van de hoofdauteurs van de Toronto Declaration, die non-discriminatie en bescherming van mensenrechten bij machine learning als uitgangspunt formuleert.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het document maakt duidelijk dat ontwikkelaars en overheden verantwoordelijkheid dragen voor de gevolgen van algoritmische systemen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Fanny Hidvégi — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "Official Collaborative headshot with blue/orange treatment; source coloration stylized, only use facial reference; photographer/licence not established; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://collaborative.ai/who-we-are/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "estelle-masse",
+    "name": "Estelle Massé",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "privacy",
+      "gegevensbescherming",
+      "AI-governance"
+    ],
+    "profile": "personen/estelle-masse.html",
+    "markdown": "personen/estelle-masse.md",
+    "portrait": "portretten/estelle-masse.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Estelle Massé werkt aan digitale rechten, privacy en bescherming van persoonsgegevens.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze is een van de hoofdauteurs van de Toronto Declaration over mensenrechten bij machine learning.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk helpt de bescherming van persoonsgegevens en non-discriminatie te vertalen naar eisen aan digitale systemen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Estelle Massé — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "PILnet official profile headshot; photographer/licence not established; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.pilnet.org/profiles/estelle-masse/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "charlotte-moon",
+    "name": "Charlotte Moon",
+    "wikidata": null,
+    "contribution_type": "Digitale infrastructuur",
+    "fields": [
+      "databanken",
+      "webinterfaces",
+      "historische GIS"
+    ],
+    "profile": "personen/charlotte-moon.html",
+    "markdown": "personen/charlotte-moon.md",
+    "portrait": "portretten/charlotte-moon.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Survey of Scottish Witchcraft"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Charlotte Moon ontwikkelde digitale onderdelen van een historisch onderzoeksproject aan de Universiteit van Edinburgh.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Voor de Survey of Scottish Witchcraft bouwde ze de ColdFusion-webinterface en de bijbehorende grafieken en kaarten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door haar interface kunnen lezers historische onderzoeksdata niet alleen raadplegen, maar ook ruimtelijke en kwantitatieve patronen onderzoeken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p58 h6 n7 (projectcredit).[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Charlotte Moon — oorspronkelijke project- of instellingsbron",
+        "url": "https://witches.hca.ed.ac.uk/about/"
+      },
+      {
+        "id": "image",
+        "label": "University of Edinburgh, Edinburgh Bits september 2009, p. 10; geïdentificeerd historisch referentieportret; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.docs.is.ed.ac.uk/bits/2009/2009-09-september.pdf#page=10"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p58 h6 n7 (projectcredit)",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "louise-yeoman",
+    "name": "Louise Yeoman",
+    "wikidata": "Q103824328",
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "historische databanken",
+      "archiefonderzoek",
+      "geschiedenis"
+    ],
+    "profile": "personen/louise-yeoman.html",
+    "markdown": "personen/louise-yeoman.md",
+    "portrait": "portretten/louise-yeoman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "historicus (Q201788)"
+    ],
+    "works": [
+      "Survey of Scottish Witchcraft"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Louise Yeoman is historicus en werkte aan onderzoek naar de vervolging van mensen wegens vermeende hekserij in Schotland.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als mededirecteur van de Survey of Scottish Witchcraft droeg ze bij aan de totstandkoming van een doorzoekbare historische onderzoeksdatabank.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Historische gegevens ontsluiten vraagt inhoudelijke kennis van archieven en zorgvuldig omgaan met de begrippen die oorspronkelijke documenten gebruiken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p58 h6 n7 (projectcredit).[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Louise Yeoman — oorspronkelijke project- of instellingsbron",
+        "url": "https://witches.hca.ed.ac.uk/about/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q103824328 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q103824328"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://witches.hca.ed.ac.uk/about/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p58 h6 n7 (projectcredit)",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "joyce-miller",
+    "name": "Joyce Miller",
+    "wikidata": null,
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "archiefonderzoek",
+      "gegevensbeheer",
+      "documentatie"
+    ],
+    "profile": "personen/joyce-miller.html",
+    "markdown": "personen/joyce-miller.md",
+    "portrait": "portretten/joyce-miller.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Survey of Scottish Witchcraft"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Joyce Miller werkte als onderzoeker aan de Survey of Scottish Witchcraft, een digitale onderzoeksdatabank.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Lauren Martin verzamelde ze archiefgegevens, schoonden zij gegevens op en verzorgden zij onderhoud en documentatie.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Betrouwbare digitale geschiedschrijving steunt op onzichtbaar werk zoals het corrigeren van gegevens en vastleggen van herkomst.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p58 h6 n7 (projectcredit).[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Joyce Miller — oorspronkelijke project- of instellingsbron",
+        "url": "https://witches.hca.ed.ac.uk/about/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://witches.hca.ed.ac.uk/about/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p58 h6 n7 (projectcredit)",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lauren-martin",
+    "name": "Lauren Martin",
+    "wikidata": null,
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "historische databanken",
+      "archieven",
+      "gegevensbeheer"
+    ],
+    "profile": "personen/lauren-martin.html",
+    "markdown": "personen/lauren-martin.md",
+    "portrait": "portretten/lauren-martin.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Survey of Scottish Witchcraft"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Lauren Martin onderzocht de geschiedenis van Schotse heksenvervolging en werkte aan de digitale ontsluiting ervan.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Een prototype voor haar promotieonderzoek vormde de basis van de survey; samen met Joyce Miller werkte ze aan het verzamelen, opschonen en beheren van gegevens.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het project illustreert hoe individuele onderzoeksgegevens kunnen uitgroeien tot een duurzame digitale bron voor anderen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p58 h6 n7 (projectcredit).[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Lauren Martin — oorspronkelijke project- of instellingsbron",
+        "url": "https://witches.hca.ed.ac.uk/about/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://witches.hca.ed.ac.uk/about/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p58 h6 n7 (projectcredit)",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jodi-sugerman-brozan",
+    "name": "Jodi Sugerman-Brozan",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "milieurechtvaardigheid",
+      "gemeenschapsdata",
+      "gezondheid"
+    ],
+    "profile": "personen/jodi-sugerman-brozan.html",
+    "markdown": "personen/jodi-sugerman-brozan.md",
+    "portrait": "portretten/jodi-sugerman-brozan.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Roxbury-onderzoek naar luchtverontreiniging"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Jodi Sugerman-Brozan is betrokken bij gemeenschapsgericht onderzoek naar milieu en gezondheid.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als mede-auteur droeg ze bij aan onderzoek waarin metingen van fijnstof en zwarte koolstof in Roxbury werden gekoppeld aan lokale milieuvraagstukken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door bewoners bij milieumetingen te betrekken, kunnen gezondheidsrisico’s die in grootschalige gemiddelden verdwijnen zichtbaar worden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p22 h1 n52.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Loh e.a., From asthma to AirBeat (2002)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11929741/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1241176/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p22 h1 n52",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kathryn-l-s-pettit",
+    "name": "Kathryn L.S. Pettit",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "buurtdata",
+      "open data",
+      "datageletterdheid"
+    ],
+    "profile": "personen/kathryn-l-s-pettit.html",
+    "markdown": "personen/kathryn-l-s-pettit.md",
+    "portrait": "portretten/kathryn-l-s-pettit.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Civic Switchboard"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Kathryn L.S. Pettit werkt aan lokale gegevensbronnen en het gebruik van data door gemeenschappen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze maakte deel uit van Civic Switchboard, dat bibliotheken en lokale datapartners ondersteunt bij samenwerking rond publieke gegevens.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een toegankelijke lokale data-infrastructuur helpt gemeenschappen om beleid en omstandigheden in hun eigen buurten beter te begrijpen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p65 h6 n72.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Kathryn L.S. Pettit — oorspronkelijke project- of instellingsbron",
+        "url": "https://civic-switchboard.gitbook.io/guide/about"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://civic-switchboard.gitbook.io/guide/about"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p65 h6 n72",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "nicole-amare",
+    "name": "Nicole Amare",
+    "wikidata": null,
+    "contribution_type": "Informatieontwerp",
+    "fields": [
+      "visualisatie",
+      "technische communicatie",
+      "ethiek"
+    ],
+    "profile": "personen/nicole-amare.html",
+    "markdown": "personen/nicole-amare.md",
+    "portrait": "portretten/nicole-amare.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "A Unified Theory of Information Design"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Nicole Amare onderzoekt professionele communicatie en informatieontwerp.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Samen met Alan Manning werkte ze een theorie van informatieontwerp uit waarin taal, beeld en ethiek met elkaar verbonden zijn.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een grafiek of interface is niet enkel een technisch resultaat: vormgeving bepaalt mede wat mensen begrijpen en welke informatie zij over het hoofd zien.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p36 h3 n2.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "University of South Alabama, Nicole Amare",
+        "url": "https://www.meteorology.southalabama.edu/colleges/artsandsci/english/faculty/amare.html"
+      },
+      {
+        "id": "extra",
+        "label": "Amare en Manning, A Unified Theory of Information Design",
+        "url": "https://www.routledge.com/Designing-Texts/Brumberger-Northcut/p/book/9780895037794"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://www.routledge.com/A-Unified-Theory-of-Information-Design-Visuals-Text-and-Ethics/Amare-Manning/p/book/9780415783305"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p36 h3 n2",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kelly-m-hoffman",
+    "name": "Kelly M. Hoffman",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "gezondheidsdata",
+      "sociale psychologie",
+      "raciale bias"
+    ],
+    "profile": "personen/kelly-m-hoffman.html",
+    "markdown": "personen/kelly-m-hoffman.md",
+    "portrait": "portretten/kelly-m-hoffman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Onderzoek naar pijnbeoordeling en raciale bias"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Kelly M. Hoffman onderzocht sociale overtuigingen en hun invloed op medische beoordelingen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar onderzoek met collega's bracht een verband in kaart tussen onjuiste biologische overtuigingen over ras en verschillen in pijnbeoordeling en behandeladviezen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Bij het gebruik van medische gegevens in digitale systemen is dit belangrijk: historische beoordelingen kunnen vertekeningen bevatten die niet als objectieve waarheid behandeld mogen worden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p26 h1 n80.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Hoffman e.a., Racial bias in pain assessment (2016)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27044069/"
+      },
+      {
+        "id": "image",
+        "label": "www.purchase.edu — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.purchase.edu/live/profiles/8555-kelly-hoffman-phd"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p26 h1 n80",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "miranda-bogen",
+    "name": "Miranda Bogen",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "AI-governance",
+      "algoritmische discriminatie",
+      "beleid"
+    ],
+    "profile": "personen/miranda-bogen.html",
+    "markdown": "personen/miranda-bogen.md",
+    "portrait": "portretten/miranda-bogen.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Miranda Bogen onderzoekt de maatschappelijke effecten en besturing van algoritmische systemen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze nam deel aan de gezamenlijke redactie van de Toronto Declaration over mensenrechten en machine learning.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk verbindt technische AI-keuzes met verantwoordelijkheden binnen organisaties en bescherming tegen discriminatie.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Miranda Bogen — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "www.mirandabogen.com — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.mirandabogen.com/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "frederike-kaltheuner",
+    "name": "Frederike Kaltheuner",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "surveillance",
+      "privacy",
+      "AI-governance"
+    ],
+    "profile": "personen/frederike-kaltheuner.html",
+    "markdown": "personen/frederike-kaltheuner.md",
+    "portrait": "portretten/frederike-kaltheuner.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Frederike Kaltheuner onderzoekt de verhouding tussen digitale technologie, toezicht en grondrechten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als lid van de stuurgroep droeg ze bij aan de inhoud en reikwijdte van de Toronto Declaration.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het onderzoek en beleidswerk benadrukken dat gegevensverwerking en machine learning aan menselijke rechten getoetst moeten worden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Frederike Kaltheuner — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "ainowinstitute.org — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://ainowinstitute.org/contributor/frederike-kaltheuner"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "maroussia-levesque",
+    "name": "Maroussia Lévesque",
+    "wikidata": "Q111967484",
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "AI-regulering",
+      "mensenrechten",
+      "macht"
+    ],
+    "profile": "personen/maroussia-levesque.html",
+    "markdown": "personen/maroussia-levesque.md",
+    "portrait": "portretten/maroussia-levesque.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "schrijver (Q36180)"
+    ],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Maroussia Lévesque doet onderzoek naar AI-regulering en de machtsverhoudingen rond technologie.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze droeg als onderzoeker bij aan de gezamenlijke redactie van de Toronto Declaration, die mensenrechten als referentiekader voor machine learning gebruikt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Daarmee wordt regulering een onderdeel van het ontwerp en gebruik van systemen, in plaats van alleen een reactie achteraf.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Maroussia Lévesque — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q111967484 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q111967484"
+      },
+      {
+        "id": "image",
+        "label": "law.queensu.ca — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://law.queensu.ca/directory/maroussia-levesque"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "micaela-mantegna",
+    "name": "Micaela Mantegna",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "AI-ethiek",
+      "videogames",
+      "digitale rechten"
+    ],
+    "profile": "personen/micaela-mantegna.html",
+    "markdown": "personen/micaela-mantegna.md",
+    "portrait": "portretten/micaela-mantegna.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Micaela Mantegna onderzoekt digitale rechten, videogames en ethische vragen rond AI.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze nam deel aan de gezamenlijke redactie van de Toronto Declaration over mensenrechten en non-discriminatie bij machine learning.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk maakt het mogelijk om ook creatieve digitale omgevingen te bekijken vanuit vragen over rechten, toegang en verantwoordelijkheid.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Micaela Mantegna — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "cyber.harvard.edu — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://cyber.harvard.edu/people/micaela-mantegna"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "rashida-richardson",
+    "name": "Rashida Richardson",
+    "wikidata": "Q104834592",
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "AI-beleid",
+      "burgerrechten",
+      "algoritmische discriminatie"
+    ],
+    "profile": "personen/rashida-richardson.html",
+    "markdown": "personen/rashida-richardson.md",
+    "portrait": "portretten/rashida-richardson.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "advocaat (Q40348)"
+    ],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Rashida Richardson onderzoekt de relaties tussen technologie, recht en burgerrechten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze droeg bij aan de gezamenlijke redactie van de Toronto Declaration. Haar onderzoeksgebied omvat de gevolgen van geautomatiseerde systemen voor discriminatie en publieke besluitvorming.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Technische prestaties alleen vertellen niet of een systeem rechtvaardig uitpakt; beleid en rechten zijn daarvoor onmisbaar.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Rashida Richardson — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q104834592 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q104834592"
+      },
+      {
+        "id": "image",
+        "label": "www.rashidarichardson.com — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.rashidarichardson.com/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "maryant-fernandez-perez",
+    "name": "Maryant Fernández Pérez",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "privacy",
+      "consumentenrecht",
+      "technologierecht"
+    ],
+    "profile": "personen/maryant-fernandez-perez.html",
+    "markdown": "personen/maryant-fernandez-perez.md",
+    "portrait": "portretten/maryant-fernandez-perez.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Maryant Fernández Pérez is jurist op het gebied van digitale rechten, gegevensbescherming en consumentenrechten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze nam deel aan de gezamenlijke redactie van de Toronto Declaration over grondrechten bij machine learning.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Juridische expertise maakt duidelijk welke bescherming gebruikers nodig hebben wanneer digitale diensten gegevens verwerken of besluiten automatiseren.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Maryant Fernández Pérez — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "Malta Communications Authority, seminarprogramma november 2019, p. 14; geïdentificeerd referentieportret; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.mca.org.mt/sites/default/files/Consumer%20Seminar%20Programme%2015.11.2019.pdf#page=14"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "taylor-levy",
+    "name": "Taylor Levy",
+    "wikidata": "Q124539181",
+    "contribution_type": "Digitale kunst en ontwerp",
+    "fields": [
+      "hardware",
+      "participatief ontwerp",
+      "zorgtechnologie"
+    ],
+    "profile": "personen/taylor-levy.html",
+    "markdown": "personen/taylor-levy.md",
+    "portrait": "portretten/taylor-levy.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "ontwerper (Q5322166)",
+      "beeldend kunstenaar (Q3391743)"
+    ],
+    "works": [
+      "MIT Breast Pump Hackathon"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Taylor Levy is kunstenaar en ontwerper die apparaten en hun interne werking onderzoekt.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als medeorganisator van de MIT-hackathon rond borstkolftechnologie was ze betrokken bij een ontwerpproces waarin praktische gebruikservaringen centraal stonden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het project laat zien hoe ontwerpers en gebruikers samen technologie kunnen verbeteren voor behoeften die in productontwerp gemakkelijk worden onderschat.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p49 h4 n61.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Taylor Levy — oorspronkelijke project- of instellingsbron",
+        "url": "https://kanarinka.com/project/mit-breast-pump-hackathon/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q124539181 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q124539181"
+      },
+      {
+        "id": "image",
+        "label": "www.kunstuni-linz.at — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.kunstuni-linz.at/universitaet/organisation/institute/kunst-und-bildung/design-und-technik/aktuelles-rueckblicke/news/taylor-levy"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p49 h4 n61",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "rose-mcdermott",
+    "name": "Rose McDermott",
+    "wikidata": "Q27986311",
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "politicologie",
+      "gender",
+      "vergelijkende data"
+    ],
+    "profile": "personen/rose-mcdermott.html",
+    "markdown": "personen/rose-mcdermott.md",
+    "portrait": "portretten/rose-mcdermott.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "academicus (Q3400985)",
+      "politicoloog (Q1238570)"
+    ],
+    "works": [
+      "WomanStats"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Rose McDermott is politicoloog en onderzoekt onder andere gender en politiek.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze ontwikkelde een WomanStats-schaal waarmee ongelijkheden in familierecht systematisch vergeleken kunnen worden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Zulke schalen maken verschillen tussen rechtsstelsels zichtbaar, mits de definities, bronnen en beperkingen transparant blijven.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p64 h6 n65.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Rose McDermott — oorspronkelijke project- of instellingsbron",
+        "url": "https://womanstats.org/new/codebook/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q27986311 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q27986311"
+      },
+      {
+        "id": "image",
+        "label": "polisci.brown.edu — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://polisci.brown.edu/people/rose-mcdermott"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p64 h6 n65",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arielle-badger-newman",
+    "name": "Arielle Badger Newman",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "genderdata",
+      "politicologie",
+      "eigendomsrechten"
+    ],
+    "profile": "personen/arielle-badger-newman.html",
+    "markdown": "personen/arielle-badger-newman.md",
+    "portrait": "portretten/arielle-badger-newman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "WomanStats"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Arielle Badger Newman werkte mee aan het vergelijkende onderzoeksproject WomanStats.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Jessica Hogstrom en Valerie Hudson ontwikkelde ze schalen om eigendomsrechten en de uitvoering daarvan voor vrouwen tussen landen te vergelijken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het onderscheid tussen rechten op papier en de feitelijke uitvoering is essentieel wanneer juridische en maatschappelijke data worden geïnterpreteerd.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p64 h6 n65.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Arielle Badger Newman — oorspronkelijke project- of instellingsbron",
+        "url": "https://womanstats.org/new/codebook/"
+      },
+      {
+        "id": "image",
+        "label": "whitman.syracuse.edu — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://whitman.syracuse.edu/faculty-and-research/faculty-staff-directory/details/arnewman"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p64 h6 n65",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "claudia-pozo",
+    "name": "Claudia Pozo",
+    "wikidata": null,
+    "contribution_type": "Open source en gemeenschap",
+    "fields": [
+      "Wikimedia",
+      "taalrechtvaardigheid",
+      "digitale representatie"
+    ],
+    "profile": "personen/claudia-pozo.html",
+    "markdown": "personen/claudia-pozo.md",
+    "portrait": "portretten/claudia-pozo.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "VisibleWikiWomen"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Claudia Pozo werkt aan de zichtbaarheid van ondervertegenwoordigde kennis en taalrechtvaardigheid online.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze was communicatieleider van de campagne VisibleWikiWomen in 2019, binnen het initiatief Whose Knowledge?.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De campagne maakt duidelijk dat een open kennisplatform nog steeds ongelijk gevuld kan zijn: portretten, talen en bronnen moeten ook actief toegankelijk worden gemaakt.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p67 h7 n20.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Claudia Pozo — oorspronkelijke project- of instellingsbron",
+        "url": "https://meta.wikimedia.org/wiki/Grants:Project/Whose_Knowledge/VisibleWikiWomen2019"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://whoseknowledge.org/author/claudia-pozo/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p67 h7 n20",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "andrea-ledesma",
+    "name": "Andrea Ledesma",
+    "wikidata": null,
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "digitale musea",
+      "kaarten",
+      "historische data"
+    ],
+    "profile": "personen/andrea-ledesma.html",
+    "markdown": "personen/andrea-ledesma.md",
+    "portrait": "portretten/andrea-ledesma.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Mapping Inequality V2"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Andrea Ledesma werkt aan digitale museumproducten en interactieve verhalen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze maakte deel uit van het Virginia Tech-team van Mapping Inequality V2, een project dat historische kaarten en documenten over redlining digitaal ontsluit.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het combineren van kaartmateriaal met historische bronnen maakt ruimtelijke discriminatie toegankelijk voor onderzoek en onderwijs.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p2 fig2.2.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Andrea Ledesma — oorspronkelijke project- of instellingsbron",
+        "url": "https://dsl.richmond.edu/panorama/redlining/aboutV2"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://ohmc.cci.fsu.edu/ledesma/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p2 fig2.2",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "candice-lanius",
+    "name": "Candice Lanius",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "socialemediadata",
+      "onderzoeksmethoden",
+      "datawetenschap"
+    ],
+    "profile": "personen/candice-lanius.html",
+    "markdown": "personen/candice-lanius.md",
+    "portrait": "portretten/candice-lanius.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Onderzoek naar interpretatie van socialemediadata"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Candice Lanius onderzoekt de manier waarop datawetenschappers onderzoek uitvoeren en uitleg geven aan hun resultaten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze richt zich onder meer op de interpretatie van omvangrijke socialemediadatabestanden en op keuzes in onderzoeksontwerp.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Grote datasets leveren niet vanzelf betrouwbare conclusies op. Haar onderzoek maakt de interpretatieve keuzes van onderzoekers zichtbaar.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p12 intro n19; p30 h2 n29.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Candice Lanius — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.rd-alliance.org/members/candice-lanius/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://www.rd-alliance.org/members/candice-lanius/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p12 intro n19; p30 h2 n29",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "claire-cain-miller",
+    "name": "Claire Cain Miller",
+    "wikidata": null,
+    "contribution_type": "Datajournalistiek en visualisatie",
+    "fields": [
+      "arbeid",
+      "gender",
+      "inkomensongelijkheid"
+    ],
+    "profile": "personen/claire-cain-miller.html",
+    "markdown": "personen/claire-cain-miller.md",
+    "portrait": "portretten/claire-cain-miller.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Uitgebreide interactieve analyse van raciale inkomensongelijkheid"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Claire Cain Miller is journalist die onder andere schrijft over gender, gezinnen en arbeid.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze was mede-auteur van een interactieve New York Times-publicatie over raciale inkomensongelijkheid, waarin onderzoeksdata met journalistieke uitleg werden gecombineerd.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Datajournalistiek kan maatschappelijke verschillen concreet maken, wanneer de gegevens en het verhaal zorgvuldig op elkaar aansluiten.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p63 h6 n53; p65 h7 n2.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Claire Cain Miller — oorspronkelijke project- of instellingsbron",
+        "url": "https://users.ssc.wisc.edu/~gwallace/Papers/Badger%2C%20Miller%2C%20Pearce%2C%20and%20Quealy%20%282018%29.pdf"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://www.wpr.org/person/claire-cain-miller"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p63 h6 n53; p65 h7 n2",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "deborah-thomas-deb-thomas",
+    "name": "Deborah Thomas (Deb Thomas)",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "milieurechtvaardigheid",
+      "gemeenschapsdata",
+      "gezondheid"
+    ],
+    "profile": "personen/deborah-thomas-deb-thomas.html",
+    "markdown": "personen/deborah-thomas-deb-thomas.md",
+    "portrait": "portretten/deborah-thomas-deb-thomas.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Gemeenschapsgericht milieuonderzoek in Wyoming"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Deborah Thomas is betrokken bij lokaal milieuonderzoek en het zichtbaar maken van gezondheidseffecten van fossiele brandstoffen in Wyoming.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze was mede-auteur van een onderzoeksbijdrage waarin gemeenschapsgerichte gegevens en kennis van bewoners verbonden worden met onderzoek naar gezondheidsrisico's.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Bewoners hebben vaak een andere kennis van plaatselijke omstandigheden dan instanties; samenwerking kan lacunes in officiële data zichtbaar maken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p24 h1 n64.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Deborah Thomas (Deb Thomas) — oorspronkelijke project- of instellingsbron",
+        "url": "https://estsjournal.org/index.php/ests/article/download/123/105#page=31"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://estsjournal.org/index.php/ests/article/download/123/105#page=31"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p24 h1 n64",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "alexandra-metral",
+    "name": "Alexandra Metral",
+    "wikidata": null,
+    "contribution_type": "Digitale kunst en ontwerp",
+    "fields": [
+      "installatiekunst",
+      "participatief ontwerp",
+      "zorgtechnologie"
+    ],
+    "profile": "personen/alexandra-metral.html",
+    "markdown": "personen/alexandra-metral.md",
+    "portrait": "portretten/alexandra-metral.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "MIT Breast Pump Hackathon"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Alexandra Metral is installatiekunstenaar en was betrokken bij een ontwerptraject rond borstkolftechnologie.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze was medeorganisator van de MIT-hackathon die ontwerpers en gebruikers samenbracht om de gebruikservaring van borstkolftechnologie te verbeteren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar betrokkenheid laat zien hoe artistieke en participatieve ontwerppraktijken een bijdrage kunnen leveren aan hulpmiddelen die op het dagelijks leven aansluiten.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p49 h4 n61.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Alexandra Metral — oorspronkelijke project- of instellingsbron",
+        "url": "https://kanarinka.com/project/mit-breast-pump-hackathon/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://longestshortesttime.com/podcast-40-hackathon/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p49 h4 n61",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "senem-ertan-dilek",
+    "name": "Senem Ertan Dilek",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "genderdata",
+      "politiek",
+      "meetmethoden"
+    ],
+    "profile": "personen/senem-ertan-dilek.html",
+    "markdown": "personen/senem-ertan-dilek.md",
+    "portrait": "portretten/senem-ertan-dilek.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "WomanStats"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Senem Ertan Dilek werkt binnen vergelijkend onderzoek naar gender en politiek.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Voor WomanStats ontwikkelde ze een multidimensionale schaal voor gelijkheidsbeleid.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een multidimensionale maat helpt voorkomen dat verschillende vormen van ongelijkheid zonder uitleg tot één simplistisch getal worden gereduceerd.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p64 h6 n65.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Senem Ertan Dilek — oorspronkelijke project- of instellingsbron",
+        "url": "https://womanstats.org/new/codebook/"
+      },
+      {
+        "id": "image",
+        "label": "sbky.asbu.edu.tr — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://sbky.asbu.edu.tr/en/akademik-personel/senemertan"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p64 h6 n65",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "perpetua-lynne-nielsen",
+    "name": "Perpetua Lynne Nielsen",
+    "wikidata": null,
+    "contribution_type": "Datawetenschap",
+    "fields": [
+      "statistiek",
+      "genderdata",
+      "vergelijkend onderzoek"
+    ],
+    "profile": "personen/perpetua-lynne-nielsen.html",
+    "markdown": "personen/perpetua-lynne-nielsen.md",
+    "portrait": "portretten/perpetua-lynne-nielsen.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "WomanStats"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Perpetua Lynne Nielsen droeg als statistisch specialist bij aan het WomanStats-onderzoeksprogramma.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze was medehoofdonderzoeker binnen het project, dat vergelijkbare gegevens over de positie en veiligheid van vrouwen verzamelt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Statistische expertise is essentieel voor een zorgvuldige vergelijking van gegevens uit uiteenlopende landen en contexten.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p64 h6 n65.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Perpetua Lynne Nielsen — oorspronkelijke project- of instellingsbron",
+        "url": "https://womanstats.org/WomanStatsOverview2015.pdf#page=1"
+      },
+      {
+        "id": "image",
+        "label": "www.womanstats.org — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.womanstats.org/boardofdirectors.htm"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p64 h6 n65",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "maria-catalina-monroy-hernandez",
+    "name": "María Catalina Monroy Hernández",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "politicologie",
+      "genderdata",
+      "Latijns-Amerika"
+    ],
+    "profile": "personen/maria-catalina-monroy-hernandez.html",
+    "markdown": "personen/maria-catalina-monroy-hernandez.md",
+    "portrait": "portretten/maria-catalina-monroy-hernandez.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "WomanStats"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "María Catalina Monroy Hernández is onderzoeker en docent in de politieke wetenschappen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als medehoofdonderzoeker binnen WomanStats droeg ze regionale expertise bij aan vergelijkend onderzoek naar gender, onder meer in Latijns-Amerika.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Kennis van lokale politieke omstandigheden voorkomt dat verschillen tussen landen worden genegeerd bij het maken van internationale datavergelijkingen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p64 h6 n65.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "María Catalina Monroy Hernández — oorspronkelijke project- of instellingsbron",
+        "url": "https://womanstats.org/WomanStatsOverview2015.pdf#page=1"
+      },
+      {
+        "id": "image",
+        "label": "www.womanstats.org — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.womanstats.org/boardofdirectors.htm"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p64 h6 n65",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jessica-meyerson",
+    "name": "Jessica Meyerson",
+    "wikidata": null,
+    "contribution_type": "Digitale infrastructuur",
+    "fields": [
+      "softwareonderhoud",
+      "digitaal erfgoed",
+      "kennisinfrastructuur"
+    ],
+    "profile": "personen/jessica-meyerson.html",
+    "markdown": "personen/jessica-meyerson.md",
+    "portrait": "portretten/jessica-meyerson.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "The Maintainers"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Jessica Meyerson richt zich op het onderhouden van software en digitaal erfgoed.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze werd in 2019 co-directeur van The Maintainers, een initiatief dat het werk achter het in stand houden van technische en materiële infrastructuur centraal zet.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Digitale duurzaamheid vraagt niet alleen innovatie, maar ook tijd en aandacht voor onderhoud, documentatie en de mensen die dat werk uitvoeren.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p70 h7 n46.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jessica Meyerson — oorspronkelijke project- of instellingsbron",
+        "url": "https://themaintainers.org/introducing-jessica-meyerson-our-new-maintainers-co-director/"
+      },
+      {
+        "id": "image",
+        "label": "educopia.org — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://educopia.org/blog/meet-the-educopians-jessica-meyerson/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p70 h7 n46",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tiffany-naiman",
+    "name": "Tiffany Naiman",
+    "wikidata": null,
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "muziek",
+      "media",
+      "digitale geesteswetenschappen"
+    ],
+    "profile": "personen/tiffany-naiman.html",
+    "markdown": "personen/tiffany-naiman.md",
+    "portrait": "portretten/tiffany-naiman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Student Collaborators’ Bill of Rights"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Tiffany Naiman werkt op het snijvlak van muziek, media en digitale geesteswetenschappen.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze leverde een aanvullende bijdrage aan de Student Collaborators’ Bill of Rights, waarin de erkenning van studentarbeid in digitale onderzoeksprojecten wordt behandeld.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dit vestigt de aandacht op eerlijke samenwerking, auteurschap en erkenning van mensen die aan onderzoeksinfrastructuur bijdragen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p70 h7 n49.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Tiffany Naiman — oorspronkelijke project- of instellingsbron",
+        "url": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+      },
+      {
+        "id": "extra",
+        "label": "UCLA, Student Collaborators’ Bill of Rights",
+        "url": "https://humtech.ucla.edu/news/a-student-collaborators-bill-of-rights/"
+      },
+      {
+        "id": "image",
+        "label": "newsroom.ucla.edu — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://newsroom.ucla.edu/experts/tiffany-naiman"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p70 h7 n49",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "stephanie-parker",
+    "name": "Stephanie Parker",
+    "wikidata": null,
+    "contribution_type": "Open source en gemeenschap",
+    "fields": [
+      "Trust & Safety",
+      "arbeidsrechten",
+      "technologiesector"
+    ],
+    "profile": "personen/stephanie-parker.html",
+    "markdown": "personen/stephanie-parker.md",
+    "portrait": "portretten/stephanie-parker.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Google Walkout"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Stephanie Parker werkte bij Google op het gebied van Trust & Safety en was betrokken bij werknemersorganisatie.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als medeorganisator van de Google Walkout droeg ze bij aan een collectieve actie voor onder meer transparantie en het bestrijden van discriminatie op het werk.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De omstandigheden waaronder digitale technologie tot stand komt zijn onderdeel van de maatschappelijke verantwoordelijkheid van techbedrijven.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p72 conclusie n1.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Organisatoren Google Walkout, gezamenlijke verklaring (2018)",
+        "url": "https://googlewalkout.medium.com/google-employees-and-contractors-participate-in-global-walkout-for-real-change-389c65517843"
+      },
+      {
+        "id": "image",
+        "label": "The Stanford Daily, verslag van optreden op 16 april 2019; geïdentificeerd referentieportret; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://stanforddaily.com/2019/04/16/GOOGLE-WALKOUT-CO-ORGANIZER-DISCUSSES-SEXUAL-HARASSMENT-DISCRIMINATION-IN-THE-WORKPLACE/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p72 conclusie n1",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "nontsikelelo-mutiti",
+    "name": "Nontsikelelo Mutiti",
+    "wikidata": "Q60463717",
+    "contribution_type": "Digitale kunst en ontwerp",
+    "fields": [
+      "grafisch ontwerp",
+      "digitale cultuur",
+      "design justice"
+    ],
+    "profile": "personen/nontsikelelo-mutiti.html",
+    "markdown": "personen/nontsikelelo-mutiti.md",
+    "portrait": "portretten/nontsikelelo-mutiti.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "kunstenaar (Q483501)",
+      "onderwijzer (Q37226)",
+      "televisieproducent (Q578109)"
+    ],
+    "works": [
+      "Design Justice-principeszine"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Nontsikelelo Mutiti is kunstenaar en ontwerper die Afrikaanse visuele culturen en ontwerppraktijken onderzoekt.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze was samen met Alexander Chamorro betrokken bij de vormgeving van de Design Justice-principeszine.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De vormgeving van kennis is geen neutrale verpakking: ontwerp kan andere visuele tradities en perspectieven ruimte geven.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n17.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Yale School of Art, Nontsikelelo Mutiti",
+        "url": "https://art.yale.edu/people/faculty-and-staff/nontsikelelo-mutiti"
+      },
+      {
+        "id": "extra",
+        "label": "Costanza-Chock, Design Justice, figuur 3.1",
+        "url": "https://designjustice.mitpress.mit.edu/pub/0v6035ye/release/2"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q60463717 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q60463717"
+      },
+      {
+        "id": "image",
+        "label": "Dominique Sindayiganza / Miami MoCAAD; geïdentificeerd referentieportret; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.miamimocaad.org/artists/nontsikelelo-mutiti"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n17",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "denise-burgher",
+    "name": "Denise Burgher",
+    "wikidata": null,
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "digitale archieven",
+      "transcriptie",
+      "zwarte geschiedenis"
+    ],
+    "profile": "personen/denise-burgher.html",
+    "markdown": "personen/denise-burgher.md",
+    "portrait": "portretten/denise-burgher.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Colored Conventions",
+      "Douglass Day"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Denise Burgher werkt aan de digitale ontsluiting van historische bronnen over zwarte gemeenschappen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Bij Colored Conventions coördineerde ze transcriptie en outreach; via digitale collecties en publieksprojecten worden archiefstukken doorzoekbaar en toegankelijk.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Transcriberen maakt bronnen vindbaar en bruikbaar voor nieuwe onderzoekers en gemeenschappen, terwijl betrokkenheid van vrijwilligers kennis breder verspreidt.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p75 waarden n1.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Denise Burgher — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.zooniverse.org/projects/douglassday/transcribe-colored-conventions/about/team"
+      },
+      {
+        "id": "image",
+        "label": "University of Delaware, UDaily, bericht over de Colored Conventions-muurschildering; tweede persoon van links volgens bijschrift; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://www.udel.edu/udaily/2022/november/colored-conventions-project-mural-dedication-philadelphia/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p75 waarden n1",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "amy-earhart",
+    "name": "Amy Earhart",
+    "wikidata": null,
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "digitale bibliografie",
+      "literatuur",
+      "infrastructuur"
+    ],
+    "profile": "personen/amy-earhart.html",
+    "markdown": "personen/amy-earhart.md",
+    "portrait": "portretten/amy-earhart.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Student Collaborators’ Bill of Rights",
+      "digitale literaire redlining"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Amy Earhart onderzoekt digitale literatuurwetenschap, zwarte bibliografie en de infrastructuur van wetenschappelijk onderzoek.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze leverde een aanvullende bijdrage aan de Student Collaborators’ Bill of Rights en onderzoekt hoe digitale collecties uitsluiting kunnen reproduceren.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Digitale beschikbaarheid is geen garantie voor representatie; de keuze welke teksten gedigitaliseerd worden bepaalt mede welke geschiedenis zichtbaar wordt.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p70 h7 n49.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Amy Earhart — oorspronkelijke project- of instellingsbron",
+        "url": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+      },
+      {
+        "id": "extra",
+        "label": "UCLA, Student Collaborators’ Bill of Rights",
+        "url": "https://humtech.ucla.edu/news/a-student-collaborators-bill-of-rights/"
+      },
+      {
+        "id": "image",
+        "label": "artsci.tamu.edu — geïdentificeerd referentieportret; fotograaf/licentie niet vermeld; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://artsci.tamu.edu/english/contact/profiles/amy-earhart.html"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p70 h7 n49",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "natasha-duarte",
+    "name": "Natasha Duarte",
+    "wikidata": null,
+    "contribution_type": "Digitale rechten en technologie",
+    "fields": [
+      "privacy",
+      "surveillance",
+      "automatisering"
+    ],
+    "profile": "personen/natasha-duarte.html",
+    "markdown": "personen/natasha-duarte.md",
+    "portrait": "portretten/natasha-duarte.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Toronto Declaration"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Natasha Duarte werkt aan beleid rond privacy, toezicht en geautomatiseerde besluitvorming.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze droeg bij aan de gezamenlijke redactie van de Toronto Declaration, die bescherming van mensenrechten bij machine learning centraal stelt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Beleidswerk helpt om maatschappelijke risico’s van geautomatiseerde beslissingen te vertalen naar concrete verantwoordelijkheden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n13.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Natasha Duarte — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.torontodeclaration.org/community/creators/"
+      },
+      {
+        "id": "image",
+        "label": "Duke University Kenan Institute for Ethics, congresprogramma 2019, p. 8; geïdentificeerd referentieportret; nieuwe pixel-artillustratie — oorspronkelijke beeldreferentie",
+        "url": "https://kenan.ethics.duke.edu/wp-content/uploads/2019/04/Conference-Program-Ethics-of-Emerging-Technology-.pdf#page=8"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n13",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tanya-clement",
+    "name": "Tanya Clement",
+    "wikidata": null,
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "tekstanalyse",
+      "geluidsanalyse",
+      "digitale bibliotheken"
+    ],
+    "profile": "personen/tanya-clement.html",
+    "markdown": "personen/tanya-clement.md",
+    "portrait": "portretten/tanya-clement.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Off the Tracks"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Tanya Clement onderzoekt digitale tekst- en geluidsanalyse en wetenschappelijke kennisinfrastructuur.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze leidde en documenteerde een workshop over samenwerkingsmodellen en institutionele ondersteuning in digitale geesteswetenschappen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Digitale onderzoeksmethoden worden pas duurzaam wanneer samenwerking, expertise en ondersteuning goed worden georganiseerd.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p70 h7 n49.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Tanya Clement — oorspronkelijke project- of instellingsbron",
+        "url": "https://mcpress.media-commons.org/offthetracks/part-one-models-for-collaboration-career-paths-acquiring-institutional-support-and-transformation-in-the-field/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://fisd.utexas.edu/provosts-teaching-fellows/tanya-clement"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p70 h7 n49",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "haley-di-pressi",
+    "name": "Haley Di Pressi",
+    "wikidata": null,
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "studentarbeid",
+      "museumregistratie",
+      "digitale samenwerking"
+    ],
+    "profile": "personen/haley-di-pressi.html",
+    "markdown": "personen/haley-di-pressi.md",
+    "portrait": "portretten/haley-di-pressi.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Student Collaborators’ Bill of Rights"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Haley Di Pressi werkte mee aan richtlijnen voor erkenning van studenten in digitale onderzoeksprojecten.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze was mede-auteur van de Student Collaborators’ Bill of Rights, die aandacht vraagt voor heldere afspraken over bijdragen en erkenning.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Digitale onderzoeksproducten zijn het resultaat van collectief werk; transparante erkenning voorkomt dat studentbijdragen onzichtbaar worden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p70 h7 n49.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Haley Di Pressi — oorspronkelijke project- of instellingsbron",
+        "url": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+      },
+      {
+        "id": "extra",
+        "label": "UCLA, Student Collaborators’ Bill of Rights",
+        "url": "https://humtech.ucla.edu/news/a-student-collaborators-bill-of-rights/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://hammer.ucla.edu/blog/2017/01/behind-the-scenes-in-the-registrar-department"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p70 h7 n49",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "stephanie-gorman",
+    "name": "Stephanie Gorman",
+    "wikidata": null,
+    "contribution_type": "Digitale geesteswetenschappen",
+    "fields": [
+      "internetgeschiedenis",
+      "digitale samenwerking",
+      "studentarbeid"
+    ],
+    "profile": "personen/stephanie-gorman.html",
+    "markdown": "personen/stephanie-gorman.md",
+    "portrait": "portretten/stephanie-gorman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Student Collaborators’ Bill of Rights"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Stephanie Gorman onderzoekt onder meer de geschiedenis van het internet en digitale samenwerking.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als mede-auteur van de Student Collaborators’ Bill of Rights droeg ze bij aan afspraken over eerlijke erkenning van studentarbeid in digitale projecten.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar bijdrage helpt digitale onderzoeksprojecten niet alleen op hun technische resultaten, maar ook op hun samenwerkingspraktijken te beoordelen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p70 h7 n49.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Stephanie Gorman — oorspronkelijke project- of instellingsbron",
+        "url": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+      },
+      {
+        "id": "extra",
+        "label": "UCLA, Student Collaborators’ Bill of Rights",
+        "url": "https://humtech.ucla.edu/news/a-student-collaborators-bill-of-rights/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://scalar.usc.edu/works/dh-150-main-project/users/4553"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p70 h7 n49",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "megan-driscoll",
+    "name": "Megan Driscoll",
+    "wikidata": null,
+    "contribution_type": "Digitale kunst en ontwerp",
+    "fields": [
+      "internetkunst",
+      "kunstgeschiedenis",
+      "digitale samenwerking"
+    ],
+    "profile": "personen/megan-driscoll.html",
+    "markdown": "personen/megan-driscoll.md",
+    "portrait": "portretten/megan-driscoll.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Student Collaborators’ Bill of Rights"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Megan Driscoll is kunsthistoricus en onderzoekt digitale kunst en internetkunst.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze leverde een aanvullende bijdrage aan de Student Collaborators’ Bill of Rights, over de positie van studenten in digitale onderzoeksprojecten.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De geschiedenis van digitale kunst gaat ook over de infrastructuur en de mensen die het werk produceren, documenteren en toegankelijk maken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p70 h7 n49.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Megan Driscoll — oorspronkelijke project- of instellingsbron",
+        "url": "https://onlineacademiccommunity.uvic.ca/dhsi/wp-content/uploads/sites/7317/2023/07/W34_Coursepack-DHSI-2023-Anti-Colonial-DH.pdf#page=124"
+      },
+      {
+        "id": "extra",
+        "label": "UCLA, Student Collaborators’ Bill of Rights",
+        "url": "https://humtech.ucla.edu/news/a-student-collaborators-bill-of-rights/"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://art.richmond.edu/faculty/mdrisco2/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p70 h7 n49",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tanuja-gupta",
+    "name": "Tanuja Gupta",
+    "wikidata": null,
+    "contribution_type": "Open source en gemeenschap",
+    "fields": [
+      "technologie",
+      "arbeidsrechten",
+      "werknemersorganisatie"
+    ],
+    "profile": "personen/tanuja-gupta.html",
+    "markdown": "personen/tanuja-gupta.md",
+    "portrait": "portretten/tanuja-gupta.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Google Walkout"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Tanuja Gupta werkte als technologieprogrammamanager en was betrokken bij werknemersorganisatie in de technologiesector.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Ze was medeorganisator van de Google Walkout, waarin medewerkers collectief aandrongen op transparantie en eerlijkere arbeidsomstandigheden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De actie laat zien dat de cultuur en besluitvorming binnen techbedrijven ook onderwerp zijn van maatschappelijke verandering.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p72 conclusie n1.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Tanuja Gupta — oorspronkelijke project- of instellingsbron",
+        "url": "https://googlewalkout.medium.com/google-employees-and-contractors-participate-in-global-walkout-for-real-change-389c65517843"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://www.ilr.cornell.edu/news/about-ilr/dean-colvin-welcomes-googles-tanuja-gupta-work"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p72 conclusie n1",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "vivian-y-lim",
+    "name": "Vivian Y. Lim",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "wiskundeonderwijs",
+      "GIS",
+      "ruimtelijke rechtvaardigheid"
+    ],
+    "profile": "personen/vivian-y-lim.html",
+    "markdown": "personen/vivian-y-lim.md",
+    "portrait": "portretten/vivian-y-lim.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Teaching Mathematics for Spatial Justice"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Vivian Y. Lim onderzoekt hoe wiskundeonderwijs verbonden kan worden met maatschappelijke en ruimtelijke vraagstukken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als mede-auteur werkte ze mee aan onderzoek naar participatieve kaartpraktijken en digitale GIS-kaarten in wiskundelessen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Leerlingen kunnen kaarten gebruiken om hun eigen omgeving te onderzoeken en leren zo tegelijk rekenen, interpreteren en kritisch omgaan met gegevens.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p35 h2 n68.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Rubel e.a., Teaching Mathematics for Spatial Justice",
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/07370008.2015.1118691"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://guttman.cuny.edu/about/faculty/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p35 h2 n68",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "alex-n-press",
+    "name": "Alex N. Press",
+    "wikidata": null,
+    "contribution_type": "Data en samenleving",
+    "fields": [
+      "arbeidsjournalistiek",
+      "technologiesector",
+      "werknemersorganisatie"
+    ],
+    "profile": "personen/alex-n-press.html",
+    "markdown": "personen/alex-n-press.md",
+    "portrait": "portretten/alex-n-press.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Arbeidsjournalistiek bij Jacobin"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Alex N. Press is journalist en schrijft over arbeid en organisatie van werknemers.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar publicaties behandelen onder meer arbeidsverhoudingen in de techsector en de manier waarop werknemers zich collectief organiseren.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De digitale wereld bestaat niet alleen uit uitvindingen en software maar ook uit mensen die de systemen bouwen, gebruiken en onderhouden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n9.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Alex N. Press — oorspronkelijke project- of instellingsbron",
+        "url": "https://jacobin.com/author/alex-press"
+      },
+      {
+        "id": "image",
+        "label": "Geen bevestigd individueel portret. Nieuwe werkillustratie op basis van de gedocumenteerde bijdrage; geen gezicht verzonnen. — oorspronkelijke beeldreferentie",
+        "url": "https://www.asc.upenn.edu/news-events/events/laboring-labor-beat-unions-and-21st-century-journalism"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n9",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
   }
 ]
