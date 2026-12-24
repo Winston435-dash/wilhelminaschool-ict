@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **403 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **453 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -467,3 +467,58 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [Lauren Michele Jackson](personen/lauren-michele-jackson.md) — Q84056445
 
 24 bevestigde Wikidata-koppelingen; 26 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Negende uitbreidingsreeks — gemeenschapsdata, digitale rechten en archieven
+
+- [Erica Williams](personen/erica-williams.md) — Wikidata nog niet bevestigd
+- [Ambika Tandon](personen/ambika-tandon.md) — Wikidata nog niet bevestigd
+- [Laurie H. Rubel](personen/laurie-h-rubel.md) — Q102309905
+- [Isabelle Bruno](personen/isabelle-bruno.md) — Q123169382
+- [Stacy M. Branham](personen/stacy-m-branham.md) — Q130809536
+- [Wendy Hui Kyong Chun](personen/wendy-hui-kyong-chun.md) — Q23883713
+- [Kim Christen](personen/kim-christen.md) — Q107552104
+- [Laurie Hurson](personen/laurie-hurson.md) — Wikidata nog niet bevestigd
+- [Begüm Özkaynak](personen/begum-ozkaynak.md) — Wikidata nog niet bevestigd
+- [Hagit Keysar](personen/hagit-keysar.md) — Q63848014
+- [Maithree Wickramasinghe](personen/maithree-wickramasinghe.md) — Wikidata nog niet bevestigd
+- [Cindi Katz](personen/cindi-katz.md) — Q5120461
+- [Sharon Zukin](personen/sharon-zukin.md) — Q1422020
+- [Vicki Mayer](personen/vicki-mayer.md) — Q24436072
+- [Corinne Iozzio](personen/corinne-iozzio.md) — Wikidata nog niet bevestigd
+- [Assia Boundaoui](personen/assia-boundaoui.md) — Q115394097
+- [Alice Robbin](personen/alice-robbin.md) — Q116036135
+- [Angela Byron](personen/angela-byron.md) — Q4762394
+- [Mariana Giorgetti Valente](personen/mariana-giorgetti-valente.md) — Q61818912
+- [Constance May Bainbridge](personen/constance-may-bainbridge.md) — Q100737163
+- [Rachel Anspach](personen/rachel-anspach.md) — Wikidata nog niet bevestigd
+- [Annita Lucchesi](personen/annita-lucchesi.md) — Q58796626
+- [Mihoko Bennett](personen/mihoko-bennett.md) — Wikidata nog niet bevestigd
+- [Emily Badger](personen/emily-badger.md) — Q120334278
+- [Alexandra Minna Stern](personen/alexandra-minna-stern.md) — Q21750244
+- [Haeyoun Park](personen/haeyoun-park.md) — Wikidata nog niet bevestigd
+- [Sarah Patterson](personen/sarah-patterson.md) — Wikidata nog niet bevestigd
+- [Marianna Pavlovskaya](personen/marianna-pavlovskaya.md) — Wikidata nog niet bevestigd
+- [Bethany Nowviskie](personen/bethany-nowviskie.md) — Q57431239
+- [Laura Bliss](personen/laura-bliss.md) — Q131405280
+- [Anne Luther](personen/anne-luther.md) — Wikidata nog niet bevestigd
+- [Andi Sutton](personen/andi-sutton.md) — Wikidata nog niet bevestigd
+- [June Manning Thomas](personen/june-manning-thomas.md) — Q113806964
+- [Eleanor (Nora) Mattern](personen/eleanor-nora-mattern.md) — Wikidata nog niet bevestigd
+- [Elizabeth (Liz) Monk](personen/elizabeth-liz-monk.md) — Wikidata nog niet bevestigd
+- [Julia Marden](personen/julia-marden.md) — Wikidata nog niet bevestigd
+- [Pamella Lach](personen/pamella-lach.md) — Wikidata nog niet bevestigd
+- [Shaina Destine](personen/shaina-destine.md) — Wikidata nog niet bevestigd
+- [Erin Durham Wright](personen/erin-durham-wright.md) — Wikidata nog niet bevestigd
+- [Carmen Bolt](personen/carmen-bolt.md) — Wikidata nog niet bevestigd
+- [Felicia Arriaga](personen/felicia-arriaga.md) — Wikidata nog niet bevestigd
+- [Mariana Fossatti](personen/mariana-fossatti.md) — Q42394785
+- [Anasuya Sengupta](personen/anasuya-sengupta.md) — Q28649065
+- [Siko Bouterse](personen/siko-bouterse.md) — Wikidata nog niet bevestigd
+- [Adele Godoy Vrana](personen/adele-godoy-vrana.md) — Q106917935
+- [Palak Shah](personen/palak-shah.md) — Wikidata nog niet bevestigd
+- [Anna Bacciarelli](personen/anna-bacciarelli.md) — Wikidata nog niet bevestigd
+- [Sonia Angell](personen/sonia-angell.md) — Q99223124
+- [Lourdes Vera](personen/lourdes-vera.md) — Q91583089
+- [Malavika Jayaram](personen/malavika-jayaram.md) — Q90100958
+
+26 bevestigde Wikidata-koppelingen; 24 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
