@@ -8693,5 +8693,3196 @@
         "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
       }
     ]
+  },
+  {
+    "id": "virginia-eubanks",
+    "name": "Virginia Eubanks",
+    "wikidata": "Q61639429",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Automatisering",
+      "Sociale voorzieningen",
+      "Digitale rechtvaardigheid"
+    ],
+    "profile": "personen/virginia-eubanks.html",
+    "markdown": "personen/virginia-eubanks.md",
+    "portrait": "portretten/virginia-eubanks.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "politicoloog (Q1238570)",
+      "schrijver (Q36180)",
+      "academicus (Q3400985)",
+      "docent (Q462390)"
+    ],
+    "works": [
+      "Automating Inequality"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Eubanks is onderzoeker en auteur die onderzoekt wat digitale systemen betekenen voor mensen die afhankelijk zijn van publieke dienstverlening.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Automating Inequality beschrijft zij hoe geautomatiseerde besluitvorming bij Amerikaanse sociale voorzieningen kan leiden tot extra barrières voor mensen met weinig middelen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk laat zien dat het automatiseren van administratieve beslissingen de bestaande verdeling van macht niet vanzelf verandert; de gekozen criteria en procedures verdienen daarom aandacht.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Intro n31 p. 14; H1 n66 p. 24.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Virginia Eubanks — oorspronkelijke project- of instellingsbron",
+        "url": "https://virginia-eubanks.com/about/"
+      },
+      {
+        "id": "extra",
+        "label": "Virginia Eubanks, Automating Inequality",
+        "url": "https://virginia-eubanks.com/automating-inequality/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q61639429 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q61639429"
+      },
+      {
+        "id": "image",
+        "label": "William Gill — oorspronkelijke beeldreferentie",
+        "url": "https://virginia-eubanks.com/about/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Intro n31 p. 14; H1 n66 p. 24",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "cathy-oneil",
+    "name": "Cathy O’Neil",
+    "wikidata": "Q16499729",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Wiskunde",
+      "Algoritmische modellen",
+      "Verantwoording"
+    ],
+    "profile": "personen/cathy-oneil.html",
+    "markdown": "personen/cathy-oneil.md",
+    "portrait": "portretten/cathy-oneil.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wiskundige (Q170790)",
+      "journalist (Q1930187)",
+      "blogger (Q8246794)",
+      "schrijver (Q36180)"
+    ],
+    "works": [
+      "Weapons of Math Destruction"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "O’Neil is wiskundige en datawetenschapper die kritisch schrijft over het gebruik van modellen bij maatschappelijke beslissingen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar boek Weapons of Math Destruction onderzoekt grootschalige, weinig transparante modellen die bepalen welke mensen bijvoorbeeld toegang krijgen tot werk of andere kansen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een wiskundig model maakt keuzes over welke informatie meetelt. Wanneer niemand die keuzes kan controleren, kan een model bestaande ongelijkheid versterken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Intro n31 p. 14.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Cathy O’Neil — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16499729 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16499729"
+      },
+      {
+        "id": "image",
+        "label": "Wikimedia Commons (CC BY-SA 4.0; maker op bronpagina) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Cathy_O%27Neil_at_Google_Cambridge.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Intro n31 p. 14",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "meredith-broussard",
+    "name": "Meredith Broussard",
+    "wikidata": "Q60740709",
+    "contribution_type": "Datajournalistiek en historisch dataonderzoek",
+    "fields": [
+      "Datajournalistiek",
+      "AI",
+      "Kritisch technologieonderzoek"
+    ],
+    "profile": "personen/meredith-broussard.html",
+    "markdown": "personen/meredith-broussard.md",
+    "portrait": "portretten/meredith-broussard.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)",
+      "academicus (Q3400985)",
+      "redacteur (Q1607826)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Artificial Unintelligence"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Broussard is datajournalist, voormalig softwareontwikkelaar en onderzoeker aan New York University. Haar werk verbindt computerwetenschap met onderzoeksjournalistiek.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Artificial Unintelligence analyseert zij de beperkingen van computers en de overtuiging dat maatschappelijke problemen altijd met techniek opgelost kunnen worden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door zowel mét AI als óver AI onderzoek te doen, maakt zij zichtbaar waar digitale systemen nuttig zijn en waar menselijk oordeel onmisbaar blijft.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: H1 n38, p. 20.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "NYU Tandon, Meredith Broussard over AI en privacy",
+        "url": "https://engineering.nyu.edu/events/2022/03/21/trading-privacy-convenience-age-technology-part-2"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q60740709 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q60740709"
+      },
+      {
+        "id": "image",
+        "label": "Meredith Broussard (CC0) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Meredith_Broussard.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: H1 n38, p. 20",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "giorgia-lupi",
+    "name": "Giorgia Lupi",
+    "wikidata": "Q50345179",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Informatieontwerp",
+      "Datavisualisatie",
+      "Datahumanisme"
+    ],
+    "profile": "personen/giorgia-lupi.html",
+    "markdown": "personen/giorgia-lupi.md",
+    "portrait": "portretten/giorgia-lupi.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "ontwerper (Q5322166)",
+      "grafisch ontwerper (Q627325)",
+      "beeldend kunstenaar (Q3391743)"
+    ],
+    "works": [
+      "Dear Data"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Lupi is een Italiaanse informatieontwerper die persoonlijke ervaringen en complexe informatie vertaalt naar visuele vormen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In projecten als Dear Data gebruikt zij handmatig getekende grafieken om alledaagse ervaringen zichtbaar te maken. Haar benadering legt nadruk op de mensen en context achter de cijfers.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Gegevens hoeven niet alleen in gestandaardiseerde grafieken te worden weergegeven. Een zorgvuldig gekozen beeldtaal kan nuances in menselijke ervaringen begrijpelijk maken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: Fig. 7.9 p. 8; H7 n61 p. 71.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Giorgia Lupi — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.pentagram.com/about/giorgia-lupi"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q50345179 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q50345179"
+      },
+      {
+        "id": "image",
+        "label": "Pentagram / portretreferentie — oorspronkelijke beeldreferentie",
+        "url": "https://www.pentagram.com/about/giorgia-lupi"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: Fig. 7.9 p. 8; H7 n61 p. 71",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "yeshimabeit-milner",
+    "name": "Yeshimabeit Milner",
+    "wikidata": "Q104854845",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Datawetenschap",
+      "Gemeenschapsorganisatie",
+      "Digitale rechtvaardigheid"
+    ],
+    "profile": "personen/yeshimabeit-milner.html",
+    "markdown": "personen/yeshimabeit-milner.md",
+    "portrait": "portretten/yeshimabeit-milner.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "executive director (Q267936)",
+      "datawetenschapper (Q29169143)"
+    ],
+    "works": [
+      "Data for Black Lives"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Milner is technoloog en organisator die technologische kennis verbindt met de strijd voor raciale rechtvaardigheid.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij richtte Data for Black Lives op, een netwerk dat onderzoekers en gemeenschappen samenbrengt rond vragen over dataverzameling, technologie en macht.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Wie data verzamelt en toegang krijgt tot digitale instrumenten kan mede bepalen welke maatschappelijke problemen zichtbaar worden. Milner maakt die zeggenschap onderdeel van gemeenschapswerk.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p73 conclusie n18; p74 conclusie n26.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Yeshimabeit Milner — oorspronkelijke project- of instellingsbron",
+        "url": "https://d4bl.org/people/9-yeshimabeit-milner"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q104854845 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q104854845"
+      },
+      {
+        "id": "image",
+        "label": "Brown University, geïdentificeerd portret — oorspronkelijke beeldreferentie",
+        "url": "https://dsi.brown.edu/people/yeshimabeit-milner-12"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p73 conclusie n18; p74 conclusie n26",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kimberly-seals-allers",
+    "name": "Kimberly Seals Allers",
+    "wikidata": "Q118903023",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Digitale gezondheid",
+      "Femtech",
+      "Ervaringsdata"
+    ],
+    "profile": "personen/kimberly-seals-allers.html",
+    "markdown": "personen/kimberly-seals-allers.md",
+    "portrait": "portretten/kimberly-seals-allers.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "schrijver (Q36180)"
+    ],
+    "works": [
+      "Irth"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Seals Allers is journalist, auteur en initiatiefnemer op het gebied van rechtvaardige geboortezorg.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij ontwikkelde Irth, een platform waarop zwarte en andere ouders van kleur ervaringen met geboorte- en gezondheidszorg kunnen delen. De informatie ondersteunt ouders bij het kiezen van zorgverleners en biedt instellingen inzicht in ervaringen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door ervaringen systematisch te verzamelen wordt ook kennis zichtbaar die niet altijd in officiële medische statistieken terugkomt.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p2 fig1.8; p26 h1 n81; p63 h6 n54.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Irth, About Us",
+        "url": "https://irthapp.com/about-us/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q118903023 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q118903023"
+      },
+      {
+        "id": "image",
+        "label": "Officiële auteurswebsite — oorspronkelijke beeldreferentie",
+        "url": "https://kimberlysealsallers.com/about/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p2 fig1.8; p26 h1 n81; p63 h6 n54",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "simone-browne",
+    "name": "Simone Browne",
+    "wikidata": "Q52493422",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Surveillance",
+      "Biometrie",
+      "Digitale cultuur"
+    ],
+    "profile": "personen/simone-browne.html",
+    "markdown": "personen/simone-browne.md",
+    "portrait": "portretten/simone-browne.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "schrijver (Q36180)",
+      "socioloog (Q2306091)",
+      "academisch docent (Q1622272)",
+      "docent (Q462390)"
+    ],
+    "works": [
+      "Dark Matters: On the Surveillance of Blackness"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Browne onderzoekt surveillance, digitale media en de geschiedenis van de zwarte diaspora.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Dark Matters verbindt zij hedendaagse vormen van toezicht, waaronder biometrie, met historische praktijken van racialisering en controle.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk maakt duidelijk dat toezichttechnieken niet losstaan van oudere sociale en politieke machtsverhoudingen. Het biedt daarom een historisch kader voor kritiek op digitale controle.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p13 intro n28–29; p45 h4 n30.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Simone Browne — oorspronkelijke project- of instellingsbron",
+        "url": "https://experts.utexas.edu/simone_browne"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q52493422 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q52493422"
+      },
+      {
+        "id": "image",
+        "label": "Social Science Research Council — oorspronkelijke beeldreferentie",
+        "url": "https://just-tech.ssrc.org/our-network/simone-browne/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p13 intro n28–29; p45 h4 n30",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tawana-petty",
+    "name": "Tawana Petty",
+    "wikidata": "Q80132895",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Dataprivacy",
+      "Digitale rechtvaardigheid",
+      "Gemeenschapsorganisatie"
+    ],
+    "profile": "personen/tawana-petty.html",
+    "markdown": "personen/tawana-petty.md",
+    "portrait": "portretten/tawana-petty.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "dichter (Q49757)",
+      "organisator (Q1419997)"
+    ],
+    "works": [
+      "Detroit Community Technology Project",
+      "Our Data Bodies"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Petty is organizer, auteur en voorvechter van digitale privacy en raciale rechtvaardigheid. Zij werkte bij het Detroit Community Technology Project aan datarechtvaardigheid.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In haar praktijk rond veilige gemeenschappen en zeggenschap over data werkt zij aan onderwijs en bewustwording over de risico's van digitale profilering en toezicht.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Digitale veiligheid gaat niet alleen over apparatuur. Ook de vraag wie informatie over een gemeenschap kan verzamelen en inzetten is onderdeel van veiligheid.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p33 h2 n53–54.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Tawana Petty — oorspronkelijke project- of instellingsbron",
+        "url": "https://ccsre.stanford.edu/people/tawana-petty"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q80132895 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q80132895"
+      },
+      {
+        "id": "image",
+        "label": "Stanford University — oorspronkelijke beeldreferentie",
+        "url": "https://ccsre.stanford.edu/people/tawana-petty"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p33 h2 n53–54",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lilly-irani",
+    "name": "Lilly Irani",
+    "wikidata": "Q62062800",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Mens-computerinteractie",
+      "Digitale arbeid",
+      "STS"
+    ],
+    "profile": "personen/lilly-irani.html",
+    "markdown": "personen/lilly-irani.md",
+    "portrait": "portretten/lilly-irani.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informatiewetenschapper (Q1265807)",
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Entrepreneurial Citizenship",
+      "Turkopticon"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Irani is onderzoeker op het snijvlak van informatica, ontwerp, arbeid en wetenschap- en technologiestudies.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar onderzoek en ontwerppraktijk maken de menselijke arbeid achter digitale platforms zichtbaar. Met Turkopticon werkte zij mee aan een hulpmiddel waarmee platformwerkers opdrachtgevers kunnen beoordelen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het ontwerp van een platform bepaalt mede wie informatie en onderhandelingsmacht heeft. Door werkers zelf informatie te laten delen kan technologie machtsverhoudingen veranderen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p67 h7 n27; p68 h7 n30; p74 conclusie n29.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Lilly Irani — oorspronkelijke project- of instellingsbron",
+        "url": "https://cse.ucsd.edu/people/faculty-profiles/lilly-irani"
+      },
+      {
+        "id": "extra",
+        "label": "Irani en Silberman, Turkopticon (2013)",
+        "url": "https://escholarship.org/uc/item/10c125z3"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q62062800 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q62062800"
+      },
+      {
+        "id": "image",
+        "label": "Erik Jepsen / UC San Diego — oorspronkelijke beeldreferentie",
+        "url": "https://quote.ucsd.edu/lirani/photos-and-bio/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p67 h7 n27; p68 h7 n30; p74 conclusie n29",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "patricia-hill-collins",
+    "name": "Patricia Hill Collins",
+    "wikidata": "Q465252",
+    "contribution_type": "Theoretisch fundament · feminisme en antiracisme",
+    "fields": [
+      "Zwart feminisme",
+      "Sociologie",
+      "Kennis en macht"
+    ],
+    "profile": "personen/patricia-hill-collins.html",
+    "markdown": "personen/patricia-hill-collins.md",
+    "portrait": "portretten/patricia-hill-collins.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "filosoof (Q4964182)",
+      "socioloog (Q2306091)",
+      "academisch docent (Q1622272)",
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "Black Feminist Thought"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Collins is socioloog en een centrale denker binnen zwart feministisch onderzoek naar kennis, identiteit en maatschappelijke macht.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Black Feminist Thought onderzoekt zij hoe verschillende vormen van onderdrukking met elkaar samenhangen en hoe ervaringen van zwarte vrouwen een eigen kennispositie vormen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dit is een theoretisch fundament voor datarechtvaardigheid: het helpt onderzoekers nadenken over wie categorieën bepaalt en wiens ervaring als geldige kennis wordt erkend. Het is geen claim dat Collins computersoftware ontwikkelde.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p17 h1 n13; p32 h2 n44.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "University of Maryland, Patricia Hill Collins",
+        "url": "https://socy.umd.edu/facultyprofile/collins/patricia-hill"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q465252 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q465252"
+      },
+      {
+        "id": "image",
+        "label": "Valter Campanato / Agência Brasil (CC BY 3.0 Brazil) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:PatriciaHillCollins.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p17 h1 n13; p32 h2 n44",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kimberle-crenshaw",
+    "name": "Kimberlé Crenshaw",
+    "wikidata": "Q6409990",
+    "contribution_type": "Theoretisch fundament · feminisme en antiracisme",
+    "fields": [
+      "Intersectionaliteit",
+      "Recht",
+      "Antiracisme"
+    ],
+    "profile": "personen/kimberle-crenshaw.html",
+    "markdown": "personen/kimberle-crenshaw.md",
+    "portrait": "portretten/kimberle-crenshaw.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "advocaat (Q40348)",
+      "academisch docent (Q1622272)",
+      "filosoof (Q4964182)",
+      "academicus (Q3400985)"
+    ],
+    "works": [
+      "Demarginalizing the Intersection of Race and Sex"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Crenshaw is rechtsgeleerde die onderzoekt hoe raciale en gendergerelateerde discriminatie zich in juridische systemen tot elkaar verhouden.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij introduceerde intersectionaliteit als een analytisch kader om overlappende vormen van ongelijkheid te begrijpen die door afzonderlijke categorieën onvoldoende worden herkend.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Voor digitale systemen en data-analyse betekent dit dat een evaluatie die uitsluitend naar afzonderlijke groepen kijkt belangrijke patronen kan missen. Haar bijdrage is een juridisch en theoretisch fundament.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p11 intro n15; p30 h2 n27.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Kimberlé Crenshaw — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.law.columbia.edu/faculty/kimberle-w-crenshaw"
+      },
+      {
+        "id": "extra",
+        "label": "Crenshaw, Demarginalizing the Intersection of Race and Sex (1989)",
+        "url": "https://scholarship.law.columbia.edu/faculty_scholarship/3007/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q6409990 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q6409990"
+      },
+      {
+        "id": "image",
+        "label": "Joe Mabel (CC BY-SA 4.0) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Kimberlé_Crenshaw_01.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p11 intro n15; p30 h2 n27",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mona-chalabi",
+    "name": "Mona Chalabi",
+    "wikidata": "Q21793960",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Datajournalistiek",
+      "Illustratie",
+      "Datavisualisatie"
+    ],
+    "profile": "personen/mona-chalabi.html",
+    "markdown": "personen/mona-chalabi.md",
+    "portrait": "portretten/mona-chalabi.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "journalist (Q1930187)",
+      "beeldend kunstenaar (Q3391743)",
+      "illustrator (Q644687)",
+      "graficus (Q1925963)"
+    ],
+    "works": [
+      "Datavisualisaties",
+      "Pulitzer Prize 2023"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Chalabi is datajournalist en illustrator die maatschappelijke onderwerpen inzichtelijk maakt door statistische informatie met handgetekende beelden te combineren.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar illustraties gebruiken schaal, tekst en herkenbare situaties om cijfers begrijpelijk te maken. In 2023 ontving Chalabi de Pulitzer Prize voor geïllustreerde verslaggeving over de rijkdom en economische macht van Jeff Bezos.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Datavisualisatie is niet alleen het weergeven van exacte cijfers, maar ook het zorgvuldig uitleggen wat die cijfers betekenen en welke onzekerheden ermee samenhangen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p6 fig6.1; p40 h3 n42; p41 h3 n45; p43 h4 n4; p57 h6 n1.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Mona Chalabi — oorspronkelijke project- of instellingsbron",
+        "url": "https://monachalabi.com/landing/"
+      },
+      {
+        "id": "extra",
+        "label": "Pulitzer Prize, Illustrated Reporting and Commentary (2023)",
+        "url": "https://www.pulitzer.org/winners/mona-chalabi-contributor-new-york-times"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q21793960 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q21793960"
+      },
+      {
+        "id": "image",
+        "label": "FH JOANNEUM Journalismus und PR (CC BY 2.0) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Mona_Chalabi_2013.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p6 fig6.1; p40 h3 n42; p41 h3 n45; p43 h4 n4; p57 h6 n1",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jessica-bellamy",
+    "name": "Jessica Bellamy",
+    "wikidata": null,
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Informatieontwerp",
+      "Design justice",
+      "Gemeenschapsdata"
+    ],
+    "profile": "personen/jessica-bellamy.html",
+    "markdown": "personen/jessica-bellamy.md",
+    "portrait": "portretten/jessica-bellamy.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "GRIDS",
+      "Infographics for Social Change"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Bellamy is grafisch en informatieontwerper die samenwerkt met gemeenschapsorganisaties en maatschappelijke initiatieven.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Via GRIDS, de in 2015 opgerichte ontwerpstudio, vertaalt Bellamy complexe gegevens en persoonlijke verhalen naar begrijpelijke infographics voor gemeenschappen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Grafisch ontwerp kan informatie die anders slechts voor experts begrijpelijk is toegankelijk maken voor mensen die betrokken zijn bij de beschreven problemen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p42 h3 n58.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jessica Bellamy — oorspronkelijke project- of instellingsbron",
+        "url": "https://artgallery.calpoly.edu/2019/infographics-social-change"
+      },
+      {
+        "id": "image",
+        "label": "Angelina Castillo / The Great Discontent — oorspronkelijke beeldreferentie",
+        "url": "https://thegreatdiscontent.com/interview/jessica-bellamy/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p42 h3 n58",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "payal-arora",
+    "name": "Payal Arora",
+    "wikidata": "Q83269577",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Digitale cultuur",
+      "Antropologie",
+      "Global South"
+    ],
+    "profile": "personen/payal-arora.html",
+    "markdown": "personen/payal-arora.md",
+    "portrait": "portretten/payal-arora.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "antropoloog (Q4773904)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Bottom of the Data Pyramid: Big Data and the Global South"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Arora is antropoloog en onderzoeker naar digitaal dagelijks leven, met nadrukkelijke aandacht voor mensen buiten de gebruikelijke westerse technologiecentra.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Bottom of the Data Pyramid onderzoekt zij hoe grootschalige dataprojecten in het mondiale Zuiden worden gepresenteerd als middelen voor empowerment, terwijl kritische perspectieven gemakkelijk buiten beeld raken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een technologie die elders is ontworpen hoeft niet aan ieders behoeften te beantwoorden. Arora helpt dominante aannames over digitale gebruikers te bevragen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p75 conclusie n30.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Payal Arora — oorspronkelijke project- of instellingsbron",
+        "url": "https://ijoc.org/index.php/ijoc/article/view/4297"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q83269577 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q83269577"
+      },
+      {
+        "id": "image",
+        "label": "Universiteit Utrecht — oorspronkelijke beeldreferentie",
+        "url": "https://www.uu.nl/staff/PArora"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p75 conclusie n30",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "neha-kumar",
+    "name": "Neha Kumar",
+    "wikidata": "Q130821756",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Mens-computerinteractie",
+      "Participatief ontwerp",
+      "Globale ontwikkeling"
+    ],
+    "profile": "personen/neha-kumar.html",
+    "markdown": "personen/neha-kumar.md",
+    "portrait": "portretten/neha-kumar.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "Human-Centered Computing",
+      "Infrastructures of Care"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Kumar onderzoekt aan Georgia Tech hoe digitale technologie kan worden ontwikkeld en onderhouden vanuit de omstandigheden van de mensen die deze gebruiken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar onderzoek verbindt mens-computerinteractie met globale ontwikkeling en infrastructuren van zorg. Zij werkt aan ontwerppraktijken die rekening houden met duurzaamheid en sociale context.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Technologie is niet alleen een product: wat er na oplevering gebeurt, wie het onderhoudt en wie erbij kan spelen een belangrijke rol in de bruikbaarheid ervan.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p42 h3 n56; p54 h5 n40.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Neha Kumar — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.cc.gatech.edu/people/neha-kumar"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q130821756 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q130821756"
+      },
+      {
+        "id": "image",
+        "label": "Georgia Tech — oorspronkelijke beeldreferentie",
+        "url": "https://www.cc.gatech.edu/people/neha-kumar"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p42 h3 n56; p54 h5 n40",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "arrianna-marie-planey",
+    "name": "Arrianna Marie Planey",
+    "wikidata": "Q91124293",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Gezondheidsgeografie",
+      "Ruimtelijke statistiek",
+      "Zorgtoegang"
+    ],
+    "profile": "personen/arrianna-marie-planey.html",
+    "markdown": "personen/arrianna-marie-planey.md",
+    "portrait": "portretten/arrianna-marie-planey.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "Spatial epidemiology",
+      "Gezondheidszorgonderzoek"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Planey is gezondheidsgeograaf die onderzoekt hoe plaats, beleid en sociale omstandigheden de toegang tot zorg beïnvloeden.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij gebruikt ruimtelijke en epidemiologische analysemethoden om onder meer de gevolgen van verschillen in zorgvoorzieningen, reistijd en ziekenhuislocaties te bestuderen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Eenzelfde formeel zorgrecht betekent niet dat iedereen daadwerkelijk dezelfde toegang heeft. Ruimtelijke gegevens kunnen die verschillen zichtbaar en onderzoekbaar maken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p22 h1 n47.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Princeton, Global Health Colloquium",
+        "url": "https://globalhealth.princeton.edu/events/2023/global-health-colloquium-conceptualizing-time-social-determinant-health-cancer-outcomes"
+      },
+      {
+        "id": "extra",
+        "label": "Planey e.a., Structural Factors and Racial/Ethnic Inequities in Travel Times (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37190885/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q91124293 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q91124293"
+      },
+      {
+        "id": "image",
+        "label": "American Geographical Society — oorspronkelijke beeldreferentie",
+        "url": "https://www.americangeo.org/celebrating-black-geographers/arrianna-planey"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p22 h1 n47",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "banu-subramaniam",
+    "name": "Banu Subramaniam",
+    "wikidata": "Q28867742",
+    "contribution_type": "Theoretisch fundament · feminisme en antiracisme",
+    "fields": [
+      "Feministische wetenschapsstudies",
+      "Biologie",
+      "Koloniale kennis"
+    ],
+    "profile": "personen/banu-subramaniam.html",
+    "markdown": "personen/banu-subramaniam.md",
+    "portrait": "portretten/banu-subramaniam.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "wetenschapschrijver (Q3745071)"
+    ],
+    "works": [
+      "Ghost Stories for Darwin",
+      "Botany of Empire"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Subramaniam is onderzoeker met een achtergrond in evolutionaire biologie en feministische wetenschaps- en technologiestudies.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met haar publicaties onderzoekt zij onder meer hoe wetenschappelijke categorieën, variatie en koloniale geschiedenissen zich tot elkaar verhouden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk biedt een theoretisch fundament voor het kritisch ontwerpen van datacategorieën: een classificatie kan historische aannames bevatten. Deze bijdrage is niet die van een softwareontwikkelaar.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p52 h5 n18.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Banu Subramaniam — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.wellesley.edu/people/banumathi-subramaniam"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q28867742 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q28867742"
+      },
+      {
+        "id": "image",
+        "label": "Universiteit Bremen, geïdentificeerd portret — oorspronkelijke beeldreferentie",
+        "url": "https://contradictionstudies.uni-bremen.de/en/faculty/mercator-fellows-en/prof-banu-subramaniam-en/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p52 h5 n18",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "maggie-walter",
+    "name": "Maggie Walter",
+    "wikidata": "Q59016804",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Inheemse datasoevereiniteit",
+      "Sociologie",
+      "Statistiek"
+    ],
+    "profile": "personen/maggie-walter.html",
+    "markdown": "personen/maggie-walter.md",
+    "portrait": "portretten/maggie-walter.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "socioloog (Q2306091)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Indigenous Data Sovereignty",
+      "Indigenous Statistics"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Walter is Palawa en socioloog die onderzoek naar inheemse samenlevingen verbindt met kwantitatieve methoden.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij werkt aan het begrip Indigenous Data Sovereignty, waarbij inheemse gemeenschappen zelf zeggenschap hebben over data die op hen betrekking hebben, en aan statistische benaderingen die vanuit hun perspectieven vertrekken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Datasoevereiniteit maakt duidelijk dat de vraag wie data bezit, interpreteert en gebruikt net zo belangrijk is als de technische vaardigheden voor analyse.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p30 h2 n30 en n33; p53 h5 n33.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Maggie Walter — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.un.org/en/node/234204"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q59016804 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q59016804"
+      },
+      {
+        "id": "image",
+        "label": "Xuthoria (CC BY-SA 4.0) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:NeurIPS_2026_-_Maggie_Walter_01.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p30 h2 n30 en n33; p53 h5 n33",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ida-b-wells",
+    "name": "Ida B. Wells",
+    "wikidata": "Q289428",
+    "contribution_type": "Datajournalistiek en historisch dataonderzoek",
+    "fields": [
+      "Onderzoeksjournalistiek",
+      "Historische data",
+      "Antiracisme"
+    ],
+    "profile": "personen/ida-b-wells.html",
+    "markdown": "personen/ida-b-wells.md",
+    "portrait": "portretten/ida-b-wells.webp",
+    "birth": "1862",
+    "death": "1931",
+    "occupations": [
+      "journalist (Q1930187)",
+      "socioloog (Q2306091)",
+      "kiesrechtactivist (Q27532437)",
+      "schrijver (Q36180)"
+    ],
+    "works": [
+      "Southern Horrors",
+      "A Red Record"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wells was een Amerikaanse journalist en burgerrechtenactivist die eind negentiende eeuw raciaal geweld onderzocht.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij verzamelde gegevens en systematiseerde persberichten om publieke beweringen over lynching te toetsen en onrecht zichtbaar te maken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Wells is een historische voorloper van datagedreven onderzoeksjournalistiek. Haar werk ontstond vóór elektronische computers en laat zien dat dataverzameling ook een maatschappelijke interventie kan zijn.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p22 h1 n54–55.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Ida B. Wells — oorspronkelijke project- of instellingsbron",
+        "url": "https://blogs.loc.gov/loc/2022/10/ida-b-wells-w-e-b-du-bois-and-the-maps-of-american-racism/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q289428 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q289428"
+      },
+      {
+        "id": "image",
+        "label": "Mary Garrity / National Portrait Gallery, publiek domein — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p22 h1 n54–55",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tressie-mcmillan-cottom",
+    "name": "Tressie McMillan Cottom",
+    "wikidata": "Q56064322",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Sociologie",
+      "Digitale cultuur",
+      "Ongelijkheid"
+    ],
+    "profile": "personen/tressie-mcmillan-cottom.html",
+    "markdown": "personen/tressie-mcmillan-cottom.md",
+    "portrait": "portretten/tressie-mcmillan-cottom.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "socioloog (Q2306091)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Lower Ed",
+      "Thick"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Cottom is socioloog en auteur die onderzoek doet naar de relatie tussen onderwijs, instituties, technologie en maatschappelijke ongelijkheid.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar werk onderzoekt hoe economische en culturele mechanismen toegang tot kansen beïnvloeden en hoe die mechanismen in digitale omgevingen kunnen worden voortgezet.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De effecten van technologie zijn niet alleen afhankelijk van code. Cottom maakt duidelijk dat instituties en maatschappelijke verwachtingen bepalen wie van technische veranderingen profiteert.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: p62 h6 n46.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Tressie McMillan Cottom — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.si.umich.edu/about-umsi/events/tressie-mcmillan-cottom-technology-culture-and-reproduction-inequality-u-m"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q56064322 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q56064322"
+      },
+      {
+        "id": "image",
+        "label": "Wikimedia Commons (licentie en maker op bronpagina) — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Dr._Tressie_McMillan_Cottom.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: p62 h6 n46",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sarah-myers-west",
+    "name": "Sarah Myers West",
+    "wikidata": "Q126364614",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "AI-beleid",
+      "Technologiemacht",
+      "Digitale rechtvaardigheid"
+    ],
+    "profile": "personen/sarah-myers-west.html",
+    "markdown": "personen/sarah-myers-west.md",
+    "portrait": "portretten/sarah-myers-west.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "AI Now Institute",
+      "Discriminating Systems"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "West is onderzoeker naar macht en bestuur van technologiebedrijven en is verbonden aan het AI Now Institute.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als onderzoeker en mede-auteur van Discriminating Systems verbindt zij de organisatie van de AI-sector met vragen over diversiteit, discriminatie en publieke verantwoordelijkheid.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "AI-systemen worden ontwikkeld binnen bedrijven en instituties. Haar onderzoek maakt de governance van die organisaties onderdeel van het debat over verantwoorde technologie.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 35, H2 n64.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Sarah Myers West — oorspronkelijke project- of instellingsbron",
+        "url": "https://ainowinstitute.org/contributor/sarah-myers-west"
+      },
+      {
+        "id": "extra",
+        "label": "West, Whittaker, Crawford, Discriminating Systems (2019)",
+        "url": "https://ainowinstitute.org/publications/discriminating-systems-gender-race-and-power-in-ai-2"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q126364614 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q126364614"
+      },
+      {
+        "id": "image",
+        "label": "AI Now Institute; referentiefoto YBPHOTO; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://ainowinstitute.org/contributor/sarah-myers-west"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 35, H2 n64",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "miriam-posner",
+    "name": "Miriam Posner",
+    "wikidata": "Q58036023",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Digitale geesteswetenschappen",
+      "Data-infrastructuur",
+      "Arbeid"
+    ],
+    "profile": "personen/miriam-posner.html",
+    "markdown": "personen/miriam-posner.md",
+    "portrait": "portretten/miriam-posner.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "academisch docent (Q1622272)",
+      "scholar (Q2248623)"
+    ],
+    "works": [
+      "Digital Humanities"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Posner is onderzoeker in digitale geesteswetenschappen en informatiestudies aan UCLA.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij combineert geschiedenis, mediaonderzoek en softwarestudies om te onderzoeken hoe mensen digitale systemen vormgeven en hoe gegevens hun leven beïnvloeden, met aandacht voor de geschiedenis en maatschappelijke betekenis van digitale infrastructuur.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door aandacht te hebben voor de productie van data en de mensen die systemen onderhouden, breidt zij de blik uit van de interface naar de gehele infrastructuur.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 13 intro n24; p. 45 H4 n25; p. 65, 69–70 H7 n7,40,49.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Miriam Posner — oorspronkelijke project- of instellingsbron",
+        "url": "https://dh.ucla.edu/people/miriam-posner/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q58036023 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q58036023"
+      },
+      {
+        "id": "image",
+        "label": "UCLA Newsroom; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://newsroom.ucla.edu/file?fid=5d24fe822cfac24cfc8eaccf"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 13 intro n24; p. 45 H4 n25; p. 65, 69–70 H7 n7,40,49",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "adriana-gallardo",
+    "name": "Adriana Gallardo",
+    "wikidata": "Q130379919",
+    "contribution_type": "Datajournalistiek en historisch dataonderzoek",
+    "fields": [
+      "Onderzoeksjournalistiek",
+      "Ervaringsdata",
+      "Gezondheidszorg"
+    ],
+    "profile": "personen/adriana-gallardo.html",
+    "markdown": "personen/adriana-gallardo.md",
+    "portrait": "portretten/adriana-gallardo.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "journalist (Q1930187)"
+    ],
+    "works": [
+      "Lost Mothers",
+      "ProPublica"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Gallardo is journalist en radiomaker die bij ProPublica werkte aan projecten waarin lezers zelf bijdragen aan onderzoek.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met collega's verzamelde en analyseerde zij duizenden persoonlijke verhalen over ernstige problemen tijdens zwangerschap en bevalling in het kader van Lost Mothers.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door ervaringen zorgvuldig te documenteren naast officiële gegevens, kan onderzoeksjournalistiek problemen in dienstverlening zichtbaar maken die anders in statistieken verdwijnen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 15 intro n40; p. 22 H1 n50.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Adriana Gallardo — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.propublica.org/article/how-we-collected-nearly-5-000-stories-of-maternal-harm"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q130379919 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q130379919"
+      },
+      {
+        "id": "image",
+        "label": "Global Center for Journalism and Trauma; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://gcjt.org/about/people/adriana-gallardo-0"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 15 intro n40; p. 22 H1 n50",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "shaowen-bardzell",
+    "name": "Shaowen Bardzell",
+    "wikidata": "Q130826564",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Mens-computerinteractie",
+      "Feministisch ontwerp",
+      "Participatie"
+    ],
+    "profile": "personen/shaowen-bardzell.html",
+    "markdown": "personen/shaowen-bardzell.md",
+    "portrait": "portretten/shaowen-bardzell.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Feminist HCI"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Bardzell is onderzoeker in mens-computerinteractie die feministische theorie en ontwerppraktijk met informatica verbindt.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar onderzoek naar Feminist HCI verkent hoe digitale systemen ontworpen kunnen worden met aandacht voor participatie, sociale verandering en uiteenlopende ervaringen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze benadering gaat verder dan het testen van een interface op efficiëntie: ook de maatschappelijke gevolgen van ontwerpkeuzes worden onderwerp van onderzoek.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 42 H3 n55; p. 54 H5 n41.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Shaowen Bardzell — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.cc.gatech.edu/people/shaowen-bardzell"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q130826564 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q130826564"
+      },
+      {
+        "id": "image",
+        "label": "Penn State University; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.psu.edu/news/research/story/internationally-recognized-human-computer-interaction-expert-joins-ist-faculty"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 42 H3 n55; p. 54 H5 n41",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "seeta-pena-gangadharan",
+    "name": "Seeta Peña Gangadharan",
+    "wikidata": "Q96034868",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Digitale inclusie",
+      "Privacy",
+      "Dataprofilering"
+    ],
+    "profile": "personen/seeta-pena-gangadharan.html",
+    "markdown": "personen/seeta-pena-gangadharan.md",
+    "portrait": "portretten/seeta-pena-gangadharan.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "Our Data Bodies",
+      "Digital inequalities"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Gangadharan is onderzoeker in media en communicatie die digitale ongelijkheid bestudeert en de relatie tussen technologie, toezicht en maatschappelijke macht onderzoekt.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij is betrokken bij werk dat vanuit gemeenschappen kijkt naar discriminerende gegevensverzameling, digitale veiligheid en de mogelijkheid om deelname aan datasystemen te betwisten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk laat zien dat digitale inclusie meer betekent dan toegang tot internet. Ook controle over wat er met persoonlijke gegevens gebeurt verdient aandacht.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 25–26 H1 n78; p. 33 H2 n48,54.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Seeta Peña Gangadharan — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.lse.ac.uk/justice-equity-technology/People/seeta-pena-gangadharan/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q96034868 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q96034868"
+      },
+      {
+        "id": "image",
+        "label": "London School of Economics; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.lse.ac.uk/justice-equity-technology/People/seeta-pena-gangadharan/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 25–26 H1 n78; p. 33 H2 n48,54",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "marisol-wong-villacres",
+    "name": "Marisol Wong-Villacres",
+    "wikidata": "Q130882452",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Mens-computerinteractie",
+      "Participatief ontwerp",
+      "Onderwijs"
+    ],
+    "profile": "personen/marisol-wong-villacres.html",
+    "markdown": "personen/marisol-wong-villacres.md",
+    "portrait": "portretten/marisol-wong-villacres.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "Assets-based design"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wong-Villacres is onderzoeker aan de Escuela Superior Politécnica del Litoral in Ecuador die cultuur- en leertheorieën verbindt met technologieontwerp.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In onderzoek met Latijns-Amerikaanse migrantengezinnen past zij assets-based design toe: de bestaande kennis en praktische vaardigheden van ouders vormen het uitgangspunt voor digitale hulpmiddelen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door voort te bouwen op aanwezige kennis in plaats van alleen op veronderstelde tekorten, kan technologie aansluiten bij de eigen doelen van een gemeenschap.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 42 H3 n56; p. 54 H5 n40.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Wong-Villacres e.a., Elevating Strengths and Capacities",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11045010/"
+      },
+      {
+        "id": "extra",
+        "label": "Wong-Villacres, From Needs to Strengths, University of Washington",
+        "url": "https://dub.uw.edu/seminars/2022-02-09.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q130882452 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q130882452"
+      },
+      {
+        "id": "image",
+        "label": "Assets-Based Design workshop, geïdentificeerd portret; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://assetsbaseddesign.wordpress.com/about/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 42 H3 n56; p. 54 H5 n40",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kiddada-green",
+    "name": "Kiddada Green",
+    "wikidata": null,
+    "contribution_type": "Maatschappelijke kennisinfrastructuur",
+    "fields": [
+      "Gemeenschapsorganisatie",
+      "Gezondheid",
+      "Ervaringskennis"
+    ],
+    "profile": "personen/kiddada-green.html",
+    "markdown": "personen/kiddada-green.md",
+    "portrait": "portretten/kiddada-green.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Black Mothers’ Breastfeeding Association"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Green hielp de Black Mothers’ Breastfeeding Association oprichten, een initiatief om zwarte moeders en gezinnen bij borstvoeding te ondersteunen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "De organisatie ontwikkelt vanuit ervaringskennis en familiebanden een gemeenschap waarin kennis gedeeld wordt en de specifieke behoeften van zwarte gezinnen centraal staan.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Binnen deze atlas is haar werk een voorbeeld van maatschappelijke en kennisinfrastructuur rond gezondheidsdata. Het vormt geen bewijs van een eigen bijdrage aan softwareontwikkeling.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 32 H2 n46.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Kiddada Green — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.bmbfa.org/history-of-bmbfa"
+      },
+      {
+        "id": "image",
+        "label": "Black Mothers’ Breastfeeding Association; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://bmbfa.squarespace.com/bmbfa-staff/kiddada-green"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 32 H2 n46",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "gisele-da-silva-craveiro",
+    "name": "Gisele da Silva Craveiro",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Open data",
+      "Informatica",
+      "Open overheid"
+    ],
+    "profile": "personen/gisele-da-silva-craveiro.html",
+    "markdown": "personen/gisele-da-silva-craveiro.md",
+    "portrait": "portretten/gisele-da-silva-craveiro.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "CoLab-USP",
+      "Cuidando de meu Bairro",
+      "Open Knowledge Brasil",
+      "INDA"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Craveiro studeerde informatica en promoveerde in elektrotechniek aan de Universidade de São Paulo.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij hielp onderzoeksinitiatieven voor toegang tot publieke informatie opzetten, waaronder CoLab-USP, en werkte mee aan open-data-infrastructuur en open overheid in Brazilië. Projecten zoals Cuidando de meu Bairro ondersteunen burgercontrole op publieke uitgaven.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Wanneer publieke informatie open en bruikbaar is, kunnen burgers en onderzoekers beter nagaan hoe besluiten worden genomen en hoe publieke middelen worden besteed.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 64 H6 n56.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "FAPESP, onderzoeksprofiel",
+        "url": "https://bv.fapesp.br/pt/pesquisador/36584/gisele-da-silva-craveiro/"
+      },
+      {
+        "id": "extra",
+        "label": "Universidade de São Paulo, onderzoeksprofiel",
+        "url": "https://uspaberta.ime.usp.br/docentes/0361123363747622"
+      },
+      {
+        "id": "image",
+        "label": "Universidade de São Paulo, faculteitscatalogus p. 94; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www5.each.usp.br/wp-content/uploads/2016/01/livro-EACH-web.pdf#page=94"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 64 H6 n56",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "britt-rusert",
+    "name": "Britt Rusert",
+    "wikidata": null,
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Wetenschapsgeschiedenis",
+      "Zwarte kennisvorming",
+      "Datavisualisatie"
+    ],
+    "profile": "personen/britt-rusert.html",
+    "markdown": "personen/britt-rusert.md",
+    "portrait": "portretten/britt-rusert.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Fugitive Science",
+      "W. E. B. Du Bois’s Data Portraits"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Rusert is onderzoeker in Afro-Amerikaanse studies met aandacht voor de geschiedenis van wetenschap en zwarte kennispraktijken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij was mede-redacteur van W. E. B. Du Bois’s Data Portraits, een publicatie die historische statistische visualisaties van zwarte Amerikaanse gemeenschappen opnieuw toegankelijk maakt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het herwaarderen van zulke historische visualisaties maakt zichtbaar dat datavisualisatie en kritisch onderzoek naar raciale ongelijkheid een langere geschiedenis hebben dan de digitale computer.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 37 H3 n10.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "UMass Amherst, Britt Rusert",
+        "url": "https://www.umass.edu/humanities-arts/about/directory/britt-rusert"
+      },
+      {
+        "id": "image",
+        "label": "American Antiquarian Society; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.americanantiquarian.org/programs-events/afric-american-picture-gallery-william-j-wilsons-speculative-museum-black-art-britt"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 37 H3 n10",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sara-hooker",
+    "name": "Sara Hooker",
+    "wikidata": "Q107742361",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Machine learning",
+      "Efficiënte AI",
+      "Onderzoek"
+    ],
+    "profile": "personen/sara-hooker.html",
+    "markdown": "personen/sara-hooker.md",
+    "portrait": "portretten/sara-hooker.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "Cohere Labs",
+      "Delta Analytics"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Hooker is AI-onderzoeker die onder meer bij Google Brain en Cohere werkte aan de eigenschappen van machinelearningmodellen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar onderzoek richt zich op modellen die niet alleen nauwkeurig zijn, maar ook efficiënt, begrijpelijk en robuust. Via Delta Analytics werkte zij daarnaast aan technische capaciteit bij maatschappelijke organisaties.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De kwaliteit van een AI-model is meer dan één testscore. Efficiëntie en betrouwbaarheid beïnvloeden wie systemen kan gebruiken en in welke omstandigheden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 55 H5 n44.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Sara Hooker, onderzoekswebsite",
+        "url": "https://www.sarahooker.me/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q107742361 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q107742361"
+      },
+      {
+        "id": "image",
+        "label": "DLD sprekerprofiel; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://dldnews.com/speakers/sara-hooker/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 55 H5 n44",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "joni-seager",
+    "name": "Joni Seager",
+    "wikidata": "Q98961822",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Feministische geografie",
+      "Cartografie",
+      "Statistiek"
+    ],
+    "profile": "personen/joni-seager.html",
+    "markdown": "personen/joni-seager.md",
+    "portrait": "portretten/joni-seager.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "geograaf (Q901402)",
+      "pedagoog (Q1231865)"
+    ],
+    "works": [
+      "The Women’s Atlas"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Seager is geograaf die onderzoek naar genderongelijkheid vertaalt naar kaarten en statistische overzichten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In The Women’s Atlas brengt zij wereldwijd uiteenlopende onderwerpen in kaart die in gangbare statistische atlassen vaak minder zichtbaar worden gemaakt.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "De keuze van wat er op een kaart verschijnt bepaalt mede welke problemen worden gezien. Seager verbindt geografische kennis daarom met kritiek op ontbrekende gegevens.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 4 fig. 4.1; p. 43 H4 n7.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Joni Seager — oorspronkelijke project- of instellingsbron",
+        "url": "https://medium.com/data-feminism/5-questions-on-data-and-gender-with-joni-seager-5a1c43bedda1"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q98961822 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q98961822"
+      },
+      {
+        "id": "image",
+        "label": "GBH sprekerprofiel; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.wgbh.org/people/joni-seager"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 4 fig. 4.1; p. 43 H4 n7",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "margaret-wickens-pearce",
+    "name": "Margaret Wickens Pearce",
+    "wikidata": "Q117562200",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Cartografie",
+      "Inheemse kennis",
+      "Plaatsnamen"
+    ],
+    "profile": "personen/margaret-wickens-pearce.html",
+    "markdown": "personen/margaret-wickens-pearce.md",
+    "portrait": "portretten/margaret-wickens-pearce.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "cartograaf (Q1734662)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Coming Home to Indigenous Place Names in Canada"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Pearce is cartograaf die met inheemse gemeenschappen samenwerkt aan kaarten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar kaart Coming Home to Indigenous Place Names in Canada toont plaatsnamen die met toestemming zijn gedeeld door First Nations, Métis- en Inuitgemeenschappen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een kaart is niet enkel een weergave van grenzen. Plaatsnamen kunnen kennis, relaties en historische aanspraken uitdrukken die in gebruikelijke kaarten niet zichtbaar zijn.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 3 fig. 3.9; p. 42 H3 n50.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "University of Maine, Coming Home to Indigenous Place Names in Canada",
+        "url": "https://umaine.edu/canam/coming-home-map/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q117562200 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q117562200"
+      },
+      {
+        "id": "image",
+        "label": "MacArthur Foundation; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.macfound.org/fellows/class-of-2025/margaret-wickens-pearce"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 3 fig. 3.9; p. 42 H3 n50",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jessica-hullman",
+    "name": "Jessica Hullman",
+    "wikidata": "Q74765013",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Datavisualisatie",
+      "Onzekerheid",
+      "Besluitvorming"
+    ],
+    "profile": "personen/jessica-hullman.html",
+    "markdown": "personen/jessica-hullman.md",
+    "portrait": "portretten/jessica-hullman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Uncertainty visualization",
+      "Interactive data analysis"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Hullman is informaticus die onderzoekt hoe mensen gegevens en statistische voorspellingen interpreteren.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij bestudeert hoe visualisatie en interactief dataonderzoek onzekerheid kunnen laten zien en hoe verschillende weergaven de interpretatie van voorspellingen beïnvloeden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een grafiek kan schijnzekerheid suggereren. Onderzoek naar de manier waarop mensen onzekerheid lezen helpt ontwerpers om nauwkeuriger en eerlijker te communiceren.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 37 H3 n13; p. 41 H3 n46.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jessica Hullman — oorspronkelijke project- of instellingsbron",
+        "url": "https://news.northwestern.edu/for-journalists/faculty-experts/expert/jessica-hullman-ph-d"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q74765013 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q74765013"
+      },
+      {
+        "id": "image",
+        "label": "Northwestern University; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://news.northwestern.edu/for-journalists/faculty-experts/expert/jessica-hullman-ph-d"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 37 H3 n13; p. 41 H3 n46",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "gwendolyn-warren",
+    "name": "Gwendolyn Warren",
+    "wikidata": null,
+    "contribution_type": "Participatieve cartografie en datavisualisatie",
+    "fields": [
+      "Participatieve cartografie",
+      "Stedelijke data",
+      "Gemeenschapskennis"
+    ],
+    "profile": "personen/gwendolyn-warren.html",
+    "markdown": "personen/gwendolyn-warren.md",
+    "portrait": "portretten/gwendolyn-warren.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "The Geography of the Children of Detroit (1971)"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Warren werkte bij de Detroit Geographical Expedition and Institute aan geografisch onderzoek waarin buurtbewoners zelf een actieve rol hadden.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In The Geography of the Children of Detroit bracht zij met betrokkenen de leefomgeving en de omstandigheden van kinderen in Detroit in kaart.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Participatieve kaartvorming behandelt bewoners niet alleen als onderwerp van onderzoek, maar ook als makers van kennis over hun eigen omgeving.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 2 fig. 2.1; p. 26 H2 n1.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Gwendolyn Warren — oorspronkelijke project- of instellingsbron",
+        "url": "https://digitalcommons.usm.maine.edu/detroitgeographicalexpedition/2/"
+      },
+      {
+        "id": "image",
+        "label": "Historische foto uit Fitzgerald: Geography of a Revolution, gereproduceerd met naamcredit bij IndieMaps; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://indiemaps.com/blog/2010/03/wild-bill-bunge/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 2 fig. 2.1; p. 26 H2 n1",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jennifer-light",
+    "name": "Jennifer Light",
+    "wikidata": "Q6178783",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Computergeschiedenis",
+      "Wetenschapsgeschiedenis",
+      "Onderwijs"
+    ],
+    "profile": "personen/jennifer-light.html",
+    "markdown": "personen/jennifer-light.md",
+    "portrait": "portretten/jennifer-light.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "historicus (Q201788)",
+      "docent (Q462390)"
+    ],
+    "works": [
+      "When Computers Were Women"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Light is historicus van technologie aan MIT, met aandacht voor de relatie tussen technische ontwikkelingen en onderwijs en samenleving.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In When Computers Were Women onderzocht zij hoe vrouwelijke rekenaars en programmeurs aan de oorsprong van de elektronische computer bijdroegen en hoe hun werk in historische vertellingen naar de achtergrond verdween.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Geschiedschrijving bepaalt wie achteraf als pionier wordt erkend. Lights onderzoek helpt het beeld van de computergeschiedenis te verbreden.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 9 intro n2.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jennifer Light — oorspronkelijke project- of instellingsbron",
+        "url": "https://sts-program.mit.edu/people/sts-faculty/jennifer-s-light/"
+      },
+      {
+        "id": "extra",
+        "label": "Light, When Computers Were Women (1999)",
+        "url": "https://doi.org/10.1353/tech.1999.0128"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q6178783 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q6178783"
+      },
+      {
+        "id": "image",
+        "label": "MIT faculty profile; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://dusp.mit.edu/people/jennifer-light"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 9 intro n2",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mary-l-gray",
+    "name": "Mary L. Gray",
+    "wikidata": "Q59434193",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "AI",
+      "Digitale arbeid",
+      "Antropologie"
+    ],
+    "profile": "personen/mary-l-gray.html",
+    "markdown": "personen/mary-l-gray.md",
+    "portrait": "portretten/mary-l-gray.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "antropoloog (Q4773904)",
+      "academisch docent (Q1622272)",
+      "media-expert (Q6386271)"
+    ],
+    "works": [
+      "Ghost Work"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Gray is antropoloog en onderzoeker naar digitale cultuur en de menselijke infrastructuur van online systemen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met Siddharth Suri schreef zij Ghost Work, over de mensen die achter de schermen taken uitvoeren waarop veel geautomatiseerde digitale diensten berusten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door dat werk zichtbaar te maken, laat Gray zien dat ogenschijnlijk automatische systemen vaak afhankelijk zijn van menselijke beslissingen en arbeid.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 42 H3 n56; p. 54 H5 n40; p. 68 H7 n35.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Mary L. Gray — oorspronkelijke project- of instellingsbron",
+        "url": "https://marylgray.org/bio/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q59434193 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q59434193"
+      },
+      {
+        "id": "image",
+        "label": "Indiana University, Luddy School; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://luddy.iu.edu/people/gray-mary.html"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 42 H3 n56; p. 54 H5 n40; p. 68 H7 n35",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lisa-gitelman",
+    "name": "Lisa Gitelman",
+    "wikidata": "Q58779481",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Mediahistorie",
+      "Datageschiedenis",
+      "Kennisproductie"
+    ],
+    "profile": "personen/lisa-gitelman.html",
+    "markdown": "personen/lisa-gitelman.md",
+    "portrait": "portretten/lisa-gitelman.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "professor (Q121594)",
+      "academicus (Q3400985)"
+    ],
+    "works": [
+      "Raw Data Is an Oxymoron"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Gitelman is mediahistoricus die onderzoekt hoe nieuwe media betekenis krijgen vanuit oudere media en bestaande sociale praktijken.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als redacteur van Raw Data Is an Oxymoron bracht zij onderzoek samen naar het ontstaan van data als culturele en historische categorie.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Deze benadering helpt begrijpen dat gegevens niet als vanzelf uit de wereld komen: selectie, vastlegging en interpretatie maken deel uit van hun geschiedenis.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 13 intro n24,29; p. 61 H6 n30.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Lisa Gitelman — oorspronkelijke project- of instellingsbron",
+        "url": "https://steinhardt.nyu.edu/people/lisa-gitelman"
+      },
+      {
+        "id": "extra",
+        "label": "MIT Press, Raw Data Is an Oxymoron",
+        "url": "https://mitpress.mit.edu/9780262518284/raw-data-is-an-oxymoron/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q58779481 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q58779481"
+      },
+      {
+        "id": "image",
+        "label": "NYU Steinhardt; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://steinhardt.nyu.edu/people/lisa-gitelman"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 13 intro n24,29; p. 61 H6 n30",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "heather-krause",
+    "name": "Heather Krause",
+    "wikidata": null,
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "Statistiek",
+      "Datarechtvaardigheid",
+      "Onderzoeksmethoden"
+    ],
+    "profile": "personen/heather-krause.html",
+    "markdown": "personen/heather-krause.md",
+    "portrait": "portretten/heather-krause.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "We All Count",
+      "Data Equity Framework"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Krause is mathematisch statisticus en oprichter van We All Count, een initiatief gericht op rechtvaardigheid in kwantitatief onderzoek.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met het Data Equity Framework ontwikkelt zij praktische hulpmiddelen om bij verschillende fasen van een dataproject, van formulering van de vraag tot analyse en presentatie, keuzes en gevolgen te onderzoeken.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar aanpak maakt het mogelijk maatschappelijke aandachtspunten te vertalen naar concrete beslissingen tijdens het datawerk, in plaats van pas achteraf naar bias te kijken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 64 H6 n57.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "We All Count, About",
+        "url": "https://weallcount.com/about/"
+      },
+      {
+        "id": "extra",
+        "label": "We All Count, Data Equity Framework",
+        "url": "https://weallcount.com/data-equity-framework/"
+      },
+      {
+        "id": "image",
+        "label": "CASE; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.case.org/heather-krause"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 64 H6 n57",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sorelle-friedler",
+    "name": "Sorelle Friedler",
+    "wikidata": "Q104473726",
+    "contribution_type": "Directe bijdrage aan data, AI en informatica",
+    "fields": [
+      "AI",
+      "Algoritmische fairness",
+      "Informatica"
+    ],
+    "profile": "personen/sorelle-friedler.html",
+    "markdown": "personen/sorelle-friedler.md",
+    "portrait": "portretten/sorelle-friedler.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informaticus (Q82594)"
+    ],
+    "works": [
+      "AI & Society Lab",
+      "Fairness in machine learning"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Friedler is informaticus die onderzoek doet naar de maatschappelijke gevolgen van algoritmische systemen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Binnen haar onderzoek naar fairness bestudeert zij hoe de definities en aannames die in modellen gebruikt worden invloed hebben op de verdeling van uitkomsten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Dat maakt duidelijk waarom er niet één universele technische maatstaf bestaat waarmee alle vormen van maatschappelijke rechtvaardigheid kunnen worden opgelost.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 30 H2 n25.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Sorelle Friedler — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.friedler.net/index.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q104473726 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q104473726"
+      },
+      {
+        "id": "image",
+        "label": "Data & Society; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://datasociety.net/network-members/sorelle-friedler/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 30 H2 n25",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lauren-kirchner",
+    "name": "Lauren Kirchner",
+    "wikidata": null,
+    "contribution_type": "Datajournalistiek en historisch dataonderzoek",
+    "fields": [
+      "Datajournalistiek",
+      "Algoritmische audits",
+      "Rechtvaardigheid"
+    ],
+    "profile": "personen/lauren-kirchner.html",
+    "markdown": "personen/lauren-kirchner.md",
+    "portrait": "portretten/lauren-kirchner.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Machine Bias",
+      "ProPublica"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Kirchner is onderzoeksjournalist die onder meer bij ProPublica werkte rond technologie en strafrecht.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Met collega's onderzocht zij een algoritmisch instrument voor recidiverisico. Het journalistieke onderzoek Machine Bias gebruikte gegevens om verschillen in gemaakte voorspellingen te analyseren.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door computermodellen en hun uitkomsten empirisch te onderzoeken kan journalistiek publieke verantwoording ondersteunen, ook als de interne werking niet helemaal toegankelijk is.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 2 fig. 2.3; p. 15 intro n40; p. 29 H2 n13,23.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Lauren Kirchner — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.propublica.org/people/lauren-kirchner"
+      },
+      {
+        "id": "extra",
+        "label": "ProPublica, Machine Bias (2016)",
+        "url": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+      },
+      {
+        "id": "image",
+        "label": "ProPublica; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.propublica.org/people/lauren-kirchner"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 2 fig. 2.3; p. 15 intro n40; p. 29 H2 n13,23",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sara-ahmed",
+    "name": "Sara Ahmed",
+    "wikidata": "Q15437208",
+    "contribution_type": "Theoretisch fundament · feminisme en antiracisme",
+    "fields": [
+      "Feministische theorie",
+      "Institutionele macht",
+      "Uitsluiting"
+    ],
+    "profile": "personen/sara-ahmed.html",
+    "markdown": "personen/sara-ahmed.md",
+    "portrait": "portretten/sara-ahmed.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "schrijver (Q36180)",
+      "filosoof (Q4964182)",
+      "academisch docent (Q1622272)",
+      "cultuurwetenschapper (Q19829999)"
+    ],
+    "works": [
+      "On Being Included",
+      "Complaint!"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Ahmed is feminist en auteur die onderzoekt hoe macht, diversiteit en uitsluiting in instituties en alledaagse relaties werken.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In haar onderzoek naar diversiteitswerk en klachten analyseert zij onder meer de barrières die ontstaan wanneer mensen ongelijkheid binnen instellingen proberen aan te kaarten.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Voor digitale rechtvaardigheid geeft dit een theoretisch kader om te onderzoeken wat er gebeurt wanneer gebruikers problemen melden. Haar bijdrage is filosofisch en institutioneel, niet softwareontwikkeling.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 18 H1 n20; p. 61 H6 n29; p. 70 H7 n48; p. 71 H7 n58.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Sara Ahmed — oorspronkelijke project- of instellingsbron",
+        "url": "https://feministkilljoys.com/about/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q15437208 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q15437208"
+      },
+      {
+        "id": "image",
+        "label": "CCCB; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.cccb.org/en/w/participants/sara-ahmed"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 18 H1 n20; p. 61 H6 n29; p. 70 H7 n48; p. 71 H7 n58",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kavita-philip",
+    "name": "Kavita Philip",
+    "wikidata": null,
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Postkoloniale technologiestudies",
+      "Geschiedenis",
+      "Digitale cultuur"
+    ],
+    "profile": "personen/kavita-philip.html",
+    "markdown": "personen/kavita-philip.md",
+    "portrait": "portretten/kavita-philip.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "Postcolonial Computing",
+      "Civilizing Natures"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Philip is onderzoeker die historische, postkoloniale en feministische benaderingen van wetenschap en technologie verbindt.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In onderzoek naar postkoloniale computing bespreekt zij hoe digitale technologie en kennispraktijken gevormd worden door plaatselijke omstandigheden en koloniale geschiedenissen.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar benadering helpt bij het ontwerpen en beoordelen van systemen die niet zomaar één universeel model van technische ontwikkeling aan andere gemeenschappen opleggen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 74 conclusie n29.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Kavita Philip — oorspronkelijke project- of instellingsbron",
+        "url": "https://english.ubc.ca/profile/kavita-philip/"
+      },
+      {
+        "id": "image",
+        "label": "University of British Columbia; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://english.ubc.ca/profile/kavita-philip/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 74 conclusie n29",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "margaret-rhee",
+    "name": "Margaret Rhee",
+    "wikidata": "Q16191124",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Digitale kunst",
+      "Robotica",
+      "Poëzie"
+    ],
+    "profile": "personen/margaret-rhee.html",
+    "markdown": "personen/margaret-rhee.md",
+    "portrait": "portretten/margaret-rhee.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "dichter (Q49757)",
+      "schrijver (Q36180)",
+      "electronic literature writer (Q113663593)"
+    ],
+    "works": [
+      "Love, Robot",
+      "Machine Dreams"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Rhee is dichter, media-kunstenaar en onderzoeker die de culturele betekenis van robots en digitale technologie onderzoekt.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar poëziebundel Love, Robot en haar onderzoek Machine Dreams verbinden menselijke relaties, ras en de verbeelding van machines.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Kunst en literatuur maken het mogelijk te onderzoeken welke menselijke eigenschappen en verwachtingen in onze ideeën over technologie worden geprojecteerd.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 48 H4 n47.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Margaret Rhee — oorspronkelijke project- of instellingsbron",
+        "url": "https://margaretrhee.org/about/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q16191124 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q16191124"
+      },
+      {
+        "id": "image",
+        "label": "University of Oregon; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.cs.uoregon.edu/web-backup/cs.uoregon.edu/profile/mrhee.html"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 48 H4 n47",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lisa-nakamura",
+    "name": "Lisa Nakamura",
+    "wikidata": "Q6558299",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Digitale cultuur",
+      "Elektronische arbeid",
+      "Antiracisme"
+    ],
+    "profile": "personen/lisa-nakamura.html",
+    "markdown": "personen/lisa-nakamura.md",
+    "portrait": "portretten/lisa-nakamura.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "academicus (Q3400985)",
+      "academisch docent (Q1622272)"
+    ],
+    "works": [
+      "Indigenous Circuits",
+      "The Inattention Economy"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Nakamura onderzoekt digitale media, racialisering en gender, met bijzondere aandacht voor de arbeid achter technologische infrastructuur.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Indigenous Circuits bestudeert zij de rol van Navajo-vrouwen bij de productie van semiconductorcircuits en de manieren waarop die arbeid werd voorgesteld.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Het verhaal van computing verandert wanneer ook productieprocessen en de mensen die hardware vervaardigen zichtbaar worden, niet alleen de ontwerpers en programmeurs.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 68 H7 n31.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "University of Michigan, Indigenous Circuits",
+        "url": "https://lsa.umich.edu/sts/news-events/all-events/archived-events/2013/01/stems---indigenous-circuits--navajo-women-s-labor-and-the-gender.html"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q6558299 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q6558299"
+      },
+      {
+        "id": "image",
+        "label": "Digital Media & Learning Research Hub, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); gestileerde bewerking — oorspronkelijke beeldreferentie",
+        "url": "https://commons.wikimedia.org/wiki/File:Lisa_Nakamura_professor.jpg"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 68 H7 n31",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "amanda-cox",
+    "name": "Amanda Cox",
+    "wikidata": "Q56948506",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Statistiek",
+      "Datajournalistiek",
+      "Visualisatie"
+    ],
+    "profile": "personen/amanda-cox.html",
+    "markdown": "personen/amanda-cox.md",
+    "portrait": "portretten/amanda-cox.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "statisticus (Q2732142)",
+      "journalist (Q1930187)",
+      "datawetenschapper (Q29169143)"
+    ],
+    "works": [
+      "The Upshot",
+      "Visualizing Doubt"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Cox studeerde statistiek en werkte vanaf 2005 bij de grafische afdeling van The New York Times, waar zij kaarten en grafieken ontwikkelde.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Als datajournalist en redacteur van The Upshot werkte zij aan de communicatie van gegevens en modellen voor een breed publiek, waaronder het visualiseren van onzekerheid.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk laat zien dat journalistieke grafieken niet alleen mooi moeten zijn, maar ook begrijpelijk moeten maken welke informatie een analyse wel en niet biedt.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 3 fig. 3.4,3.7,3.8; p. 37 H3 n14.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "University of Washington, Amanda Cox",
+        "url": "https://stat.uw.edu/news-resources/articles/amanda-cox-give-talk-uw-public-lecture-series"
+      },
+      {
+        "id": "extra",
+        "label": "University of Washington, Visualizing Doubt",
+        "url": "https://www.washington.edu/lectures/events/cox-doubt/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q56948506 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q56948506"
+      },
+      {
+        "id": "image",
+        "label": "University of Washington; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.washington.edu/lectures/events/amanda-cox/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 3 fig. 3.4,3.7,3.8; p. 37 H3 n14",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "federica-fragapane",
+    "name": "Federica Fragapane",
+    "wikidata": "Q133852288",
+    "contribution_type": "Digitale kunst en datavisualisatie",
+    "fields": [
+      "Informatieontwerp",
+      "Datavisualisatie",
+      "Maatschappelijke informatie"
+    ],
+    "profile": "personen/federica-fragapane.html",
+    "markdown": "personen/federica-fragapane.md",
+    "portrait": "portretten/federica-fragapane.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "informatieontwerper (Q55874556)"
+    ],
+    "works": [
+      "Planet Earth: Infographics for Discovering Our World"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Fragapane is informatieontwerper die complexe gegevens vertaalt naar visuele publicaties voor journalistieke, wetenschappelijke en maatschappelijke organisaties.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij maakte onder meer visualisaties over migratie en publieke gezondheid en werkte mee aan een kinderboek waarin infographics de wereld begrijpelijk maken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar ontwerppraktijk toont hoe kleur, vorm, typografie en compositie een publiek helpen om informatie te onderzoeken zonder de relaties tussen gegevens uit het oog te verliezen.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 42 H3 n58.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Federica Fragapane — oorspronkelijke project- of instellingsbron",
+        "url": "https://odi.org/en/profile/federica-fragapane/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q133852288 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q133852288"
+      },
+      {
+        "id": "image",
+        "label": "VII Foundation; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://theviifoundation.org/profile/federica-fragapane/"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 42 H3 n58",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "julia-powles",
+    "name": "Julia Powles",
+    "wikidata": "Q79333107",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Technologierecht",
+      "AI-governance",
+      "Privacy"
+    ],
+    "profile": "personen/julia-powles.html",
+    "markdown": "personen/julia-powles.md",
+    "portrait": "portretten/julia-powles.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "UWA Tech & Policy Lab",
+      "Responsible, Application-Driven AI Research"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Powles is rechtsgeleerde die onderzoek doet naar technologie, privacy, intellectuele eigendom en de maatschappelijke sturing van digitale systemen.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij richtte het UWA Tech & Policy Lab op en onderzoekt hoe wetgeving en beleid zich tot de macht en toepassingen van technologie verhouden.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Niet elk probleem in AI kan worden opgelost door een model nauwkeuriger te maken. Vragen over wie een systeem inzet, met welk doel en onder welke regels horen ook bij verantwoord ontwerp.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 31 H2 n38.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "UCLA Law, Julia Powles",
+        "url": "https://law.ucla.edu/faculty/faculty-profiles/julia-powles"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q79333107 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q79333107"
+      },
+      {
+        "id": "image",
+        "label": "UCLA Law; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://law.ucla.edu/faculty/faculty-profiles/julia-powles"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 31 H2 n38",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jacqueline-wernimont",
+    "name": "Jacqueline Wernimont",
+    "wikidata": "Q61863094",
+    "contribution_type": "Data, technologie en samenleving",
+    "fields": [
+      "Digitale geesteswetenschappen",
+      "Datageschiedenis",
+      "Archieven"
+    ],
+    "profile": "personen/jacqueline-wernimont.html",
+    "markdown": "personen/jacqueline-wernimont.md",
+    "portrait": "portretten/jacqueline-wernimont.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "academicus (Q3400985)"
+    ],
+    "works": [
+      "Eugenic Rubicon",
+      "Numbered Lives"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Wernimont is onderzoeker die de geschiedenis van kwantificatie en digitale geesteswetenschappen verbindt.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "In Eugenic Rubicon onderzoekt zij archieven rond gedwongen sterilisatie en de manieren waarop tellingen en digitale presentatie deze geschiedenis zichtbaar kunnen maken.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Haar werk laat zien dat gegevensregistratie zowel een instrument van institutionele macht als een bron voor kritisch historisch onderzoek kan zijn.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 13 intro n27; p. 21 H1 n44; p. 52 H5 n19.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Jacqueline Wernimont — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.jwernimont.com/eugenic-rubicon/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q61863094 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q61863094"
+      },
+      {
+        "id": "image",
+        "label": "Dartmouth; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://ai.dartmouth.edu/people/jacqueline-wernimont"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 13 intro n27; p. 21 H1 n44; p. 52 H5 n19",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "leah-temper",
+    "name": "Leah Temper",
+    "wikidata": "Q104896514",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Milieurechtvaardigheid",
+      "Participatieve cartografie",
+      "Data"
+    ],
+    "profile": "personen/leah-temper.html",
+    "markdown": "personen/leah-temper.md",
+    "portrait": "portretten/leah-temper.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [
+      "onderzoeker (Q1650915)"
+    ],
+    "works": [
+      "Environmental Justice Atlas"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Temper onderzoekt conflicten rond milieu en de verdeling van maatschappelijke en ecologische gevolgen van economische activiteiten.[^primary]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Zij leidde mee aan het Environmental Justice Atlas-project, waarin onderzoekers en activisten kennis over milieuconflicten samenbrengen in een publiek toegankelijke kaart en databank.[^primary]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Een gezamenlijk opgebouwde atlas kan lokale ervaringen met elkaar verbinden en patronen van ongelijke milieubelasting op grotere schaal zichtbaar maken.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 57 H5 n59.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Environmental Justice Atlas, projectinformatie",
+        "url": "https://www.envjustice.org/ejatlas/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q104896514 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q104896514"
+      },
+      {
+        "id": "image",
+        "label": "The Conversation; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://theconversation.com/profiles/leah-temper-612983"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 57 H5 n59",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
+  },
+  {
+    "id": "stefania-milan",
+    "name": "Stefania Milan",
+    "wikidata": "Q116448098",
+    "contribution_type": "Digitale infrastructuur en gemeenschappen",
+    "fields": [
+      "Data-activisme",
+      "Digitale infrastructuur",
+      "Gemeenschappen"
+    ],
+    "profile": "personen/stefania-milan.html",
+    "markdown": "personen/stefania-milan.md",
+    "portrait": "portretten/stefania-milan.webp",
+    "birth": null,
+    "death": null,
+    "occupations": [],
+    "works": [
+      "DATACTIVE",
+      "Big Data from the South"
+    ],
+    "sections": [
+      {
+        "heading": "Biografie",
+        "text": "Milan is onderzoeker naar de relatie tussen digitale technologie, activisme en maatschappelijke verandering.[^primary][^extra]"
+      },
+      {
+        "heading": "Concrete bijdrage",
+        "text": "Haar projecten onderzoeken hoe gemeenschappen zelf digitale gegevens en infrastructuren inzetten, en hoe kritische datapraktijken vanuit andere geografische en politieke contexten vorm krijgen.[^primary][^extra]"
+      },
+      {
+        "heading": "Waarom dit ertoe doet",
+        "text": "Door data-activisme niet uitsluitend vanuit westerse instellingen te bestuderen, ontstaat meer begrip voor de uiteenlopende manieren waarop mensen controle over technologie organiseren.[^primary]"
+      },
+      {
+        "heading": "Aanvullende bron",
+        "text": "Het bronregister bij Data Feminism verbindt dit profiel met de volgende verwijzing: PDF p. 22 H1 n53; p. 75 conclusie n30.[^df]"
+      }
+    ],
+    "references": [
+      {
+        "id": "primary",
+        "label": "Stefania Milan — oorspronkelijke project- of instellingsbron",
+        "url": "https://www.uva.nl/en/profile/s.milan"
+      },
+      {
+        "id": "extra",
+        "label": "Stefania Milan, onderzoekswebsite",
+        "url": "https://www.stefaniamilan.net/"
+      },
+      {
+        "id": "wd",
+        "label": "Wikidata Q116448098 — bevestigde identiteit en geselecteerde metadata",
+        "url": "https://www.wikidata.org/wiki/Q116448098"
+      },
+      {
+        "id": "image",
+        "label": "Universiteit van Amsterdam; licentie niet geclaimd — oorspronkelijke beeldreferentie",
+        "url": "https://www.uva.nl/en/profile/s.milan"
+      },
+      {
+        "id": "df",
+        "label": "Catherine D’Ignazio en Lauren F. Klein, Data Feminism (MIT Press, 2020), noten en beeldcredits: PDF p. 22 H1 n53; p. 75 conclusie n30",
+        "url": "https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/Data-Feminism-2020-noten-en-register.pdf"
+      }
+    ]
   }
 ]

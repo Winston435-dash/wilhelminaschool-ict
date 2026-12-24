@@ -1,6 +1,6 @@
 # Kennisbank — mensen achter de digitale wereld
 
-Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **153 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
+Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De kennisbank telt **203 van 607** uitgewerkte portretkaarten. Geen bestaande atlasrecords worden overschreven.
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
@@ -192,3 +192,58 @@ Deze reeks bevat 50 gecontroleerde Wikidata-identiteiten. Geselecteerde metadata
 - [María Salguero](personen/maria-salguero.md) — Q58226910
 
 30 bevestigde Wikidata-koppelingen; 20 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
+
+## Vierde uitbreidingsreeks — data, rechtvaardigheid en ontwerp
+
+- [Virginia Eubanks](personen/virginia-eubanks.md) — Q61639429
+- [Cathy O’Neil](personen/cathy-oneil.md) — Q16499729
+- [Meredith Broussard](personen/meredith-broussard.md) — Q60740709
+- [Giorgia Lupi](personen/giorgia-lupi.md) — Q50345179
+- [Yeshimabeit Milner](personen/yeshimabeit-milner.md) — Q104854845
+- [Kimberly Seals Allers](personen/kimberly-seals-allers.md) — Q118903023
+- [Simone Browne](personen/simone-browne.md) — Q52493422
+- [Tawana Petty](personen/tawana-petty.md) — Q80132895
+- [Lilly Irani](personen/lilly-irani.md) — Q62062800
+- [Patricia Hill Collins](personen/patricia-hill-collins.md) — Q465252
+- [Kimberlé Crenshaw](personen/kimberle-crenshaw.md) — Q6409990
+- [Mona Chalabi](personen/mona-chalabi.md) — Q21793960
+- [Jessica Bellamy](personen/jessica-bellamy.md) — Wikidata nog niet bevestigd
+- [Payal Arora](personen/payal-arora.md) — Q83269577
+- [Neha Kumar](personen/neha-kumar.md) — Q130821756
+- [Arrianna Marie Planey](personen/arrianna-marie-planey.md) — Q91124293
+- [Banu Subramaniam](personen/banu-subramaniam.md) — Q28867742
+- [Maggie Walter](personen/maggie-walter.md) — Q59016804
+- [Ida B. Wells](personen/ida-b-wells.md) — Q289428
+- [Tressie McMillan Cottom](personen/tressie-mcmillan-cottom.md) — Q56064322
+- [Sarah Myers West](personen/sarah-myers-west.md) — Q126364614
+- [Miriam Posner](personen/miriam-posner.md) — Q58036023
+- [Adriana Gallardo](personen/adriana-gallardo.md) — Q130379919
+- [Shaowen Bardzell](personen/shaowen-bardzell.md) — Q130826564
+- [Seeta Peña Gangadharan](personen/seeta-pena-gangadharan.md) — Q96034868
+- [Marisol Wong-Villacres](personen/marisol-wong-villacres.md) — Q130882452
+- [Kiddada Green](personen/kiddada-green.md) — Wikidata nog niet bevestigd
+- [Gisele da Silva Craveiro](personen/gisele-da-silva-craveiro.md) — Wikidata nog niet bevestigd
+- [Britt Rusert](personen/britt-rusert.md) — Wikidata nog niet bevestigd
+- [Sara Hooker](personen/sara-hooker.md) — Q107742361
+- [Joni Seager](personen/joni-seager.md) — Q98961822
+- [Margaret Wickens Pearce](personen/margaret-wickens-pearce.md) — Q117562200
+- [Jessica Hullman](personen/jessica-hullman.md) — Q74765013
+- [Gwendolyn Warren](personen/gwendolyn-warren.md) — Wikidata nog niet bevestigd
+- [Jennifer Light](personen/jennifer-light.md) — Q6178783
+- [Mary L. Gray](personen/mary-l-gray.md) — Q59434193
+- [Lisa Gitelman](personen/lisa-gitelman.md) — Q58779481
+- [Heather Krause](personen/heather-krause.md) — Wikidata nog niet bevestigd
+- [Sorelle Friedler](personen/sorelle-friedler.md) — Q104473726
+- [Lauren Kirchner](personen/lauren-kirchner.md) — Wikidata nog niet bevestigd
+- [Sara Ahmed](personen/sara-ahmed.md) — Q15437208
+- [Kavita Philip](personen/kavita-philip.md) — Wikidata nog niet bevestigd
+- [Margaret Rhee](personen/margaret-rhee.md) — Q16191124
+- [Lisa Nakamura](personen/lisa-nakamura.md) — Q6558299
+- [Amanda Cox](personen/amanda-cox.md) — Q56948506
+- [Federica Fragapane](personen/federica-fragapane.md) — Q133852288
+- [Julia Powles](personen/julia-powles.md) — Q79333107
+- [Jacqueline Wernimont](personen/jacqueline-wernimont.md) — Q61863094
+- [Leah Temper](personen/leah-temper.md) — Q104896514
+- [Stefania Milan](personen/stefania-milan.md) — Q116448098
+
+42 bevestigde Wikidata-koppelingen; 8 brongecontroleerde profielen zonder betrouwbare koppeling. Geen naamgenoten of onzekere levensdata overgenomen.
