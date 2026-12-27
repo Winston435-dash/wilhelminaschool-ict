@@ -10,6 +10,9 @@ Deze map is bedoeld voor de docent en diens AI-assistent, **niet als verplichte 
 **Taal / Language:** [Nederlandse Portretatlas](https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/#portretten) · [English Portrait Atlas](https://winston435-dash.github.io/wilhelminaschool-ict/overdracht/docentverdieping/index.en.html#portretten) · [English knowledge base](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/index.en.html). All 607 English profiles are machine-assisted translations of the Dutch source profiles. Identifiers, original sources, image references, and the Dutch edition are retained. The source titles are preserved where applicable.
 
 
+**Portretbeelden op hoge resolutie / High-resolution artwork:** open een portret in de NL- of EN-atlas en kies **Download PNG**. De kaart toont een verliesvrije 4× vergroting van dezelfde oorspronkelijke pixels (960–1280 px); er zijn geen extra beelddetails toegevoegd. De galerij blijft licht en snel door de oorspronkelijke thumbnails te gebruiken. Bij hergebruik gelden de beeldcredits en bronverwijzingen op de kaart. / Open any portrait and select **Download PNG**. The opened card displays the same original pixels at 4× resolution, without inventing image detail. The gallery retains the original lightweight thumbnails. Refer to the card for source and licensing information.
+
+
 ## De aangeleverde PDF
 
 [Download Data Feminism (2020) — noten, beeldcredits en registers (PDF)](Data-Feminism-2020-noten-en-register.pdf). Dit is het door Winston aangeleverde, ongewijzigde eindmateriaal (PDF p. 1–88 plus een blanco slotpagina, boekpagina’s 227–314). Niet het volledige boek. De paginaverwijzingen in de atlas volgen deze bijlage.
