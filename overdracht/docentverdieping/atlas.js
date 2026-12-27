@@ -22,9 +22,57 @@ function portrait(p){
  const style='background-image:url('+encodeURI(file)+');background-size:'+cols*100+'% '+rows*100+'%;background-position:'+(cols>1?Number(p.col)*100/(cols-1):0)+'% '+(rows>1?Number(p.row)*100/(rows-1):0)+'%';
  return '<div class="portrait" role="img" aria-label="'+esc(p.name)+' — '+(p.status==='Werkillustratie'?'werkillustratie':'pixel-artportret')+'" style="'+style+'"></div>'
 }
+const featured=['Ada Lovelace','Grace Hopper','Katherine Johnson','Margaret Hamilton'];
+const highlights=['Algoritmen','Programmeertalen','Ruimtevaart','Software'];
+const rank=p=>featured.includes(p.name)?featured.indexOf(p.name):featured.length;
+const number=p=>String(p.index+1).padStart(3,'0');
+const editions={all:'Digitale pioniers',vrouwen:'Vrouwen in computing',mannen:'Mannen in computing',pioniers:'Pioniers',geschiedenis:'Computer­geschiedenis','data-feminism':'Data Feminism',python:'Python',fundamenten:'Theoretische fundamenten'};
+const switches=document.querySelectorAll('.tools [aria-controls]');
+function panel(id){
+ for(const b of switches){
+  const open=id===b.getAttribute('aria-controls');
+  document.getElementById(b.getAttribute('aria-controls')).hidden=!open;
+  b.setAttribute('aria-expanded',String(open));
+ }
+}
+for(const b of switches)b.onclick=()=>panel(b.getAttribute('aria-expanded')==='true'?null:b.getAttribute('aria-controls'));
+function heading(count){
+ const title=view==='selectie'?'Mijn selectie':editions[collectionFilter];
+ const [first,...rest]=title.split(' ');
+ $('#edition').innerHTML='<span>'+first+'</span> '+rest.join(' ');
+ const n=[domain,role.value,topic.value,period.value].filter(Boolean).length;
+ $('#filter-switch').textContent='Filters '+(n?'('+n+')':'+');
+ results.textContent=count+(count===1?' portret':' portretten');
+}
+function connections(p,related){
+ const pair=['Ada Lovelace','Charles Babbage'];
+ const other=pair.includes(p.name)&&people.find(x=>pair.includes(x.name)&&x!==p);
+ const link=(x,label)=>'<button data-open="'+esc(x.id)+'">'+portrait(x)+'<span>'+esc(x.name)+'<small>'+esc(label)+'</small></span></button>';
+ if(!other&&!related.length)return '';
+ return '<div class="threads"><h3>Verbindingen</h3>'+
+ (other?'<div class="pair">'+portrait(p)+'<b>'+esc(p.name)+'</b><span>Analytical Engine</span>'+link(other,'Bekijk portret')+'<a href="https://www.computerhistory.org/babbage/history/" target="_blank" rel="noopener">Bron ↗</a></div>':'')+
+ (related.length?'<p>Gedeelde onderwerpen · geen bewijs van samenwerking</p><div class="links">'+related.map(x=>link(x,x.topics.find(t=>p.topics.includes(t)))).join('')+'</div>':'')+'</div>';
+}
+function dossier(p,related){
+ const head=detail.querySelector('.detail-head'),photo=head.querySelector('.portrait');
+ const frame=document.createElement('figure');
+ photo.replaceWith(frame);
+ frame.append(photo);
+ frame.insertAdjacentHTML('beforeend','<figcaption>NR. '+number(p)+(p.status==='Werkillustratie'?' · Werkillustratie':'')+'</figcaption>');
+ const summary=head.querySelector('.summary');
+ if(p.name==='Ada Lovelace'){
+  summary.insertAdjacentHTML('beforebegin','<h3>Kan een machine ook muziek maken?</h3>');
+  summary.insertAdjacentHTML('afterend','<p>Volgens Ada kon je ook muzieknoten met getallen voorstellen. Zou een machine dan zelf muziek kunnen maken? <a href="https://www.computerhistory.org/babbage/history/" target="_blank" rel="noopener">Bron ↗</a></p>');
+ }
+ const milestone=detail.querySelector('.date');
+ if(milestone)head.querySelector('.detail-tags').before(milestone);
+ head.insertAdjacentHTML('afterend',connections(p,related));
+ dialog.scrollTop=0;
+}
+
 function personCard(p,showYear=false){
  const selected=saved.has(p.id);
- return '<article class="atlas-card" style="--accent:'+accent(p)+'"><button class="open-card" type="button" data-open="'+esc(p.id)+'" aria-label="Bekijk '+esc(p.name)+'">'+portrait(p)+'<div class="card-caption"><span class="tag">'+esc(p.foundation?'Theoretisch fundament':p.domain)+'</span><h3>'+esc(p.name)+'</h3>'+(showYear?'<div class="milestone">'+esc(p.milestone)+'</div>':'<div class="card-role">'+esc(p.status==='Werkillustratie'?'Werkillustratie — geen bevestigd portret':(p.roles[0]||'Bekijk bijdrage'))+'</div>')+'</div></button><button type="button" class="save-card" data-save="'+esc(p.id)+'" aria-pressed="'+selected+'" aria-label="'+(selected?'Verwijder ':'Bewaar ')+esc(p.name)+'">'+(selected?'♥':'♡')+'</button></article>'
+ return '<article class="atlas-card" style="--accent:'+accent(p)+'"><button class="open-card" type="button" data-open="'+esc(p.id)+'" aria-label="Bekijk '+esc(p.name)+'"><span class="number">#'+number(p)+'</span>'+portrait(p)+'<div class="card-caption"><span class="tag">'+esc(highlights[rank(p)]||p.topics[0]||p.domain)+'</span><h3>'+esc(p.name)+'</h3>'+(showYear?'<div class="milestone">'+esc(p.milestone)+'</div>':'<div class="card-role">'+esc(p.status==='Werkillustratie'?'Werkillustratie — geen bevestigd portret':'')+'</div>')+'</div></button><button type="button" class="save-card" data-save="'+esc(p.id)+'" aria-pressed="'+selected+'" aria-label="'+(selected?'Verwijder ':'Bewaar ')+esc(p.name)+'">'+(selected?'♥':'♡')+'</button></article>'
 }
 function options(control,values){const initial=control.options[0];control.replaceChildren(initial,...[...values].sort((a,b)=>a.localeCompare(b,'nl')).map(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;return o}))}
 function selectedPeople(){return people.filter(p=>saved.has(p.id))}
@@ -33,18 +81,18 @@ function inCollection(p){return collectionFilter==='all'||(collectionFilter==='v
 function filtered(){
  const words=norm(q.value).trim().split(/\s+/).filter(Boolean);
  const a=people.filter(p=>(view==='selectie'||inCollection(p))&&(view!=='selectie'||saved.has(p.id))&&(!domain||p.domain===domain)&&(!role.value||p.roles.includes(role.value))&&(!topic.value||p.topics.includes(topic.value))&&matchesPeriod(p)&&words.every(w=>p.search.includes(w)));
- if(sort.value==='az')a.sort((a,b)=>a.name.localeCompare(b.name,'nl'));else if(sort.value==='za')a.sort((a,b)=>b.name.localeCompare(a.name,'nl'));else a.sort((a,b)=>Number(b.collection==='pioniers')-Number(a.collection==='pioniers')||b.series-a.series||a.index-b.index);return a;
+ if(sort.value==='az')a.sort((a,b)=>a.name.localeCompare(b.name,'nl'));else if(sort.value==='za')a.sort((a,b)=>b.name.localeCompare(a.name,'nl'));else a.sort((a,b)=>(sort.value==='featured'?rank(a)-rank(b):0)||Number(b.collection==='pioniers')-Number(a.collection==='pioniers')||b.series-a.series||a.index-b.index);return a;
 }
 function renderChips(){
  const out=[{name:'',color:'#e4ddff',label:'Alle domeinen',count:people.length},...domains.map(x=>({...x,label:x.name,count:people.filter(p=>p.domain===x.name).length}))];
  $('#domain-chips').innerHTML=out.map(x=>'<button type="button" class="chip" data-domain="'+esc(x.name)+'" aria-pressed="'+(x.name===domain)+'" style="--accent:'+x.color+'">'+esc(x.label)+'<small>'+x.count+'</small></button>').join('');
 }
-function updateTabs(){document.querySelectorAll('.view-tab').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.view===view)));$('#saved-count').textContent=selectedPeople().length}
+function updateTabs(){document.querySelectorAll('.view-tab').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.view===view)));$('#saved-count').textContent=selectedPeople().length;$('#saved-count').classList.toggle('zero',!saved.size)}
 function empty(text){grid.innerHTML='<div class="atlas-empty">'+esc(text)+'</div>'}
 function render(){
  if(!loaded)return;
  renderChips();updateTabs();for(const [id,v] of [['women-collection','vrouwen'],['men-collection','mannen'],['pioneer-only','pioniers'],['history-collection','geschiedenis'],['feminism-collection','data-feminism'],['theory-collection','fundamenten'],['python-collection','python'],['all-collection','all']])$('#'+id).setAttribute('aria-pressed',String(collectionFilter===v));const a=filtered();intro.innerHTML='';grid.className='people';
- results.textContent=a.length+' van '+(view==='selectie'?selectedPeople().length:people.filter(inCollection).length)+' kaarten'+(view==='selectie'?' in je selectie':'');
+ heading(a.length);
  if(view==='kenniskaart'){
   const topicCounts=Object.entries(a.flatMap(p=>p.topics).reduce((o,t)=>(o[t]=(o[t]||0)+1,o),{})).sort((a,b)=>b[1]-a[1]);
   intro.innerHTML='<p>Vier verbonden domeinen, met overlappende onderwerpen. De lijnen tonen thematische samenhang, geen bewezen persoonlijke samenwerkingsrelaties. Klik een domein of onderwerp aan om de bijbehorende portretten te openen.</p><div class="map-canvas"><div class="map-center"><strong>'+a.length+'</strong><span>makers</span></div>'+domains.map((d,i)=>'<button type="button" class="map-node" data-slot="'+i+'" data-map-domain="'+esc(d.name)+'" style="--accent:'+d.color+'"><strong>'+esc(d.name)+'</strong><b>'+a.filter(p=>p.domain===d.name).length+'</b><small>'+esc(d.desc)+'</small></button>').join('')+'</div><div class="topic-cloud">'+topicCounts.map(([t,n])=>'<button type="button" data-map-topic="'+esc(t)+'">'+esc(t)+' · '+n+'</button>').join('')+'</div>';
@@ -68,7 +116,7 @@ function render(){
  grid.innerHTML=a.map(p=>personCard(p)).join('');
 }
 function selectView(v,reset=false){if(!['galerij','tijdlijn','kenniskaart','selectie'].includes(v))return;view=v;if(reset){domain='';q.value='';role.value='';topic.value='';period.value=''}render()}
-function clearFilters(){collectionFilter='all';domain='';q.value='';role.value='';topic.value='';period.value='';render()}
+function clearFilters(){sort.value='featured';domain='';q.value='';role.value='';topic.value='';period.value='';render()}
 function personById(id){return people.find(p=>p.id===id)}
 function toggleSave(id){
  const p=personById(id);if(!p)return;
@@ -95,8 +143,9 @@ function showPerson(id,updateHash=true){
  if(!dialog.open)lastFocus=document.activeElement;
  activeDetail=p.id;
  const related=people.filter(x=>x.id!==p.id).map(x=>({x,n:x.topics.filter(t=>p.topics.includes(t)).length})).filter(v=>v.n>0).sort((a,b)=>b.n-a.n||a.x.name.localeCompare(b.x.name,'nl')).slice(0,5).map(v=>v.x);
- const src=safeUrl(p.source),img=safeUrl(p.portrait),miles=p.year?'<p><strong>'+p.year+' · '+esc(p.milestone)+'</strong>'+(p.milestoneSource?' — <a href="'+esc(safeUrl(p.milestoneSource))+'" target="_blank" rel="noopener">Gedateerde bron ↗</a>':'')+'</p>':'';
- detail.innerHTML='<div class="detail-head" style="--accent:'+accent(p)+'">'+portrait(p)+'<div><span class="tag">'+esc(p.foundation?'Theoretisch fundament · '+p.domain:p.domain)+'</span><h2 id="detail-name">'+esc(p.name)+'</h2><p class="summary">'+esc(p.summary)+'</p><div class="detail-tags">'+[...p.roles,...p.topics].map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><div class="buttons"><button type="button" class="button" id="detail-save" data-save="'+esc(p.id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Verwijder uit selectie':'♡ Bewaar in selectie')+'</button><button type="button" class="button" id="share-detail">Kopieer link</button>'+(p.profile?'<a class="button primary" href="../../kennisbank/'+esc(p.profile.profile)+'">Lees volledig profiel ↗</a>':'')+'</div><p id="share-status" class="share-link" role="status"></p></div></div><div class="detail-section"><h3>Bijdrage en bronnen</h3>'+(p.foundation?'<p class="notice"><strong>Theoretisch fundament:</strong> '+esc(p.foundation)+' Deze kaart is opgenomen als intellectuele bron voor digitaal feminisme en antiracisme; de hier beschreven bijdrage is geen directe technische of digitale innovatie.</p>':'')+miles+'<p><strong>'+ (p.collection?'Herkomst:':'Vindplaats in Data Feminism:') +'</strong> '+esc(p.citation)+'</p><div class="buttons"><a class="button primary" href="'+esc(src)+'" target="_blank" rel="noopener">Open bron of project ↗</a>' +(p.collection?'':'<a class="button" href="Data-Feminism-2020-noten-en-register.pdf" target="_blank" rel="noopener">Open bron-PDF ↗</a>')+'</div><p><a href="'+esc(img)+'" target="_blank" rel="noopener">'+(p.status==='Werkillustratie'?'Bron voor werkillustratie ↗':'Oorspronkelijke beeldreferentie ↗')+'</a> · '+esc(p.credit)+'</p>'+((p.links||[]).length?'<div class="buttons">'+p.links.map(l=>'<a class="button" href="'+esc(safeUrl(l.url))+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a>').join('')+'</div>':'')+'</div>'+(related.length?'<div class="detail-section"><h3>Ontdek verwante bijdragen</h3><p>Geselecteerd op gedeelde onderwerpen; geen aanname over persoonlijke samenwerking.</p><div class="related">'+related.map(x=>'<button type="button" data-open="'+esc(x.id)+'">'+esc(x.name)+'</button>').join('')+'</div></div>':'');
+ const src=safeUrl(p.source),img=safeUrl(p.portrait),miles=p.year?'<p class="date"><strong>'+p.year+' · '+esc(p.milestone)+'</strong>'+(p.milestoneSource?' — <a href="'+esc(safeUrl(p.milestoneSource))+'" target="_blank" rel="noopener">Gedateerde bron ↗</a>':'')+'</p>':'';
+ detail.innerHTML='<div class="detail-head" style="--accent:'+accent(p)+'">'+portrait(p)+'<div><span class="tag">'+esc(p.foundation?'Theoretisch fundament · '+p.domain:p.domain)+'</span><h2 id="detail-name">'+esc(p.name)+'</h2><p class="summary">'+esc(p.summary)+'</p><div class="detail-tags">'+[...p.roles,...p.topics].map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><div class="buttons"><button type="button" class="button" id="detail-save" data-save="'+esc(p.id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Verwijder uit selectie':'♡ Bewaar in selectie')+'</button><button type="button" class="button" id="share-detail">Kopieer link</button>'+(p.profile?'<a class="button primary" href="../../kennisbank/'+esc(p.profile.profile)+'">Lees volledig profiel ↗</a>':'')+'</div><p id="share-status" class="share-link" role="status"></p></div></div><div class="detail-section"><h3>Bijdrage en bronnen</h3>'+(p.foundation?'<p class="notice"><strong>Theoretisch fundament:</strong> '+esc(p.foundation)+' Deze kaart is opgenomen als intellectuele bron voor digitaal feminisme en antiracisme; de hier beschreven bijdrage is geen directe technische of digitale innovatie.</p>':'')+miles+'<p><strong>'+ (p.collection?'Herkomst:':'Vindplaats in Data Feminism:') +'</strong> '+esc(p.citation)+'</p><div class="buttons"><a class="button primary" href="'+esc(src)+'" target="_blank" rel="noopener">Open bron of project ↗</a>' +(p.collection?'':'<a class="button" href="Data-Feminism-2020-noten-en-register.pdf" target="_blank" rel="noopener">Open bron-PDF ↗</a>')+'</div><p><a href="'+esc(img)+'" target="_blank" rel="noopener">'+(p.status==='Werkillustratie'?'Bron voor werkillustratie ↗':'Oorspronkelijke beeldreferentie ↗')+'</a> · '+esc(p.credit)+'</p>'+((p.links||[]).length?'<div class="buttons">'+p.links.map(l=>'<a class="button" href="'+esc(safeUrl(l.url))+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a>').join('')+'</div>':'')+'</div>';
+ dossier(p,related);
  if(p.profile)detail.querySelector('.detail-head').insertAdjacentHTML('afterend',renderKnowledgeProfile(p.profile));
  if(!dialog.open)dialog.showModal();if(updateHash)history.replaceState(null,'','#persoon='+encodeURIComponent(id));
  $('#close-detail').focus();
@@ -124,14 +173,14 @@ function printSelection(){
 window.addEventListener('afterprint',()=>document.body.classList.remove('print-mode'));
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
- if(b.matches('[data-view]'))selectView(b.dataset.view,true);
+ if(b.matches('[data-view]')){panel();selectView(b.dataset.view,true)}
  else if(b.matches('[data-domain]')){domain=domain===b.dataset.domain?'':b.dataset.domain;render()}
  else if(b.matches('[data-map-domain]')){domain=b.dataset.mapDomain;selectView('galerij')}
  else if(b.matches('[data-map-topic]')){topic.value=b.dataset.mapTopic;selectView('galerij')}
  else if(b.matches('[data-open]'))showPerson(b.dataset.open);
  else if(b.matches('[data-save]'))toggleSave(b.dataset.save);
  else if(b.id==='share-detail')share();
- else if(['women-collection','men-collection','pioneer-only','history-collection','feminism-collection','theory-collection','python-collection','all-collection'].includes(b.id)){clearFilters();collectionFilter=({'women-collection':'vrouwen','men-collection':'mannen','pioneer-only':'pioniers','history-collection':'geschiedenis','feminism-collection':'data-feminism','theory-collection':'fundamenten','python-collection':'python','all-collection':'all'})[b.id];selectView('galerij',true)}
+ else if(['women-collection','men-collection','pioneer-only','history-collection','feminism-collection','theory-collection','python-collection','all-collection'].includes(b.id)){panel();collectionFilter=({'women-collection':'vrouwen','men-collection':'mannen','pioneer-only':'pioniers','history-collection':'geschiedenis','feminism-collection':'data-feminism','theory-collection':'fundamenten','python-collection':'python','all-collection':'all'})[b.id];selectView('galerij',true);const url=new URL(location.href);url.searchParams.set('collectie',collectionFilter);history.replaceState(null,'',url)}
  else if(b.id==='reset-filter')clearFilters();
  else if(b.id==='print-btn')printSelection();
  else if(b.id==='export-md')downloadMd()
@@ -145,5 +194,6 @@ Promise.all([
  const profileIndex=new Map(profiles.map(p=>[p.id,p]));
  people=raw.map((p,index)=>{const m=meta[p.name]||{};const merged={...p,...m,id:p.id||slug(p.name),index,roles:p.roles||m.roles||[],topics:p.topics||m.topics||[],series:Number((p.sheet||'').match(/-(\d+)\.webp$/)?.[1])||0};merged.profile=profileIndex.get(merged.id);merged.search=norm([merged.profile?.wikidata,...(merged.profile?.fields||[]),p.name,p.domain,p.summary,p.citation,p.source,merged.foundation,merged.foundation?'theoretische fundamenten feminisme antiracisme':'',...merged.roles,...merged.topics,merged.milestone,merged.year].join(' '));return merged});
  const roles=new Set(people.flatMap(p=>p.roles)),topics=new Set(people.flatMap(p=>p.topics));options(role,roles);options(topic,topics);
- $('#portrait-count').textContent=people.length;const start=new URLSearchParams(location.search).get('collectie');if(['vrouwen','mannen'].includes(start))collectionFilter=start;loaded=true;render();openHash()
+ $('#portrait-count').textContent=people.length;const start=new URLSearchParams(location.search).get('collectie');if(Object.hasOwn(editions,start))collectionFilter=start;loaded=true;render();openHash()
 }).catch(()=>{results.textContent='Portretten laden niet. Open de Markdown-portretatlas.'});
+
