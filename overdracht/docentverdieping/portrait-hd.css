@@ -1,4 +1,7 @@
-/* Keep the original editorial design and lightweight sprite thumbnails. */
+/* Keep the original editorial design and lightweight individual portrait thumbnails. */
 .detail-head canvas.hd-portrait{display:block;width:100%;height:auto;aspect-ratio:1;image-rendering:pixelated;background:none;object-fit:contain;}
 .hd-status{font:normal .78rem var(--mono,monospace);color:var(--muted);max-width:100%;overflow-wrap:anywhere;align-self:center;}
 .hd-download[hidden]{display:none!important;}
+
+/* Native image loading avoids sprite background compositing glitches. */
+img.portrait-tile{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;image-rendering:pixelated;background-image:none;}

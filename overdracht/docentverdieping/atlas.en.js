@@ -16,7 +16,14 @@ const label=(v)=>esc(v);
 let saved=new Set();try{const stored=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(stored))saved=new Set(stored.filter(x=>typeof x==='string'))}catch{}
 const saveSet=()=>{try{localStorage.setItem(key,JSON.stringify([...saved]))}catch{}};
 const accent=p=>colors[p.domain]||'#c3a2ff';
-function portrait(p){
+function portrait(p,eager=false){
+ // Prefer small, independent image elements: iOS Safari can fail to paint sprite backgrounds.
+ const label=p.name+" — "+((['Work illustration','Werkillustratie'].includes(p.status)?'work illustration':'pixel-art portrait'));
+ const tile=p.profile?.portrait||('portretten/'+p.id+'.webp');
+ if(/^portretten\/[a-zA-Z0-9._-]+\.webp$/.test(tile||"")){
+  return '<img class="portrait portrait-tile" src="../../kennisbank/'+esc(tile)+'" alt="'+esc(label)+'" loading="'+(eager?'eager':'lazy')+'" decoding="async" width="240" height="240">';
+ }
+
  const cols=Math.max(1,Number(p.cols)||1),rows=Math.max(1,Number(p.rows)||1);
  const file=/^(?:\.\.\/galerij\/)?[a-zA-Z0-9._-]+$/.test(p.sheet||'')?p.sheet:'';
  const style='background-image:url('+encodeURI(file)+');background-size:'+cols*100+'% '+rows*100+'%;background-position:'+(cols>1?Number(p.col)*100/(cols-1):0)+'% '+(rows>1?Number(p.row)*100/(rows-1):0)+'%';
@@ -47,10 +54,10 @@ function heading(count){
 function connections(p,related){
  const pair=['Ada Lovelace','Charles Babbage'];
  const other=pair.includes(p.name)&&people.find(x=>pair.includes(x.name)&&x!==p);
- const link=(x,label)=>'<button data-open="'+esc(x.id)+'">'+portrait(x)+'<span>'+esc(x.name)+'<small>'+esc(label)+'</small></span></button>';
+ const link=(x,label)=>'<button data-open="'+esc(x.id)+'">'+portrait(x,true)+'<span>'+esc(x.name)+'<small>'+esc(label)+'</small></span></button>';
  if(!other&&!related.length)return '';
  return '<div class="threads"><h3>Connections</h3>'+
- (other?'<div class="pair">'+portrait(p)+'<b>'+esc(p.name)+'</b><span>Analytical Engine</span>'+link(other,'View portrait')+'<a href="https://www.computerhistory.org/babbage/history/" target="_blank" rel="noopener">Source ↗</a></div>':'')+
+ (other?'<div class="pair">'+portrait(p,true)+'<b>'+esc(p.name)+'</b><span>Analytical Engine</span>'+link(other,'View portrait')+'<a href="https://www.computerhistory.org/babbage/history/" target="_blank" rel="noopener">Source ↗</a></div>':'')+
  (related.length?'<p>Shared topics · not evidence of collaboration</p><div class="links">'+related.map(x=>link(x,x.topics.find(t=>p.topics.includes(t)))).join('')+'</div>':'')+'</div>';
 }
 function dossier(p,related){
@@ -144,7 +151,7 @@ function showPerson(id,updateHash=true){
  activeDetail=p.id;
  const related=people.filter(x=>x.id!==p.id).map(x=>({x,n:x.topics.filter(t=>p.topics.includes(t)).length})).filter(v=>v.n>0).sort((a,b)=>b.n-a.n||a.x.name.localeCompare(b.x.name,'en')).slice(0,5).map(v=>v.x);
  const src=safeUrl(p.source),img=safeUrl(p.portrait),miles=p.year?'<p class="date"><strong>'+p.year+' · '+esc(p.milestone)+'</strong>'+(p.milestoneSource?' — <a href="'+esc(safeUrl(p.milestoneSource))+'" target="_blank" rel="noopener">Dated source ↗</a>':'')+'</p>':'';
- detail.innerHTML='<div class="detail-head" style="--accent:'+accent(p)+'">'+portrait(p)+'<div><span class="tag">'+esc(p.foundation?'Theoretical foundation · '+p.domain:p.domain)+'</span><h2 id="detail-name">'+esc(p.name)+'</h2><p class="summary">'+esc(p.summary)+'</p><div class="detail-tags">'+[...p.roles,...p.topics].map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><div class="buttons"><button type="button" class="button" id="detail-save" data-save="'+esc(p.id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Remove from selection':'♡ Save to selection')+'</button><button type="button" class="button" id="share-detail">Copy link</button>'+(p.profile?'<a class="button primary" href="../../kennisbank/profile.en.html?id='+encodeURIComponent(p.profile.id)+'">Read full profile ↗</a>':'')+'</div><p id="share-status" class="share-link" role="status"></p></div></div><div class="detail-section"><h3>Contribution and sources</h3>'+(p.foundation?'<p class="notice"><strong>Theoretical foundation:</strong> '+esc(p.foundation)+' This card is included as an intellectual source for digital feminism and anti-racism; the contribution described here is not a direct technological or digital innovation.</p>':'')+miles+'<p><strong>'+ (p.collection?'Provenance:':'Location in Data Feminism:') +'</strong> '+esc(p.citation)+'</p><div class="buttons"><a class="button primary" href="'+esc(src)+'" target="_blank" rel="noopener">Open source or project ↗</a>' +(p.collection?'':'<a class="button" href="Data-Feminism-2020-noten-en-register.pdf" target="_blank" rel="noopener">Open source PDF ↗</a>')+'</div><p><a href="'+esc(img)+'" target="_blank" rel="noopener">'+(['Work illustration','Werkillustratie'].includes(p.status)?'Source for work illustration ↗':'Original image reference ↗')+'</a> · '+esc(p.credit)+'</p>'+((p.links||[]).length?'<div class="buttons">'+p.links.map(l=>'<a class="button" href="'+esc(safeUrl(l.url))+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a>').join('')+'</div>':'')+'</div>';
+ detail.innerHTML='<div class="detail-head" style="--accent:'+accent(p)+'">'+portrait(p,true)+'<div><span class="tag">'+esc(p.foundation?'Theoretical foundation · '+p.domain:p.domain)+'</span><h2 id="detail-name">'+esc(p.name)+'</h2><p class="summary">'+esc(p.summary)+'</p><div class="detail-tags">'+[...p.roles,...p.topics].map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><div class="buttons"><button type="button" class="button" id="detail-save" data-save="'+esc(p.id)+'" aria-pressed="'+saved.has(id)+'">'+(saved.has(id)?'♥ Remove from selection':'♡ Save to selection')+'</button><button type="button" class="button" id="share-detail">Copy link</button>'+(p.profile?'<a class="button primary" href="../../kennisbank/profile.en.html?id='+encodeURIComponent(p.profile.id)+'">Read full profile ↗</a>':'')+'</div><p id="share-status" class="share-link" role="status"></p></div></div><div class="detail-section"><h3>Contribution and sources</h3>'+(p.foundation?'<p class="notice"><strong>Theoretical foundation:</strong> '+esc(p.foundation)+' This card is included as an intellectual source for digital feminism and anti-racism; the contribution described here is not a direct technological or digital innovation.</p>':'')+miles+'<p><strong>'+ (p.collection?'Provenance:':'Location in Data Feminism:') +'</strong> '+esc(p.citation)+'</p><div class="buttons"><a class="button primary" href="'+esc(src)+'" target="_blank" rel="noopener">Open source or project ↗</a>' +(p.collection?'':'<a class="button" href="Data-Feminism-2020-noten-en-register.pdf" target="_blank" rel="noopener">Open source PDF ↗</a>')+'</div><p><a href="'+esc(img)+'" target="_blank" rel="noopener">'+(['Work illustration','Werkillustratie'].includes(p.status)?'Source for work illustration ↗':'Original image reference ↗')+'</a> · '+esc(p.credit)+'</p>'+((p.links||[]).length?'<div class="buttons">'+p.links.map(l=>'<a class="button" href="'+esc(safeUrl(l.url))+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a>').join('')+'</div>':'')+'</div>';
  dossier(p,related);
  if(window.CyberlabHD){const frame=detail.querySelector('.detail-head figure');window.CyberlabHD.mount(p,frame?.querySelector('.portrait'),frame,detail.querySelector('.detail-head .buttons'),'en');}
  if(p.profile)detail.querySelector('.detail-head').insertAdjacentHTML('afterend',renderKnowledgeProfile(p.profile));
@@ -166,10 +173,10 @@ function downloadMd(){
  const md='# My selection – Pioneers of the digital world\n\n'+a.map(p=>'## '+p.name+'\n\n'+p.summary+'\n\n- Theme: '+p.domain+'\n- Source location: '+p.citation+'\n- Source: '+p.source+'\n- Image reference: '+p.portrait+'\n- Image credit: '+p.credit+'\n- [Card in atlas]('+detailLink(p)+')\n').join('\n');
  const u=URL.createObjectURL(new Blob([md],{type:'text/markdown;charset=utf-8'}));const ael=document.createElement('a');ael.href=u;ael.download='my-portrait-atlas-selection.md';document.body.appendChild(ael);ael.click();ael.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)
 }
-function printSelection(){
+async function printSelection(){
  const a=selectedPeople();if(!a.length)return;
- $('#print-selection').innerHTML='<h1>My selection · Pioneers of the digital world</h1><p>'+a.length+' cards selected from the Cyberlab teacher atlas. AI pixel-art illustrations; sources for each person.</p>'+a.map(p=>'<article class="print-person">'+portrait(p)+'<div><h3>'+esc(p.name)+'</h3><p>'+esc(p.domain)+'</p><p>'+esc(p.summary)+'</p><p class="ref">'+esc(p.citation)+'</p><p>Source: <a href="'+esc(safeUrl(p.source))+'">'+esc(p.source)+'</a></p><p>Image reference: '+esc(p.portrait)+' · '+esc(p.credit)+'</p></div></article>').join('');
- document.body.classList.add('print-mode');window.print();setTimeout(()=>document.body.classList.remove('print-mode'),1000)
+ $('#print-selection').innerHTML='<h1>My selection · Pioneers of the digital world</h1><p>'+a.length+' cards selected from the Cyberlab teacher atlas. AI pixel-art illustrations; sources for each person.</p>'+a.map(p=>'<article class="print-person">'+portrait(p,true)+'<div><h3>'+esc(p.name)+'</h3><p>'+esc(p.domain)+'</p><p>'+esc(p.summary)+'</p><p class="ref">'+esc(p.citation)+'</p><p>Source: <a href="'+esc(safeUrl(p.source))+'">'+esc(p.source)+'</a></p><p>Image reference: '+esc(p.portrait)+' · '+esc(p.credit)+'</p></div></article>').join('');
+ document.body.classList.add('print-mode');await Promise.all([...$('#print-selection').querySelectorAll('img')].map(img=>img.decode?img.decode().catch(()=>{}):new Promise(resolve=>{if(img.complete)resolve();else{img.addEventListener('load',resolve,{once:true});img.addEventListener('error',resolve,{once:true})}})));window.print();setTimeout(()=>document.body.classList.remove('print-mode'),1000)
 }
 window.addEventListener('afterprint',()=>document.body.classList.remove('print-mode'));
 document.addEventListener('click',e=>{

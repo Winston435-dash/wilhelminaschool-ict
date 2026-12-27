@@ -16,7 +16,7 @@
   const ctx=c.getContext('2d',{alpha:false});if(!ctx)throw new Error('Canvas unavailable');ctx.imageSmoothingEnabled=false;ctx.drawImage(img,col*w,row*h,w,h,0,0,c.width,c.height);return c;
  }
  function mount(p,photo,frame,buttons,language){
-  if(!photo||!frame||!buttons)return;const en=language==='en',name=p.name||'Portrait',label=photo.getAttribute('aria-label')||name;
+  if(!photo||!frame||!buttons)return;const en=language==='en',name=p.name||'Portrait',label=photo.getAttribute('aria-label')||photo.getAttribute('alt')||name;
   const status=document.createElement('span');status.className='hd-status';status.setAttribute('role','status');
   const btn=makeButton(en?'HD PNG ↓':'HD PNG ↓');btn.disabled=true;btn.hidden=true;buttons.append(btn,status);
   render(p).then(c=>{
