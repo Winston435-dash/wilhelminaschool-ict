@@ -24,7 +24,7 @@ Expands technical visibility and knowledge-sharing across borders.
 
 ## People and verified roles
 
-- Sana Odeh — Founder.[^s1]
+- [Sana Odeh](sana-odeh.en.md) — Founder.[^s1]
 
 ## Sources
 

@@ -24,7 +24,7 @@ Het maakt technische creativiteit en vrouwelijke rolmodellen zichtbaar.
 
 ## Personen en geverifieerde rollen
 
-- Jenine Beekhuyzen — Oprichter.[^s1]
+- [Jenine Beekhuyzen](jenine-beekhuyzen.md) — Oprichter.[^s1]
 
 ## Bronnen
 

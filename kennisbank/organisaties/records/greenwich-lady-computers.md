@@ -24,8 +24,8 @@ De groep toont hoe vrouwen al vóór elektronische informatica data analyseerden
 
 ## Personen en geverifieerde rollen
 
-- Alice Everett — Astronomisch rekenaar.[^s1]
-- Annie Maunder — Astronomisch rekenaar.[^s2]
+- [Alice Everett](alice-everett.md) — Astronomisch rekenaar.[^s1]
+- [Annie Maunder](annie-maunder.md) — Astronomisch rekenaar.[^s2]
 
 ## Bronnen
 

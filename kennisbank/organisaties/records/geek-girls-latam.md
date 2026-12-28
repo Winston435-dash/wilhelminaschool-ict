@@ -24,8 +24,8 @@ Het bouwt regionale netwerken en toegang tot technische rolmodellen op.
 
 ## Personen en geverifieerde rollen
 
-- Joanna Prieto — Medeoprichter.[^s1]
-- Diana Salazar — Medeoprichter.[^s1]
+- [Joanna Prieto](joanna-prieto.md) — Medeoprichter.[^s1]
+- [Diana Salazar](diana-salazar.md) — Medeoprichter.[^s1]
 
 ## Bronnen
 

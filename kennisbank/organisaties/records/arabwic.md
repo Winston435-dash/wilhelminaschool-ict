@@ -24,7 +24,7 @@ Vergroot technische zichtbaarheid en kennisuitwisseling over landsgrenzen.
 
 ## Personen en geverifieerde rollen
 
-- Sana Odeh — Oprichter.[^s1]
+- [Sana Odeh](sana-odeh.md) — Oprichter.[^s1]
 
 ## Bronnen
 

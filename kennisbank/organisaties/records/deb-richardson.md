@@ -16,7 +16,7 @@ verified: "2026-12-28"
 
 AI-gegenereerde redactionele illustratie, geen foto of officieel logo.
 
-Richardson startte LinuxChix in 1999 als gastvrije online groep voor vrouwen die Linux gebruiken en ontwikkelen.[^s1][^s2]
+Richardson startte LinuxChix in 1999 als gastvrije online groep voor vrouwen die Linux gebruiken en ontwikkelen.[^s1][^s2][^s3]
 
 ## Waarom dit belangrijk is
 
@@ -25,6 +25,7 @@ De mailinglijsten en later online cursussen maakten leren over programmeren, ker
 ## Verbonden organisaties en collectieven
 
 - [LinuxChix](linuxchix.md) — Oprichter.[^s1]
+- [Open Source Writers Group (OSWG)](open-source-writers-group.md) — Oprichter.[^s3]
 
 ## Beeldreferentie
 
@@ -34,3 +35,4 @@ De mailinglijsten en later online cursussen maakten leren over programmeren, ker
 
 [^s1]: [Deb Richardson — Professional or organizational source](https://linuxchix.org/).
 [^s2]: [Deb Richardson — Additional documented source](https://dria.wordpress.com/).
+[^s3]: [1999 project announcement](https://lwn.net/1999/0701/a/oswg.html).

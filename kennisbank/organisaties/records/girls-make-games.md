@@ -24,7 +24,7 @@ Deelnemers maken eigen digitale spellen en leren zo dat zij niet alleen spelers,
 
 ## Personen en geverifieerde rollen
 
-- Laila Shabir — Medeoprichter.[^s1]
+- [Laila Shabir](laila-shabir.md) — Medeoprichter.[^s1]
 - Ish Syed — Medeoprichter.[^s1]
 
 ## Bronnen

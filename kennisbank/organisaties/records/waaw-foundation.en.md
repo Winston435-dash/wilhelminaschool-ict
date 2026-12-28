@@ -24,7 +24,7 @@ Builds pathways into technical careers and local innovation.
 
 ## People and verified roles
 
-- Unoma Okorafor — Founder.[^s1]
+- [Unoma Okorafor](unoma-okorafor.en.md) — Founder.[^s1]
 
 ## Sources
 

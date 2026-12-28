@@ -24,7 +24,7 @@ It highlights technical creativity and women role models.
 
 ## People and verified roles
 
-- Jenine Beekhuyzen — Founder.[^s1]
+- [Jenine Beekhuyzen](jenine-beekhuyzen.en.md) — Founder.[^s1]
 
 ## Sources
 

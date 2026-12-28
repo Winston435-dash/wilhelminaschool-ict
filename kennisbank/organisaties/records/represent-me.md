@@ -24,7 +24,7 @@ Het zet onderzoek naar digitale representatie om in praktische kennis voor maker
 
 ## Personen en geverifieerde rollen
 
-- Alayna Cole — Oprichter.[^s1]
+- [Alayna Cole](alayna-cole.md) — Oprichter.[^s1]
 
 ## Verbonden organisaties en collectieven
 

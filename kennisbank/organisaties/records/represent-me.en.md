@@ -24,7 +24,7 @@ It turns research about digital representation into practical knowledge for crea
 
 ## People and verified roles
 
-- Alayna Cole — Founder.[^s1]
+- [Alayna Cole](alayna-cole.en.md) — Founder.[^s1]
 
 ## Related organizations and collectives
 

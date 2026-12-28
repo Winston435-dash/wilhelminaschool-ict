@@ -24,7 +24,7 @@ Het bewaart materiaal uit de digitale cultuur dat anders gemakkelijk verloren ra
 
 ## Personen en geverifieerde rollen
 
-- Adrienne Shaw — Oprichter en onderzoeker.[^s2]
+- [Adrienne Shaw](adrienne-shaw.md) — Oprichter en onderzoeker.[^s2]
 
 ## Bronnen
 

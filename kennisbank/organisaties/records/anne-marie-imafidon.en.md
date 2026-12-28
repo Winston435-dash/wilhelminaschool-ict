@@ -16,11 +16,15 @@ verified: "2026-12-28"
 
 AI pixel-art portrait based on a documented reference.
 
-Computer scientist and co-founder of Stemettes, launched in 2013 to support young people in STEM.[^s1][^s2]
+Computer scientist and co-founder of Stemettes, launched in 2013 to support young people in STEM.[^s1][^s2][^s3]
 
 ## Why it matters
 
 Mentorship and practical events help girls and non-binary young people overcome barriers in technology.
+
+## Related organizations and collectives
+
+- [Stemettes](stemettes.en.md) — Co-founder.[^s3]
 
 ## Image reference
 
@@ -30,3 +34,4 @@ Mentorship and practical events help girls and non-binary young people overcome 
 
 [^s1]: [Anne-Marie Imafidon — Professional or organizational source](https://www.gov.uk/government/people/anne-marie-imafidon).
 [^s2]: [Anne-Marie Imafidon — Additional documented source](https://www.ucl.ac.uk/ioe/news/2024/sep/ioe-honorary-doctorate-awarded-social-entrepreneur-and-computer-scientist).
+[^s3]: [Stemettes — Mission and founding](https://stemettes.org/about-stemettes/).

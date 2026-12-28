@@ -3964,7 +3964,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "joanna-prieto"
       },
       {
         "name": "Diana Salazar",
@@ -3973,7 +3974,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "diana-salazar"
       }
     ],
     "image": "beelden/geek-girls-latam.webp",
@@ -4356,7 +4358,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "jenine-beekhuyzen"
       }
     ],
     "image": "beelden/tech-girls-movement.webp",
@@ -5969,6 +5972,10 @@
       {
         "label": "Harvard HOLLIS — Observations and calculations",
         "url": "https://hollisarchives.lib.harvard.edu/catalog/wol00001"
+      },
+      {
+        "label": "Annie Jump Cannon — Additional documented source",
+        "url": "https://transcription.si.edu/projects/cfa/10438"
       }
     ],
     "description": {
@@ -5987,7 +5994,18 @@
           "nl": "Vroege astronomische rekenaar",
           "en": "Early astronomical computer"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "anna-winlock"
+      },
+      {
+        "name": "Annie Jump Cannon",
+        "id": null,
+        "record_id": "annie-jump-cannon",
+        "role": {
+          "nl": "Astronomische computer en catalograaf",
+          "en": "Astronomical computer and cataloguer"
+        },
+        "source": 3
       }
     ],
     "image": "beelden/harvard-women-computers.webp",
@@ -6098,6 +6116,10 @@
       {
         "label": "JPL — Helen Ling, historical archive",
         "url": "https://www.jpl.nasa.gov/images/slice-of-history-international-women-in-engineering-day-helen-ling/"
+      },
+      {
+        "label": "Susan Finley — Additional documented source",
+        "url": "https://www.jpl.nasa.gov/edu/resources/teachable-moment/when-computers-were-human/"
       }
     ],
     "description": {
@@ -6116,7 +6138,8 @@
           "nl": "Eerste vrouwelijke rekenaar",
           "en": "First female human computer"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "barbara-canright"
       },
       {
         "name": "Helen Ling",
@@ -6125,7 +6148,18 @@
           "nl": "Supervisor en programmeur",
           "en": "Supervisor and programmer"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "helen-ling"
+      },
+      {
+        "name": "Susan Finley",
+        "id": null,
+        "record_id": "susan-finley",
+        "role": {
+          "nl": "Menselijke computer en software-engineer",
+          "en": "Human computer and software engineer"
+        },
+        "source": 3
       }
     ],
     "image": "beelden/jpl-human-computers.webp",
@@ -6180,7 +6214,8 @@
           "nl": "Astronomisch rekenaar",
           "en": "Astronomical computer"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "alice-everett"
       },
       {
         "name": "Annie Maunder",
@@ -6189,7 +6224,8 @@
           "nl": "Astronomisch rekenaar",
           "en": "Astronomical computer"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "annie-maunder"
       }
     ],
     "image": "beelden/greenwich-lady-computers.webp",
@@ -7846,6 +7882,10 @@
       {
         "label": "Deb Richardson — Additional documented source",
         "url": "https://dria.wordpress.com/"
+      },
+      {
+        "label": "1999 project announcement",
+        "url": "https://lwn.net/1999/0701/a/oswg.html"
       }
     ],
     "description": {
@@ -7866,6 +7906,15 @@
           "en": "Founder"
         },
         "source": 1
+      },
+      {
+        "id": "open-source-writers-group",
+        "name": "Open Source Writers Group (OSWG)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3
       }
     ],
     "image": "beelden/deb-richardson.webp",
@@ -8206,7 +8255,8 @@
           "nl": "Oprichter en onderzoeker",
           "en": "Founder and researcher"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "adrienne-shaw"
       }
     ],
     "image": "beelden/lgbtq-video-game-archive.webp",
@@ -8518,7 +8568,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "laila-shabir"
       },
       {
         "name": "Ish Syed",
@@ -8736,7 +8787,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "alayna-cole"
       }
     ],
     "image": "beelden/represent-me.webp",
@@ -8844,7 +8896,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "sana-odeh"
       }
     ],
     "image": "beelden/arabwic.webp",
@@ -9079,7 +9132,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "unoma-okorafor"
       }
     ],
     "image": "beelden/waaw-foundation.webp",
@@ -10165,6 +10219,10 @@
       {
         "label": "Anne-Marie Imafidon — Additional documented source",
         "url": "https://www.ucl.ac.uk/ioe/news/2024/sep/ioe-honorary-doctorate-awarded-social-entrepreneur-and-computer-scientist"
+      },
+      {
+        "label": "Stemettes — Mission and founding",
+        "url": "https://stemettes.org/about-stemettes/"
       }
     ],
     "description": {
@@ -10176,7 +10234,17 @@
       "en": "Mentorship and practical events help girls and non-binary young people overcome barriers in technology."
     },
     "people": [],
-    "related": [],
+    "related": [
+      {
+        "id": "stemettes",
+        "name": "Stemettes",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
     "image": "beelden/anne-marie-imafidon.webp",
     "image_alt": {
       "nl": "Pixel-artportret van Anne-Marie Imafidon",
@@ -10375,5 +10443,2585 @@
     "image_credit": "Named faculty photo, rights unverified Reference-based pixel-art adaptation; not an original photograph.",
     "verified": "2026-12-28",
     "batch": 12
+  },
+  {
+    "id": "high-tech-gays",
+    "name": "High Tech Gays (HTG)",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 1983,
+    "period": "1983–1998; archive records to 1997",
+    "status": "closed",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "computing-history",
+      "career",
+      "digital-rights"
+    ],
+    "website": "https://hightechgays.com/",
+    "sources": [
+      {
+        "label": "HTG — History and archive",
+        "url": "https://hightechgays.com/"
+      },
+      {
+        "label": "San José State University — LGBTQ collections",
+        "url": "https://library.sjsu.edu/c.php?g=230064&p=1526929"
+      }
+    ],
+    "description": {
+      "nl": "High Tech Gays ontstond in 1983 in Silicon Valley als vereniging van LHBT-technologieprofessionals. De groep organiseerde professionele contacten, educatie en belangenbehartiging rond arbeidsdiscriminatie; de oorspronkelijke stukken zijn in een universiteitsarchief opgenomen.",
+      "en": "High Tech Gays began in Silicon Valley in 1983 as an association of gay and lesbian technology professionals. It organized professional connections, education and advocacy around employment discrimination; original records are held in a university archive."
+    },
+    "significance": {
+      "nl": "Het is een vroeg voorbeeld van georganiseerde samenwerking voor gelijkwaardigheid binnen de computerindustrie.",
+      "en": "It is an early example of organized collaboration for equity within the computing industry."
+    },
+    "people": [],
+    "image": "beelden/high-tech-gays.webp",
+    "image_alt": {
+      "nl": "Jaren-tachtig computerterminals en netwerk van vakgenoten",
+      "en": "1980s computer terminals and professional network"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "digital-queers",
+    "name": "Digital Queers",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 1992,
+    "period": "1992–1999; joined GLAAD",
+    "status": "closed",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "computing-history",
+      "digital-literacy",
+      "community"
+    ],
+    "website": "https://www.glbthistory.org/primary-source-set-technology",
+    "sources": [
+      {
+        "label": "GLBT Historical Society — Primary source collection",
+        "url": "https://www.glbthistory.org/primary-source-set-technology"
+      },
+      {
+        "label": "WIRED — Contemporary 1993 reporting",
+        "url": "https://www.wired.com/1993/04/digital-queers/"
+      },
+      {
+        "label": "WIRED — Merger in 1999",
+        "url": "https://www.wired.com/1999/01/a-glaad-union/"
+      }
+    ],
+    "description": {
+      "nl": "Tom Rielly en Karen Wickre begonnen Digital Queers in 1992. Het netwerk hielp maatschappelijke LHBT-organisaties met gedoneerde computers en technische opleiding. In 1999 ging het samen met GLAAD.",
+      "en": "Tom Rielly and Karen Wickre began Digital Queers in 1992. The network supported LGBTQ community organizations with donated computers and technical training. In 1999 it joined GLAAD."
+    },
+    "significance": {
+      "nl": "Het verbond technische infrastructuur direct aan digitale toegang en maatschappelijke organisatie.",
+      "en": "It connected technical infrastructure directly to digital access and community organizing."
+    },
+    "people": [
+      {
+        "name": "Tom Rielly",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      },
+      {
+        "name": "Karen Wickre",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/digital-queers.webp",
+    "image_alt": {
+      "nl": "Gedoneerde retrocomputers en vrijwillige technische training",
+      "en": "Donated retro computers and volunteer technical training"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "queer-digital-history-project",
+    "name": "Queer Digital History Project (QDHP)",
+    "kind": "initiative",
+    "region": "global",
+    "year": null,
+    "period": "Documented by 2022; exact founding unknown",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "computing-history",
+      "archives",
+      "networking"
+    ],
+    "website": "https://queerdigital.com/",
+    "sources": [
+      {
+        "label": "Computer History Museum — Founder and purpose",
+        "url": "https://computerhistory.org/profile/avery-dame-griff/"
+      },
+      {
+        "label": "Gonzaga — Research and projects",
+        "url": "https://www.gonzaga.edu/news-events/stories/avery-dame-griff-and-the-early-internet"
+      },
+      {
+        "label": "Avery Dame-Griff — Archive interview",
+        "url": "https://www.choice360.org/feature/the-queer-digital-history-project/"
+      }
+    ],
+    "description": {
+      "nl": "Avery Dame-Griff ontwikkelde het Queer Digital History Project om digitale LHBTQ+-gemeenschappen van vóór 2010 te documenteren. Het verzamelt historische informatie over bulletinboards, Usenet en vroege netwerken, met aandacht voor toestemming en archiveringsethiek.",
+      "en": "Avery Dame-Griff developed the Queer Digital History Project to document LGBTQ+ digital communities before 2010. It collects historical information about bulletin boards, Usenet and early networks, with attention to consent and archival ethics."
+    },
+    "significance": {
+      "nl": "Het bewaart de geschiedenis van online gemeenschap vóór commerciële sociale media.",
+      "en": "It preserves the history of online community before commercial social media."
+    },
+    "people": [
+      {
+        "name": "Avery Dame-Griff",
+        "id": null,
+        "role": {
+          "nl": "Oprichter en hoofdcurator",
+          "en": "Founder and primary curator"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/queer-digital-history-project.webp",
+    "image_alt": {
+      "nl": "Digitaal historisch archief met modem, terminal en archiefdozen",
+      "en": "Digital history archive with modem, terminal and archive boxes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "queer-resources-directory",
+    "name": "Queer Resources Directory (QRD)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 1991,
+    "period": "1991 · early internet directory",
+    "status": "historical",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "computing-history",
+      "archives",
+      "digital-rights"
+    ],
+    "website": "https://sites.oxy.edu/ron/index.htm",
+    "sources": [
+      {
+        "label": "Ron Buckmire — First-person account",
+        "url": "https://sites.oxy.edu/ron/index.htm"
+      },
+      {
+        "label": "Ron Buckmire — Historical slides",
+        "url": "https://sites.oxy.edu/ron/talks/UCI-LGBTMath-Buckmire-02.05.20.pdf#page=10"
+      }
+    ],
+    "description": {
+      "nl": "Ron Buckmire begon in 1991 de Queer Resources Directory, een vroege digitale verzameling informatie en bronnen voor LHBTQ+-gemeenschappen. De directory werd ontwikkeld voordat het web algemeen toegankelijk was.",
+      "en": "Ron Buckmire began the Queer Resources Directory in 1991, an early digital collection of information and resources for LGBTQ+ communities. The directory was developed before widespread web access."
+    },
+    "significance": {
+      "nl": "Het laat zien hoe informatiedistributie via vroege internetdiensten toegang tot kennis kon vergroten.",
+      "en": "It shows how information distribution through early internet services expanded access to knowledge."
+    },
+    "people": [
+      {
+        "name": "Ron Buckmire",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/queer-resources-directory.webp",
+    "image_alt": {
+      "nl": "Vroege digitale directory, terminalvenster en gekoppelde informatiemapjes",
+      "en": "Early digital directory, terminal window and linked resource folders"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "tgnet",
+    "name": "TGNet",
+    "kind": "collective",
+    "region": "global",
+    "year": 1991,
+    "period": "Documented 1991; founding date unverified",
+    "status": "historical",
+    "groups": [
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "computing-history",
+      "networking",
+      "community"
+    ],
+    "website": "https://queerdigital.com/tgnmap",
+    "sources": [
+      {
+        "label": "QDHP founder — 1991 network map discussion",
+        "url": "https://people.well.com/conf/inkwell.vue/topics/539/Avery-Dame-Griff-The-Two-Revolut-page01.html"
+      },
+      {
+        "label": "Gonzaga — Research on early trans-specific BBS networks",
+        "url": "https://www.gonzaga.edu/news-events/stories/avery-dame-griff-and-the-early-internet"
+      }
+    ],
+    "description": {
+      "nl": "TGNet was een vroeg internationaal netwerk van transgendergerichte bulletinboards, gedocumenteerd in 1991. Het maakte uitwisseling tussen lokale computersystemen mogelijk; latere onderzoekers reconstrueerden het netwerk met historische bronnen.",
+      "en": "TGNet was an early international network of transgender-oriented bulletin boards, documented in 1991. It enabled exchanges between local computer systems; later researchers reconstructed the network from historical sources."
+    },
+    "significance": {
+      "nl": "Het toont hoe gemeenschappen gedistribueerde communicatie-infrastructuur gebruikten voordat sociale media bestonden.",
+      "en": "It shows how communities used distributed communication infrastructure before social media."
+    },
+    "people": [],
+    "image": "beelden/tgnet.webp",
+    "image_alt": {
+      "nl": "Oude modems en abstracte verbonden bulletinboards, geen deelnemersgegevens",
+      "en": "Old modems and abstract linked bulletin boards, no participant details"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13,
+    "related": [
+      {
+        "id": "queer-digital-history-project",
+        "name": "Queer Digital History Project (QDHP)",
+        "role": {
+          "nl": "Historische reconstructie",
+          "en": "Historical reconstruction"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "glib-bbs",
+    "name": "Gay and Lesbian Information Bureau (GLIB)",
+    "kind": "collective",
+    "region": "north-america",
+    "year": null,
+    "period": "Mid-1980s; documented 1988",
+    "status": "historical",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "computing-history",
+      "networking",
+      "community"
+    ],
+    "website": "https://www.humanities.org/spark/love-acceptance-and-screeching-modems/",
+    "sources": [
+      {
+        "label": "Humanities Washington — Early BBS history",
+        "url": "https://www.humanities.org/spark/love-acceptance-and-screeching-modems/"
+      },
+      {
+        "label": "UTSA — 1988 community publication",
+        "url": "https://digital.utsa.edu/digital/api/collection/p16018coll7/id/5765/download#page=1"
+      }
+    ],
+    "description": {
+      "nl": "GLIB was een bulletinboarddienst in de omgeving van Washington, D.C., die in de jaren tachtig digitale uitwisseling van berichten, bestanden en informatie ondersteunde. Een publicatie uit 1988 documenteert de dienst voor lesbische en homoseksuele gebruikers.",
+      "en": "GLIB was a bulletin board service in the Washington, D.C. area that supported digital exchange of messages, files and information in the 1980s. A 1988 publication documents the service for lesbian and gay users."
+    },
+    "significance": {
+      "nl": "Het maakt zichtbaar hoe lokale dial-updiensten sociale en technische infrastructuur voor online gemeenschappen boden.",
+      "en": "It shows how local dial-up services provided social and technical infrastructure for online communities."
+    },
+    "people": [],
+    "image": "beelden/glib-bbs.webp",
+    "image_alt": {
+      "nl": "Retro modem, berichtterminal en digitale prikbordkaart",
+      "en": "Retro modem, messaging terminal and digital bulletin board"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "soc-motss",
+    "name": "net.motss / soc.motss (Usenet)",
+    "kind": "collective",
+    "region": "global",
+    "year": 1983,
+    "period": "1983 net.motss; renamed 1987",
+    "status": "historical",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "computing-history",
+      "networking",
+      "community"
+    ],
+    "website": "https://www.humanities.org/spark/love-acceptance-and-screeching-modems/",
+    "sources": [
+      {
+        "label": "Humanities Washington — Historical overview",
+        "url": "https://www.humanities.org/spark/love-acceptance-and-screeching-modems/"
+      },
+      {
+        "label": "Internet Society history list — 40-year retrospective",
+        "url": "https://elists.isoc.org/pipermail/internet-history/2023-August/008792.html"
+      }
+    ],
+    "description": {
+      "nl": "Programmeur Steve Dyer startte in 1983 een Usenet-nieuwsgroep met de naam net.motss, in 1987 hernoemd tot soc.motss. De groep was een vroeg online forum voor uitwisseling over lesbische en homoseksuele ervaringen en onderwerpen.",
+      "en": "Programmer Steve Dyer began a Usenet newsgroup named net.motss in 1983, renamed soc.motss in 1987. It was an early online forum for exchange about lesbian and gay experiences and topics."
+    },
+    "significance": {
+      "nl": "Het maakt de geschiedenis zichtbaar van sociale communicatie via gedistribueerde tekstnetwerken.",
+      "en": "It highlights the history of social communication through distributed text networks."
+    },
+    "people": [
+      {
+        "name": "Steve Dyer",
+        "id": null,
+        "role": {
+          "nl": "Initiatiefnemer",
+          "en": "Initiator"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/soc-motss.webp",
+    "image_alt": {
+      "nl": "Usenet terminals met abstracte vertakkende discussiedraden",
+      "en": "Usenet terminals with abstract branching discussion threads"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "digital-transgender-archive",
+    "name": "Digital Transgender Archive (DTA)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "trans-nonbinary",
+      "queer"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "data"
+    ],
+    "website": "https://www.digitaltransgenderarchive.net/about/thedtastory",
+    "sources": [
+      {
+        "label": "DTA — Story and launch",
+        "url": "https://www.digitaltransgenderarchive.net/about/thedtastory"
+      },
+      {
+        "label": "DTA — Metadata Application Profile",
+        "url": "https://www.digitaltransgenderarchive.net/ckeditor_assets/attachments/347/DTA_MAP_3.0.pdf#page=3"
+      },
+      {
+        "label": "DTA — Team",
+        "url": "https://www.digitaltransgenderarchive.net/about/team"
+      }
+    ],
+    "description": {
+      "nl": "De Digital Transgender Archive werd in 2016 gelanceerd als internationale digitale toegang tot transgeschiedenis. Het combineert gedigitaliseerde en digitaal ontstane bronnen met een gestandaardiseerd metadataschema dat uitwisseling met andere archieven ondersteunt.",
+      "en": "The Digital Transgender Archive launched in 2016 as an international digital gateway to trans history. It combines digitized and born-digital resources with a standardized metadata schema supporting interoperability with other archives."
+    },
+    "significance": {
+      "nl": "Het toont hoe digitale bibliotheekinfrastructuur de toegankelijkheid en context van transgeschiedenis kan verbeteren.",
+      "en": "It demonstrates how digital library infrastructure can improve access and context for trans history."
+    },
+    "people": [
+      {
+        "name": "K. J. Rawson",
+        "id": null,
+        "role": {
+          "nl": "Oprichter en directeur",
+          "en": "Founder and director"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/digital-transgender-archive.webp",
+    "image_alt": {
+      "nl": "Digitaal archief met metadatavelden, scan en verbonden databanken",
+      "en": "Digital archive with metadata fields, scan and linked databases"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "homosaurus",
+    "name": "Homosaurus",
+    "kind": "initiative",
+    "region": "global",
+    "year": 1997,
+    "period": "1997 thesaurus; 2019 linked data release",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "metadata",
+      "semantic-web",
+      "archives"
+    ],
+    "website": "https://api.homosaurus.org/about",
+    "sources": [
+      {
+        "label": "Homosaurus — History",
+        "url": "https://api.homosaurus.org/about"
+      },
+      {
+        "label": "IHLIA — Development history",
+        "url": "https://ihlia.nl/en/collection/homosaurus/"
+      }
+    ],
+    "description": {
+      "nl": "IHLIA ontwikkelde in 1997 een Nederlands-Engelse thesaurus voor lesbische en homoseksuele collecties. In samenwerking met de Digital Transgender Archive werd die uitgebreid en in 2019 als internationale linked-datawoordenlijst gepubliceerd.",
+      "en": "IHLIA developed a Dutch-English thesaurus for lesbian and gay collections in 1997. In collaboration with the Digital Transgender Archive, it was expanded and published as an international linked-data vocabulary in 2019."
+    },
+    "significance": {
+      "nl": "Het biedt bibliotheken en musea technisch gestructureerde termen waarmee LHBTQ+-bronnen vindbaarder worden.",
+      "en": "It gives libraries and museums technically structured terms for making LGBTQ+ resources more discoverable."
+    },
+    "people": [],
+    "image": "beelden/homosaurus.webp",
+    "image_alt": {
+      "nl": "Semantische kennisgraaf met verbonden trefwoorden en catalogus",
+      "en": "Semantic knowledge graph with linked terms and catalogue"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13,
+    "related": [
+      {
+        "id": "digital-transgender-archive",
+        "name": "Digital Transgender Archive (DTA)",
+        "role": {
+          "nl": "Samenwerking en linked data",
+          "en": "Collaboration and linked data"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "trans-metadata-collective",
+    "name": "Trans Metadata Collective (TMDC)",
+    "kind": "collective",
+    "region": "global",
+    "year": 2021,
+    "period": "2021–2022; successor QMDC",
+    "status": "closed",
+    "groups": [
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "metadata",
+      "archives",
+      "data-justice"
+    ],
+    "website": "https://digitalcommons.osgoode.yorku.ca/librarians/52/",
+    "sources": [
+      {
+        "label": "TMDC — Best practices report",
+        "url": "https://digitalcommons.osgoode.yorku.ca/librarians/52/"
+      },
+      {
+        "label": "Northeastern — Project and report",
+        "url": "https://cssh.northeastern.edu/english/2022/11/14/k-j-rawson-co-organizes-trans-metadata-collective/"
+      },
+      {
+        "label": "Collective account — History",
+        "url": "https://fullstackfeminismdh.pubpub.org/pub/rl4cb6t2/release/1?readingCollection=f5a0116a"
+      }
+    ],
+    "description": {
+      "nl": "De TMDC ontstond in 2021 als samenwerking van catalogiseerders, archivarissen en informatiespecialisten. In 2022 publiceerden zij aanbevelingen voor het beschrijven en classificeren van trans- en genderdiverse bronnen. Het werk kreeg een bredere opvolger in de Queer Metadata Collective.",
+      "en": "The TMDC formed in 2021 as a collaboration of cataloguers, archivists and information professionals. In 2022 it published recommendations for describing and classifying trans and gender-diverse resources. The work continued more broadly in the Queer Metadata Collective."
+    },
+    "significance": {
+      "nl": "Het laat zien dat metadata technisch en ethisch ontwerpwerk is, met concrete gevolgen voor wie vindbaar en juist beschreven is.",
+      "en": "It shows that metadata is technical and ethical design work with concrete consequences for discoverability and accurate description."
+    },
+    "people": [],
+    "image": "beelden/trans-metadata-collective.webp",
+    "image_alt": {
+      "nl": "Catalogusrecords met gecontroleerde termen en feedbacklus",
+      "en": "Catalogue records with controlled terms and feedback loop"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "whose-knowledge",
+    "name": "Whose Knowledge?",
+    "kind": "collective",
+    "region": "global",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary",
+      "racial-equity"
+    ],
+    "topics": [
+      "data-justice",
+      "archives",
+      "wikipedia"
+    ],
+    "website": "https://whoseknowledge.org/about/",
+    "sources": [
+      {
+        "label": "Whose Knowledge? — About",
+        "url": "https://whoseknowledge.org/about/"
+      },
+      {
+        "label": "Whose Knowledge? — Five-year retrospective",
+        "url": "https://whoseknowledge.org/celebrating-5-years-of-wk/"
+      },
+      {
+        "label": "Whose Knowledge? — Our stories",
+        "url": "https://whoseknowledge.org/wp-content/uploads/2018/11/OurStoriesOurKnowledges-Part1.pdf#page=17"
+      }
+    ],
+    "description": {
+      "nl": "Whose Knowledge? begon in 2016 als meertalige feministische campagne voor kennisrechtvaardigheid op internet. Het ondersteunt gemeenschappen die onvoldoende zichtbaar zijn in digitale bronnen, bijvoorbeeld door taaltechnologie, digitale archieven en Wikipedia.",
+      "en": "Whose Knowledge? began in 2016 as a multilingual feminist campaign for knowledge justice online. It supports communities underrepresented in digital resources through language technology, digital archives and Wikipedia."
+    },
+    "significance": {
+      "nl": "Het maakt zichtbaar dat internetinfrastructuur bepaalt welke kennis, talen en perspectieven online circuleren.",
+      "en": "It shows that internet infrastructure shapes which knowledge, languages and perspectives circulate online."
+    },
+    "people": [],
+    "image": "beelden/whose-knowledge.webp",
+    "image_alt": {
+      "nl": "Meertalige digitale kenniskaarten en verbonden gemeenschapsarchieven",
+      "en": "Multilingual digital knowledge cards and community archives"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "art-feminism",
+    "name": "Art+Feminism",
+    "kind": "organization",
+    "region": "global",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary",
+      "queer"
+    ],
+    "topics": [
+      "wikipedia",
+      "digital-art",
+      "archives"
+    ],
+    "website": "https://artandfeminism.org/",
+    "sources": [
+      {
+        "label": "Wikimedia Foundation — History",
+        "url": "https://wikimediafoundation.org/news/2023/03/07/how-artfeminism-is-using-wikipedia-to-promote-equity-in-the-art-world/"
+      },
+      {
+        "label": "Co-founder — Project description",
+        "url": "https://www.mandiberg.com/art-feminism/"
+      },
+      {
+        "label": "Wikimedia dashboard — 2026 campaign",
+        "url": "https://outreachdashboard.wmflabs.org/campaigns/artfeminism_2026/overview"
+      }
+    ],
+    "description": {
+      "nl": "Art+Feminism ontstond in 2014 uit een reeks gezamenlijke Wikipedia-bewerkactiviteiten die informatie over kunst, gender en feminisme uitbreiden. Het groeide tot een internationale gemeenschap van informatieactivisten.",
+      "en": "Art+Feminism began in 2014 with collaborative Wikipedia editing events to expand information about art, gender and feminism. It grew into an international community of information activists."
+    },
+    "significance": {
+      "nl": "Het maakt digitaal publiceren en de bewerking van open kennisinfrastructuur toegankelijker.",
+      "en": "It makes digital publishing and editing of open knowledge infrastructure more accessible."
+    },
+    "people": [],
+    "image": "beelden/art-feminism.webp",
+    "image_alt": {
+      "nl": "Wikipedia-achtige bewerkinterface met kunstcatalogus en tekstblokken",
+      "en": "Wiki-style editing interface with art catalogue and text blocks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "women-in-red",
+    "name": "Women in Red",
+    "kind": "collective",
+    "region": "global",
+    "year": 2015,
+    "period": "July 2015 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "wikipedia",
+      "data-justice",
+      "archives"
+    ],
+    "website": "https://meta.wikimedia.org/wiki/Women_in_Red",
+    "sources": [
+      {
+        "label": "Meta-Wiki — Project history",
+        "url": "https://meta.wikimedia.org/wiki/Women_in_Red"
+      },
+      {
+        "label": "Wikimedia Foundation — Co-founder profile",
+        "url": "https://wikimediafoundation.org/story/rosie-stephenson-goodknight/"
+      }
+    ],
+    "description": {
+      "nl": "Women in Red begon in juli 2015 als WikiProject om ontbrekende artikelen over vrouwen, hun werk en onderwerpen zichtbaar te maken. Vrijwilligers richten zich op het omzetten van ontbrekende links in gedocumenteerde artikelen.",
+      "en": "Women in Red began in July 2015 as a WikiProject to highlight missing articles about women, their work and topics. Volunteers focus on turning missing links into documented articles."
+    },
+    "significance": {
+      "nl": "Het koppelt participatieve kennisproductie aan meetbare lacunes in digitale encyclopedieën.",
+      "en": "It connects participatory knowledge production to measurable gaps in digital encyclopedias."
+    },
+    "people": [
+      {
+        "name": "Rosie Stephenson-Goodknight",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      },
+      {
+        "name": "Roger Bamkin",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/women-in-red.webp",
+    "image_alt": {
+      "nl": "Rode ontbrekende links worden gekoppelde blauwe gegevenskaartjes",
+      "en": "Red missing links become linked blue knowledge cards"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "femtechnet",
+    "name": "FemTechNet",
+    "kind": "collective",
+    "region": "global",
+    "year": 2012,
+    "period": "2012; DOCC courses documented 2013 onward",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "feminist-tech",
+      "research",
+      "education"
+    ],
+    "website": "https://scholarsbank.uoregon.edu/items/229260af-2dfc-49f8-b34f-7d1f9e6363fd",
+    "sources": [
+      {
+        "label": "Juhasz and Balsamo — Original 2012 proposal",
+        "url": "https://scholarsbank.uoregon.edu/items/229260af-2dfc-49f8-b34f-7d1f9e6363fd"
+      },
+      {
+        "label": "FemTechNet — Video archive",
+        "url": "https://scalar.usc.edu/works/ftn-ethnic-studies-pedagogy-workbook-/video-dialogues"
+      }
+    ],
+    "description": {
+      "nl": "Anne Balsamo en Alexandra Juhasz startten in 2012 FemTechNet, een netwerk voor feministische technologiegeschiedenis, kunst en onderwijs. Met de Distributed Open Collaborative Course ontwikkelde het een model voor samenwerkend digitaal leren tussen instellingen.",
+      "en": "Anne Balsamo and Alexandra Juhasz started FemTechNet in 2012, a network for feminist technology history, art and education. Through the Distributed Open Collaborative Course it developed a model for collaborative digital learning across institutions."
+    },
+    "significance": {
+      "nl": "Het laat zien hoe netwerkcomputers ook de vorm en organisatie van onderwijs kunnen veranderen.",
+      "en": "It shows how networked computing can reshape the form and organization of education."
+    },
+    "people": [
+      {
+        "name": "Anne Balsamo",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Alexandra Juhasz",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/femtechnet.webp",
+    "image_alt": {
+      "nl": "Gedistribueerde online les met meerdere digitale klaslokalen",
+      "en": "Distributed online lesson with multiple digital classrooms"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "open-source-writers-group",
+    "name": "Open Source Writers Group (OSWG)",
+    "kind": "collective",
+    "region": "global",
+    "year": 1999,
+    "period": "1999 · archived project",
+    "status": "historical",
+    "groups": [],
+    "topics": [
+      "open-source",
+      "documentation",
+      "computing-history"
+    ],
+    "website": "https://ibiblio.org/oswg/oswg-nightly/oswg/en_US.ISO_8859-1/articles/OSWG-Catalog/oswg-catalog.html",
+    "sources": [
+      {
+        "label": "OSWG — Archived technical documentation",
+        "url": "https://ibiblio.org/oswg/oswg-nightly/oswg/en_US.ISO_8859-1/articles/OSWG-Catalog/oswg-catalog.html"
+      },
+      {
+        "label": "1999 project announcement",
+        "url": "https://lwn.net/1999/0701/a/oswg.html"
+      }
+    ],
+    "description": {
+      "nl": "Deb Richardson startte in 1999 de Open Source Writers Group om vrije-softwareprojecten te koppelen aan schrijvers, redacteurs en vertalers. Het initiatief publiceerde documentatie, waaronder handleidingen voor technische tekstformaten.",
+      "en": "Deb Richardson began the Open Source Writers Group in 1999 to connect free-software projects with writers, editors and translators. The initiative published documentation including guides to technical text formats."
+    },
+    "significance": {
+      "nl": "Het toont de infrastructuur van documentatie achter open-sourceontwikkeling; de groep stond open voor alle genders.",
+      "en": "It highlights the documentation infrastructure behind open-source development; the group was open to all genders."
+    },
+    "people": [
+      {
+        "name": "Deb Richardson",
+        "id": null,
+        "record_id": "deb-richardson",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/open-source-writers-group.webp",
+    "image_alt": {
+      "nl": "Linux-terminal, verbonden documentatieboeken en vertaalkaarten",
+      "en": "Linux terminal, linked documentation books and translation cards"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "stemettes",
+    "name": "Stemettes",
+    "kind": "organization",
+    "region": "europe",
+    "year": 2013,
+    "period": "2013 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "stem",
+      "mentoring"
+    ],
+    "website": "https://stemettes.org/about-stemettes/",
+    "sources": [
+      {
+        "label": "Stemettes — Mission and founding",
+        "url": "https://stemettes.org/about-stemettes/"
+      },
+      {
+        "label": "Imafidon — First-person interview",
+        "url": "https://www.nature.com/articles/d41586-020-00358-0"
+      }
+    ],
+    "description": {
+      "nl": "Stemettes werd in 2013 mede opgericht door computerwetenschapper Anne-Marie Imafidon. Het organiseert praktische technische activiteiten, opleidingen en mentoring voor meisjes, jonge vrouwen en non-binaire jongeren.",
+      "en": "Stemettes was co-founded in 2013 by computer scientist Anne-Marie Imafidon. It organizes hands-on technical activities, learning programs and mentoring for girls, young women and nonbinary young people."
+    },
+    "significance": {
+      "nl": "Het verbindt digitaal leren met rolmodellen en vroege toegang tot technische loopbanen.",
+      "en": "It connects digital learning with role models and early access to technical careers."
+    },
+    "people": [
+      {
+        "name": "Anne-Marie Imafidon",
+        "id": null,
+        "record_id": "anne-marie-imafidon",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/stemettes.webp",
+    "image_alt": {
+      "nl": "Leerwerkplaats met code, schakelingen en creatieve bouwstenen",
+      "en": "Learning workshop with code, circuits and creative blocks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 13
+  },
+  {
+    "id": "programaria",
+    "name": "PrograMaria",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": 2015,
+    "period": "2015 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "data",
+      "education"
+    ],
+    "website": "https://vamosjuntes.programaria.org/oportunidades-gratuitas",
+    "sources": [
+      {
+        "label": "PrograMaria — History and opportunities",
+        "url": "https://vamosjuntes.programaria.org/oportunidades-gratuitas"
+      }
+    ],
+    "description": {
+      "nl": "Biedt programmeer- en datacursussen, technische bijeenkomsten en toegang tot netwerken voor vrouwen en genderminderheden in Brazilië.",
+      "en": "Offers programming and data courses, technical events and networking for women and gender minorities in Brazil."
+    },
+    "significance": {
+      "nl": "Combineert praktische IT-vaardigheden met verandering van ondervertegenwoordiging in technologie.",
+      "en": "Combines practical IT skills with efforts to tackle underrepresentation in technology."
+    },
+    "people": [],
+    "image": "beelden/programaria.webp",
+    "image_alt": {
+      "nl": "Leerkaarten met code, datagrafiek en laptop",
+      "en": "Learning cards with code, data graph and laptop"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "pretalab",
+    "name": "PretaLab",
+    "kind": "initiative",
+    "region": "latin-america",
+    "year": 2017,
+    "period": "2017 →; Olabi project",
+    "status": "active",
+    "groups": [
+      "women",
+      "racial-equity"
+    ],
+    "topics": [
+      "coding",
+      "data",
+      "research"
+    ],
+    "website": "https://olabi.org.br/projeto/pretalab/",
+    "sources": [
+      {
+        "label": "Olabi — PretaLab program",
+        "url": "https://olabi.org.br/projeto/pretalab/"
+      },
+      {
+        "label": "PretaLab — Current initiatives",
+        "url": "https://www.pretalab.com/"
+      }
+    ],
+    "description": {
+      "nl": "Biedt technische opleidingen, onderzoek en een beroepsnetwerk voor zwarte vrouwen in technologie, met programma’s die ook inheemse vrouwen bereiken. Het initiatief begon in 2017 binnen Olabi.",
+      "en": "Offers technical training, research and a professional network for Black women in technology, with programs also reaching Indigenous women. It began in 2017 within Olabi."
+    },
+    "significance": {
+      "nl": "Maakt raciale en genderongelijkheid in de ontwikkeling van digitale technologie zichtbaar en biedt praktische leerroutes.",
+      "en": "Makes racial and gender inequality in digital technology visible while building practical learning pathways."
+    },
+    "people": [],
+    "image": "beelden/pretalab.webp",
+    "image_alt": {
+      "nl": "Technisch dashboard met verbonden datapanels",
+      "en": "Workstation dashboard and interconnected data panels"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "reprograma",
+    "name": "{reprograma}",
+    "kind": "organization",
+    "region": "latin-america",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary",
+      "racial-equity"
+    ],
+    "topics": [
+      "coding",
+      "software",
+      "cloud"
+    ],
+    "website": "https://reprograma.com.br/sobre/",
+    "sources": [
+      {
+        "label": "{reprograma} — History and mission",
+        "url": "https://reprograma.com.br/sobre/"
+      }
+    ],
+    "description": {
+      "nl": "Verzorgt programmeeropleidingen voor vrouwen in kwetsbare posities, met prioriteit voor zwarte vrouwen, trans vrouwen en travestis (een cultureel specifieke gendercategorie in Latijns-Amerika).",
+      "en": "Provides coding education for women facing vulnerability, prioritizing Black women, trans women and travestis (a culturally specific gender category in Latin America)."
+    },
+    "significance": {
+      "nl": "Richt technische opleiding rechtstreeks op raciale en genderuitsluiting in softwareontwikkeling.",
+      "en": "Directs technical education towards tackling racial and gender exclusion in software engineering."
+    },
+    "people": [
+      {
+        "name": "Mariel Reyes Milk",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Carla De Bona",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Fernanda Faria",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/reprograma.webp",
+    "image_alt": {
+      "nl": "Code-accolades rond browser en backendserver",
+      "en": "Curly braces around a browser and backend server"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "meninas-digitais",
+    "name": "Meninas Digitais",
+    "kind": "initiative",
+    "region": "latin-america",
+    "year": 2011,
+    "period": "2011 Mato Grosso; national program 2015",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "community"
+    ],
+    "website": "https://meninasdigitais.com.br/sobre-nos/",
+    "sources": [
+      {
+        "label": "Meninas Digitais — About",
+        "url": "https://meninasdigitais.com.br/sobre-nos/"
+      },
+      {
+        "label": "UFMT — Origins",
+        "url": "https://meninasdigitaismt.ic.ufmt.br/index.php/sobre-o-projeto/"
+      }
+    ],
+    "description": {
+      "nl": "Organiseert informaticaworkshops, minicursussen en ontmoetingen met technische rolmodellen om meisjes kennis te laten maken met computerwetenschap. Het begon in 2011 en werd in 2015 landelijk verankerd binnen de Braziliaanse informaticavereniging.",
+      "en": "Organizes computing workshops, short courses and encounters with technical role models to introduce girls to computer science. It began in 2011 and became a national program of the Brazilian Computing Society in 2015."
+    },
+    "significance": {
+      "nl": "Verbindt lokale onderwijsactiviteiten met de Braziliaanse informaticagemeenschap.",
+      "en": "Connects local education activities with Brazil’s computing community."
+    },
+    "people": [],
+    "image": "beelden/meninas-digitais.webp",
+    "image_alt": {
+      "nl": "Netwerk van schoolterminals naar universitair computerlab",
+      "en": "Network of school terminals connected to a university computer lab"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "chicas-programadoras",
+    "name": "Clubes de Chicas Programadoras",
+    "kind": "initiative",
+    "region": "latin-america",
+    "year": null,
+    "period": "Founding year unknown; ongoing programs documented",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "web",
+      "ai"
+    ],
+    "website": "https://www.chicasprogramadoras.club/",
+    "sources": [
+      {
+        "label": "Chicas Programadoras — Programs",
+        "url": "https://www.chicasprogramadoras.club/"
+      },
+      {
+        "label": "Chicas Programadoras — Regional network",
+        "url": "https://www.chicasprogramadoras.club/mundo/"
+      }
+    ],
+    "description": {
+      "nl": "Biedt gratis programmeerclubs voor tienermeisjes in Argentinië, met begeleiding bij websites en apps en deelname aan technische uitdagingen.",
+      "en": "Offers free coding clubs for teenage girls in Argentina, with guidance on websites and apps and participation in technical challenges."
+    },
+    "significance": {
+      "nl": "Maakt het leren programmeren als sociale, creatieve activiteit toegankelijk.",
+      "en": "Makes learning to code accessible as a social and creative activity."
+    },
+    "people": [],
+    "image": "beelden/chicas-programadoras.webp",
+    "image_alt": {
+      "nl": "Drie laptops vormen een gezamenlijke programmeerclub",
+      "en": "Three laptops forming a collaborative coding club"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "ciberseguras",
+    "name": "Ciberseguras",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": null,
+    "period": "Founding year unknown; resources documented",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "cybersecurity",
+      "privacy",
+      "feminist-tech"
+    ],
+    "website": "https://ciberseguras.org/nosotras/",
+    "sources": [
+      {
+        "label": "Ciberseguras — About",
+        "url": "https://ciberseguras.org/nosotras/"
+      },
+      {
+        "label": "Ciberseguras — Digital safety materials",
+        "url": "https://ciberseguras.org/materiales/kit-de-autodefensa-ciberfeminista-uno/"
+      }
+    ],
+    "description": {
+      "nl": "Deelt feministische kennis en gereedschappen over digitale veiligheid, digitale zorg en het beheren van eigen technologie.",
+      "en": "Shares feminist knowledge and tools for digital safety, care and managing one’s own technology."
+    },
+    "significance": {
+      "nl": "Benadert beveiliging als gezamenlijk leren en zelfbeschikking in plaats van alleen technische instellingen.",
+      "en": "Approaches security as collective learning and autonomy rather than only technical settings."
+    },
+    "people": [],
+    "image": "beelden/ciberseguras.webp",
+    "image_alt": {
+      "nl": "Open digitale veiligheidszine, schild en circuits",
+      "en": "Open digital safety zine, shield and circuits"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "acoso-online",
+    "name": "Acoso Online",
+    "kind": "initiative",
+    "region": "latin-america",
+    "year": 2017,
+    "period": "2017 → documented resources",
+    "status": "documented",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "digital-literacy"
+    ],
+    "website": "https://acoso.online/acerca/",
+    "sources": [
+      {
+        "label": "Acoso Online — About",
+        "url": "https://acoso.online/acerca/"
+      },
+      {
+        "label": "Project — 2018 policy submission",
+        "url": "https://acoso.online/site2022/wp-content/uploads/2018/10/PenaVera_Submission-UN_NonConsensual-Porn-in-Latam-and-Private-Platfomrs.pdf#page=2"
+      }
+    ],
+    "description": {
+      "nl": "Ontwikkelde online materialen waarmee mensen informatie over digitale intimidatie en toepasselijke juridische en platformprocedures kunnen vinden. Het project levert informatie, geen individuele hulpdienst.",
+      "en": "Developed online resources for finding information about digital harassment and relevant legal and platform procedures. The project provides information, not an individual support service."
+    },
+    "significance": {
+      "nl": "Maakt kennis toegankelijk vanuit verschillende Latijns-Amerikaanse rechtscontexten.",
+      "en": "Makes knowledge accessible across Latin American legal contexts."
+    },
+    "people": [],
+    "image": "beelden/acoso-online.webp",
+    "image_alt": {
+      "nl": "Browserpaneel met schild en vertakkende bronnengids",
+      "en": "Browser panel with shield and branching resource guide"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "tecnoresistencias",
+    "name": "Tecnoresistencias (Hiperderecho)",
+    "kind": "initiative",
+    "region": "latin-america",
+    "year": null,
+    "period": "Founding year unknown; resources documented",
+    "status": "documented",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "cybersecurity",
+      "education"
+    ],
+    "website": "https://hiperderecho.org/tecnoresistencias/",
+    "sources": [
+      {
+        "label": "Hiperderecho — Tecnoresistencias",
+        "url": "https://hiperderecho.org/tecnoresistencias/"
+      },
+      {
+        "label": "Hiperderecho — Organization",
+        "url": "https://hiperderecho.org/"
+      }
+    ],
+    "description": {
+      "nl": "Dit Peruaanse project van Hiperderecho deelt informatie over online gendergeweld, digitale veiligheid en rechten, met praktisch en lokaal relevant lesmateriaal.",
+      "en": "This Peruvian project of Hiperderecho shares information about online gender-based harm, digital safety and rights through locally relevant practical learning materials."
+    },
+    "significance": {
+      "nl": "Verbindt digitale geletterdheid en rechtskennis met een feministische benadering van technologie.",
+      "en": "Connects digital literacy and legal knowledge with a feminist approach to technology."
+    },
+    "people": [],
+    "image": "beelden/tecnoresistencias.webp",
+    "image_alt": {
+      "nl": "Interactieve gids, slot en spraakballonnen",
+      "en": "Interactive guidebook, lock and speech bubbles"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "girl-geek-academy",
+    "name": "Girl Geek Academy",
+    "kind": "organization",
+    "region": "oceania",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "games",
+      "education"
+    ],
+    "website": "https://girlgeekacademy.com/about/",
+    "sources": [
+      {
+        "label": "Girl Geek Academy — About",
+        "url": "https://girlgeekacademy.com/about/"
+      },
+      {
+        "label": "Sarah Moran — Founder biography",
+        "url": "https://www.sarahmoran.com.au/bio"
+      }
+    ],
+    "description": {
+      "nl": "Organiseert programmeeractiviteiten, hackathons en onderwijs voor meisjes en docenten in Australië en andere landen, waaronder #MissMakesCode.",
+      "en": "Organizes coding events, hackathons and education for girls and teachers in Australia and other countries, including #MissMakesCode."
+    },
+    "significance": {
+      "nl": "Maakt technische creativiteit al op jonge leeftijd mogelijk en bevordert deelname aan software- en gameontwikkeling.",
+      "en": "Enables technical creativity from an early age and supports participation in software and game development."
+    },
+    "people": [
+      {
+        "name": "Sarah Moran",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/girl-geek-academy.webp",
+    "image_alt": {
+      "nl": "Klaslokaal met spelcontroller, blokcode en pixelster",
+      "en": "Classroom game controller, block code and pixel star"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "she-codes-australia",
+    "name": "She Codes Australia",
+    "kind": "organization",
+    "region": "oceania",
+    "year": 2015,
+    "period": "2015 Perth workshop origins; 2019 rebrand; closed",
+    "status": "closed",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "web",
+      "cybersecurity"
+    ],
+    "website": "https://shecodes.com.au/about/",
+    "sources": [
+      {
+        "label": "She Codes — About and history",
+        "url": "https://shecodes.com.au/about/"
+      },
+      {
+        "label": "She Codes — Closure notice",
+        "url": "https://shecodes.com.au/"
+      }
+    ],
+    "description": {
+      "nl": "Verzorgde programmeerworkshops en bootcamps in steden en regionale gebieden van Australië. De organisatie is gesloten; het vrije lesmateriaal blijft beschikbaar.",
+      "en": "Provided coding workshops and bootcamps in cities and regional Australia. The organization has closed; free learning materials remain available."
+    },
+    "significance": {
+      "nl": "Het online lesarchief documenteert een belangrijke technische leergemeenschap.",
+      "en": "The online learning archive documents a significant technical learning community."
+    },
+    "people": [
+      {
+        "name": "Kate Kirwin",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/she-codes-australia.webp",
+    "image_alt": {
+      "nl": "Historisch workshoparchief met browser en code",
+      "en": "Historic code workshop archive with browser and code"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "herhack-palestine",
+    "name": "HerHack (Palestine TechnoPark)",
+    "kind": "initiative",
+    "region": "middle-east",
+    "year": 2026,
+    "period": "2026 program, documented through December",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "civic-tech"
+    ],
+    "website": "https://technopark.ps/en/herhack-empowering-women-through-technology-and-innovation",
+    "sources": [
+      {
+        "label": "Palestine TechnoPark — HerHack program",
+        "url": "https://technopark.ps/en/herhack-empowering-women-through-technology-and-innovation"
+      }
+    ],
+    "description": {
+      "nl": "Ondersteunt Palestijnse vrouwen en jongeren om technische oplossingen voor maatschappelijke, economische en ecologische problemen te ontwerpen. Het programma is in 2026 gedocumenteerd; verdere looptijd niet vastgesteld.",
+      "en": "Supports Palestinian women and youth in designing technology solutions for social, economic and environmental challenges. The program is documented in 2026; further duration not established."
+    },
+    "significance": {
+      "nl": "Verbindt digitale vaardigheden met lokale behoeften en gezamenlijke innovatie.",
+      "en": "Connects digital skills to local needs and collaborative innovation."
+    },
+    "people": [],
+    "image": "beelden/herhack-palestine.webp",
+    "image_alt": {
+      "nl": "Ontwerpwerkplaats met draadmodellen, prototype en dataknopen",
+      "en": "Design workshop wireframes, small prototype and data nodes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "zimbopy",
+    "name": "ZimboPy",
+    "kind": "initiative",
+    "region": "africa",
+    "year": 2017,
+    "period": "Documented at PyCon 2017; exact foundation unknown",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "python",
+      "coding",
+      "robotics"
+    ],
+    "website": "https://us.pycon.org/2017/speaker/profile/2315/",
+    "sources": [
+      {
+        "label": "PyCon 2017 — Founder and program",
+        "url": "https://us.pycon.org/2017/speaker/profile/2315/"
+      }
+    ],
+    "description": {
+      "nl": "Bood naschoolse programmeerclubs voor meisjes uit minder bediende gemeenschappen in Zimbabwe, met Python, webontwikkeling en robotica. De activiteiten zijn in 2017 gedocumenteerd.",
+      "en": "Offered after-school coding clubs for girls in underserved communities in Zimbabwe, including Python, web development and robotics. Activities are documented in 2017."
+    },
+    "significance": {
+      "nl": "Verbindt technisch onderwijs met projecten voor eigen gemeenschappen.",
+      "en": "Connects technical education with projects serving local communities."
+    },
+    "people": [
+      {
+        "name": "Marlene Mhangami",
+        "id": "marlene-mhangami",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/zimbopy.webp",
+    "image_alt": {
+      "nl": "Programmeerrobot en Python-terminal met groene schakelingen",
+      "en": "Programmable robot and Python terminal with green circuit paths"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "women-in-digital-bangladesh",
+    "name": "Women in Digital (WID)",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2013,
+    "period": "2013 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "digital-literacy",
+      "career"
+    ],
+    "website": "https://womenindigital.net/about-us",
+    "sources": [
+      {
+        "label": "WID — About",
+        "url": "https://womenindigital.net/about-us"
+      },
+      {
+        "label": "WID — Programs",
+        "url": "https://www.womenindigital.net/blog-details/2"
+      }
+    ],
+    "description": {
+      "nl": "Biedt computertraining, appontwikkeling en digitale vaardigheden voor vrouwen en meisjes in Bangladesh.",
+      "en": "Provides computer training, app development and digital skills for women and girls in Bangladesh."
+    },
+    "significance": {
+      "nl": "Verbindt informatica en online technologie met toegang tot werk en zelfstandig ondernemerschap.",
+      "en": "Connects computing and online technology to employment and independent entrepreneurship."
+    },
+    "people": [],
+    "image": "beelden/women-in-digital-bangladesh.webp",
+    "image_alt": {
+      "nl": "Mobiel app-prototype en computerklas gekoppeld aan winkel",
+      "en": "Mobile app prototype and computer classroom connected to a storefront"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "women-in-technology-japan",
+    "name": "Women in Technology Japan (WITJ)",
+    "kind": "collective",
+    "region": "asia",
+    "year": null,
+    "period": "Website documented by 2013; foundation unknown",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "career",
+      "mentoring"
+    ],
+    "website": "https://womenintech.jp/",
+    "sources": [
+      {
+        "label": "WITJ — Official community site",
+        "url": "https://womenintech.jp/"
+      }
+    ],
+    "description": {
+      "nl": "Verbindt vrouwen met technische netwerken, kennisdeling, mentorschap en professionele ontwikkelingskansen in Japan.",
+      "en": "Connects women with technical networks, knowledge sharing, mentoring and professional development opportunities in Japan."
+    },
+    "significance": {
+      "nl": "Ondersteunt deelname en doorgroei in de technologiesector via vrijwillige gemeenschapsactiviteiten.",
+      "en": "Supports participation and progression in technology through volunteer-led community activities."
+    },
+    "people": [
+      {
+        "name": "Annie Chang",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/women-in-technology-japan.webp",
+    "image_alt": {
+      "nl": "Verbonden softwarewerkplekken en Japanse skyline",
+      "en": "Connected software workspaces and Japanese skyline"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "wiit-nepal",
+    "name": "Women in Information Technology (WIIT)",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2019,
+    "period": "2019 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-literacy",
+      "software",
+      "career"
+    ],
+    "website": "https://wiit.org.np/",
+    "sources": [
+      {
+        "label": "WIIT Nepal — Official site",
+        "url": "https://wiit.org.np/"
+      }
+    ],
+    "description": {
+      "nl": "Ontstond in 2019 uit een groep ICT-professionals en organiseert technische ontwikkelingskansen, netwerken en ondersteunende activiteiten voor vrouwen in Nepal.",
+      "en": "Emerged in 2019 from a group of ICT professionals and organizes technical development opportunities, networks and support activities for women in Nepal."
+    },
+    "significance": {
+      "nl": "Verbindt vrouwen van het klaslokaal tot professioneel IT-werk, los van WLiT Nepal.",
+      "en": "Connects women from the classroom to professional IT work, distinct from WLiT Nepal."
+    },
+    "people": [],
+    "image": "beelden/wiit-nepal.webp",
+    "image_alt": {
+      "nl": "Bergvormige routegrafiek met netwerk en computericonen",
+      "en": "Mountain-shaped progression diagram with network and computer icons"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "girlcode-south-africa",
+    "name": "GirlCode",
+    "kind": "organization",
+    "region": "africa",
+    "year": 2014,
+    "period": "2014 hackathon origins →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "career"
+    ],
+    "website": "https://www.girlcode.co.za/about-us",
+    "sources": [
+      {
+        "label": "GirlCode — History and mission",
+        "url": "https://www.girlcode.co.za/about-us"
+      }
+    ],
+    "description": {
+      "nl": "Ontstond in 2014 uit een hackathon en ontwikkelde zich tot een Zuid-Afrikaanse organisatie voor technische opleiding, vaardigheidsontwikkeling en toegang tot IT-werk.",
+      "en": "Grew from a hackathon in 2014 into a South African organization for technical education, skill development and entry into IT work."
+    },
+    "significance": {
+      "nl": "Biedt meisjes uit minder bevoorrechte omstandigheden een praktische route naar technologie.",
+      "en": "Provides girls from underserved backgrounds with a practical pathway into technology."
+    },
+    "people": [],
+    "image": "beelden/girlcode-south-africa.webp",
+    "image_alt": {
+      "nl": "Hackathontimer, softwareprototype en terminalblokken",
+      "en": "Hackathon timer, software prototype and terminal blocks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 14
+  },
+  {
+    "id": "sana-odeh",
+    "name": "Sana Odeh",
+    "kind": "person",
+    "region": "middle-east",
+    "year": 2012,
+    "period": "2012 · ArabWIC",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://arabwic.org/about/",
+    "sources": [
+      {
+        "label": "Sana Odeh — Professional or archival source",
+        "url": "https://arabwic.org/about/"
+      },
+      {
+        "label": "Sana Odeh — Additional documented source",
+        "url": "https://nyuad.nyu.edu/en/news/latest-news/community-life/2012/march/nyuad-professor-establishes-regional-collaborative-workshop.html"
+      }
+    ],
+    "description": {
+      "nl": "Computerwetenschapper aan NYU die in 2012 Arab Women in Computing oprichtte.",
+      "en": "NYU computer scientist who founded Arab Women in Computing in 2012."
+    },
+    "significance": {
+      "nl": "Bouwt regionale technische samenwerking, onderzoek en mentorschap voor Arabische vrouwen uit.",
+      "en": "Builds regional technical collaboration, research and mentorship for Arab women."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "arabwic",
+        "name": "Arab Women in Computing (ArabWIC)",
+        "role": {
+          "nl": "Oprichter en voorzitter",
+          "en": "Founder and chair"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/sana-odeh.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Sana Odeh",
+      "en": "Pixel-art portrait of Sana Odeh"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://cs.nyu.edu/~odeh/",
+    "image_credit": "Named NYU personal faculty profile; rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "unoma-okorafor",
+    "name": "Unoma Okorafor",
+    "kind": "person",
+    "region": "africa",
+    "year": 2007,
+    "period": "2007 · WAAW",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "engineering",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://waawfoundation.org/about-waaw-foundation/",
+    "sources": [
+      {
+        "label": "Unoma Okorafor — Professional or archival source",
+        "url": "https://waawfoundation.org/about-waaw-foundation/"
+      },
+      {
+        "label": "Unoma Okorafor — Additional documented source",
+        "url": "https://waawfoundation.org/team/unoma-ndili-o-ph-d/"
+      }
+    ],
+    "description": {
+      "nl": "Elektrotechnisch ingenieur uit Nigeria die in 2007 WAAW Foundation oprichtte tijdens haar promotieonderzoek.",
+      "en": "Electrical engineer from Nigeria who founded WAAW Foundation in 2007 during her doctoral studies."
+    },
+    "significance": {
+      "nl": "Ondersteunt Afrikaanse meisjes en vrouwen met technische opleiding, beurzen en mentorschap.",
+      "en": "Supports African girls and women with technical education, scholarships and mentorship."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "waaw-foundation",
+        "name": "WAAW Foundation",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/unoma-okorafor.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Unoma Okorafor",
+      "en": "Pixel-art portrait of Unoma Okorafor"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://waawfoundation.org/team/unoma-ndili-o-ph-d/",
+    "image_credit": "Named official biography; rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "laila-shabir",
+    "name": "Laila Shabir",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2014,
+    "period": "2014 · Girls Make Games",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "games",
+      "coding",
+      "education"
+    ],
+    "website": "https://www.girlsmakegames.com/missionandstory",
+    "sources": [
+      {
+        "label": "Laila Shabir — Professional or archival source",
+        "url": "https://www.girlsmakegames.com/missionandstory"
+      },
+      {
+        "label": "Laila Shabir — Additional documented source",
+        "url": "https://www.girlsmakegames.com/learndistrict"
+      }
+    ],
+    "description": {
+      "nl": "Medeoprichter van Girls Make Games, gelanceerd in 2014 om jongeren gameontwikkeling te leren.",
+      "en": "Co-founder of Girls Make Games, launched in 2014 to teach young people game development."
+    },
+    "significance": {
+      "nl": "Verbreedt de toegang tot gameontwerp en softwareontwikkeling via praktische kampen en workshops.",
+      "en": "Broadens access to game design and software development through practical camps and workshops."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "girls-make-games",
+        "name": "Girls Make Games",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/laila-shabir.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Laila Shabir",
+      "en": "Pixel-art portrait of Laila Shabir"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://www.obama.org/programs/leaders/usa/2023/laila-shabir/",
+    "image_credit": "Obama Foundation named profile, rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "adrienne-shaw",
+    "name": "Adrienne Shaw",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2015,
+    "period": "2015 · LGBTQ Game Archive",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "games",
+      "archives",
+      "computing-history"
+    ],
+    "website": "https://klein.temple.edu/news/2025/10/documenting-lgbtq-gaming-histories-adrienne-shaw",
+    "sources": [
+      {
+        "label": "Adrienne Shaw — Professional or archival source",
+        "url": "https://klein.temple.edu/news/2025/10/documenting-lgbtq-gaming-histories-adrienne-shaw"
+      },
+      {
+        "label": "Adrienne Shaw — Additional documented source",
+        "url": "https://lgbtqgamearchive.com/"
+      }
+    ],
+    "description": {
+      "nl": "Mediawetenschapper die in 2015 begon met het LGBTQ Game Archive, een onderzoeksdatabase over representatie in digitale games.",
+      "en": "Media scholar who began the LGBTQ Game Archive in 2015, a research database of representation in digital games."
+    },
+    "significance": {
+      "nl": "Documenteert verdwenen en slecht ontsloten gamegeschiedenis, waaronder herstel van Caper in the Castro en GayBlade met archivarissen.",
+      "en": "Documents lost and poorly accessible game history, including recovery of Caper in the Castro and GayBlade with archivists."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "lgbtq-video-game-archive",
+        "name": "LGBTQ Video Game Archive",
+        "role": {
+          "nl": "Oprichter en onderzoeker",
+          "en": "Founder and researcher"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/adrienne-shaw.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Adrienne Shaw",
+      "en": "Pixel-art portrait of Adrienne Shaw"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://klein.temple.edu/directory/adrienne-shaw-tue86728",
+    "image_credit": "Named Temple profile; rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "alayna-cole",
+    "name": "Alayna Cole",
+    "kind": "person",
+    "region": "oceania",
+    "year": 2016,
+    "period": "2016 · Queerly Represent Me",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "games",
+      "research",
+      "archives"
+    ],
+    "website": "https://representme.charity/projects/queer/database/about/",
+    "sources": [
+      {
+        "label": "Alayna Cole — Professional or archival source",
+        "url": "https://representme.charity/projects/queer/database/about/"
+      },
+      {
+        "label": "Alayna Cole — Additional documented source",
+        "url": "https://representme.charity/upload/QRM_Zine_Digital.pdf#page=2"
+      }
+    ],
+    "description": {
+      "nl": "Australische gameontwikkelaar en onderzoeker die in 2016 Queerly Represent Me begon, later Represent Me.",
+      "en": "Australian game developer and researcher who began Queerly Represent Me in 2016, later Represent Me."
+    },
+    "significance": {
+      "nl": "Maakt intersectionele representatie in games systematisch zichtbaar en ondersteunt inclusiever ontwerpen.",
+      "en": "Makes intersectional representation in games systematically visible and supports more inclusive design."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "represent-me",
+        "name": "Represent Me (formerly Queerly Represent Me)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/alayna-cole.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Alayna Cole",
+      "en": "Pixel-art portrait of Alayna Cole"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://alaynacole.com/about",
+    "image_credit": "Self-published headshot page, rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "joanna-prieto",
+    "name": "Joanna Prieto",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2016,
+    "period": "2016 · Geek Girls LatAm",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "digital-literacy",
+      "mentoring"
+    ],
+    "website": "https://geekgirlslatam.org/geek-girls-latam-celebra-8-anos-de-inspiracion-y-logros-a-favor-de-las-ninas-y-mujeres-en-el-stem-women-congress-latin-america/",
+    "sources": [
+      {
+        "label": "Joanna Prieto — Professional or archival source",
+        "url": "https://geekgirlslatam.org/geek-girls-latam-celebra-8-anos-de-inspiracion-y-logros-a-favor-de-las-ninas-y-mujeres-en-el-stem-women-congress-latin-america/"
+      },
+      {
+        "label": "Joanna Prieto — Additional documented source",
+        "url": "https://geekgirlslatam.org/nuestro-equipo/"
+      }
+    ],
+    "description": {
+      "nl": "Colombiaanse digitaal educator die in 2016 samen met Diana Salazar Geek Girls LatAm oprichtte.",
+      "en": "Colombian digital educator who co-founded Geek Girls LatAm with Diana Salazar in 2016."
+    },
+    "significance": {
+      "nl": "Ondersteunt Latijns-Amerikaanse meisjes en vrouwen met digitale vaardigheden en toegang tot STEAM.",
+      "en": "Supports Latin American girls and women with digital skills and access to STEAM."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "geek-girls-latam",
+        "name": "Geek Girls LatAm",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/joanna-prieto.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Joanna Prieto",
+      "en": "Pixel-art portrait of Joanna Prieto"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://geekgirlslatam.org/nuestro-equipo/",
+    "image_credit": "Named official staff photograph; rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "diana-salazar",
+    "name": "Diana Salazar",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2016,
+    "period": "2016 · Geek Girls LatAm",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "digital-design",
+      "software"
+    ],
+    "website": "https://geekgirlslatam.org/geek-girls-latam-celebra-8-anos-de-inspiracion-y-logros-a-favor-de-las-ninas-y-mujeres-en-el-stem-women-congress-latin-america/",
+    "sources": [
+      {
+        "label": "Diana Salazar — Professional or archival source",
+        "url": "https://geekgirlslatam.org/geek-girls-latam-celebra-8-anos-de-inspiracion-y-logros-a-favor-de-las-ninas-y-mujeres-en-el-stem-women-congress-latin-america/"
+      },
+      {
+        "label": "Diana Salazar — Additional documented source",
+        "url": "https://geekgirlslatam.org/diana-salazar-directora-ejecutiva-geek-girls-latam/"
+      }
+    ],
+    "description": {
+      "nl": "Colombiaanse productmanager en e-learningontwerper die in 2016 Geek Girls LatAm medeoprichtte en in 2018 directeur werd.",
+      "en": "Colombian product manager and e-learning designer who co-founded Geek Girls LatAm in 2016 and became executive director in 2018."
+    },
+    "significance": {
+      "nl": "Verbindt digitaal productontwerp met praktisch onderwijs om genderbarrières in technologie te verminderen.",
+      "en": "Connects digital product design with practical education to reduce gender barriers in technology."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "geek-girls-latam",
+        "name": "Geek Girls LatAm",
+        "role": {
+          "nl": "Medeoprichter en voormalig directeur vanaf 2018",
+          "en": "Co-founder and executive director from 2018"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/diana-salazar.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Diana Salazar",
+      "en": "Pixel-art portrait of Diana Salazar"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://geekgirlslatam.org/nuestro-equipo/",
+    "image_credit": "Named official staff photograph; rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "jenine-beekhuyzen",
+    "name": "Jenine Beekhuyzen",
+    "kind": "person",
+    "region": "oceania",
+    "year": 2020,
+    "period": "2020 · Recognition for IT contributions",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "research",
+      "coding"
+    ],
+    "website": "https://www.jeninebeekhuyzen.com/about",
+    "sources": [
+      {
+        "label": "Jenine Beekhuyzen — Professional or archival source",
+        "url": "https://www.jeninebeekhuyzen.com/about"
+      },
+      {
+        "label": "Jenine Beekhuyzen — Additional documented source",
+        "url": "https://www.pearcey.org.au/news/news-archive/2020/dr-jenine-beekhuyzen-awarded-oam/"
+      }
+    ],
+    "description": {
+      "nl": "Australische onderzoeker die Tech Girls Movement Foundation oprichtte; in 2020 onderscheiden voor haar bijdragen aan IT en vrouwen.",
+      "en": "Australian researcher who founded Tech Girls Movement Foundation and was honoured in 2020 for contributions to IT and women."
+    },
+    "significance": {
+      "nl": "Verbindt langlopend onderzoek naar genderongelijkheid in IT met technisch onderwijs en mentorschap.",
+      "en": "Connects long-term research into gender inequality in IT with technical education and mentorship."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "tech-girls-movement",
+        "name": "Tech Girls Movement Foundation",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/jenine-beekhuyzen.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Jenine Beekhuyzen",
+      "en": "Pixel-art portrait of Jenine Beekhuyzen"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://dcdd.nt.gov.au/digital-futures/previous-events/digital-futures-conference-2022/dr-jenine-beekhuyzen-oam",
+    "image_credit": "Named Northern Territory speaker profile; rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "helen-ling",
+    "name": "Helen Ling",
+    "kind": "person",
+    "region": "global",
+    "year": null,
+    "period": "1960s · JPL computing group",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "software",
+      "mathematics"
+    ],
+    "website": "https://www.jpl.nasa.gov/images/slice-of-history-international-women-in-engineering-day-helen-ling/",
+    "sources": [
+      {
+        "label": "Helen Ling — Professional or archival source",
+        "url": "https://www.jpl.nasa.gov/images/slice-of-history-international-women-in-engineering-day-helen-ling/"
+      },
+      {
+        "label": "Helen Ling — Additional documented source",
+        "url": "https://www.nasa.gov/image-article/helen-ling-changemaker/"
+      }
+    ],
+    "description": {
+      "nl": "In China geboren wiskundige die in de jaren zestig JPL's rekengroep leidde en software voor verschillende ruimtemissies ontwikkelde.",
+      "en": "China-born mathematician who supervised JPL's computing group in the 1960s and developed software for several space missions."
+    },
+    "significance": {
+      "nl": "Begeleidde menselijke computers naar banen als programmeurs en ingenieurs.",
+      "en": "Mentored human computers into careers as programmers and engineers."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "jpl-human-computers",
+        "name": "JPL Human Computers",
+        "role": {
+          "nl": "Supervisor en softwareontwikkelaar",
+          "en": "Supervisor and software developer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/helen-ling.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Helen Ling",
+      "en": "Pixel-art portrait of Helen Ling"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://www.jpl.nasa.gov/images/slice-of-history-international-women-in-engineering-day-helen-ling/",
+    "image_credit": "NASA/JPL-Caltech archive P-13728A; named portrait, specific photo rights unverified. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "barbara-canright",
+    "name": "Barbara Canright",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1939,
+    "period": "1939 · JPL human computing",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "mathematics",
+      "data"
+    ],
+    "website": "https://www.jpl.nasa.gov/images/slice-of-history-international-women-in-engineering-day-helen-ling/",
+    "sources": [
+      {
+        "label": "Barbara Canright — Professional or archival source",
+        "url": "https://www.jpl.nasa.gov/images/slice-of-history-international-women-in-engineering-day-helen-ling/"
+      },
+      {
+        "label": "Barbara Canright — Additional documented source",
+        "url": "https://womenshistory.si.edu/blog/computers-were-machines-they-were-women-here-are-six-places-where-human-computers-built-modern"
+      }
+    ],
+    "description": {
+      "nl": "In 1939 de eerste vrouw aangesteld als menselijke computer bij JPL; zij verrichtte wiskundige berekeningen voor vroeg onderzoek.",
+      "en": "In 1939 the first woman hired as a human computer at JPL; she performed mathematical calculations for early research."
+    },
+    "significance": {
+      "nl": "Toont de basisrol van handmatige wetenschappelijke berekeningen vóór elektronische computers.",
+      "en": "Illustrates the foundational role of manual scientific calculations before electronic computers."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "jpl-human-computers",
+        "name": "JPL Human Computers",
+        "role": {
+          "nl": "Menselijke computer",
+          "en": "Human computer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/barbara-canright.webp",
+    "image_alt": {
+      "nl": "Werkillustratie: historische rekenmachine en notitieboek",
+      "en": "Editorial work illustration: historical calculating machine and notebook"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_credit": "No verified individual likeness; explicitly an illustration of work, not a portrait."
+  },
+  {
+    "id": "annie-maunder",
+    "name": "Annie Maunder",
+    "kind": "person",
+    "region": "europe",
+    "year": 1891,
+    "period": "1891 · Greenwich Observatory",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "astronomy",
+      "visualization"
+    ],
+    "website": "https://www.english-heritage.org.uk/about/search-news/pr-maunders-blue-plaque/",
+    "sources": [
+      {
+        "label": "Annie Maunder — Professional or archival source",
+        "url": "https://www.english-heritage.org.uk/about/search-news/pr-maunders-blue-plaque/"
+      },
+      {
+        "label": "Annie Maunder — Additional documented source",
+        "url": "https://www.girton.cam.ac.uk/news/stellar-tribute"
+      }
+    ],
+    "description": {
+      "nl": "Astronoom en wiskundige die in 1891 bij Greenwich als menselijke computer ging werken en later zonnevlekkengegevens visualiseerde.",
+      "en": "Astronomer and mathematician who joined Greenwich as a human computer in 1891 and later visualized sunspot data."
+    },
+    "significance": {
+      "nl": "Haar werk toont hoe gegevensverwerking en visualisatie wetenschappelijke patronen zichtbaar maken.",
+      "en": "Her work shows how data processing and visualization reveal scientific patterns."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "greenwich-lady-computers",
+        "name": "Greenwich Lady Computers",
+        "role": {
+          "nl": "Menselijke computer en astronoom",
+          "en": "Human computer and astronomer"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/annie-maunder.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Annie Maunder",
+      "en": "Pixel-art portrait of Annie Maunder"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Annie_Scott_Dill_Maunder.jpg",
+    "image_credit": "The Irish Presbyterian historical photograph, named in Commons, public domain as documented. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "alice-everett",
+    "name": "Alice Everett",
+    "kind": "person",
+    "region": "europe",
+    "year": 1890,
+    "period": "1890 · Greenwich Observatory",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "astronomy",
+      "mathematics"
+    ],
+    "website": "https://www.girton.cam.ac.uk/news/stellar-tribute",
+    "sources": [
+      {
+        "label": "Alice Everett — Professional or archival source",
+        "url": "https://www.girton.cam.ac.uk/news/stellar-tribute"
+      },
+      {
+        "label": "Alice Everett — Additional documented source",
+        "url": "https://www.royalobservatorygreenwich.org/articles.php?article=1000"
+      }
+    ],
+    "description": {
+      "nl": "Wiskundige en astronoom die in 1890 tot de eerste vrouwelijke menselijke computers van Greenwich behoorde.",
+      "en": "Mathematician and astronomer among the first women human computers at Greenwich in 1890."
+    },
+    "significance": {
+      "nl": "Droeg via wetenschappelijke berekeningen bij aan een internationaal astronomisch onderzoeksnetwerk.",
+      "en": "Contributed to an international astronomical research network through scientific calculations."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "greenwich-lady-computers",
+        "name": "Greenwich Lady Computers",
+        "role": {
+          "nl": "Menselijke computer en astronoom",
+          "en": "Human computer and astronomer"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/alice-everett.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Alice Everett",
+      "en": "Pixel-art portrait of Alice Everett"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Alice_Everett.jpg",
+    "image_credit": "Morgan and Kidd, The Sketch, 22 November 1893, public domain per Commons Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "anna-winlock",
+    "name": "Anna Winlock",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1875,
+    "period": "1875 · Harvard Observatory",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "astronomy",
+      "data"
+    ],
+    "website": "https://library.cfa.harvard.edu/women-at-hco/anna-winlock",
+    "sources": [
+      {
+        "label": "Anna Winlock — Professional or archival source",
+        "url": "https://library.cfa.harvard.edu/women-at-hco/anna-winlock"
+      },
+      {
+        "label": "Anna Winlock — Additional documented source",
+        "url": "https://mathshistory.st-andrews.ac.uk/Extras/Byrd_Winlock_Anna/"
+      }
+    ],
+    "description": {
+      "nl": "In 1875 begon Winlock bij Harvard Observatory waar ze waarnemingen omzette in sterrenposities en later banen van asteroïden berekende.",
+      "en": "Winlock began at Harvard Observatory in 1875, converting observations into stellar positions and later computing asteroid orbits."
+    },
+    "significance": {
+      "nl": "Vroege professionele menselijke computer die langlopende wetenschappelijke datasets hielp verwerken.",
+      "en": "Early professional human computer who helped process long-running scientific datasets."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "harvard-women-computers",
+        "name": "Harvard Women Astronomical Computers",
+        "role": {
+          "nl": "Astronomische computer",
+          "en": "Astronomical computer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/anna-winlock.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Anna Winlock",
+      "en": "Pixel-art portrait of Anna Winlock"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://mathshistory.st-andrews.ac.uk/Biographies/Winlock_Anna/",
+    "image_credit": "Named biography; verify individual portrait visually, otherwise work illustration Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "virginia-tucker",
+    "name": "Virginia Tucker",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1935,
+    "period": "1935 · NACA Langley computing pool",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "mathematics",
+      "data"
+    ],
+    "website": "https://encyclopedia.uncg.edu/virginia-tucker/",
+    "sources": [
+      {
+        "label": "Virginia Tucker — Professional or archival source",
+        "url": "https://encyclopedia.uncg.edu/virginia-tucker/"
+      },
+      {
+        "label": "Virginia Tucker — Additional documented source",
+        "url": "https://www.dncr.nc.gov/news/press-releases/2023/09/13/north-carolinas-human-computers-be-recognized-highway-historical-marker"
+      }
+    ],
+    "description": {
+      "nl": "Begon in 1935 in de eerste rekengroep van NACA Langley; werd in 1946 supervisor van meer dan vierhonderd menselijke computers.",
+      "en": "Joined NACA Langley's first computing pool in 1935; became supervisor of over four hundred human computers in 1946."
+    },
+    "significance": {
+      "nl": "Organiseerde grootschalige handmatige rekenarbeid die luchtvaartonderzoek mogelijk maakte.",
+      "en": "Organized large-scale manual computing that made aeronautical research possible."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/virginia-tucker.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Virginia Tucker",
+      "en": "Pixel-art portrait of Virginia Tucker"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://encyclopedia.uncg.edu/virginia-tucker/",
+    "image_credit": "Named university archive profile, rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "susan-finley",
+    "name": "Susan Finley",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1958,
+    "period": "1958 · JPL",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "networking",
+      "software"
+    ],
+    "website": "https://science.nasa.gov/people/susan-finley/",
+    "sources": [
+      {
+        "label": "Susan Finley — Professional or archival source",
+        "url": "https://science.nasa.gov/people/susan-finley/"
+      },
+      {
+        "label": "Susan Finley — Additional documented source",
+        "url": "https://www.jpl.nasa.gov/edu/resources/teachable-moment/when-computers-were-human/"
+      }
+    ],
+    "description": {
+      "nl": "Trad in 1958 bij JPL in dienst als menselijke computer en werkte later aan software en ruimtecommunicatie.",
+      "en": "Joined JPL in 1958 as a human computer and later worked on software and spacecraft communications."
+    },
+    "significance": {
+      "nl": "Haar loopbaan laat de overgang van handmatige berekeningen naar elektronische computers en digitale telemetrie zien.",
+      "en": "Her career illustrates the transition from manual calculations to electronic computing and digital telemetry."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "jpl-human-computers",
+        "name": "JPL Human Computers",
+        "role": {
+          "nl": "Menselijke computer en software-engineer",
+          "en": "Human computer and software engineer"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/susan-finley.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Susan Finley",
+      "en": "Pixel-art portrait of Susan Finley"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://science.nasa.gov/people/susan-finley/",
+    "image_credit": "NASA named interview/photo; specific credit/rights unverified Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "annie-jump-cannon",
+    "name": "Annie Jump Cannon",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1901,
+    "period": "1901 · Stellar classification",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "astronomy",
+      "data"
+    ],
+    "website": "https://library.cfa.harvard.edu/annie-jump-cannon/astronomy-and-spectroscopy",
+    "sources": [
+      {
+        "label": "Annie Jump Cannon — Professional or archival source",
+        "url": "https://library.cfa.harvard.edu/annie-jump-cannon/astronomy-and-spectroscopy"
+      },
+      {
+        "label": "Annie Jump Cannon — Additional documented source",
+        "url": "https://transcription.si.edu/projects/cfa/10438"
+      }
+    ],
+    "description": {
+      "nl": "Astronomische computer die in 1901 een sterrenclassificatiesysteem ontwikkelde en enorme aantallen sterrenspectra handmatig ordende.",
+      "en": "Astronomical computer who developed a stellar classification system in 1901 and manually organized vast numbers of stellar spectra."
+    },
+    "significance": {
+      "nl": "Maakte uniforme classificatie van grote wetenschappelijke datasets mogelijk, voortbouwend op Williamina Fleming en collega's.",
+      "en": "Enabled consistent classification of large scientific datasets, building on Williamina Fleming and colleagues."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "harvard-women-computers",
+        "name": "Harvard Women Astronomical Computers",
+        "role": {
+          "nl": "Astronomische computer en catalograaf",
+          "en": "Astronomical computer and cataloguer"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/annie-jump-cannon.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Annie Jump Cannon",
+      "en": "Pixel-art portrait of Annie Jump Cannon"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 15,
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Portrait_of_Annie_Jump_Cannon,_ca._1895-1897._(27219643971).jpg",
+    "image_credit": "Schlesinger Library on the History of Women in America, Harvard University, ca. 1895–1897; no known copyright restrictions per Commons. Reference-based pixel-art adaptation; not an original photograph."
   }
 ]

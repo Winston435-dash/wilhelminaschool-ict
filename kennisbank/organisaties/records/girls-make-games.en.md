@@ -24,7 +24,7 @@ Participants make their own digital games and learn that they can be creators, n
 
 ## People and verified roles
 
-- Laila Shabir — Co-founder.[^s1]
+- [Laila Shabir](laila-shabir.en.md) — Co-founder.[^s1]
 - Ish Syed — Co-founder.[^s1]
 
 ## Sources

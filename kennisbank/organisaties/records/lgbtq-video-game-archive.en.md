@@ -24,7 +24,7 @@ It preserves digital-cultural material that could otherwise disappear and enable
 
 ## People and verified roles
 
-- Adrienne Shaw — Founder and researcher.[^s2]
+- [Adrienne Shaw](adrienne-shaw.en.md) — Founder and researcher.[^s2]
 
 ## Sources
 

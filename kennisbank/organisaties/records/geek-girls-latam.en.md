@@ -24,8 +24,8 @@ It builds regional networks and access to technical role models.
 
 ## People and verified roles
 
-- Joanna Prieto — Co-founder.[^s1]
-- Diana Salazar — Co-founder.[^s1]
+- [Joanna Prieto](joanna-prieto.en.md) — Co-founder.[^s1]
+- [Diana Salazar](diana-salazar.en.md) — Co-founder.[^s1]
 
 ## Sources
 

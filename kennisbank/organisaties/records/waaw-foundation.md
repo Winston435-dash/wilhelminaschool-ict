@@ -24,7 +24,7 @@ Bouwt routes naar technische beroepen en lokale innovatie.
 
 ## Personen en geverifieerde rollen
 
-- Unoma Okorafor — Oprichter.[^s1]
+- [Unoma Okorafor](unoma-okorafor.md) — Oprichter.[^s1]
 
 ## Bronnen
 

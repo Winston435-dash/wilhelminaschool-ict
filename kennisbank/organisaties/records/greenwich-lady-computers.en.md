@@ -24,8 +24,8 @@ The group shows how women analyzed data before electronic computing, while recog
 
 ## People and verified roles
 
-- Alice Everett — Astronomical computer.[^s1]
-- Annie Maunder — Astronomical computer.[^s2]
+- [Alice Everett](alice-everett.en.md) — Astronomical computer.[^s1]
+- [Annie Maunder](annie-maunder.en.md) — Astronomical computer.[^s2]
 
 ## Sources
 

@@ -16,11 +16,15 @@ verified: "2026-12-28"
 
 AI-pixel-artportret op basis van gedocumenteerd beeld.
 
-Computerwetenschapper en medeoprichter van Stemettes, opgericht in 2013 voor jonge mensen in STEM.[^s1][^s2]
+Computerwetenschapper en medeoprichter van Stemettes, opgericht in 2013 voor jonge mensen in STEM.[^s1][^s2][^s3]
 
 ## Waarom dit belangrijk is
 
 Mentorschap en praktische evenementen helpen meisjes en non-binaire jongeren barrières in technologie te overwinnen.
+
+## Verbonden organisaties en collectieven
+
+- [Stemettes](stemettes.md) — Medeoprichter.[^s3]
 
 ## Beeldreferentie
 
@@ -30,3 +34,4 @@ Mentorschap en praktische evenementen helpen meisjes en non-binaire jongeren bar
 
 [^s1]: [Anne-Marie Imafidon — Professional or organizational source](https://www.gov.uk/government/people/anne-marie-imafidon).
 [^s2]: [Anne-Marie Imafidon — Additional documented source](https://www.ucl.ac.uk/ioe/news/2024/sep/ioe-honorary-doctorate-awarded-social-entrepreneur-and-computer-scientist).
+[^s3]: [Stemettes — Mission and founding](https://stemettes.org/about-stemettes/).
