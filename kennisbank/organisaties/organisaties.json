@@ -834,5 +834,729 @@
     "image_type": "ai-generated-editorial-illustration",
     "verified": "2026-12-28",
     "batch": 1
+  },
+  {
+    "id": "genderchangers-academy",
+    "name": "Genderchangers Academy",
+    "kind": "collective",
+    "region": "europe",
+    "year": 1999,
+    "period": "1999 origin",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "hardware",
+      "education"
+    ],
+    "website": "https://www.genderchangers.org/images/hardware_handleiding.pdf",
+    "sources": [
+      {
+        "label": "Genderchangers Academy — Hardware manual",
+        "url": "https://www.genderchangers.org/images/hardware_handleiding.pdf#page=1"
+      }
+    ],
+    "description": {
+      "nl": "Genderchangers Academy ontstond in 1999 in het ASCII-hacklab in Amsterdam om vrouwen zelf computerhardware en vrije software te leren gebruiken en begrijpen. De bewaarde handleiding documenteert een praktische benadering van leren.",
+      "en": "Genderchangers Academy emerged from Amsterdam’s ASCII hacklab in 1999 to help women learn and understand computer hardware and free software through hands-on practice. Its surviving manual documents a practical approach to learning."
+    },
+    "significance": {
+      "nl": "Het initiatief maakt hardwarekennis en reparatie zichtbaar als onderdelen van feministische technologische zelfstandigheid.",
+      "en": "It makes hardware knowledge and repair visible as elements of feminist technological autonomy."
+    },
+    "people": [],
+    "image": "beelden/genderchangers-academy.webp",
+    "image_alt": {
+      "nl": "Open PC-kast en gereedschap in Amsterdam",
+      "en": "Open PC case and tools in Amsterdam"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "eclectic-tech-carnival",
+    "name": "Eclectic Tech Carnival (/ETC)",
+    "kind": "collective",
+    "region": "global",
+    "year": 2002,
+    "period": "2002 → archive 2024",
+    "status": "historical",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "open-source",
+      "hardware",
+      "digital-rights",
+      "community"
+    ],
+    "website": "https://eclectictechcarnival.org/ETC/archive/",
+    "sources": [
+      {
+        "label": "/ETC — Event archive",
+        "url": "https://eclectictechcarnival.org/ETC/archive/"
+      },
+      {
+        "label": "/ETC — FAQ",
+        "url": "https://eclectictechcarnival.org/ETC/faq/"
+      }
+    ],
+    "description": {
+      "nl": "Het eerste Eclectic Tech Carnival vond in 2002 plaats in Pula. De reizende feministische bijeenkomsten verbinden vrije software, hardware, creatieve actie en technologie, met een plek voor queer en trans deelnemers. Het geraadpleegde archief documenteert evenementen tot 2024.",
+      "en": "The first Eclectic Tech Carnival took place in Pula in 2002. Its traveling feminist gatherings connect free software, hardware, creative activism and technology, making space for queer and trans participants. The reviewed archive documents events through 2024."
+    },
+    "significance": {
+      "nl": "Het reizende format verspreidt technische kennis buiten traditionele instellingen en conferenties.",
+      "en": "The traveling format spreads technical knowledge outside conventional institutions and conferences."
+    },
+    "people": [],
+    "image": "beelden/eclectic-tech-carnival.webp",
+    "image_alt": {
+      "nl": "Festival met verbonden computerwerkplekken",
+      "en": "Festival with connected computer workstations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "syster-server",
+    "name": "Syster Server",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2005,
+    "period": "2005 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "open-source",
+      "infrastructure",
+      "digital-rights"
+    ],
+    "website": "https://systerserver.net/",
+    "sources": [
+      {
+        "label": "Syster Server — Infrastructure and services",
+        "url": "https://systerserver.net/"
+      },
+      {
+        "label": "Mauro-Flude and Akama — A feminist server",
+        "url": "https://philpapers.org/archive/MAUAFS-2.pdf#page=5"
+      }
+    ],
+    "description": {
+      "nl": "Syster Server is een feministisch servercollectief, ontstaan in 2005, dat vrije-software-infrastructuur beheert en systeembeheervaardigheden deelt. Het biedt onder meer Nextcloud, GitLab, Mastodon en PeerTube.",
+      "en": "Syster Server is a feminist server collective established in 2005 that runs free-software infrastructure and shares systems administration skills. Its services include Nextcloud, GitLab, Mastodon and PeerTube."
+    },
+    "significance": {
+      "nl": "Een feministische server is een concreet voorbeeld van het zelf beheren van infrastructuur, in plaats van alleen gebruik te maken van grote platforms.",
+      "en": "A feminist server is a concrete example of owning and administering infrastructure rather than relying solely on large platforms."
+    },
+    "people": [],
+    "image": "beelden/syster-server.webp",
+    "image_alt": {
+      "nl": "Violetkleurige servers, planten en netwerkkabels",
+      "en": "Violet servers, plants and network cables"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "coding-rights",
+    "name": "Coding Rights",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": 2015,
+    "period": "2015 → documented",
+    "status": "historical",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "data",
+      "digital-rights",
+      "privacy"
+    ],
+    "website": "https://codingrights.org/",
+    "sources": [
+      {
+        "label": "Coding Rights — Annual report 2016",
+        "url": "https://codingrights.org/docs/Annual_Report_CodingRights_2016.pdf#page=3"
+      }
+    ],
+    "description": {
+      "nl": "Coding Rights ontstond in 2015 in Brazilië. Het onderzoekt machtsverschillen in digitale technologie, surveillance en data, met bijzondere aandacht voor gender en mondiale ongelijkheid.",
+      "en": "Coding Rights was established in Brazil in 2015. It examines power imbalances embedded in technology, surveillance and data, with particular attention to gender and global inequality."
+    },
+    "significance": {
+      "nl": "Dit werk maakt zichtbaar dat de technische inrichting van datastromen een maatschappelijke en politieke keuze is.",
+      "en": "Its work shows that the technical organization of data flows is a social and political choice."
+    },
+    "people": [],
+    "image": "beelden/coding-rights.webp",
+    "image_alt": {
+      "nl": "Vergrootglas over beveiligde datastroom",
+      "en": "Magnifying glass over a protected data flow"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "marialab",
+    "name": "MariaLab",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "hardware"
+    ],
+    "website": "https://marialab.org/en/",
+    "sources": [
+      {
+        "label": "MariaLab — Official site and history",
+        "url": "https://marialab.org/en/"
+      }
+    ],
+    "description": {
+      "nl": "MariaLab is een Braziliaanse feministische hackerspace die digitale veiligheid, digitale zorg en onderzoek naar technologiegerelateerd gendergeweld samenbrengt. De eigen tijdlijn begint in 2014.",
+      "en": "MariaLab is a Brazilian feminist hackerspace bringing together digital safety, care and research on technology-facilitated gender-based violence. Its own timeline begins in 2014."
+    },
+    "significance": {
+      "nl": "Het verbindt hackercultuur met concrete kennis over veiligheid en zorg.",
+      "en": "It connects hacker culture to practical knowledge about safety and care."
+    },
+    "people": [],
+    "image": "beelden/marialab.webp",
+    "image_alt": {
+      "nl": "Schild van schakelingen en zorgsymbolen",
+      "en": "Shield made of circuits and care symbols"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "feminist-approach-to-technology",
+    "name": "Feminist Approach to Technology (FAT)",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2007,
+    "period": "2007; registered 2008",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "hardware",
+      "education",
+      "digital-rights"
+    ],
+    "website": "https://fat.ngo/sites/default/files/resources/Annual%20Report%202009.pdf",
+    "sources": [
+      {
+        "label": "FAT — Annual Report 2009",
+        "url": "https://fat.ngo/sites/default/files/resources/Annual%20Report%202009.pdf#page=3"
+      }
+    ],
+    "description": {
+      "nl": "Feminist Approach to Technology begon in India in 2007 en werd in 2008 geregistreerd. De organisatie ondersteunt meisjes en vrouwen bij technisch leren, zelfstandig gebruik van apparatuur en het overwinnen van stereotypen over technologie.",
+      "en": "Feminist Approach to Technology began in India in 2007 and registered in 2008. It supports girls and women learning technical skills, using equipment independently and challenging gender stereotypes around technology."
+    },
+    "significance": {
+      "nl": "De benadering behandelt toegang tot techniek als een kwestie van sociale macht en zelfstandigheid.",
+      "en": "Its approach treats access to technology as a question of social power and autonomy."
+    },
+    "people": [],
+    "image": "beelden/feminist-approach-to-technology.webp",
+    "image_alt": {
+      "nl": "Werkplaats met laptop, gereedschapskist en bloeiende circuits",
+      "en": "Workspace with laptop, toolbox and flowering circuits"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "luchadoras",
+    "name": "Luchadoras",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": 2012,
+    "period": "2012 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "storytelling"
+    ],
+    "website": "https://luchadoras.mx/luchadoras/que-es-ser-luchadora/",
+    "sources": [
+      {
+        "label": "Luchadoras — Qué es ser luchadora",
+        "url": "https://luchadoras.mx/luchadoras/que-es-ser-luchadora/"
+      },
+      {
+        "label": "Luchadoras — Circuitos de la violencia",
+        "url": "https://luchadoras.mx/if/presentaciones-de-circuitos-de-la-violencia-cuerpos-y-desobediencias-digitales-transfeministas-en-latinoamerica/page/2/?et_blog="
+      }
+    ],
+    "description": {
+      "nl": "Luchadoras ontstond in 2012 in Mexico. De feministische collectieve praktijk verbindt digitale verhalen, kritische technologische geletterdheid en onderzoek naar online geweld.",
+      "en": "Luchadoras began in Mexico in 2012. Its feminist collective practice links digital storytelling, critical technology literacy and research into online violence."
+    },
+    "significance": {
+      "nl": "Het collectief laat zien hoe digitale media zowel machtsverschillen kunnen versterken als ruimte kunnen bieden voor tegenverhalen.",
+      "en": "It shows how digital media can reinforce power imbalances while also opening space for counter-narratives."
+    },
+    "people": [],
+    "image": "beelden/luchadoras.webp",
+    "image_alt": {
+      "nl": "Digitale tekstballonnen rondom een privacyschild",
+      "en": "Digital speech bubbles around a privacy shield"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "chayn",
+    "name": "Chayn",
+    "kind": "organization",
+    "region": "global",
+    "year": 2013,
+    "period": "2013; registered UK 2019",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "design"
+    ],
+    "website": "https://www.chayn.co/pt/about",
+    "sources": [
+      {
+        "label": "Chayn — About and founding history",
+        "url": "https://www.chayn.co/pt/about"
+      }
+    ],
+    "description": {
+      "nl": "Chayn begon in 2013 en werd in 2019 geregistreerd in het Verenigd Koninkrijk. Oprichter Hera Hussain bouwde vanuit haar ervaring een organisatie die open, meertalige en trauma-bewuste digitale bronnen ontwikkelt voor mensen die gendergerelateerd geweld hebben meegemaakt.",
+      "en": "Chayn began in 2013 and was registered in the UK in 2019. Founder Hera Hussain developed an organization creating open, multilingual, trauma-informed digital resources for survivors of gender-based violence."
+    },
+    "significance": {
+      "nl": "De organisatie toont hoe veiligheid en zorg onderdeel kunnen zijn van het ontwerp van digitale informatievoorziening.",
+      "en": "It shows how safety and care can be embedded in the design of digital information resources."
+    },
+    "people": [
+      {
+        "name": "Hera Hussain",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/chayn.webp",
+    "image_alt": {
+      "nl": "Open boek met beveiligde berichtsymbolen",
+      "en": "Open book with secure message symbols"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "take-back-the-tech",
+    "name": "Take Back the Tech!",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2006,
+    "period": "2006 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "education"
+    ],
+    "website": "https://www.takebackthetech.net/node/1",
+    "sources": [
+      {
+        "label": "Take Back the Tech — About",
+        "url": "https://www.takebackthetech.net/node/1"
+      }
+    ],
+    "description": {
+      "nl": "De campagne Take Back the Tech! werd in 2006 gestart door het Women’s Rights Programme van de Association for Progressive Communications. Lokale en mondiale acties ondersteunen kritisch technologiegebruik om digitaal geweld aan te pakken.",
+      "en": "Take Back the Tech! was launched in 2006 by the Association for Progressive Communications Women’s Rights Programme. Local and global actions support critical technology use to address digital violence."
+    },
+    "significance": {
+      "nl": "Het is een voorbeeld van langdurige, gedistribueerde digitale-rechteneducatie, niet een afzonderlijk geregistreerde NGO.",
+      "en": "It is an example of long-running, distributed digital-rights education, rather than a separate registered NGO."
+    },
+    "people": [],
+    "image": "beelden/take-back-the-tech.webp",
+    "image_alt": {
+      "nl": "Handapparaten verbonden met een wereldnetwerk",
+      "en": "Handheld devices connected to a global network"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "femhack",
+    "name": "FemHack",
+    "kind": "collective",
+    "region": "north-america",
+    "year": null,
+    "period": "2014 event; later 2023",
+    "status": "historical",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "open-source",
+      "privacy",
+      "hardware"
+    ],
+    "website": "https://femhack.noblogs.org/mission/",
+    "sources": [
+      {
+        "label": "FemHack — Mission",
+        "url": "https://femhack.noblogs.org/mission/"
+      },
+      {
+        "label": "Ada X — FemHackFest 2014",
+        "url": "https://www.ada-x.org/activities/femhackfest-2014/"
+      },
+      {
+        "label": "FemHack — Archive",
+        "url": "https://femhack.noblogs.org/"
+      }
+    ],
+    "description": {
+      "nl": "FemHack is een autonoom feministisch en queer hackercollectief in Montréal. Het combineert samen leren, privacy, open technologie en praktische workshops, waaronder FemCryptFest. Activiteiten zijn gedocumenteerd vanaf 2014, maar het precieze oprichtingsjaar is niet bevestigd.",
+      "en": "FemHack is an autonomous feminist and queer hacker collective in Montréal. It combines learning by doing, privacy, open technology and workshops including FemCryptFest. Activities are documented from 2014, but an exact founding date is not verified."
+    },
+    "significance": {
+      "nl": "De praktijk maakt technische privacykennis toegankelijk in een collectieve, niet-commerciële leeromgeving.",
+      "en": "The practice makes technical privacy knowledge accessible in a collective, noncommercial learning environment."
+    },
+    "people": [],
+    "image": "beelden/femhack.webp",
+    "image_alt": {
+      "nl": "Elektronica, toetsen en open hardware",
+      "en": "Electronics, keys and open hardware"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "trans-code",
+    "name": "Trans*Code",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2015,
+    "period": "2015 hackdays; 2023 archive",
+    "status": "historical",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "community",
+      "education"
+    ],
+    "website": "https://www.trans.tech/",
+    "sources": [
+      {
+        "label": "Trans*Code — Official site and event archive",
+        "url": "https://www.trans.tech/"
+      },
+      {
+        "label": "Python Software Foundation — 2015 board candidate statements",
+        "url": "https://wiki.python.org/moin/PythonSoftwareFoundation/BoardCandidates2015"
+      }
+    ],
+    "description": {
+      "nl": "Trans*Code organiseerde vanaf ten minste 2015 hackdays rond trans- en non-binaire technologische vraagstukken. Deelnemers ontwikkelen samen prototypes, delen vaardigheden en bouwen gemeenschap op. De site documenteert een evenement in 2023; de huidige planning is niet bevestigd.",
+      "en": "Trans*Code organized hackdays on trans and nonbinary technology issues from at least 2015. Participants collaboratively develop prototypes, share skills and build community. Its site documents a 2023 event; the current schedule is unverified."
+    },
+    "significance": {
+      "nl": "Dit project vormt een Europese aanvulling op de bredere geschiedenis van transgerichte hackathons.",
+      "en": "It adds a European example to the broader history of trans-centered hackathons."
+    },
+    "people": [],
+    "image": "beelden/trans-code.webp",
+    "image_alt": {
+      "nl": "Gedeelde laptop met blauw-roze-witte schakelingen",
+      "en": "Shared laptop with light-blue, pink and white circuits"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "code-to-inspire",
+    "name": "Code to Inspire",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2015,
+    "period": "2015 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "career"
+    ],
+    "website": "https://www.codetoinspire.org/ourstory",
+    "sources": [
+      {
+        "label": "Code to Inspire — Our story",
+        "url": "https://www.codetoinspire.org/ourstory"
+      }
+    ],
+    "description": {
+      "nl": "Fereshteh Forough richtte Code to Inspire in 2015 op als programmeerschool voor Afghaanse vrouwen. De organisatie biedt kosteloos technisch onderwijs om toegang tot digitale vaardigheden en werk te vergroten.",
+      "en": "Fereshteh Forough established Code to Inspire in 2015 as a coding school for Afghan women. It offers free technical education to expand access to digital skills and employment."
+    },
+    "significance": {
+      "nl": "De organisatie benadrukt hoe toegang tot internet en codeervaardigheden economische en onderwijskansen kan vergroten.",
+      "en": "It emphasizes how access to the internet and coding skills can expand economic and educational opportunities."
+    },
+    "people": [
+      {
+        "name": "Fereshteh Forough",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/code-to-inspire.webp",
+    "image_alt": {
+      "nl": "Laptop met code naast geometrisch tegelpatroon",
+      "en": "Laptop with code beside geometric tile pattern"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "rails-girls",
+    "name": "Rails Girls",
+    "kind": "collective",
+    "region": "global",
+    "year": 2010,
+    "period": "late 2010 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "coding",
+      "education"
+    ],
+    "website": "https://guides.railsgirls.com/guide",
+    "sources": [
+      {
+        "label": "Rails Girls — Guide and history",
+        "url": "https://guides.railsgirls.com/guide"
+      }
+    ],
+    "description": {
+      "nl": "Rails Girls groeide vanaf een workshop eind 2010 in Helsinki uit tot een internationaal netwerk van programmeerworkshops met open lesmateriaal voor webontwikkeling.",
+      "en": "Rails Girls grew from a workshop in Helsinki in late 2010 into an international network of coding workshops with open learning materials for web development."
+    },
+    "significance": {
+      "nl": "De open handleidingen vormen herbruikbare infrastructuur waarmee verschillende lokale gemeenschappen beginners kunnen verwelkomen.",
+      "en": "Its open guides provide reusable infrastructure for local communities to welcome beginners."
+    },
+    "people": [],
+    "image": "beelden/rails-girls.webp",
+    "image_alt": {
+      "nl": "Robijnrode edelsteen en webvensters",
+      "en": "Ruby-red gem and web windows"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "purplecode-collective",
+    "name": "PurpleCode Collective",
+    "kind": "collective",
+    "region": "asia",
+    "year": 2015,
+    "period": "2015; documented 2020",
+    "status": "historical",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "education"
+    ],
+    "website": "https://peretas.org/institusi/purplecode-collective-en/",
+    "sources": [
+      {
+        "label": "Peretas — PurpleCode Collective",
+        "url": "https://peretas.org/institusi/purplecode-collective-en/"
+      },
+      {
+        "label": "Universitas Airlangga — Representative on feminism and the internet",
+        "url": "https://unair.ac.id/purplecode-collective-emphasizes-importance-of-feminism-presence-on-internet/"
+      }
+    ],
+    "description": {
+      "nl": "PurpleCode Collective ontstond in 2015 in Jakarta. Het intersectionele feministische collectief onderzoekt gender, digitale rechten en technologie via leesgroepen, workshops, hacking en steun tegen online geweld.",
+      "en": "PurpleCode Collective was founded in Jakarta in 2015. The intersectional feminist collective examines gender, digital rights and technology through reading groups, workshops, hacking and support against online violence."
+    },
+    "significance": {
+      "nl": "Dit voegt een Indonesisch perspectief toe op feministische hackercultuur en digitale rechten.",
+      "en": "It adds an Indonesian perspective on feminist hacker culture and digital rights."
+    },
+    "people": [],
+    "image": "beelden/purplecode-collective.webp",
+    "image_alt": {
+      "nl": "Paarse boekenkast met schakelingen en schild",
+      "en": "Purple bookcase with circuitry and shield"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "vns-matrix",
+    "name": "VNS Matrix",
+    "kind": "collective",
+    "region": "oceania",
+    "year": 1991,
+    "period": "1991 historical",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-art",
+      "computing-history",
+      "digital-rights"
+    ],
+    "website": "https://vnsmatrix.net/the-artists",
+    "sources": [
+      {
+        "label": "VNS Matrix — The Artists",
+        "url": "https://vnsmatrix.net/the-artists"
+      }
+    ],
+    "description": {
+      "nl": "VNS Matrix ontstond in 1991 in Adelaide als cyberfeministisch mediakunstcollectief. Met een manifest en interactieve digitale werken bevroeg het collectief gender en machtsverhoudingen in cyberspace.",
+      "en": "VNS Matrix formed in Adelaide in 1991 as a cyberfeminist media-art collective. Through a manifesto and interactive digital works it interrogated gender and power in cyberspace."
+    },
+    "significance": {
+      "nl": "Het helpt de kunstgeschiedenis van computing verbinden met feministische kritiek op digitale cultuur.",
+      "en": "It connects the art history of computing with feminist critiques of digital culture."
+    },
+    "people": [],
+    "image": "beelden/vns-matrix.webp",
+    "image_alt": {
+      "nl": "CRT-computer met cybernetische ranken, geen reproductie van origineel werk",
+      "en": "CRT with cybernetic vines, not a reproduction of original work"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
+  },
+  {
+    "id": "queer-african-network",
+    "name": "Queer African Network",
+    "kind": "collective",
+    "region": "africa",
+    "year": 2020,
+    "period": "2020 self-reported",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "community",
+      "digital-rights",
+      "education"
+    ],
+    "website": "https://www.queerafricannetwork.org/",
+    "sources": [
+      {
+        "label": "Queer African Network — Official site",
+        "url": "https://www.queerafricannetwork.org/"
+      },
+      {
+        "label": "Queer African Network — Public organization profile",
+        "url": "https://ke.linkedin.com/company/queer-african-network"
+      }
+    ],
+    "description": {
+      "nl": "Queer African Network ontwikkelt digitale hulpmiddelen, gemeenschapsruimtes en netwerken voor queer Afrikanen, met kansen voor samenwerking, creatieve projecten en leren. Het publieke organisatieprofiel noemt 2020 als oprichtingsjaar.",
+      "en": "Queer African Network develops digital tools, community spaces and networks for queer Africans, supporting collaboration, creative work and learning. Its public organizational profile lists 2020 as the founding year."
+    },
+    "significance": {
+      "nl": "Dit laat zien hoe queer gemeenschappen digitale infrastructuur gebruiken om relaties en kennisuitwisseling te ondersteunen.",
+      "en": "It shows how queer communities use digital infrastructure to support relationships and knowledge exchange."
+    },
+    "people": [],
+    "image": "beelden/queer-african-network.webp",
+    "image_alt": {
+      "nl": "Verbonden kaart van Afrika met abstracte gemeenschapsknooppunten",
+      "en": "Connected map of Africa with abstract community nodes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 2
   }
 ]
