@@ -24,7 +24,7 @@ The online learning archive documents a significant technical learning community
 
 ## People and verified roles
 
-- Kate Kirwin — Founder.[^s1]
+- [Kate Kirwin](kate-kirwin.en.md) — Founder.[^s1]
 
 ## Sources
 

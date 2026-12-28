@@ -24,7 +24,7 @@ It preserves the history of online community before commercial social media.
 
 ## People and verified roles
 
-- Avery Dame-Griff — Founder and primary curator.[^s1]
+- [Avery Dame-Griff](avery-dame-griff.en.md) — Founder and primary curator.[^s1]
 
 ## Sources
 

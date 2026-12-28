@@ -24,7 +24,9 @@ Maakt technische creativiteit al op jonge leeftijd mogelijk en bevordert deelnam
 
 ## Personen en geverifieerde rollen
 
-- Sarah Moran — Medeoprichter.[^s2]
+- [Sarah Moran](sarah-moran.md) — Medeoprichter.[^s2]
+- [Tammy Butow](tammy-butow.md) — Medeoprichter.[^s1]
+- [April Staines](april-staines.md) — Medeoprichter.[^s1]
 
 ## Bronnen
 

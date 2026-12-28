@@ -24,7 +24,7 @@ Ondersteunt deelname en doorgroei in de technologiesector via vrijwillige gemeen
 
 ## Personen en geverifieerde rollen
 
-- Annie Chang — Oprichter.[^s1]
+- [Annie Chang](annie-chang.md) — Oprichter.[^s1]
 
 ## Bronnen
 

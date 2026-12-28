@@ -10545,7 +10545,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "karen-wickre"
       }
     ],
     "image": "beelden/digital-queers.webp",
@@ -10605,7 +10606,8 @@
           "nl": "Oprichter en hoofdcurator",
           "en": "Founder and primary curator"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "avery-dame-griff"
       }
     ],
     "image": "beelden/queer-digital-history-project.webp",
@@ -10877,7 +10879,8 @@
           "nl": "Oprichter en directeur",
           "en": "Founder and director"
         },
-        "source": 3
+        "source": 3,
+        "record_id": "kj-rawson"
       }
     ],
     "image": "beelden/digital-transgender-archive.webp",
@@ -10915,6 +10918,10 @@
       {
         "label": "IHLIA — Development history",
         "url": "https://ihlia.nl/en/collection/homosaurus/"
+      },
+      {
+        "label": "K.J. Rawson — Documented role",
+        "url": "https://www.gcws.mit.edu/faculty-database-profiles/kj-rawson"
       }
     ],
     "description": {
@@ -10925,7 +10932,18 @@
       "nl": "Het biedt bibliotheken en musea technisch gestructureerde termen waarmee LHBTQ+-bronnen vindbaarder worden.",
       "en": "It gives libraries and museums technically structured terms for making LGBTQ+ resources more discoverable."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "K.J. Rawson",
+        "id": null,
+        "record_id": "kj-rawson",
+        "role": {
+          "nl": "Medevoorzitter redactieraad",
+          "en": "Editorial board co-chair"
+        },
+        "source": 3
+      }
+    ],
     "image": "beelden/homosaurus.webp",
     "image_alt": {
       "nl": "Semantische kennisgraaf met verbonden trefwoorden en catalogus",
@@ -11141,7 +11159,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "rosie-stephenson-goodknight"
       },
       {
         "name": "Roger Bamkin",
@@ -11205,7 +11224,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "anne-balsamo"
       },
       {
         "name": "Alexandra Juhasz",
@@ -11214,7 +11234,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "alexandra-juhasz"
       }
     ],
     "image": "beelden/femtechnet.webp",
@@ -11466,7 +11487,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "mariel-reyes-milk"
       },
       {
         "name": "Carla De Bona",
@@ -11475,7 +11497,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "carla-de-bona"
       },
       {
         "name": "Fernanda Faria",
@@ -11484,7 +11507,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "fernanda-faria"
       }
     ],
     "image": "beelden/reprograma.webp",
@@ -11767,7 +11791,28 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "sarah-moran"
+      },
+      {
+        "name": "Tammy Butow",
+        "id": null,
+        "record_id": "tammy-butow",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "April Staines",
+        "id": null,
+        "record_id": "april-staines",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
       }
     ],
     "image": "beelden/girl-geek-academy.webp",
@@ -11823,7 +11868,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "kate-kirwin"
       }
     ],
     "image": "beelden/she-codes-australia.webp",
@@ -12011,7 +12057,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "annie-chang"
       }
     ],
     "image": "beelden/women-in-technology-japan.webp",
@@ -13023,5 +13070,2707 @@
     "batch": 15,
     "image_reference": "https://commons.wikimedia.org/wiki/File:Portrait_of_Annie_Jump_Cannon,_ca._1895-1897._(27219643971).jpg",
     "image_credit": "Schlesinger Library on the History of Women in America, Harvard University, ca. 1895–1897; no known copyright restrictions per Commons. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "algorithmic-justice-league",
+    "name": "Algorithmic Justice League (AJL)",
+    "kind": "organization",
+    "region": "north-america",
+    "year": null,
+    "period": "Research and advocacy documented from 2010s",
+    "status": "active",
+    "groups": [
+      "women",
+      "racial-equity"
+    ],
+    "topics": [
+      "ai",
+      "data",
+      "digital-rights"
+    ],
+    "website": "https://www.ajl.org/about",
+    "sources": [
+      {
+        "label": "AJL — Mission and founder",
+        "url": "https://www.ajl.org/about"
+      },
+      {
+        "label": "MIT Media Lab — Joy Buolamwini",
+        "url": "https://www.media.mit.edu/people/joyab/overview/"
+      }
+    ],
+    "description": {
+      "nl": "Verbindt kunst, onderzoek, onderwijs en belangenbehartiging om schadelijke vormen van kunstmatige intelligentie zichtbaar te maken, waaronder ongelijke prestaties van gezichtsherkenning.",
+      "en": "Combines art, research, education and advocacy to expose harmful uses of AI, including unequal performance in facial recognition."
+    },
+    "significance": {
+      "nl": "Verbindt technische audits met publieke verantwoording en de ervaringen van getroffen gemeenschappen.",
+      "en": "Connects technical auditing with public accountability and the experiences of affected communities."
+    },
+    "people": [
+      {
+        "name": "Joy Buolamwini",
+        "id": "joy-buolamwini",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/algorithmic-justice-league.webp",
+    "image_alt": {
+      "nl": "Evaluatierooster met schematische gezichten en datagrafiek",
+      "en": "Evaluation grid of schematic faces and data graph"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "dair",
+    "name": "Distributed AI Research Institute (DAIR)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2021,
+    "period": "2021 →",
+    "status": "active",
+    "groups": [
+      "racial-equity"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "digital-rights"
+    ],
+    "website": "https://www.dair-institute.org/",
+    "sources": [
+      {
+        "label": "Stanford — Founder on independent research",
+        "url": "https://shc.stanford.edu/stanford-humanities-center/events/disrupting-big-tech-independent-community-rooted-ai-research"
+      },
+      {
+        "label": "Penn State — Launch in December 2021",
+        "url": "https://ist.psu.edu/events/the-quest-for-ethical-artificial-intelligence-timnit-gebru-distributed-artificial-intelligence-research-institute"
+      },
+      {
+        "label": "Code for Science & Society — DAIR sponsored project",
+        "url": "https://www.codeforsociety.org/fsp/news/the-distributed-ai-research-institute-joins-cs-s"
+      }
+    ],
+    "description": {
+      "nl": "Het instituut werd in december 2021 door Timnit Gebru opgericht voor onafhankelijk AI-onderzoek dat vragen en ervaringen vanuit gemeenschappen centraal stelt.",
+      "en": "Timnit Gebru launched the institute in December 2021 for independent AI research shaped by community questions and lived experience."
+    },
+    "significance": {
+      "nl": "Biedt een alternatief voor onderzoek dat uitsluitend door technologiebedrijven wordt gefinancierd en gestuurd.",
+      "en": "Offers an alternative to research driven solely by technology companies."
+    },
+    "people": [
+      {
+        "name": "Timnit Gebru",
+        "id": "timnit-gebru",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/dair.webp",
+    "image_alt": {
+      "nl": "Gedecentraliseerd onderzoeksnetwerk met servers en wereldbol",
+      "en": "Decentralized research network with servers and globe"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "data-for-black-lives",
+    "name": "Data for Black Lives (D4BL)",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 2017,
+    "period": "2017 →",
+    "status": "active",
+    "groups": [
+      "racial-equity"
+    ],
+    "topics": [
+      "data",
+      "ai",
+      "digital-rights"
+    ],
+    "website": "https://d4bl.org/about",
+    "sources": [
+      {
+        "label": "D4BL — Mission",
+        "url": "https://d4bl.org/about"
+      },
+      {
+        "label": "Brown University — Founder",
+        "url": "https://dsi.brown.edu/people/yeshimabeit-milner-12"
+      }
+    ],
+    "description": {
+      "nl": "Netwerk van onderzoekers, organisatoren en activisten dat sinds 2017 datawetenschap inzet tegen raciale ongelijkheid en discriminerende algoritmen.",
+      "en": "Network of scientists, organizers and activists using data science to challenge racial inequality and discriminatory algorithms since 2017."
+    },
+    "significance": {
+      "nl": "Maakt data-analyse beschikbaar voor grassroots organisaties en bevordert publieke controle op algoritmische besluitvorming.",
+      "en": "Makes data analysis accessible to grassroots organizations and supports public scrutiny of algorithmic decisions."
+    },
+    "people": [
+      {
+        "name": "Yeshimabeit Milner",
+        "id": "yeshimabeit-milner",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/data-for-black-lives.webp",
+    "image_alt": {
+      "nl": "Burgerdatadashboard met grafieken en gemeenschappelijke werkplek",
+      "en": "Civic data dashboard with charts and collaborative workstation"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "feminist-ai-research-network",
+    "name": "Feminist AI Research Network (f<a+i>r)",
+    "kind": "collective",
+    "region": "global",
+    "year": 2020,
+    "period": "2020; research program 2021–2024 and continuing network",
+    "status": "documented",
+    "groups": [
+      "women",
+      "racial-equity"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "feminist-tech"
+    ],
+    "website": "https://aplusalliance.org/feminist-ai-research-network-2/",
+    "sources": [
+      {
+        "label": "A+ Alliance — Network",
+        "url": "https://aplusalliance.org/feminist-ai-research-network-2/"
+      },
+      {
+        "label": "A+ Alliance — 2021–2024 executive summary",
+        "url": "https://aplusalliance.org/incubatingfeministai2024/"
+      }
+    ],
+    "description": {
+      "nl": "Een door A+ Alliance gestart onderzoeksnetwerk waarin vooral onderzoekers uit het mondiale Zuiden feministische AI-modellen onderzoeken, bouwen en testen.",
+      "en": "A research network launched by A+ Alliance in which researchers, particularly from the Global South, study, build and test feminist AI models."
+    },
+    "significance": {
+      "nl": "Verplaatst de discussie over bias van abstracte principes naar concrete onderzoeksprototypes en gemeenschapsgerichte evaluatie.",
+      "en": "Moves the debate about bias from abstract principles towards research prototypes and community-centered evaluation."
+    },
+    "people": [],
+    "image": "beelden/feminist-ai-research-network.webp",
+    "image_alt": {
+      "nl": "Wereldwijd verbonden modelprototypes en dataknopen",
+      "en": "Worldwide connected model prototypes and data nodes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "feminist-search-tools",
+    "name": "Feminist Search Tools",
+    "kind": "initiative",
+    "region": "europe",
+    "year": null,
+    "period": "Prototype and API workshop documented in 2010s",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary",
+      "racial-equity"
+    ],
+    "topics": [
+      "data",
+      "archives",
+      "feminist-tech"
+    ],
+    "website": "https://feministsearchtools.nl/about/",
+    "sources": [
+      {
+        "label": "Feminist Search Tools — About and collaborators",
+        "url": "https://feministsearchtools.nl/about/"
+      },
+      {
+        "label": "Hackers & Designers — Feminist Search Engine",
+        "url": "https://hackersanddesigners.nl/feminist-search-engine"
+      }
+    ],
+    "description": {
+      "nl": "Read-in en Hackers & Designers ontwikkelden digitale zoekinterfaces om de rol van metadata, zoekopdrachten en algoritmen in de zichtbaarheid van auteurs te onderzoeken.",
+      "en": "Read-in and Hackers & Designers developed digital search interfaces to examine how metadata, queries and algorithms affect author visibility."
+    },
+    "significance": {
+      "nl": "Het Nederlandse project laat zien hoe bibliotheektechnologie en collectiebeschrijvingen bestaande ongelijkheden kunnen versterken of bevragen.",
+      "en": "The Dutch project shows how library technology and collection descriptions can reproduce or interrogate existing inequalities."
+    },
+    "people": [],
+    "image": "beelden/feminist-search-tools.webp",
+    "image_alt": {
+      "nl": "Zoekinterface en gekoppelde bibliotheekmetadata",
+      "en": "Search interface with connected library metadata"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "feminist-data-set",
+    "name": "Feminist Data Set",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2017,
+    "period": "2017 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "data",
+      "ai",
+      "digital-art"
+    ],
+    "website": "https://carolinesinders.com/feminist-data-set/",
+    "sources": [
+      {
+        "label": "Caroline Sinders — Project documentation",
+        "url": "https://carolinesinders.com/feminist-data-set/"
+      },
+      {
+        "label": "Ars Electronica — Exhibition",
+        "url": "https://ars.electronica.art/outofthebox/en/feminist-data/"
+      }
+    ],
+    "description": {
+      "nl": "Het kunst- en onderzoeksproject van Caroline Sinders bevraagt vanaf 2017 elke stap van machine learning, van gegevensverzameling en annotatie tot modelkeuze en interface.",
+      "en": "Caroline Sinders’ art and research project has examined each step of machine learning, from collection and labeling to model selection and interface design, since 2017."
+    },
+    "significance": {
+      "nl": "Laat zien dat datasets geen neutrale grondstof zijn, maar het resultaat van keuzes, arbeid en maatschappelijke context.",
+      "en": "Shows that datasets are not neutral raw materials but the result of choices, labor and social context."
+    },
+    "people": [
+      {
+        "name": "Caroline Sinders",
+        "id": null,
+        "role": {
+          "nl": "Maker",
+          "en": "Creator"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/feminist-data-set.webp",
+    "image_alt": {
+      "nl": "Trainingskaarten, datalabels en modelinterface",
+      "en": "Training cards, labeling and model interface"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "feminist-internet",
+    "name": "Feminist Internet",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2017,
+    "period": "2017 → documented project work",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "ai",
+      "design",
+      "digital-rights"
+    ],
+    "website": "https://www.humanities.org.uk/infrastructures/4964",
+    "sources": [
+      {
+        "label": "Mapping the Humanities — Collective history",
+        "url": "https://www.humanities.org.uk/infrastructures/4964"
+      },
+      {
+        "label": "University of the Arts London — Maru chatbot",
+        "url": "https://www.arts.ac.uk/students/stories/maru-the-internet-chatbot-helping-to-fight-online-harassment"
+      }
+    ],
+    "description": {
+      "nl": "Het collectief ontstond in 2017 bij de University of the Arts London en experimenteerde met feministische digitale ontwerpen, waaronder de chatbot Maru als informatiehulpmiddel rond online intimidatie.",
+      "en": "The collective began in 2017 at the University of the Arts London and experimented with feminist digital design, including Maru, a chatbot providing information about online harassment."
+    },
+    "significance": {
+      "nl": "Verbindt feministische mens-computerinteractie met participatief ontwerp van concrete digitale hulpmiddelen.",
+      "en": "Connects feminist human-computer interaction with participatory design of concrete digital tools."
+    },
+    "people": [],
+    "image": "beelden/feminist-internet.webp",
+    "image_alt": {
+      "nl": "Chatinterface met telefoon, dialoogvensters en schild",
+      "en": "Chat interface with phone, dialogue bubbles and shield"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "ai-now-institute",
+    "name": "AI Now Institute",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 2017,
+    "period": "2016 symposium; institute 2017 →",
+    "status": "active",
+    "groups": [],
+    "topics": [
+      "ai",
+      "research",
+      "digital-rights"
+    ],
+    "website": "https://ainowinstitute.org/about",
+    "sources": [
+      {
+        "label": "AI Now — About",
+        "url": "https://ainowinstitute.org/about"
+      },
+      {
+        "label": "AI Now — 2017 report and co-founders",
+        "url": "https://ainowinstitute.org/news/ai-now-2017-report"
+      }
+    ],
+    "description": {
+      "nl": "Kate Crawford en Meredith Whittaker richtten in 2017 het instituut op, voortbouwend op een symposium uit 2016. Het onderzoekt de maatschappelijke gevolgen van AI en de machtsstructuren van de AI-industrie.",
+      "en": "Kate Crawford and Meredith Whittaker founded the institute in 2017, building on a 2016 symposium. It investigates the social consequences of AI and the power structures of its industry."
+    },
+    "significance": {
+      "nl": "Verbindt de technische werking van AI-systemen met arbeidsverhoudingen, beleid en publieke controle.",
+      "en": "Links the technical operation of AI systems to labor relations, policy and public accountability."
+    },
+    "people": [
+      {
+        "name": "Kate Crawford",
+        "id": "kate-crawford",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      },
+      {
+        "name": "Meredith Whittaker",
+        "id": "meredith-whittaker",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/ai-now-institute.webp",
+    "image_alt": {
+      "nl": "Neuraal netwerk naast beleidsdocument en vergrootglas",
+      "en": "Neural network beside policy document and magnifier"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "women-in-ai-ethics",
+    "name": "Women in AI Ethics (WAIE)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2018,
+    "period": "2018 →; WAIE+ launched 2025",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "community"
+    ],
+    "website": "https://womeninaiethics.org/",
+    "sources": [
+      {
+        "label": "WAIE — Mission and history",
+        "url": "https://womeninaiethics.org/"
+      },
+      {
+        "label": "WAIE — Founder",
+        "url": "https://womeninaiethics.org/about-us/"
+      }
+    ],
+    "description": {
+      "nl": "Mia Shah-Dand begon in 2018 met een lijst van ondervertegenwoordigde AI-ethiekspecialisten. Het initiatief groeide uit tot een netwerk met een jaarlijkse lijst, onderwijsactiviteiten en bronnen voor verantwoord AI-gebruik.",
+      "en": "Mia Shah-Dand began in 2018 with a list of underrepresented AI ethics specialists. The initiative grew into a network with an annual list, educational events and responsible AI resources."
+    },
+    "significance": {
+      "nl": "Maakt expertise zichtbaar die in AI-onderzoek en beleid vaak over het hoofd wordt gezien.",
+      "en": "Makes expertise that is often overlooked in AI research and policy visible."
+    },
+    "people": [
+      {
+        "name": "Mia Shah-Dand",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/women-in-ai-ethics.webp",
+    "image_alt": {
+      "nl": "Expertisedirectory en checklist voor AI-evaluatie",
+      "en": "Expert directory and AI evaluation checklist"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "women-ai-robotics",
+    "name": "Women in AI & Robotics Germany e.V.",
+    "kind": "organization",
+    "region": "europe",
+    "year": 2021,
+    "period": "2021 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "ai",
+      "robotics",
+      "mentoring"
+    ],
+    "website": "https://www.womeninairobotics.de/",
+    "sources": [
+      {
+        "label": "Women in AI & Robotics — Programs",
+        "url": "https://www.womeninairobotics.de/"
+      },
+      {
+        "label": "Women in AI & Robotics — News and history",
+        "url": "https://www.womeninairobotics.de/news"
+      }
+    ],
+    "description": {
+      "nl": "De Duitse non-profit, opgericht in 2021, verzorgt mentorschap, hackathons en onderwijs rondom AI, machine learning en robotica.",
+      "en": "The German nonprofit, founded in 2021, provides mentoring, hackathons and education in AI, machine learning and robotics."
+    },
+    "significance": {
+      "nl": "Ondersteunt deelname van vrouwen aan de ontwikkeling van technische en verantwoord ontworpen robotica- en AI-systemen.",
+      "en": "Supports women’s participation in the development of technically and responsibly designed robotics and AI systems."
+    },
+    "people": [],
+    "image": "beelden/women-ai-robotics.webp",
+    "image_alt": {
+      "nl": "Computerbestuurde robotarm en schakelingen",
+      "en": "Computer-controlled robotic arm and circuitry"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "women-techmakers",
+    "name": "Women Techmakers (Google)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2012,
+    "period": "2012 series; 2013 global event network; later program documented",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "software",
+      "career"
+    ],
+    "website": "https://developers.google.com/profile/help/communities-programs",
+    "sources": [
+      {
+        "label": "Google — Women Techmakers series in 2012",
+        "url": "https://blog.google/company-news/inside-google/doodles/honouring-computings-1843-visionary/"
+      },
+      {
+        "label": "Google — Program origins and Asia Pacific activities",
+        "url": "https://blog.google/company-news/outreach-and-initiatives/diversity/women-techmakers-encouraging-women-to/"
+      },
+      {
+        "label": "Google Developers — Program information",
+        "url": "https://developers.google.com/profile/help/communities-programs"
+      },
+      {
+        "label": "Women Techmakers Taiwan — Local community",
+        "url": "https://wtm-taiwan.web.app/"
+      }
+    ],
+    "description": {
+      "nl": "Google ontwikkelde vanaf 2012 een reeks over vrouwen in technologie, gevolgd door internationale bijeenkomsten, technische workshops en een ontwikkelaarsgemeenschap.",
+      "en": "Google developed a series about women in technology from 2012, followed by international events, technical workshops and a developer community."
+    },
+    "significance": {
+      "nl": "Documenteert hoe grote platforms ook infrastructuur voor professionele technische netwerken aanbieden; toekomstige programmavorm is niet vastgesteld.",
+      "en": "Documents how large platforms provide infrastructure for professional technical networks; future program form is not established."
+    },
+    "people": [],
+    "image": "beelden/women-techmakers.webp",
+    "image_alt": {
+      "nl": "Codewerkplaats met laptop en appinterfaces",
+      "en": "Coding workshop with laptop and app interfaces"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16,
+    "related": [
+      {
+        "id": "women-techmakers-taiwan",
+        "name": "Women Techmakers Taiwan",
+        "role": {
+          "nl": "Lokaal netwerk in Taiwan",
+          "en": "Local network in Taiwan"
+        },
+        "source": 4
+      }
+    ]
+  },
+  {
+    "id": "women-in-tech-finland",
+    "name": "Women in Tech Finland",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2012,
+    "period": "2012 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "career",
+      "community"
+    ],
+    "website": "https://womenintech.fi/",
+    "sources": [
+      {
+        "label": "Women in Tech Finland — Community",
+        "url": "https://womenintech.fi/"
+      },
+      {
+        "label": "Women in Tech Sweden — Partner founding year",
+        "url": "https://womenintech.se/partners/women-in-tech-finland/"
+      }
+    ],
+    "description": {
+      "nl": "Het Finse netwerk bevordert deelname en doorgroei in technologie door kennisdeling, professionele bijeenkomsten en samenwerking met werkgevers.",
+      "en": "The Finnish network promotes participation and progression in technology through knowledge sharing, professional gatherings and collaboration with employers."
+    },
+    "significance": {
+      "nl": "Verbindt individuen en organisaties om toegang tot de technologiearbeidsmarkt structureel te verbeteren.",
+      "en": "Connects individuals and organizations to structurally improve access to the technology labor market."
+    },
+    "people": [],
+    "image": "beelden/women-in-tech-finland.webp",
+    "image_alt": {
+      "nl": "Noords landschap met verbonden werkstations",
+      "en": "Nordic landscape with linked workstations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "women-in-tech-sweden",
+    "name": "Women in Tech Sweden",
+    "kind": "organization",
+    "region": "europe",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "community",
+      "career"
+    ],
+    "website": "https://womenintech.se/",
+    "sources": [
+      {
+        "label": "Women in Tech Sweden — 2026 press release with history",
+        "url": "https://womenintech.se/news/press-release-theme-partners-witswe2026/"
+      }
+    ],
+    "description": {
+      "nl": "Begon op Internationale Vrouwendag in 2014 als evenement en groeide uit tot een Zweedse non-profit die technische bijeenkomsten en kennisuitwisseling organiseert.",
+      "en": "Began as an International Women’s Day event in 2014 and developed into a Swedish nonprofit organizing technology events and knowledge sharing."
+    },
+    "significance": {
+      "nl": "Versterkt professionele zichtbaarheid en toegang tot netwerken in de Zweedse technologiesector.",
+      "en": "Strengthens professional visibility and access to networks in the Swedish technology sector."
+    },
+    "people": [],
+    "image": "beelden/women-in-tech-sweden.webp",
+    "image_alt": {
+      "nl": "Technologieconferentie met digitale displays",
+      "en": "Technology conference with digital displays"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "techwomen-exchange",
+    "name": "TechWomen",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2011,
+    "period": "2011 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "mentoring",
+      "software",
+      "education"
+    ],
+    "website": "https://connect.techwomen.org/",
+    "sources": [
+      {
+        "label": "TechWomen — Program and mentorship",
+        "url": "https://connect.techwomen.org/"
+      },
+      {
+        "label": "US State Department — Exchange pilot",
+        "url": "https://2009-2017.state.gov/pa/scp/fs/2010/140945.htm"
+      }
+    ],
+    "description": {
+      "nl": "Internationaal uitwisselingsprogramma voor vrouwen in STEM uit Afrika, Azië en het Midden-Oosten, met projectgericht mentorschap in de Verenigde Staten.",
+      "en": "International exchange program for women in STEM from Africa, Asia and the Middle East, with project-based mentorship in the United States."
+    },
+    "significance": {
+      "nl": "Verbindt professionele vaardigheden en grensoverschrijdende netwerken voor technisch werk.",
+      "en": "Connects professional skills and cross-border networks for technical work."
+    },
+    "people": [],
+    "image": "beelden/techwomen-exchange.webp",
+    "image_alt": {
+      "nl": "Wereldbol met samenwerkende programmeerwerkplekken",
+      "en": "Globe with collaborative coding workstations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "techgirls-exchange",
+    "name": "TechGirls",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2012,
+    "period": "2012 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "robotics",
+      "education"
+    ],
+    "website": "https://techgirlsglobal.org/overview/",
+    "sources": [
+      {
+        "label": "TechGirls — Program overview",
+        "url": "https://techgirlsglobal.org/overview/"
+      },
+      {
+        "label": "US State Department — Early program history",
+        "url": "https://2009-2017.state.gov/r/pa/prs/ps/2013/06/210946.htm"
+      }
+    ],
+    "description": {
+      "nl": "Het uitwisselingsprogramma biedt tienermeisjes uit verschillende landen technische onderwijsactiviteiten, praktische projecten en mentorschap.",
+      "en": "The exchange program provides teenage girls from multiple countries with technical education, practical projects and mentoring."
+    },
+    "significance": {
+      "nl": "Verlaagt drempels naar vervolgonderwijs en werk in informatica en andere STEM-vakken.",
+      "en": "Reduces barriers to further education and work in computing and other STEM fields."
+    },
+    "people": [],
+    "image": "beelden/techgirls-exchange.webp",
+    "image_alt": {
+      "nl": "Robotica- en programmeerkamp van achteren gezien",
+      "en": "Robotics and coding camp viewed from behind"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "queer-zine-archive-project",
+    "name": "Queer Zine Archive Project (QZAP)",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 2003,
+    "period": "2003 →",
+    "status": "active",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "digital-rights"
+    ],
+    "website": "https://archive.qzap.org/index.php/About/Index",
+    "sources": [
+      {
+        "label": "QZAP — Mission and archive",
+        "url": "https://archive.qzap.org/index.php/About/Index"
+      },
+      {
+        "label": "QZAP — Digital preservation and technical stack",
+        "url": "https://gittings.qzap.org/about-qzap/devops-volunteer-wanted/"
+      },
+      {
+        "label": "USC Libraries — Founders",
+        "url": "https://one.usc.edu/program/queer-zines-doin-it-print"
+      }
+    ],
+    "description": {
+      "nl": "Sinds 2003 digitaliseert het vrijwillige collectief queer zines en bouwt het doorzoekbare beschrijvingen op. Het technische werk omvat databases, zoekfunctionaliteit en het tonen van gescande documenten.",
+      "en": "Since 2003 the volunteer collective has digitized queer zines and built searchable descriptions. Technical work includes databases, search functionality and displaying scanned documents."
+    },
+    "significance": {
+      "nl": "Laat zien hoe gemeenschappen eigen cultuur digitaal toegankelijk kunnen maken en behouden.",
+      "en": "Shows how communities can preserve and make their own culture accessible digitally."
+    },
+    "people": [
+      {
+        "name": "Milo Miller",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      },
+      {
+        "name": "Chris Wilde",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/queer-zine-archive-project.webp",
+    "image_alt": {
+      "nl": "Scanner, digitale zinebrowser en archiefkaarten",
+      "en": "Scanner, digital zine browser and archive cards"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 16
+  },
+  {
+    "id": "ada-developers-academy",
+    "name": "Ada Developers Academy",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 2013,
+    "period": "2013 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "software",
+      "mentoring"
+    ],
+    "website": "https://adadevelopersacademy.org/history/",
+    "sources": [
+      {
+        "label": "Ada Developers Academy — History",
+        "url": "https://adadevelopersacademy.org/history/"
+      },
+      {
+        "label": "Ada Developers Academy — 2013 launch",
+        "url": "https://adadevelopersacademy.org/2013/12/05/ada-developers-academy-launched/"
+      }
+    ],
+    "description": {
+      "nl": "Begon in 2013 in Seattle met kosteloos intensief softwareonderwijs en een stageprogramma.",
+      "en": "Began in Seattle in 2013 with tuition-free intensive software education and an internship program."
+    },
+    "significance": {
+      "nl": "Verlaagt financiële en professionele drempels voor ondervertegenwoordigde softwareontwikkelaars.",
+      "en": "Reduces economic and professional barriers for underrepresented software developers."
+    },
+    "people": [
+      {
+        "name": "Elise Worthy",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Scott Case",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/ada-developers-academy.webp",
+    "image_alt": {
+      "nl": "Codeklas en route naar stage",
+      "en": "Coding classroom and internship pathway"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "rewriting-the-code",
+    "name": "Rewriting the Code",
+    "kind": "organization",
+    "region": "global",
+    "year": 2017,
+    "period": "2017 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "coding",
+      "mentoring"
+    ],
+    "website": "https://rewritingthecode.org/about-us/",
+    "sources": [
+      {
+        "label": "Rewriting the Code — About",
+        "url": "https://rewritingthecode.org/about-us/"
+      },
+      {
+        "label": "Rewriting the Code — Press",
+        "url": "https://rewritingthecode.org/media-press/"
+      }
+    ],
+    "description": {
+      "nl": "Opgericht in 2017 voor vrouwen in technologie, met een netwerk, technisch onderwijs en ondersteuning bij loopbanen.",
+      "en": "Founded in 2017 for women in technology, combining networking, technical education and career support."
+    },
+    "significance": {
+      "nl": "Verbindt studenten en jonge professionals met technische vaardigheden, mentoren en werkervaring.",
+      "en": "Connects students and early-career professionals with technical skills, mentors and work experience."
+    },
+    "people": [
+      {
+        "name": "Sue Harnett",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/rewriting-the-code.webp",
+    "image_alt": {
+      "nl": "Code op laptop en groepsnetwerk",
+      "en": "Code on laptop and peer networks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "women-in-tech-global",
+    "name": "Women in Tech Global",
+    "kind": "organization",
+    "region": "global",
+    "year": 2018,
+    "period": "2018 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "community",
+      "digital-literacy"
+    ],
+    "website": "https://women-in-tech.org/who-are-we/",
+    "sources": [
+      {
+        "label": "Women in Tech Global — About",
+        "url": "https://women-in-tech.org/who-are-we/"
+      },
+      {
+        "label": "Women in Tech and UN Women campaign",
+        "url": "https://women-in-tech.org/wp-content/uploads/2024/06/Women-in-Tech-Global-and-UN-Women-Call-to-Shatter-the-Glass-Ceiling-in-Beyond-Ceilings-Campaign.pdf"
+      }
+    ],
+    "description": {
+      "nl": "In 2018 opgerichte internationale beweging voor deelname van vrouwen aan technologie, met onderwijs, ondernemerschap, inclusie en belangenbehartiging.",
+      "en": "International movement founded in 2018 to advance women’s participation in technology through education, entrepreneurship, inclusion and advocacy."
+    },
+    "significance": {
+      "nl": "Brengt lokale initiatieven samen in een internationaal technologienetwerk.",
+      "en": "Connects local initiatives in an international technology network."
+    },
+    "people": [
+      {
+        "name": "Ayumi Moore Aoki",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/women-in-tech-global.webp",
+    "image_alt": {
+      "nl": "Wereldbol met digitale knopen",
+      "en": "Globe with digital nodes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "women-in-ai-netherlands",
+    "name": "Women in AI – Netherlands",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2018,
+    "period": "2018 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "ai",
+      "education",
+      "community"
+    ],
+    "website": "https://www.womeninai.co/post/women-in-ai-recognized-by-sifted-as-one-of-top-3-diversity-in-tech-communities-in-europe",
+    "sources": [
+      {
+        "label": "Women in AI — Dutch chapter launch",
+        "url": "https://www.womeninai.co/post/women-in-ai-recognized-by-sifted-as-one-of-top-3-diversity-in-tech-communities-in-europe"
+      },
+      {
+        "label": "Amsterdam — Local ecosystem",
+        "url": "https://www.iamsterdam.com/en/business/startupamsterdam/startup-ecosystem/the-ultimate-guide-for-female-entrepreneurs-and-women-in-tech"
+      }
+    ],
+    "description": {
+      "nl": "Nederlandse tak van Women in AI, gestart in oktober 2018. Biedt onderwijs, onderzoek en evenementen rond AI en deelname van vrouwen.",
+      "en": "Dutch chapter of Women in AI launched in October 2018. Supports education, research and events around AI and women’s participation."
+    },
+    "significance": {
+      "nl": "Verbindt technische AI-kennis met representatie en verantwoorde toepassing.",
+      "en": "Connects technical AI knowledge with representation and responsible use."
+    },
+    "people": [],
+    "image": "beelden/women-in-ai-netherlands.webp",
+    "image_alt": {
+      "nl": "Neuraal netwerk en Nederlandse stad",
+      "en": "Neural network and Dutch city"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17,
+    "related": [
+      {
+        "id": "women-in-ai",
+        "name": "Women in AI (WAI)",
+        "role": {
+          "nl": "Nederlandse tak van",
+          "en": "Dutch chapter of"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "girl-geek-dinners",
+    "name": "Girl Geek Dinners",
+    "kind": "collective",
+    "region": "global",
+    "year": 2005,
+    "period": "2005 → documented network",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "community",
+      "mentoring",
+      "computing-history"
+    ],
+    "website": "https://girlgeekdinners.com/about/",
+    "sources": [
+      {
+        "label": "Girl Geek Dinners — Origins",
+        "url": "https://girlgeekdinners.com/about/"
+      },
+      {
+        "label": "Google Australia — 2011 meetup",
+        "url": "https://australia.googleblog.com/2011/07/girl-geek-dinner-at-google-pink.html?m=0"
+      }
+    ],
+    "description": {
+      "nl": "Begon in augustus 2005 in Londen als informele technische bijeenkomst voor vrouwen en bondgenoten.",
+      "en": "Began in August 2005 in London as an informal technical gathering for women and allies."
+    },
+    "significance": {
+      "nl": "Vroege professionele meetups doorbraken het isolement van vrouwen bij technische evenementen.",
+      "en": "Early professional meetups challenged women’s isolation at technical events."
+    },
+    "people": [
+      {
+        "name": "Sarah Blow (Sarah Lamb)",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/girl-geek-dinners.webp",
+    "image_alt": {
+      "nl": "Gezamenlijke tafel met laptops",
+      "en": "Community dinner with laptops"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "numun-fund",
+    "name": "Numun Fund",
+    "kind": "organization",
+    "region": "global",
+    "year": 2020,
+    "period": "2020 conception; first open grant round 2022",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "digital-rights",
+      "infrastructure",
+      "community"
+    ],
+    "website": "https://numun.fund/who-we-are/",
+    "sources": [
+      {
+        "label": "Numun Fund — History and founders",
+        "url": "https://numun.fund/who-we-are/"
+      },
+      {
+        "label": "Numun Fund — Grants",
+        "url": "https://numun.fund/grants/"
+      }
+    ],
+    "description": {
+      "nl": "Ontstaan als initiatief in juni 2020; de eerste open subsidieronde startte in 2022 voor feministische technologieprojecten.",
+      "en": "Conceived in June 2020; its first open grant round launched in 2022 for feminist technology projects."
+    },
+    "significance": {
+      "nl": "Financiert digitale infrastructuur en eigen technologische ontwikkeling van bewegingen in het mondiale Zuiden.",
+      "en": "Funds digital infrastructure and autonomous technology development for movements in the Global South."
+    },
+    "people": [
+      {
+        "name": "Jac sm Kee",
+        "id": null,
+        "role": {
+          "nl": "Oprichtersteam",
+          "en": "Founding team"
+        },
+        "source": 1
+      },
+      {
+        "name": "Anasuya Sengupta",
+        "id": "anasuya-sengupta",
+        "role": {
+          "nl": "Oprichtersteam",
+          "en": "Founding team"
+        },
+        "source": 1
+      },
+      {
+        "name": "Esra’a Al Shafei",
+        "id": null,
+        "role": {
+          "nl": "Oprichtersteam",
+          "en": "Founding team"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/numun-fund.webp",
+    "image_alt": {
+      "nl": "Zaailing en verbonden digitale infrastructuur",
+      "en": "Seedling and linked digital infrastructure"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "dreaming-beyond-ai",
+    "name": "Dreaming Beyond AI",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2020,
+    "period": "2020 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "ai",
+      "digital-rights",
+      "digital-art"
+    ],
+    "website": "https://dreamingbeyond.ai/en/in-the-loop",
+    "sources": [
+      {
+        "label": "Dreaming Beyond AI — Project",
+        "url": "https://dreamingbeyond.ai/en/in-the-loop"
+      },
+      {
+        "label": "Humanity in Action — Founding story",
+        "url": "https://humanityinaction.org/knowledge_detail/nushin-yazdani-dreaming-beyond-ai/"
+      }
+    ],
+    "description": {
+      "nl": "Multidisciplinair webproject, opgericht in 2020, dat kunstenaars, onderzoekers en activisten samenbrengt rond mogelijke AI-toekomsten.",
+      "en": "Multidisciplinary web project founded in 2020 bringing artists, researchers and activists together around possible AI futures."
+    },
+    "significance": {
+      "nl": "Onderzoekt hoe AI ongelijkheid versterkt en hoe alternatieve digitale toekomsten kunnen worden verbeeld.",
+      "en": "Explores how AI reinforces inequality and how alternative digital futures can be imagined."
+    },
+    "people": [
+      {
+        "name": "Nushin Yazdani",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      },
+      {
+        "name": "Buse Çetin",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/dreaming-beyond-ai.webp",
+    "image_alt": {
+      "nl": "Speculatieve AI en digitale tuin",
+      "en": "Speculative AI and digital garden"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "queer-metadata-collective",
+    "name": "Queer Metadata Collective (QMDC)",
+    "kind": "collective",
+    "region": "global",
+    "year": 2022,
+    "period": "2022; 2025 documentation",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "metadata",
+      "archives",
+      "digital-rights"
+    ],
+    "website": "https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/26920/files/2024/09/S08_Queer-Metadata-Collective.pdf#page=4",
+    "sources": [
+      {
+        "label": "QMDC — Collective presentation",
+        "url": "https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/26920/files/2024/09/S08_Queer-Metadata-Collective.pdf#page=4"
+      },
+      {
+        "label": "OCLC — 2025 session",
+        "url": "https://www.oclc.org/content/dam/oclc/cataloging-subscription/cataloging-events/OCCM_2025-02_first_session.pdf#page=34"
+      }
+    ],
+    "description": {
+      "nl": "Collectief van informatiespecialisten dat vanaf 2022 richtlijnen voor beschrijving en classificatie van queer bronnen ontwikkelt.",
+      "en": "Collective of information specialists developing guidelines for describing and classifying queer resources since 2022."
+    },
+    "significance": {
+      "nl": "Verbetert digitale vindbaarheid en representatie in bibliotheken, archieven en informatiesystemen. Is onderscheiden van de Trans Metadata Collective.",
+      "en": "Improves digital discoverability and representation in libraries, archives and information systems. Distinct from the Trans Metadata Collective."
+    },
+    "people": [],
+    "image": "beelden/queer-metadata-collective.webp",
+    "image_alt": {
+      "nl": "Gekoppelde catalogusgegevens en metadata",
+      "en": "Linked catalog records and metadata"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "code-to-change",
+    "name": "The Code to Change",
+    "kind": "organization",
+    "region": "europe",
+    "year": 2015,
+    "period": "2015 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "coding",
+      "mentoring"
+    ],
+    "website": "https://codetochange.eu/",
+    "sources": [
+      {
+        "label": "The Code to Change — Programs",
+        "url": "https://codetochange.eu/"
+      },
+      {
+        "label": "UNESCO — Inclusive science and founding",
+        "url": "https://www.unesco.org/en/open-science/inclusive-science/code-change"
+      },
+      {
+        "label": "Amsterdam — Founder",
+        "url": "https://www.iamsterdam.com/en/business/startupamsterdam/startup-ecosystem/amsterdams-wonder-women"
+      }
+    ],
+    "description": {
+      "nl": "In Nederland gevestigde organisatie, opgericht in 2015, met digitale trainingen en mentorschap voor vrouwen en ondervertegenwoordigde groepen.",
+      "en": "Netherlands-based organization founded in 2015 offering digital training and mentorship to women and underrepresented groups."
+    },
+    "significance": {
+      "nl": "Ondersteunt onder meer migranten en vluchtelingen met technische toegang tot werk en zelfstandigheid.",
+      "en": "Supports migrants and refugees, among others, with technical access to work and independence."
+    },
+    "people": [
+      {
+        "name": "Iffat Gill",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/code-to-change.webp",
+    "image_alt": {
+      "nl": "Softwaretraining en opleidingsroute",
+      "en": "Software training and educational pathway"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "girl-code-nl",
+    "name": "Girl Code (Netherlands)",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2015,
+    "period": "2015 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "community",
+      "education"
+    ],
+    "website": "https://www.iamsterdam.com/en/business/startupamsterdam/startup-ecosystem/10-initiatives-for-women-in-tech",
+    "sources": [
+      {
+        "label": "Amsterdam — Girl Code",
+        "url": "https://www.iamsterdam.com/en/business/startupamsterdam/startup-ecosystem/10-initiatives-for-women-in-tech"
+      },
+      {
+        "label": "Girl Code — Meetup",
+        "url": "https://www.meetup.com/nl-nl/girlcode/"
+      }
+    ],
+    "description": {
+      "nl": "Nederlandse meetups voor programmeurs, opgericht in 2015, met technische lezingen en workshops.",
+      "en": "Dutch meetups for programmers established in 2015 with technical talks and workshops."
+    },
+    "significance": {
+      "nl": "Maakt vrouwelijke programmeurs en hun vakkennis zichtbaar; alle geïnteresseerden kunnen deelnemen.",
+      "en": "Makes women programmers and their expertise visible; anyone interested can participate."
+    },
+    "people": [],
+    "image": "beelden/girl-code-nl.webp",
+    "image_alt": {
+      "nl": "Nederlandse technische meetup met code-editor",
+      "en": "Dutch tech meetup with code editor"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "women-in-ai",
+    "name": "Women in AI (WAI)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2016,
+    "period": "2016 origins; 2017 third cofounder",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "ai",
+      "data",
+      "education"
+    ],
+    "website": "https://www.womeninai.co/about-wai",
+    "sources": [
+      {
+        "label": "Women in AI — History",
+        "url": "https://www.womeninai.co/about-wai"
+      },
+      {
+        "label": "Women in AI — Founders’ story",
+        "url": "https://www.womeninai.co/post/meet-8-000-women-in-ai-and-their-mission"
+      },
+      {
+        "label": "Women in AI — Dutch chapter",
+        "url": "https://www.womeninai.co/post/women-in-ai-recognized-by-sifted-as-one-of-top-3-diversity-in-tech-communities-in-europe"
+      }
+    ],
+    "description": {
+      "nl": "Ontstond in 2016 in Parijs en groeide uit tot een internationaal non-profitnetwerk rond inclusieve AI. Biedt onderwijs, onderzoek en activiteiten voor vrouwen en ondervertegenwoordigde groepen.",
+      "en": "Originated in Paris in 2016 and grew into an international nonprofit network for inclusive AI. Offers education, research and activities for women and underrepresented groups."
+    },
+    "significance": {
+      "nl": "Bouwt technische kennis en toegang tot internationale AI-gemeenschappen op.",
+      "en": "Builds technical knowledge and access to international AI communities."
+    },
+    "people": [
+      {
+        "name": "Hanan Salam",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Moojan Asghari",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Caroline Lair",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter, vanaf 2017",
+          "en": "Co-founder, joined in 2017"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/women-in-ai.webp",
+    "image_alt": {
+      "nl": "AI-experimenten en internationaal netwerk",
+      "en": "AI experimentation and international network"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17,
+    "related": [
+      {
+        "id": "women-in-ai-netherlands",
+        "name": "Women in AI – Netherlands",
+        "role": {
+          "nl": "Nederlandse tak",
+          "en": "Dutch chapter"
+        },
+        "source": 3
+      }
+    ]
+  },
+  {
+    "id": "girls-programming-network",
+    "name": "Girls’ Programming Network",
+    "kind": "collective",
+    "region": "oceania",
+    "year": null,
+    "period": "Workshops documented in 2026",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "software",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://www.girlsprogramming.network/",
+    "sources": [
+      {
+        "label": "Girls’ Programming Network — Workshops",
+        "url": "https://www.girlsprogramming.network/"
+      },
+      {
+        "label": "Flinders University — 2026 workshops",
+        "url": "https://news.flinders.edu.au/blog/2026/03/08/free-coding-workshops-for-school-girls/"
+      }
+    ],
+    "description": {
+      "nl": "Australisch vrijwilligersnetwerk met kosteloze programmeerworkshops voor middelbare scholieren die meisjes of genderdivers zijn.",
+      "en": "Australian volunteer network offering free programming workshops for secondary school girls and gender-diverse students."
+    },
+    "significance": {
+      "nl": "Praktijklessen en peermentorschap ondersteunen vroege kennismaking met informatica.",
+      "en": "Practical lessons and peer mentorship support early engagement with computing."
+    },
+    "people": [],
+    "image": "beelden/girls-programming-network.webp",
+    "image_alt": {
+      "nl": "Schoolklas met programmeerworkshop",
+      "en": "Student programming workshop"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "code-first-girls",
+    "name": "Code First Girls",
+    "kind": "organization",
+    "region": "europe",
+    "year": null,
+    "period": "Current programs documented; founding year not resolved",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "software",
+      "data",
+      "education"
+    ],
+    "website": "https://codefirstgirls.com/about-us/",
+    "sources": [
+      {
+        "label": "Code First Girls — About",
+        "url": "https://codefirstgirls.com/about-us/"
+      },
+      {
+        "label": "Bates Wells — Organizational development",
+        "url": "https://bateswells.co.uk/case-studies/bates-wells-supports-long-standing-client-entrepreneur-first-c-i-c-on-the-restructuring-of-code-first-girls-to-facilitate-the-next-stage-in-its-growth/"
+      }
+    ],
+    "description": {
+      "nl": "Britse aanbieder van kosteloos programmeeronderwijs voor vrouwen en non-binaire personen.",
+      "en": "British provider of free coding education for women and non-binary people."
+    },
+    "significance": {
+      "nl": "Koppelt technische opleiding aan toegang tot werk en werkgevers.",
+      "en": "Connects technical education with access to jobs and employers."
+    },
+    "people": [],
+    "image": "beelden/code-first-girls.webp",
+    "image_alt": {
+      "nl": "Codeonderwijs en route naar werk",
+      "en": "Programming education and job pathway"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "women-techmakers-taiwan",
+    "name": "Women Techmakers Taiwan",
+    "kind": "collective",
+    "region": "asia",
+    "year": 2015,
+    "period": "2015 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "education",
+      "community"
+    ],
+    "website": "https://wtm-taiwan.web.app/",
+    "sources": [
+      {
+        "label": "Women Techmakers Taiwan — Community",
+        "url": "https://wtm-taiwan.web.app/"
+      },
+      {
+        "label": "PyCon Taiwan — Community listing 2026",
+        "url": "https://tw.pycon.org/2026/en-us/about/community"
+      }
+    ],
+    "description": {
+      "nl": "In 2015 opgerichte Taiwanese technologiecommunity, ondersteund door Google Women Techmakers, met workshops en evenementen.",
+      "en": "Taiwanese technology community established in 2015, supported by Google Women Techmakers, offering workshops and events."
+    },
+    "significance": {
+      "nl": "Biedt praktische leer- en netwerkgelegenheden voor vrouwen in de technologie.",
+      "en": "Provides practical learning and networking opportunities for women in technology."
+    },
+    "people": [],
+    "image": "beelden/women-techmakers-taiwan.webp",
+    "image_alt": {
+      "nl": "Taiwanese programmeerconferentie",
+      "en": "Taiwan coding conference"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17,
+    "related": [
+      {
+        "id": "women-techmakers",
+        "name": "Women Techmakers (Google)",
+        "role": {
+          "nl": "Lokaal netwerk",
+          "en": "Local network"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "women-devs-sg",
+    "name": "Women Devs SG",
+    "kind": "collective",
+    "region": "asia",
+    "year": null,
+    "period": "Former Women Who Code Singapore chapter; successor documented",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "data",
+      "community"
+    ],
+    "website": "https://womendevssg.github.io/",
+    "sources": [
+      {
+        "label": "Women Devs SG — Community",
+        "url": "https://womendevssg.github.io/"
+      },
+      {
+        "label": "Women Devs SG — Meetup",
+        "url": "https://www.meetup.com/women-devs-sg/"
+      }
+    ],
+    "description": {
+      "nl": "Singaporees netwerk, voorheen Women Who Code Singapore, met gratis technische evenementen en studiegroepen.",
+      "en": "Singaporean network formerly known as Women Who Code Singapore, offering free technical events and study groups."
+    },
+    "significance": {
+      "nl": "Zorgt voor continuïteit van lokale technische gemeenschappen en peer learning na de verandering van de eerdere organisatie.",
+      "en": "Provides continuity for local technical communities and peer learning following the earlier organization’s change."
+    },
+    "people": [],
+    "image": "beelden/women-devs-sg.webp",
+    "image_alt": {
+      "nl": "Singaporese techmeetup en studiegroep",
+      "en": "Singapore tech meetup and study group"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17,
+    "related": [
+      {
+        "id": "women-who-code",
+        "name": "Women Who Code",
+        "role": {
+          "nl": "Voormalige lokale afdeling",
+          "en": "Former local chapter"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "girls-will-code-ph",
+    "name": "Girls Will Code (Philippines)",
+    "kind": "initiative",
+    "region": "asia",
+    "year": 2016,
+    "period": "2016 documented at PyCon Philippines; subsequent status unknown",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "education",
+      "community"
+    ],
+    "website": "https://pycon-2016.python.ph/",
+    "sources": [
+      {
+        "label": "PyCon Philippines — 2016 program",
+        "url": "https://pycon-2016.python.ph/"
+      },
+      {
+        "label": "Microsoft Philippines — 2018 coverage",
+        "url": "https://news.microsoft.com/en-ph/2018/03/08/microsoft-celebrates-international-womens-day-encouraging-young-women-asia-makewhatsnext/"
+      }
+    ],
+    "description": {
+      "nl": "Filipijns naschools programmeerinitiatief, door Isabel Sieh opgericht en in 2016 gedocumenteerd bij PyCon Philippines.",
+      "en": "Philippine after-school coding initiative founded by Isabel Sieh and documented at PyCon Philippines in 2016."
+    },
+    "significance": {
+      "nl": "Een door jongeren opgezet voorbeeld van vroeg programmeeronderwijs en technische gemeenschapsvorming.",
+      "en": "Youth-led example of early coding education and technical community-building."
+    },
+    "people": [
+      {
+        "name": "Isabel Sieh",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/girls-will-code-ph.webp",
+    "image_alt": {
+      "nl": "Programmeerclub met visuele codeblokken",
+      "en": "School coding club with visual code blocks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 17
+  },
+  {
+    "id": "avery-dame-griff",
+    "name": "Avery Dame-Griff",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2023,
+    "period": "2023 · The Two Revolutions; QDHP curator",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "archives",
+      "computing-history",
+      "research"
+    ],
+    "website": "https://computerhistory.org/profile/avery-dame-griff/",
+    "sources": [
+      {
+        "label": "Avery Dame-Griff — Documented contribution",
+        "url": "https://computerhistory.org/profile/avery-dame-griff/"
+      },
+      {
+        "label": "Avery Dame-Griff — Additional documented source",
+        "url": "https://nyupress.org/9781479818310/the-two-revolutions/"
+      },
+      {
+        "label": "Avery Dame-Griff — Additional documented source",
+        "url": "https://www.gonzaga.edu/academics/faculty-listing/detail?person=avery-dame-griff-phd-a5d97093"
+      }
+    ],
+    "description": {
+      "nl": "Historicus van digitale media die het Queer Digital History Project stichtte om LGBTQ+-onlinegemeenschappen van vóór 2010 te documenteren.",
+      "en": "Digital media historian who founded the Queer Digital History Project to document pre-2010 LGBTQ+ online communities."
+    },
+    "significance": {
+      "nl": "Maakt vroege digitale infrastructuren van sociale bewegingen zichtbaar via catalogi, archieven, interactieve tentoonstellingen en lesmateriaal.",
+      "en": "Makes early digital infrastructures of social movements visible through catalogs, archives, interactive exhibits and educational resources."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "queer-digital-history-project",
+        "name": "Queer Digital History Project (QDHP)",
+        "role": {
+          "nl": "Oprichter en hoofdcurator",
+          "en": "Founder and primary curator"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/avery-dame-griff.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Avery Dame-Griff",
+      "en": "Pixel-art portrait of Avery Dame-Griff"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.gonzaga.edu/academics/faculty-listing/detail?person=avery-dame-griff-phd-a5d97093",
+    "image_credit": "Gonzaga University named faculty photograph; reference only, license and photographer not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "kj-rawson",
+    "name": "K.J. Rawson",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2016,
+    "period": "2016 · Digital Transgender Archive",
+    "status": "documented",
+    "groups": [
+      "trans-nonbinary",
+      "queer"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "research"
+    ],
+    "website": "https://cssh.northeastern.edu/wgss/building-the-digital-transgender-archive/",
+    "sources": [
+      {
+        "label": "K.J. Rawson — Documented contribution",
+        "url": "https://cssh.northeastern.edu/wgss/building-the-digital-transgender-archive/"
+      },
+      {
+        "label": "K.J. Rawson — Additional documented source",
+        "url": "https://www.gcws.mit.edu/faculty-database-profiles/kj-rawson"
+      },
+      {
+        "label": "K.J. Rawson — Additional documented source",
+        "url": "https://news.northeastern.edu/2023/06/21/magazine/inside-look-at-the-lives-of-two-transgender-icons-in-a-new-northeastern-digital-collection/"
+      }
+    ],
+    "description": {
+      "nl": "Ontwikkelde het Digital Transgender Archive, een doorzoekbare digitale toegang tot verspreid historisch materiaal, en werkt aan de Homosaurus-vocabulaire.",
+      "en": "Developed the Digital Transgender Archive, a searchable digital gateway to dispersed historical materials, and works on the Homosaurus vocabulary."
+    },
+    "significance": {
+      "nl": "Verbindt digitale archivering met meer inclusieve beschrijving en vindbaarheid.",
+      "en": "Connects digital archiving to more inclusive description and discoverability."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "digital-transgender-archive",
+        "name": "Digital Transgender Archive (DTA)",
+        "role": {
+          "nl": "Oprichter en directeur",
+          "en": "Founder and director"
+        },
+        "source": 3
+      },
+      {
+        "id": "homosaurus",
+        "name": "Homosaurus",
+        "role": {
+          "nl": "Medevoorzitter redactieraad",
+          "en": "Editorial board co-chair"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/kj-rawson.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van K.J. Rawson",
+      "en": "Pixel-art portrait of K.J. Rawson"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://news.northeastern.edu/2023/06/21/magazine/inside-look-at-the-lives-of-two-transgender-icons-in-a-new-northeastern-digital-collection/",
+    "image_credit": "Matthew Modoono / Northeastern University, named 2023 portrait; reference only. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "ron-buckmire",
+    "name": "Ron Buckmire",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1995,
+    "period": "1995 · finite-difference research",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "racial-equity"
+    ],
+    "topics": [
+      "mathematics",
+      "computing",
+      "education"
+    ],
+    "website": "https://sites.oxy.edu/ron/research/jdc.pdf",
+    "sources": [
+      {
+        "label": "Ron Buckmire — Documented contribution",
+        "url": "https://sites.oxy.edu/ron/research/jdc.pdf"
+      },
+      {
+        "label": "Ron Buckmire — Additional documented source",
+        "url": "https://www.oxy.edu/academics/faculty/ron-buckmire"
+      },
+      {
+        "label": "Occidental College — SIAM fellowship and inclusion",
+        "url": "https://www.oxy.edu/news/ron-buckmire-named-2023-siam-fellow"
+      },
+      {
+        "label": "SIAM — LGBTQ+ mathematics and public advocacy",
+        "url": "https://www.siam.org/publications/siam-news/articles/minisymposium-at-an21-explores-the-intersection-between-mathematics-and-lgbtq-identity/"
+      }
+    ],
+    "description": {
+      "nl": "Onderzoekt numerieke methoden voor differentiaalvergelijkingen en wiskundige modellen en bevordert inclusie in de toegepaste wiskunde. Als SIAM-bestuurder zette hij zich in voor de deelname van ondervertegenwoordigde groepen, waaronder LGBTQ+-wiskundigen.",
+      "en": "Researches numerical methods for differential equations and mathematical models, and advances inclusion in applied mathematics. In SIAM leadership he advocated for participation by underrepresented groups, including LGBTQ+ mathematicians."
+    },
+    "significance": {
+      "nl": "Verbindt rekenmethoden die computers gebruiken met toegang tot wetenschappelijk onderwijs en onderzoek.",
+      "en": "Connects computational methods with access to scientific education and research."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/ron-buckmire.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Ron Buckmire",
+      "en": "Pixel-art portrait of Ron Buckmire"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.oxy.edu/academics/faculty/ron-buckmire",
+    "image_credit": "Occidental College named official photograph (2022); reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "tom-jennings",
+    "name": "Tom Jennings",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1984,
+    "period": "1984 · Fido and FidoNet",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "networking",
+      "computing-history",
+      "software"
+    ],
+    "website": "https://wiki.defsol.com/archive%3Awhatisfidonet1992",
+    "sources": [
+      {
+        "label": "Tom Jennings — Documented contribution",
+        "url": "https://wiki.defsol.com/archive%3Awhatisfidonet1992"
+      },
+      {
+        "label": "Tom Jennings — Additional documented source",
+        "url": "https://bitsavers.computerhistory.org/pdf/morrow/morrow_owners_review/MORv2n3_JunJul1985.pdf#page=27"
+      },
+      {
+        "label": "Queer Digital History Project — FidoNet and Homocore",
+        "url": "https://queerdigital.com/exhibits/show/impfigs/jennings"
+      }
+    ],
+    "description": {
+      "nl": "Schreef Fido en ontwikkelde het FidoNet-netwerk waarmee computers berichten en bestanden via modems konden uitwisselen. Daarnaast redigeerde hij het queer punkzine Homocore.",
+      "en": "Wrote Fido and developed the FidoNet network allowing computers to exchange messages and files via modems. He also edited the queer punk zine Homocore."
+    },
+    "significance": {
+      "nl": "Maakte toegankelijkere communicatie tussen persoonlijke computers mogelijk voordat algemeen internetgebruik gangbaar was.",
+      "en": "Enabled more accessible communication between personal computers before widespread internet access."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/tom-jennings.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Tom Jennings",
+      "en": "Pixel-art portrait of Tom Jennings"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Tom_Jennings.jpg",
+    "image_credit": "Jason Scott, 2 August 2002; Commons license CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/); adapted pixel-art image under same license. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "karen-wickre",
+    "name": "Karen Wickre",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1992,
+    "period": "1992 · Digital Queers",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "networking",
+      "community",
+      "computing-history"
+    ],
+    "website": "https://www.wired.com/1993/04/digital-queers/",
+    "sources": [
+      {
+        "label": "Karen Wickre — Documented contribution",
+        "url": "https://www.wired.com/1993/04/digital-queers/"
+      },
+      {
+        "label": "Karen Wickre — Additional documented source",
+        "url": "https://karenwickre.com/about/"
+      },
+      {
+        "label": "Karen Wickre — Additional documented source",
+        "url": "https://www.glbthistory.org/primary-source-set-technology"
+      }
+    ],
+    "description": {
+      "nl": "Richtte samen met Tom Rielly Digital Queers op om digitale apparatuur, kennis en ondersteuning beschikbaar te maken voor maatschappelijke organisaties.",
+      "en": "Co-founded Digital Queers with Tom Rielly to make digital equipment, knowledge and support available to civil-society organizations."
+    },
+    "significance": {
+      "nl": "Verbindt de geschiedenis van internet met de praktische infrastructuur achter queer maatschappelijke organisatie, niet als programmeur maar als organisator.",
+      "en": "Connects internet history with the practical infrastructure behind queer civic organizing, as an organizer rather than a programmer."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "digital-queers",
+        "name": "Digital Queers",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/karen-wickre.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Karen Wickre",
+      "en": "Pixel-art portrait of Karen Wickre"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.simonandschuster.net/authors/Karen-Wickre/143673429",
+    "image_credit": "Helena Price, named publisher photograph; reference only. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "rosie-stephenson-goodknight",
+    "name": "Rosie Stephenson-Goodknight",
+    "kind": "person",
+    "region": "global",
+    "year": 2015,
+    "period": "2015 · Women in Red",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "community"
+    ],
+    "website": "https://wikimediafoundation.org/story/rosie-stephenson-goodknight/",
+    "sources": [
+      {
+        "label": "Rosie Stephenson-Goodknight — Documented contribution",
+        "url": "https://wikimediafoundation.org/story/rosie-stephenson-goodknight/"
+      },
+      {
+        "label": "Rosie Stephenson-Goodknight — Additional documented source",
+        "url": "https://meta.wikimedia.org/wiki/Women_in_Red"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Women in Red mede op om ontbrekende Wikipedia-artikelen over vrouwen en hun bijdragen te schrijven.",
+      "en": "Co-founded Women in Red to create missing Wikipedia articles about women and their contributions."
+    },
+    "significance": {
+      "nl": "Maakt zichtbaar hoe systematische keuzes bij kennisproductie bepalen welke personen online vindbaar zijn.",
+      "en": "Highlights how systematic choices in knowledge production determine who can be found online."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "women-in-red",
+        "name": "Women in Red",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/rosie-stephenson-goodknight.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Rosie Stephenson-Goodknight",
+      "en": "Pixel-art portrait of Rosie Stephenson-Goodknight"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Rosie_Stephenson-Goodknight_C085625.jpg",
+    "image_credit": "Brock-brac, 8 December 2016, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); adapted pixel-art image under same license. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "anne-balsamo",
+    "name": "Anne Balsamo",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2012,
+    "period": "2012 · FemTechNet initiative; 2013 digital humanities project",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-art",
+      "archives",
+      "education"
+    ],
+    "website": "https://aljean.wordpress.com/wp-content/uploads/2012/05/femtechnet-long-form-invite-may-2012.pdf#page=1",
+    "sources": [
+      {
+        "label": "Anne Balsamo — Documented contribution",
+        "url": "https://aljean.wordpress.com/wp-content/uploads/2012/05/femtechnet-long-form-invite-may-2012.pdf#page=1"
+      },
+      {
+        "label": "Anne Balsamo — Additional documented source",
+        "url": "https://eis-blog.soe.ucsc.edu/2013/10/balsamo-designing-culture/"
+      }
+    ],
+    "description": {
+      "nl": "Coördineerde met Alexandra Juhasz FemTechNet en werkte aan digitale projecten zoals de AIDS Memorial Quilt Browser.",
+      "en": "Coordinated FemTechNet with Alexandra Juhasz and worked on digital projects such as the AIDS Memorial Quilt Browser."
+    },
+    "significance": {
+      "nl": "Laat zien hoe digitale ontwerppraktijken, archieven en gezamenlijk onderwijs feministische kennis kunnen ontsluiten.",
+      "en": "Shows how digital design, archives and collaborative education can open up feminist knowledge."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "femtechnet",
+        "name": "FemTechNet",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/anne-balsamo.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Anne Balsamo",
+      "en": "Pixel-art portrait of Anne Balsamo"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://chairs.utdallas.edu/biographies/dr-anne-balsamo/",
+    "image_credit": "University of Texas at Dallas named biography portrait; reference only, photographer and license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "alexandra-juhasz",
+    "name": "Alexandra Juhasz",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2011,
+    "period": "2011 · Learning from YouTube; 2012 FemTechNet",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "digital-art",
+      "education",
+      "archives"
+    ],
+    "website": "https://www.scrippscollege.edu/hi/2012-fall/alexandra-juhasz",
+    "sources": [
+      {
+        "label": "Alexandra Juhasz — Documented contribution",
+        "url": "https://www.scrippscollege.edu/hi/2012-fall/alexandra-juhasz"
+      },
+      {
+        "label": "Alexandra Juhasz — Additional documented source",
+        "url": "https://scholarsbank.uoregon.edu/items/229260af-2dfc-49f8-b34f-7d1f9e6363fd"
+      },
+      {
+        "label": "Alexandra Juhasz — Additional documented source",
+        "url": "https://alexandrajuhasz.com/biography/"
+      }
+    ],
+    "description": {
+      "nl": "Maakte een digitaal videoboek over YouTube en ontwikkelde met Anne Balsamo een wereldwijd samenwerkend onderwijsnetwerk rond feminisme en technologie.",
+      "en": "Created a born-digital video book about YouTube and developed a global collaborative learning network on feminism and technology with Anne Balsamo."
+    },
+    "significance": {
+      "nl": "Laat zien hoe online media ook als ontwerp- en leeromgeving kunnen worden gebruikt.",
+      "en": "Shows how online media can also be used as environments for design and learning."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "femtechnet",
+        "name": "FemTechNet",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/alexandra-juhasz.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Alexandra Juhasz",
+      "en": "Pixel-art portrait of Alexandra Juhasz"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://alexandrajuhasz.com/biography/",
+    "image_credit": "Alexandra Juhasz official website, named speaking portrait; reference only, photographer and license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "mariel-reyes-milk",
+    "name": "Mariel Reyes Milk",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2016,
+    "period": "2016 · {reprograma} pilot and cofounding",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "coding",
+      "community"
+    ],
+    "website": "https://reprograma.com.br/sobre/",
+    "sources": [
+      {
+        "label": "Mariel Reyes Milk — Documented contribution",
+        "url": "https://reprograma.com.br/sobre/"
+      }
+    ],
+    "description": {
+      "nl": "Initieerde de eerste {reprograma}-frontendcursus in São Paulo en richtte daarna met Carla De Bona en Fernanda Faria de organisatie op.",
+      "en": "Initiated the first {reprograma} front-end course in São Paulo and then founded the organization with Carla De Bona and Fernanda Faria."
+    },
+    "significance": {
+      "nl": "Maakt softwareopleiding toegankelijk voor vrouwen die buiten traditionele technische leerroutes vallen.",
+      "en": "Makes software education accessible for women excluded from traditional technical pathways."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "reprograma",
+        "name": "{reprograma}",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/mariel-reyes-milk.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Mariel Reyes Milk",
+      "en": "Pixel-art portrait of Mariel Reyes Milk"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://reprograma.com.br/sobre/",
+    "image_credit": "{reprograma} named founder photograph (Group-40263.png); reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph. The reference is monochrome; color choices are editorial, not documentary.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "carla-de-bona",
+    "name": "Carla De Bona",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2016,
+    "period": "2016 · {reprograma} cofounding",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "digital-design",
+      "coding"
+    ],
+    "website": "https://reprograma.com.br/sobre/",
+    "sources": [
+      {
+        "label": "Carla De Bona — Documented contribution",
+        "url": "https://reprograma.com.br/sobre/"
+      },
+      {
+        "label": "Carla De Bona — Additional documented source",
+        "url": "https://www.agencia.baguete.com.br/noticias/brasileira-recebe-o-groundbreaker-awards"
+      }
+    ],
+    "description": {
+      "nl": "Richtte {reprograma} mede op en werkte aan programmeeronderwijs voor vrouwen in kwetsbare posities, met nadruk op toegang tot praktische technologievaardigheden.",
+      "en": "Co-founded {reprograma} and worked on coding education for women facing vulnerability, emphasizing access to practical technology skills."
+    },
+    "significance": {
+      "nl": "Verbindt digitale ontwerppraktijk met inclusieve softwareopleiding.",
+      "en": "Connects digital design practice with inclusive software education."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "reprograma",
+        "name": "{reprograma}",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/carla-de-bona.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Carla De Bona",
+      "en": "Pixel-art portrait of Carla De Bona"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://reprograma.com.br/sobre/",
+    "image_credit": "{reprograma} named founder photograph (carla-de-bona.png); reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph. The reference is monochrome; color choices are editorial, not documentary.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "fernanda-faria",
+    "name": "Fernanda Faria",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2016,
+    "period": "2016 · {reprograma} cofounding",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "coding",
+      "community"
+    ],
+    "website": "https://reprograma.com.br/sobre/",
+    "sources": [
+      {
+        "label": "Fernanda Faria — Documented contribution",
+        "url": "https://reprograma.com.br/sobre/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte {reprograma} mede op en hielp het programmeeronderwijs en de organisatie uitbouwen.",
+      "en": "Co-founded {reprograma} and helped expand its coding education and organization."
+    },
+    "significance": {
+      "nl": "Draagt bij aan de infrastructuur die vrouwen toegang geeft tot technische opleidingen en softwarebanen.",
+      "en": "Contributes to the infrastructure enabling women to access technical training and software careers."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "reprograma",
+        "name": "{reprograma}",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/fernanda-faria.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Fernanda Faria",
+      "en": "Pixel-art portrait of Fernanda Faria"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://reprograma.com.br/sobre/",
+    "image_credit": "{reprograma} named founder photograph (fernanda-faria-1.png); reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph. The reference is monochrome; color choices are editorial, not documentary.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "kate-kirwin",
+    "name": "Kate Kirwin",
+    "kind": "person",
+    "region": "oceania",
+    "year": 2015,
+    "period": "2015 · Perth workshops; 2019 She Codes rebrand",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "community"
+    ],
+    "website": "https://shecodes.com.au/about/",
+    "sources": [
+      {
+        "label": "Kate Kirwin — Documented contribution",
+        "url": "https://shecodes.com.au/about/"
+      },
+      {
+        "label": "Kate Kirwin — Additional documented source",
+        "url": "https://www.australianoftheyear.org.au/recipients/kate-kirwin"
+      }
+    ],
+    "description": {
+      "nl": "Startte workshops voor vrouwen die wilden leren programmeren en bouwde ze uit tot She Codes Australia, met programma’s in steden en regionale gebieden.",
+      "en": "Started coding workshops for women and expanded them into She Codes Australia, with programs in cities and regional areas."
+    },
+    "significance": {
+      "nl": "Vergrootte geografische toegang tot praktische technische opleiding; de organisatie is inmiddels gesloten, de lesmaterialen zijn nog beschikbaar.",
+      "en": "Expanded geographic access to practical technical education; the organization has closed but learning materials remain available."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "she-codes-australia",
+        "name": "She Codes Australia",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/kate-kirwin.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Kate Kirwin",
+      "en": "Pixel-art portrait of Kate Kirwin"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.australianoftheyear.org.au/recipients/kate-kirwin",
+    "image_credit": "Australian of the Year named award recipient portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "annie-chang",
+    "name": "Annie Chang",
+    "kind": "person",
+    "region": "asia",
+    "year": null,
+    "period": "Women in Technology Japan; documented in 2010s",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "career",
+      "mentoring",
+      "community"
+    ],
+    "website": "https://womenintech.jp/team/",
+    "sources": [
+      {
+        "label": "Annie Chang — Documented contribution",
+        "url": "https://womenintech.jp/team/"
+      },
+      {
+        "label": "Annie Chang — Additional documented source",
+        "url": "https://womenintech.jp/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Women in Technology Japan op en organiseerde ondersteuning, netwerken en mentorschap voor vrouwen in de technologiesector.",
+      "en": "Founded Women in Technology Japan and organized support, networks and mentoring for women in the technology sector."
+    },
+    "significance": {
+      "nl": "Maakte technische professionele netwerken in Japan toegankelijker voor vrouwen.",
+      "en": "Made technology professional networks in Japan more accessible to women."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "women-in-technology-japan",
+        "name": "Women in Technology Japan (WITJ)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/annie-chang.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Annie Chang",
+      "en": "Pixel-art portrait of Annie Chang"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://womenintech.jp/team/",
+    "image_credit": "WITJ named founder photo; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "sarah-moran",
+    "name": "Sarah Moran",
+    "kind": "person",
+    "region": "oceania",
+    "year": 2014,
+    "period": "2014 · Girl Geek Academy cofounding",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "games"
+    ],
+    "website": "https://girlgeekacademy.com/about/",
+    "sources": [
+      {
+        "label": "Sarah Moran — Documented contribution",
+        "url": "https://girlgeekacademy.com/about/"
+      },
+      {
+        "label": "Sarah Moran — Additional documented source",
+        "url": "https://www.sarahmoran.com.au/bio"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Girl Geek Academy mede op en ontwikkelde technische leeractiviteiten en hackathons voor vrouwen, meisjes en docenten.",
+      "en": "Co-founded Girl Geek Academy and developed technical learning activities and hackathons for women, girls and teachers."
+    },
+    "significance": {
+      "nl": "Verbindt zelf programmeren en digitale creativiteit met een inclusiever onderwijsecosysteem.",
+      "en": "Connects hands-on programming and digital creativity with a more inclusive education ecosystem."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "girl-geek-academy",
+        "name": "Girl Geek Academy",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/sarah-moran.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Sarah Moran",
+      "en": "Pixel-art portrait of Sarah Moran"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://girlgeekacademy.com/about/sarah-moran/",
+    "image_credit": "Girl Geek Academy named founder photo; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "tammy-butow",
+    "name": "Tammy Butow",
+    "kind": "person",
+    "region": "oceania",
+    "year": 2014,
+    "period": "2014 · Girl Geek Academy cofounding",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "infrastructure",
+      "software",
+      "education"
+    ],
+    "website": "https://girlgeekacademy.com/about/",
+    "sources": [
+      {
+        "label": "Tammy Butow — Documented contribution",
+        "url": "https://girlgeekacademy.com/about/"
+      },
+      {
+        "label": "Tammy Butow — Additional documented source",
+        "url": "https://qconlondon.com/ln2018/london2018/speakers/tammy-butow.html"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Girl Geek Academy mede op en werkt aan chaos engineering, waarbij computersystemen doelbewust op hun veerkracht worden onderzocht.",
+      "en": "Co-founded Girl Geek Academy and works in chaos engineering, examining the resilience of computer systems."
+    },
+    "significance": {
+      "nl": "Verbindt betrouwbaarheid van digitale infrastructuur met praktijkgericht leren en technische gemeenschapsvorming.",
+      "en": "Connects digital infrastructure reliability with practical learning and technology community building."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "girl-geek-academy",
+        "name": "Girl Geek Academy",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/tammy-butow.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Tammy Butow",
+      "en": "Pixel-art portrait of Tammy Butow"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://qconlondon.com/ln2018/london2018/speakers/tammy-butow.html",
+    "image_credit": "QCon London 2018 named speaker headshot; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
+  },
+  {
+    "id": "april-staines",
+    "name": "April Staines",
+    "kind": "person",
+    "region": "oceania",
+    "year": 2012,
+    "period": "2012 · Open Source Prop Alliance; 2014 Girl Geek Academy",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "hardware",
+      "open-source",
+      "education"
+    ],
+    "website": "https://girlgeekacademy.com/reports/GGA-Diversity-in-STEM-review-submission-FINAL.pdf#page=18",
+    "sources": [
+      {
+        "label": "April Staines — Documented contribution",
+        "url": "https://girlgeekacademy.com/reports/GGA-Diversity-in-STEM-review-submission-FINAL.pdf#page=18"
+      },
+      {
+        "label": "April Staines — Additional documented source",
+        "url": "https://girlgeekacademy.com/about/april-staines/"
+      },
+      {
+        "label": "April Staines — Additional documented source",
+        "url": "https://girlgeekacademy.com/about/"
+      }
+    ],
+    "description": {
+      "nl": "Bouwde digitale fabricageprojecten, 3D-geprinte voorwerpen en een werkende robot, richtte Open Source Prop Alliance op en werkte aan Girl Geek Academy-makeronderwijs.",
+      "en": "Built digital fabrication projects, 3D-printed objects and a working robot, founded Open Source Prop Alliance and contributed to Girl Geek Academy maker education."
+    },
+    "significance": {
+      "nl": "Verbindt open technologie, hardware en computergestuurd ontwerpen met praktisch leren.",
+      "en": "Connects open technology, hardware and computer-aided design with hands-on learning."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "girl-geek-academy",
+        "name": "Girl Geek Academy",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/april-staines.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van April Staines",
+      "en": "Pixel-art portrait of April Staines"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://girlgeekacademy.com/about/april-staines/",
+    "image_credit": "Girl Geek Academy named founder photo; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 18
   }
 ]

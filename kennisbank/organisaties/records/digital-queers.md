@@ -25,7 +25,7 @@ Het verbond technische infrastructuur direct aan digitale toegang en maatschappe
 ## Personen en geverifieerde rollen
 
 - Tom Rielly — Medeoprichter.[^s2]
-- Karen Wickre — Medeoprichter.[^s2]
+- [Karen Wickre](karen-wickre.md) — Medeoprichter.[^s2]
 
 ## Bronnen
 

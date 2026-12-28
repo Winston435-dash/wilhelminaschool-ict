@@ -24,7 +24,7 @@ Supports participation and progression in technology through volunteer-led commu
 
 ## People and verified roles
 
-- Annie Chang — Founder.[^s1]
+- [Annie Chang](annie-chang.en.md) — Founder.[^s1]
 
 ## Sources
 

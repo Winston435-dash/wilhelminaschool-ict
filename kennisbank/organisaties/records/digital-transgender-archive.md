@@ -24,7 +24,7 @@ Het toont hoe digitale bibliotheekinfrastructuur de toegankelijkheid en context 
 
 ## Personen en geverifieerde rollen
 
-- K. J. Rawson — Oprichter en directeur.[^s3]
+- [K. J. Rawson](kj-rawson.md) — Oprichter en directeur.[^s3]
 
 ## Bronnen
 

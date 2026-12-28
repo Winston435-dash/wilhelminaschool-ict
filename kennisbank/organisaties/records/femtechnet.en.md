@@ -24,8 +24,8 @@ It shows how networked computing can reshape the form and organization of educat
 
 ## People and verified roles
 
-- Anne Balsamo — Co-founder.[^s1]
-- Alexandra Juhasz — Co-founder.[^s1]
+- [Anne Balsamo](anne-balsamo.en.md) — Co-founder.[^s1]
+- [Alexandra Juhasz](alexandra-juhasz.en.md) — Co-founder.[^s1]
 
 ## Sources
 

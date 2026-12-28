@@ -24,9 +24,9 @@ Directs technical education towards tackling racial and gender exclusion in soft
 
 ## People and verified roles
 
-- Mariel Reyes Milk — Co-founder.[^s1]
-- Carla De Bona — Co-founder.[^s1]
-- Fernanda Faria — Co-founder.[^s1]
+- [Mariel Reyes Milk](mariel-reyes-milk.en.md) — Co-founder.[^s1]
+- [Carla De Bona](carla-de-bona.en.md) — Co-founder.[^s1]
+- [Fernanda Faria](fernanda-faria.en.md) — Co-founder.[^s1]
 
 ## Sources
 

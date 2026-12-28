@@ -24,7 +24,7 @@ It connects participatory knowledge production to measurable gaps in digital enc
 
 ## People and verified roles
 
-- Rosie Stephenson-Goodknight — Co-founder.[^s2]
+- [Rosie Stephenson-Goodknight](rosie-stephenson-goodknight.en.md) — Co-founder.[^s2]
 - Roger Bamkin — Co-founder.[^s1]
 
 ## Sources

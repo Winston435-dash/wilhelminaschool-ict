@@ -24,7 +24,7 @@ Het online lesarchief documenteert een belangrijke technische leergemeenschap.
 
 ## Personen en geverifieerde rollen
 
-- Kate Kirwin — Oprichter.[^s1]
+- [Kate Kirwin](kate-kirwin.md) — Oprichter.[^s1]
 
 ## Bronnen
 

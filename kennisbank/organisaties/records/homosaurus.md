@@ -16,11 +16,15 @@ verified: "2026-12-28"
 
 AI-gegenereerde redactionele illustratie, geen foto of officieel logo.
 
-IHLIA ontwikkelde in 1997 een Nederlands-Engelse thesaurus voor lesbische en homoseksuele collecties. In samenwerking met de Digital Transgender Archive werd die uitgebreid en in 2019 als internationale linked-datawoordenlijst gepubliceerd.[^s1][^s2]
+IHLIA ontwikkelde in 1997 een Nederlands-Engelse thesaurus voor lesbische en homoseksuele collecties. In samenwerking met de Digital Transgender Archive werd die uitgebreid en in 2019 als internationale linked-datawoordenlijst gepubliceerd.[^s1][^s2][^s3]
 
 ## Waarom dit belangrijk is
 
 Het biedt bibliotheken en musea technisch gestructureerde termen waarmee LHBTQ+-bronnen vindbaarder worden.
+
+## Personen en geverifieerde rollen
+
+- [K.J. Rawson](kj-rawson.md) — Medevoorzitter redactieraad.[^s3]
 
 ## Verbonden organisaties en collectieven
 
@@ -30,3 +34,4 @@ Het biedt bibliotheken en musea technisch gestructureerde termen waarmee LHBTQ+-
 
 [^s1]: [Homosaurus — History](https://api.homosaurus.org/about).
 [^s2]: [IHLIA — Development history](https://ihlia.nl/en/collection/homosaurus/).
+[^s3]: [K.J. Rawson — Documented role](https://www.gcws.mit.edu/faculty-database-profiles/kj-rawson).

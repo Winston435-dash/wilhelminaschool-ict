@@ -24,8 +24,8 @@ Het laat zien hoe netwerkcomputers ook de vorm en organisatie van onderwijs kunn
 
 ## Personen en geverifieerde rollen
 
-- Anne Balsamo — Medeoprichter.[^s1]
-- Alexandra Juhasz — Medeoprichter.[^s1]
+- [Anne Balsamo](anne-balsamo.md) — Medeoprichter.[^s1]
+- [Alexandra Juhasz](alexandra-juhasz.md) — Medeoprichter.[^s1]
 
 ## Bronnen
 

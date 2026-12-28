@@ -24,9 +24,9 @@ Richt technische opleiding rechtstreeks op raciale en genderuitsluiting in softw
 
 ## Personen en geverifieerde rollen
 
-- Mariel Reyes Milk — Medeoprichter.[^s1]
-- Carla De Bona — Medeoprichter.[^s1]
-- Fernanda Faria — Medeoprichter.[^s1]
+- [Mariel Reyes Milk](mariel-reyes-milk.md) — Medeoprichter.[^s1]
+- [Carla De Bona](carla-de-bona.md) — Medeoprichter.[^s1]
+- [Fernanda Faria](fernanda-faria.md) — Medeoprichter.[^s1]
 
 ## Bronnen
 

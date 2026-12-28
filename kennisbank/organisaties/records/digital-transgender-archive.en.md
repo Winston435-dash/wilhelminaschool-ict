@@ -24,7 +24,7 @@ It demonstrates how digital library infrastructure can improve access and contex
 
 ## People and verified roles
 
-- K. J. Rawson — Founder and director.[^s3]
+- [K. J. Rawson](kj-rawson.en.md) — Founder and director.[^s3]
 
 ## Sources
 

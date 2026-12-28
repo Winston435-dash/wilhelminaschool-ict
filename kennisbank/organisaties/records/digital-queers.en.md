@@ -25,7 +25,7 @@ It connected technical infrastructure directly to digital access and community o
 ## People and verified roles
 
 - Tom Rielly — Co-founder.[^s2]
-- Karen Wickre — Co-founder.[^s2]
+- [Karen Wickre](karen-wickre.en.md) — Co-founder.[^s2]
 
 ## Sources
 

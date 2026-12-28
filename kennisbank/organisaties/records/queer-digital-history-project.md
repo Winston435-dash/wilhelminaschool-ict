@@ -24,7 +24,7 @@ Het bewaart de geschiedenis van online gemeenschap vóór commerciële sociale m
 
 ## Personen en geverifieerde rollen
 
-- Avery Dame-Griff — Oprichter en hoofdcurator.[^s1]
+- [Avery Dame-Griff](avery-dame-griff.md) — Oprichter en hoofdcurator.[^s1]
 
 ## Bronnen
 

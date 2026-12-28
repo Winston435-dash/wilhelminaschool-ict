@@ -24,7 +24,7 @@ Het koppelt participatieve kennisproductie aan meetbare lacunes in digitale ency
 
 ## Personen en geverifieerde rollen
 
-- Rosie Stephenson-Goodknight — Medeoprichter.[^s2]
+- [Rosie Stephenson-Goodknight](rosie-stephenson-goodknight.md) — Medeoprichter.[^s2]
 - Roger Bamkin — Medeoprichter.[^s1]
 
 ## Bronnen

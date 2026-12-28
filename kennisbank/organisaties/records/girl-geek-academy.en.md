@@ -24,7 +24,9 @@ Enables technical creativity from an early age and supports participation in sof
 
 ## People and verified roles
 
-- Sarah Moran — Co-founder.[^s2]
+- [Sarah Moran](sarah-moran.en.md) — Co-founder.[^s2]
+- [Tammy Butow](tammy-butow.en.md) — Co-founder.[^s1]
+- [April Staines](april-staines.en.md) — Co-founder.[^s1]
 
 ## Sources
 
