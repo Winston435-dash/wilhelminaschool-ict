@@ -24,7 +24,7 @@ Verbindt praktische scholing aan toegang tot werk voor vrouwen uit ondervertegen
 
 ## Personen en geverifieerde rollen
 
-- Barbara Birungi Mutabazi — Oprichter.[^s2]
+- [Barbara Birungi Mutabazi](barbara-birungi-mutabazi.md) — Oprichter.[^s2]
 
 ## Bronnen
 

@@ -24,7 +24,7 @@ Early professional meetups challenged women’s isolation at technical events.
 
 ## People and verified roles
 
-- Sarah Blow (Sarah Lamb) — Founder.[^s1]
+- [Sarah Lamb](sarah-lamb.en.md) — Founder.[^s1]
 
 ## Sources
 

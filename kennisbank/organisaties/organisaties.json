@@ -2655,6 +2655,18 @@
       {
         "label": "WiCyS — 2024 conference programme, p. 4",
         "url": "https://www.wicys.org/wp-content/uploads/2024/06/2024_WiCyS_Program.pdf#page=4"
+      },
+      {
+        "label": "WiCyS West Africa Affiliate — Official affiliate source",
+        "url": "https://www.wicys.org/wicys-west-africa-affiliate/"
+      },
+      {
+        "label": "WiCyS Southern Africa Affiliate — Official affiliate source",
+        "url": "https://www.wicys.org/wicys-southern-africa-affiliate/"
+      },
+      {
+        "label": "WiCyS Nigeria Affiliate — Official affiliate source",
+        "url": "https://sites.google.com/wicys.org/wicysnigeria/events-programmes/collaborations"
       }
     ],
     "description": {
@@ -2683,7 +2695,36 @@
     },
     "image_type": "ai-generated-editorial-illustration",
     "verified": "2026-12-28",
-    "batch": 4
+    "batch": 4,
+    "related": [
+      {
+        "id": "wicys-west-africa",
+        "name": "WiCyS West Africa Affiliate",
+        "role": {
+          "nl": "Regionale afdeling",
+          "en": "Regional affiliate"
+        },
+        "source": 3
+      },
+      {
+        "id": "wicys-southern-africa",
+        "name": "WiCyS Southern Africa Affiliate",
+        "role": {
+          "nl": "Regionale afdeling",
+          "en": "Regional affiliate"
+        },
+        "source": 4
+      },
+      {
+        "id": "wicys-nigeria",
+        "name": "WiCyS Nigeria Affiliate",
+        "role": {
+          "nl": "Regionale afdeling",
+          "en": "Regional affiliate"
+        },
+        "source": 5
+      }
+    ]
   },
   {
     "id": "women-who-code",
@@ -5455,6 +5496,10 @@
       {
         "label": "BCS — 25 years, interview with Sue Black",
         "url": "https://www.bcs.org/articles-opinion-and-research/celebrating-25-years-of-bcswomen-a-conversation-with-founder-professor-sue-black-obe/"
+      },
+      {
+        "label": "Hannah Dee — Documented role",
+        "url": "https://www.aber.ac.uk/en/news/archive/2024/06/title-272092-en.html"
       }
     ],
     "description": {
@@ -5475,6 +5520,16 @@
         },
         "source": 1,
         "record_id": "sue-black"
+      },
+      {
+        "name": "Hannah Dee",
+        "id": null,
+        "record_id": "hannah-dee",
+        "role": {
+          "nl": "Oprichter Lovelace Colloquium",
+          "en": "Founder of Lovelace Colloquium"
+        },
+        "source": 3
       }
     ],
     "image": "beelden/bcswomen.webp",
@@ -7265,6 +7320,10 @@
       {
         "label": "Faiza Yousuf — Additional documented source",
         "url": "https://womenintechpk.com/codegirls-graduated-its-3rd-cohort/"
+      },
+      {
+        "label": "WomenInTechPK — Founder and community",
+        "url": "https://www.faizayousuf.com/"
       }
     ],
     "description": {
@@ -7285,6 +7344,15 @@
           "en": "Co-founder"
         },
         "source": 2
+      },
+      {
+        "id": "womenintechpk",
+        "name": "WomenInTechPK",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3
       }
     ],
     "image": "beelden/faiza-yousuf.webp",
@@ -9104,6 +9172,16 @@
           "en": "Co-founder"
         },
         "source": 2
+      },
+      {
+        "name": "Cyhana Lena Williams",
+        "id": null,
+        "record_id": "cyhana-lena-williams",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
       }
     ],
     "image": "beelden/african-women-in-gis.webp",
@@ -10887,6 +10965,10 @@
       {
         "label": "DTA — Team",
         "url": "https://www.digitaltransgenderarchive.net/about/team"
+      },
+      {
+        "label": "University of Victoria — DTA partnership",
+        "url": "https://www.uvic.ca/transgenderarchives/digital/index.php"
       }
     ],
     "description": {
@@ -10916,7 +10998,18 @@
     },
     "image_type": "ai-generated-editorial-illustration",
     "verified": "2026-12-28",
-    "batch": 13
+    "batch": 13,
+    "related": [
+      {
+        "id": "uvic-transgender-archives",
+        "name": "Transgender Archives, University of Victoria",
+        "role": {
+          "nl": "Collectiepartner",
+          "en": "Collection partner"
+        },
+        "source": 4
+      }
+    ]
   },
   {
     "id": "homosaurus",
@@ -10948,6 +11041,10 @@
       {
         "label": "K.J. Rawson — Documented role",
         "url": "https://www.gcws.mit.edu/faculty-database-profiles/kj-rawson"
+      },
+      {
+        "label": "IHLIA — Original vocabulary history",
+        "url": "https://ihlia.nl/collectie/homosaurus/"
       }
     ],
     "description": {
@@ -10987,6 +11084,15 @@
           "en": "Collaboration and linked data"
         },
         "source": 1
+      },
+      {
+        "id": "ihlia",
+        "name": "IHLIA LGBTI Heritage",
+        "role": {
+          "nl": "Oorspronkelijke ontwikkelaar",
+          "en": "Original developer"
+        },
+        "source": 4
       }
     ]
   },
@@ -14234,13 +14340,14 @@
     },
     "people": [
       {
-        "name": "Sarah Blow (Sarah Lamb)",
+        "name": "Sarah Lamb",
         "id": null,
         "role": {
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "sarah-lamb"
       }
     ],
     "image": "beelden/girl-geek-dinners.webp",
@@ -15895,7 +16002,8 @@
           "nl": "Mede-initiatiefnemer",
           "en": "Co-initiator"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "sarah-allen"
       }
     ],
     "image": "beelden/railsbridge.webp",
@@ -16131,14 +16239,26 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "ligaya-turmelle"
       },
       {
-        "name": "Elizabeth Narramore",
+        "name": "Elizabeth Barron",
         "id": null,
         "role": {
           "nl": "Mede-initiatiefnemer",
           "en": "Co-initiator"
+        },
+        "source": 1,
+        "record_id": "elizabeth-barron"
+      },
+      {
+        "name": "Lorna Jane Mitchell",
+        "id": null,
+        "record_id": "lorna-jane-mitchell",
+        "role": {
+          "nl": "Vroege deelnemer",
+          "en": "Early contributor"
         },
         "source": 1
       }
@@ -16194,6 +16314,16 @@
         "role": {
           "nl": "Oprichter",
           "en": "Founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Daniela Petruzalek",
+        "id": null,
+        "record_id": "daniela-petruzalek",
+        "role": {
+          "nl": "Regionale organisator",
+          "en": "Regional organizer"
         },
         "source": 1
       }
@@ -16637,7 +16767,18 @@
           "nl": "Bijdrage aan workshopcurriculum",
           "en": "Workshop curriculum contributor"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "ashley-williams"
+      },
+      {
+        "name": "Carol Nichols",
+        "id": null,
+        "record_id": "carol-nichols",
+        "role": {
+          "nl": "Organisator",
+          "en": "Organizer"
+        },
+        "source": 3
       }
     ],
     "image": "beelden/rustbridge.webp",
@@ -17069,7 +17210,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "barbara-birungi-mutabazi"
       }
     ],
     "image": "beelden/women-in-technology-uganda.webp",
@@ -17169,7 +17311,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "anbita-nadine-siregar"
       }
     ],
     "image": "beelden/generation-girl.webp",
@@ -17206,6 +17349,10 @@
       {
         "label": "Women in Tech Week — About",
         "url": "https://womenintechweek.com/about-us/"
+      },
+      {
+        "label": "Ethel Cofie — Documented role",
+        "url": "https://whc.unesco.org/en/50-minds/digital/"
       }
     ],
     "description": {
@@ -17216,7 +17363,18 @@
       "nl": "Bevordert kennisuitwisseling, zichtbaarheid en professioneel leiderschap in de Afrikaanse technologiesector; actuele werking niet bevestigd.",
       "en": "Promotes knowledge-sharing, visibility and professional leadership in Africa’s technology sector; current operations unconfirmed."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Ethel Cofie",
+        "id": null,
+        "record_id": "ethel-cofie",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3
+      }
+    ],
     "image": "beelden/women-in-tech-africa.webp",
     "image_alt": {
       "nl": "Pan-Afrikaans professioneel netwerk",
@@ -17312,7 +17470,18 @@
       "nl": "Verlaagt drempels tot datavaardigheden en bouwt gemeenschappen rond technische ontwikkeling.",
       "en": "Reduces barriers to data skills and builds technical development communities."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Jana Marlé-Zizkova",
+        "id": null,
+        "record_id": "jana-marle-zizkova",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
     "image": "beelden/she-loves-data.webp",
     "image_alt": {
       "nl": "Datadashboards en leercirkels",
@@ -17414,7 +17583,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "audrey-pe"
       }
     ],
     "image": "beelden/witech-ph.webp",
@@ -18545,5 +18715,2645 @@
     "verified": "2026-12-28",
     "batch": 21,
     "image_reference": "https://olabi.org.br/nos/"
+  },
+  {
+    "id": "old-boys-network",
+    "name": "Old Boys Network (OBN)",
+    "kind": "collective",
+    "region": "europe",
+    "year": 1997,
+    "period": "1997 origins; historical website",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-art",
+      "computing-history",
+      "feminist-tech"
+    ],
+    "website": "https://obn.org/obn/faq/content.html",
+    "sources": [
+      {
+        "label": "OBN — Historical FAQ and founding",
+        "url": "https://obn.org/obn/faq/content.html"
+      }
+    ],
+    "description": {
+      "nl": "In 1997 in Berlijn opgericht internationaal cyberfeministisch collectief dat met internetcommunicatie, bijeenkomsten en digitale kunst de relatie tussen gender en nieuwe media onderzocht.",
+      "en": "International cyberfeminist collective founded in Berlin in 1997, examining gender and new media through internet communication, gatherings and digital art."
+    },
+    "significance": {
+      "nl": "Documenteert vroege gezamenlijke kritiek op digitale cultuur vanuit feministische perspectieven.",
+      "en": "Documents early collective critique of digital culture from feminist perspectives."
+    },
+    "people": [],
+    "image": "beelden/old-boys-network.webp",
+    "image_alt": {
+      "nl": "Retrocomputers en elektronische post in een cyberfeministisch netwerk",
+      "en": "Retro computers and electronic mail in a cyberfeminist network"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "cyberfeminism-index",
+    "name": "Cyberfeminism Index",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2019,
+    "period": "2019 catalogue draft; later web index and book",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-art",
+      "archives",
+      "metadata"
+    ],
+    "website": "https://cyberfeminismindex.com/about/",
+    "sources": [
+      {
+        "label": "Cyberfeminism Index — Introduction and credits",
+        "url": "https://cyberfeminismindex.com/about/"
+      },
+      {
+        "label": "Rhizome — Commissioned web collection",
+        "url": "https://old.rhizome.org/program/"
+      },
+      {
+        "label": "Cyberfeminism Index — Printed reference work",
+        "url": "https://tour.cyberfeminismindex.com/"
+      }
+    ],
+    "description": {
+      "nl": "Mindy Seu verzamelde een doorzoekbare en gezamenlijk aan te vullen index van cyberfeministische teksten, software, hackerspaces, internetkunst en technische initiatieven.",
+      "en": "Mindy Seu assembled a searchable and collaboratively expandable index of cyberfeminist texts, software, hackerspaces, net art and technical initiatives."
+    },
+    "significance": {
+      "nl": "Maakt een alternatieve techniekgeschiedenis vindbaar via gestructureerde kruisverwijzingen en digitaal ontwerp.",
+      "en": "Makes alternative histories of technology discoverable through structured cross-references and digital design."
+    },
+    "people": [
+      {
+        "name": "Mindy Seu",
+        "id": null,
+        "role": {
+          "nl": "Initiatief en samenstelling",
+          "en": "Initiation and compilation"
+        },
+        "source": 1
+      },
+      {
+        "name": "Angeline Meitzler",
+        "id": null,
+        "role": {
+          "nl": "Websiteontwikkeling en ontwerp",
+          "en": "Website development and design"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/cyberfeminism-index.webp",
+    "image_alt": {
+      "nl": "Gekoppelde bibliografische kaarten en referentiegrafiek",
+      "en": "Linked bibliography cards and reference graph"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "queering-the-map",
+    "name": "Queering the Map",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2017,
+    "period": "2017 origins; public platform documented 2018",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "gis",
+      "digital-art",
+      "archives"
+    ],
+    "website": "https://www.queeringthemap.com/",
+    "sources": [
+      {
+        "label": "Concordia University — Creator and technical history",
+        "url": "https://www.concordia.ca/news/stories/2018/12/11/a-digital-project-crowdsources-27-000-queer-memories-from-around-the-globe.html"
+      },
+      {
+        "label": "Lucas LaRochelle — Interview on project origins",
+        "url": "https://humanitou.com/lucas-larochelle/"
+      }
+    ],
+    "description": {
+      "nl": "Lucas LaRochelle maakte een gezamenlijk digitaal kaartarchief van queer ervaringen. In 2018 hielpen programmeurs uit de gemeenschap het platform opnieuw online te brengen.",
+      "en": "Lucas LaRochelle created a collaborative digital map archive of queer experiences. In 2018 community programmers helped restore the platform online."
+    },
+    "significance": {
+      "nl": "Verbindt interactieve cartografie met gemeenschapsarchivering; dit dossier neemt geen individuele inzendingen of locaties over.",
+      "en": "Connects interactive cartography with community archiving; this record does not reproduce individual submissions or locations."
+    },
+    "people": [
+      {
+        "name": "Lucas LaRochelle",
+        "id": null,
+        "role": {
+          "nl": "Maker",
+          "en": "Creator"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/queering-the-map.webp",
+    "image_alt": {
+      "nl": "Abstracte kaart met willekeurige knopen en spraakballonnen, geen echte locaties",
+      "en": "Abstract map with schematic nodes and speech bubbles, no real locations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "ihlia",
+    "name": "IHLIA LGBTI Heritage",
+    "kind": "organization",
+    "region": "europe",
+    "year": 1978,
+    "period": "1978 origins; first PC 1987; Homosaurus 1997",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "computing-history"
+    ],
+    "website": "https://ihlia.nl/en/collection/",
+    "sources": [
+      {
+        "label": "IHLIA — Collection",
+        "url": "https://ihlia.nl/en/collection/"
+      },
+      {
+        "label": "IHLIA — History from shoebox to Homosaurus",
+        "url": "https://ihlia.nl/van-schoenendoos-tot-homosaurus/"
+      },
+      {
+        "label": "IHLIA — Homosaurus and linked data",
+        "url": "https://ihlia.nl/collectie/homosaurus/"
+      },
+      {
+        "label": "IHLIA — Historical policy plan",
+        "url": "https://ihlia.nl/wp-content/uploads/2020/11/Meerjarenbeleidsplan-IHLIA-2017-2022-.pdf#page=16"
+      }
+    ],
+    "description": {
+      "nl": "Het Nederlandse erfgoedcentrum ontstond uit Homodok in 1978, kocht in 1987 een pc voor de collectiedatabase en ontwikkelde in 1997 de oorspronkelijke Homosaurus. Het maakt erfgoed digitaal vindbaar.",
+      "en": "The Dutch heritage center grew out of Homodok in 1978, acquired a PC for its collection database in 1987, and developed the original Homosaurus in 1997. It makes heritage digitally discoverable."
+    },
+    "significance": {
+      "nl": "Verbindt historische archieven direct met de ontwikkeling van inclusieve digitale beschrijving en gekoppelde metadata.",
+      "en": "Connects historical archives directly with the development of inclusive digital description and linked metadata."
+    },
+    "people": [],
+    "image": "beelden/ihlia.webp",
+    "image_alt": {
+      "nl": "Digitale catalogus en gekoppelde thesaurustermen",
+      "en": "Digital catalog and linked thesaurus terms"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22,
+    "related": [
+      {
+        "id": "homosaurus",
+        "name": "Homosaurus",
+        "role": {
+          "nl": "Oorspronkelijke thesaurus",
+          "en": "Original thesaurus"
+        },
+        "source": 3
+      }
+    ]
+  },
+  {
+    "id": "atria",
+    "name": "Atria, kennisinstituut voor emancipatie en vrouwengeschiedenis",
+    "kind": "organization",
+    "region": "europe",
+    "year": null,
+    "period": "Online thesauri and digital collections documented; earlier institutional history distinct",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "data"
+    ],
+    "website": "https://collectie.atria.nl/en/thesaurus",
+    "sources": [
+      {
+        "label": "Atria — Institute and digital collections",
+        "url": "https://atria.nl/"
+      },
+      {
+        "label": "Atria — Women’s Thesaurus and European Women’s Thesaurus",
+        "url": "https://collectie.atria.nl/en/thesaurus"
+      },
+      {
+        "label": "Atria — 2018 technology and digitization activities",
+        "url": "https://prod-cdn.atria.nl/wp-content/uploads/2019/05/05163926/20190327_Stichting-Atria-gewaarmerkt-financieel-jaarverslag-2018-met-wg-verklaring.pdf#page=18"
+      }
+    ],
+    "description": {
+      "nl": "Beheert een digitaal toegankelijke collectie vrouwengeschiedenis en de Vrouwenthesaurus en Europese Vrouwenthesaurus voor het zoeken en beschrijven van documentatie.",
+      "en": "Maintains a digitally accessible collection of women’s history and the Women’s Thesaurus and European Women’s Thesaurus for searching and describing records."
+    },
+    "significance": {
+      "nl": "Laat zien hoe gecontroleerde begrippen en metadata de vindbaarheid van feministische geschiedenissen ondersteunen.",
+      "en": "Shows how controlled vocabularies and metadata support discoverability of feminist histories."
+    },
+    "people": [],
+    "image": "beelden/atria.webp",
+    "image_alt": {
+      "nl": "Digitale vrouwengeschiedenis en gekoppelde catalogusgegevens",
+      "en": "Digital women’s history and linked catalog records"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "digitales-deutsches-frauenarchiv",
+    "name": "Digitales Deutsches Frauenarchiv (DDF)",
+    "kind": "initiative",
+    "region": "europe",
+    "year": 2018,
+    "period": "2018 public portal launch",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "data"
+    ],
+    "website": "https://www.digitales-deutsches-frauenarchiv.de/",
+    "sources": [
+      {
+        "label": "DDF — Official 2018 launch announcement",
+        "url": "https://www.digitales-deutsches-frauenarchiv.de/sites/default/files/2022-01/PM_Onlinegang%20Digitales%20Deutsches%20Frauenarchiv.pdf#page=1"
+      },
+      {
+        "label": "DDF — Project background",
+        "url": "https://www.digitales-deutsches-frauenarchiv.de/sites/default/files/2022-01/PM_DDF_Dossier%20%C2%A7%20218_Mai%20Juni%202021.pdf#page=2"
+      }
+    ],
+    "description": {
+      "nl": "Het portaal ging in september 2018 online en brengt gedigitaliseerd materiaal en metadata uit Duitstalige vrouwen- en lesbische archieven in één zoekomgeving samen.",
+      "en": "The portal launched in September 2018 and combines digitized material and metadata from German-speaking women’s and lesbian archives in one searchable environment."
+    },
+    "significance": {
+      "nl": "Bewijst hoe samenwerking tussen geheugeninstellingen digitale toegang en duurzame bewaring ondersteunt.",
+      "en": "Demonstrates how cooperation among memory institutions supports digital access and long-term preservation."
+    },
+    "people": [],
+    "image": "beelden/digitales-deutsches-frauenarchiv.webp",
+    "image_alt": {
+      "nl": "Gescande historische documenten en digitaal bibliotheekportaal",
+      "en": "Scanned historical documents and unified digital library portal"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "qamra",
+    "name": "Queer Archive for Memory, Reflection and Activism (QAMRA)",
+    "kind": "initiative",
+    "region": "asia",
+    "year": 2022,
+    "period": "2022 university archive opening; earlier origins not asserted",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "infrastructure"
+    ],
+    "website": "https://qamra.in/",
+    "sources": [
+      {
+        "label": "QAMRA — Mission",
+        "url": "https://qamra.in/"
+      },
+      {
+        "label": "National Law School of India University — Opening",
+        "url": "https://www.nls.ac.in/news-events/queer-archive-for-memory-reflection-and-activism-now-open/"
+      },
+      {
+        "label": "QAMRA — Public catalog interface",
+        "url": "https://archives.qamra.in/"
+      }
+    ],
+    "description": {
+      "nl": "Multimedia-archief voor de geschiedenis van gender- en seksualiteitsgemeenschappen in India, met digitale catalogus en samenwerking met een universiteitsbibliotheek.",
+      "en": "Multimedia archive documenting the history of gender and sexuality communities in India, with a digital catalog and collaboration with a university library."
+    },
+    "significance": {
+      "nl": "Maakt archiefmetadata en bewaring onderdeel van een zorgvuldig lokaal geheugenproject.",
+      "en": "Makes archival metadata and preservation part of a careful local memory project."
+    },
+    "people": [],
+    "image": "beelden/qamra.webp",
+    "image_alt": {
+      "nl": "Multimedia-archief met audiogolf en archiefbestanden",
+      "en": "Multimedia archive with audio waveform and document files"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "uvic-transgender-archives",
+    "name": "Transgender Archives, University of Victoria",
+    "kind": "initiative",
+    "region": "north-america",
+    "year": 2007,
+    "period": "Acquisitions from 2007; digital collections documented",
+    "status": "active",
+    "groups": [
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "data"
+    ],
+    "website": "https://www.uvic.ca/transgenderarchives/digital/index.php",
+    "sources": [
+      {
+        "label": "University of Victoria — About and origins",
+        "url": "https://www.uvic.ca/transgenderarchives/about/index.php"
+      },
+      {
+        "label": "University of Victoria — Digital collections",
+        "url": "https://www.uvic.ca/transgenderarchives/digital/index.php"
+      },
+      {
+        "label": "University of Victoria — Discovery Tool",
+        "url": "https://www.uvic.ca/transgenderarchives/discovery-tool/index.php"
+      }
+    ],
+    "description": {
+      "nl": "De universiteitsbibliotheek verzamelt sinds 2007 transgeschiedenis en biedt digitale collecties en een zoekinstrument voor publicaties, in samenwerking met partners zoals DTA.",
+      "en": "The university library has acquired trans history from 2007 and provides digital collections and a publication discovery tool, working with partners including DTA."
+    },
+    "significance": {
+      "nl": "Verbindt historische documentatie met digitalisering, doorzoekbare metadata en gecontroleerde toegang.",
+      "en": "Connects historical documentation with digitization, searchable metadata and controlled access."
+    },
+    "people": [],
+    "image": "beelden/uvic-transgender-archives.webp",
+    "image_alt": {
+      "nl": "Archiefdozen, browser en scantechnologie",
+      "en": "Archival boxes, browser and scan digitization"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22,
+    "related": [
+      {
+        "id": "digital-transgender-archive",
+        "name": "Digital Transgender Archive (DTA)",
+        "role": {
+          "nl": "Digitaliseringspartner",
+          "en": "Digitization partner"
+        },
+        "source": 2
+      }
+    ]
+  },
+  {
+    "id": "loc-lgbtq-web-archive",
+    "name": "LGBTQ+ Studies Web Archive (Library of Congress)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2018,
+    "period": "May 2018 → ongoing web archive",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "archives",
+      "computing-history",
+      "web"
+    ],
+    "website": "https://www.loc.gov/collections/lgbtq-studies-web-archive/about-this-collection/",
+    "sources": [
+      {
+        "label": "Library of Congress — Collection scope and collection period",
+        "url": "https://www.loc.gov/collections/lgbtq-studies-web-archive/about-this-collection/"
+      },
+      {
+        "label": "Library of Congress — Archived website guide",
+        "url": "https://guides.loc.gov/lgbtq-studies/format/web-archive"
+      }
+    ],
+    "description": {
+      "nl": "Sinds mei 2018 archiveert de Library of Congress geselecteerde websites rond LGBTQ+-geschiedenis, cultuur en onderzoek in meerdere talen.",
+      "en": "Since May 2018 the Library of Congress has archived selected websites documenting LGBTQ+ history, culture and scholarship in multiple languages."
+    },
+    "significance": {
+      "nl": "Maakt vluchtige, oorspronkelijk digitale geschiedenissen duurzaam toegankelijk; de selectie is niet compleet.",
+      "en": "Makes ephemeral born-digital histories durably accessible; the selection is not exhaustive."
+    },
+    "people": [],
+    "image": "beelden/loc-lgbtq-web-archive.webp",
+    "image_alt": {
+      "nl": "Gearchiveerde webpagina’s met tijdlijn en browser",
+      "en": "Archived web pages with timeline and browser"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "lesbian-herstory-digital",
+    "name": "Lesbian Herstory Archives — Digital AudioVisual Collections",
+    "kind": "initiative",
+    "region": "north-america",
+    "year": 2010,
+    "period": "2010 digitization partnership; archived parent since 1974",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "archives",
+      "digital-culture",
+      "metadata"
+    ],
+    "website": "https://www.herstories.prattinfoschool.nyc/omeka/about",
+    "sources": [
+      {
+        "label": "Pratt Institute — Collaborative digital archive and history",
+        "url": "https://www.herstories.prattinfoschool.nyc/omeka/about"
+      },
+      {
+        "label": "Lesbian Herstory Archives — Digital exhibitions project",
+        "url": "https://lhaexhibits.omeka.net/about"
+      }
+    ],
+    "description": {
+      "nl": "Sinds 2010 werkt het lesbische geschiedenisarchief met studenten van Pratt Institute aan het digitaliseren, beschrijven en online ontsluiten van audiovisuele collecties.",
+      "en": "Since 2010 the lesbian history archive has collaborated with Pratt Institute students to digitize, describe and provide online access to audiovisual collections."
+    },
+    "significance": {
+      "nl": "Maakt duidelijk welke technische infrastructuur nodig is om oude mediaformaten toegankelijk te houden.",
+      "en": "Clarifies what technical infrastructure is needed to keep older media formats accessible."
+    },
+    "people": [],
+    "image": "beelden/lesbian-herstory-digital.webp",
+    "image_alt": {
+      "nl": "VHS, cassettebandje en digitale audiogolf",
+      "en": "VHS, cassette tape and digitized audio waveform"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "fczb",
+    "name": "FrauenComputerZentrumBerlin (FCZB)",
+    "kind": "organization",
+    "region": "europe",
+    "year": 1984,
+    "period": "1984 first vocational computer course →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "education",
+      "digital-literacy"
+    ],
+    "website": "https://www.fczb.de/fczb/geschichte/",
+    "sources": [
+      {
+        "label": "FCZB — History",
+        "url": "https://www.fczb.de/fczb/geschichte/"
+      },
+      {
+        "label": "FCZB — 1984 course origins",
+        "url": "https://www.fczb.de/projekt/it-know-how-fuer-den-wiedereinstieg/"
+      },
+      {
+        "label": "FCZB — Current mission",
+        "url": "https://www.fczb.de/"
+      }
+    ],
+    "description": {
+      "nl": "Begon in 1984 met computerscholing voor vrouwen die terugkeerden op de arbeidsmarkt. Het Berlijnse centrum biedt tegenwoordig digitale vaardigheden, verantwoord AI-gebruik en kennis over vrije software.",
+      "en": "Began in 1984 with computer education for women re-entering the workforce. The Berlin center now offers digital skills, responsible AI use and knowledge of free software."
+    },
+    "significance": {
+      "nl": "Verbindt de geschiedenis van kantoorcomputers met langdurige technische toegang en professionele ontwikkeling.",
+      "en": "Connects the history of office computing with longstanding technical access and career development."
+    },
+    "people": [],
+    "image": "beelden/fczb.webp",
+    "image_alt": {
+      "nl": "Computerklas uit de jaren tachtig naast moderne computers",
+      "en": "1980s computer classroom alongside modern computers"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "lgbtq-history-digital-collaboratory",
+    "name": "LGBTQ History Digital Collaboratory",
+    "kind": "initiative",
+    "region": "north-america",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "research"
+    ],
+    "website": "https://lgbtqdigitalcollaboratory.org/about/",
+    "sources": [
+      {
+        "label": "Collaboratory — Mission and methods",
+        "url": "https://lgbtqdigitalcollaboratory.org/about/"
+      },
+      {
+        "label": "University of Toronto — Digital humanities project",
+        "url": "https://dhn.utoronto.ca/project/lgbtq-oral-history-digital-collaboratory/"
+      },
+      {
+        "label": "Collaboratory — Founding and projects",
+        "url": "https://lgbtqdigitalcollaboratory.org/"
+      }
+    ],
+    "description": {
+      "nl": "In 2014 door Elspeth Brown begonnen digitaal geesteswetenschappelijk project dat met archieven en gemeenschappen audiocollecties en metadata ontwikkelt en bewaart.",
+      "en": "Public digital humanities project begun by Elspeth Brown in 2014, developing and preserving oral-history collections and metadata with archives and communities."
+    },
+    "significance": {
+      "nl": "Verbindt digitale archivering met toestemming, participatief onderzoek en duurzame bewaring.",
+      "en": "Connects digital archiving with consent, participatory research and long-term preservation."
+    },
+    "people": [
+      {
+        "name": "Elspeth Brown",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/lgbtq-history-digital-collaboratory.webp",
+    "image_alt": {
+      "nl": "Gekoppelde audiohistorie, microfoon en archiefrepositories",
+      "en": "Linked oral-history files, microphone and archive repositories"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "constant-art-media",
+    "name": "Constant — Association for Art and Media",
+    "kind": "organization",
+    "region": "europe",
+    "year": 1997,
+    "period": "1997 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "open-source",
+      "digital-art",
+      "infrastructure"
+    ],
+    "website": "https://constantvzw.org/site/A-propos.html",
+    "sources": [
+      {
+        "label": "Constant — Mission and history",
+        "url": "https://constantvzw.org/site/A-propos.html"
+      },
+      {
+        "label": "ATNOFS — Participating groups",
+        "url": "https://hypha.ro/ATNOFS/"
+      }
+    ],
+    "description": {
+      "nl": "Brusselse non-profit voor kunst, media en technologie, opgericht in 1997. Experimenteert met vrije software, feministische servers, digitale archieven en gezamenlijke infrastructuren.",
+      "en": "Brussels nonprofit for art, media and technology, founded in 1997. Experiments with free software, feminist servers, digital archives and collaborative infrastructures."
+    },
+    "significance": {
+      "nl": "Verbindt technische en artistieke praktijk met vragen over wie digitale systemen kan bouwen, beheren en veranderen.",
+      "en": "Connects technical and artistic practice with questions of who can build, manage and change digital systems."
+    },
+    "people": [],
+    "image": "beelden/constant-art-media.webp",
+    "image_alt": {
+      "nl": "Vrije software, experimentele kunst en DIY-elektronica",
+      "en": "Free software, experimental art and DIY electronics"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22,
+    "related": [
+      {
+        "id": "atnofs",
+        "name": "A Traversal Network of Feminist Servers (ATNOFS)",
+        "role": {
+          "nl": "Samenwerkingsproject",
+          "en": "Collaborative project"
+        },
+        "source": 2
+      }
+    ]
+  },
+  {
+    "id": "atnofs",
+    "name": "A Traversal Network of Feminist Servers (ATNOFS)",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2022,
+    "period": "2022 events and publication; current activity not asserted",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "infrastructure",
+      "open-source",
+      "feminist-tech"
+    ],
+    "website": "https://hypha.ro/ATNOFS/",
+    "sources": [
+      {
+        "label": "hypha — ATNOFS project and participating groups",
+        "url": "https://hypha.ro/ATNOFS/"
+      }
+    ],
+    "description": {
+      "nl": "Samenwerkingsproject waarbij in 2022 meerdere Europese groepen kennis deelden over zelfgehoste, feministische en ecologisch bewuste servers.",
+      "en": "Collaborative project in which European groups shared knowledge about self-hosted, feminist and ecologically conscious servers in 2022."
+    },
+    "significance": {
+      "nl": "Laat zien hoe het onderhoud van eigen digitale infrastructuur door gemeenschapsleren wordt ondersteund.",
+      "en": "Shows how maintaining autonomous digital infrastructure is supported by community learning."
+    },
+    "people": [],
+    "image": "beelden/atnofs.webp",
+    "image_alt": {
+      "nl": "Zelfgehoste servernetwerken met onderlinge verbindingen",
+      "en": "Self-hosted servers with interconnecting paths"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22,
+    "related": [
+      {
+        "id": "constant-art-media",
+        "name": "Constant — Association for Art and Media",
+        "role": {
+          "nl": "Deelnemende organisatie",
+          "en": "Participating organization"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "anarchaserver",
+    "name": "AnarchaServer",
+    "kind": "collective",
+    "region": "global",
+    "year": null,
+    "period": "Public project documentation; foundation date not established",
+    "status": "documented",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "infrastructure",
+      "open-source",
+      "privacy"
+    ],
+    "website": "https://anarchaserver.org/",
+    "sources": [
+      {
+        "label": "AnarchaServer — Public project description",
+        "url": "https://anarchaserver.org/"
+      }
+    ],
+    "description": {
+      "nl": "Feministisch serverproject dat zelfbeheerde digitale infrastructuur ondersteunt, waaronder websites, gezamenlijke documenten en digitale archivering.",
+      "en": "Feminist server project supporting autonomous digital infrastructure, including websites, collaborative documents and digital archiving."
+    },
+    "significance": {
+      "nl": "Maakt systeembeheer en infrastructuur zichtbaar als gezamenlijk technologisch werk.",
+      "en": "Makes systems administration and infrastructure visible as collaborative technological work."
+    },
+    "people": [],
+    "image": "beelden/anarchaserver.webp",
+    "image_alt": {
+      "nl": "Autonome serverrekken, beschermde documenten en netwerkknopen",
+      "en": "Autonomous server racks, protected documents and network nodes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "data-plus-feminism-lab",
+    "name": "Data + Feminism Lab (MIT)",
+    "kind": "initiative",
+    "region": "north-america",
+    "year": null,
+    "period": "MIT laboratory; collaborative projects documented from 2019",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary",
+      "racial-equity"
+    ],
+    "topics": [
+      "data",
+      "ai",
+      "research"
+    ],
+    "website": "https://dataplusfeminism.mit.edu/",
+    "sources": [
+      {
+        "label": "MIT — Data + Feminism Lab projects",
+        "url": "https://dataplusfeminism.mit.edu/"
+      },
+      {
+        "label": "MIT — Director and computational research",
+        "url": "https://dusp.mit.edu/people/catherine-dignazio"
+      },
+      {
+        "label": "MIT Art Culture and Technology — Data Against Feminicide",
+        "url": "https://act.mit.edu/about/people/catherine-dignazio/"
+      }
+    ],
+    "description": {
+      "nl": "Het onderzoekslab onder leiding van Catherine D’Ignazio gebruikt data en computationele methoden om gender- en raciale rechtvaardigheid te ondersteunen, onder meer in ruimtelijk onderzoek en gemeenschapsprojecten.",
+      "en": "The research lab led by Catherine D’Ignazio uses data and computational methods to support gender and racial justice, including spatial research and community projects."
+    },
+    "significance": {
+      "nl": "Verbindt Data Feminism rechtstreeks met concrete data-infrastructuur, participatief ontwerp en onderwijs.",
+      "en": "Connects Data Feminism directly with concrete data infrastructure, participatory design and education."
+    },
+    "people": [
+      {
+        "name": "Catherine D’Ignazio",
+        "id": "catherine-dignazio",
+        "role": {
+          "nl": "Directeur",
+          "en": "Director"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/data-plus-feminism-lab.webp",
+    "image_alt": {
+      "nl": "Datavisualisatie en publiek ruimtelijk onderzoeksdashboard",
+      "en": "Data visualization and public-interest geographic research dashboard"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 22
+  },
+  {
+    "id": "womenintechpk",
+    "name": "WomenInTechPK",
+    "kind": "collective",
+    "region": "asia",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://womenintechpk.com/about-us/",
+    "sources": [
+      {
+        "label": "WomenInTechPK — About",
+        "url": "https://womenintechpk.com/about-us/"
+      },
+      {
+        "label": "Faiza Yousuf — Founder profile",
+        "url": "https://www.faizayousuf.com/"
+      }
+    ],
+    "description": {
+      "nl": "Pakistaanse gemeenschap gestart in september 2016 voor vrouwen die technologie studeren of daarin werken. Verbindt studenten met ervaren vakmensen en kansen.",
+      "en": "Pakistani community launched in September 2016 for women studying or working in technology. Connects students with experienced professionals and opportunities."
+    },
+    "significance": {
+      "nl": "Maakt technische rolmodellen, professionele ondersteuning en toegang tot werk beter bereikbaar.",
+      "en": "Makes technical role models, professional support and access to employment more accessible."
+    },
+    "people": [
+      {
+        "name": "Faiza Yousuf",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2,
+        "record_id": "faiza-yousuf"
+      }
+    ],
+    "image": "beelden/womenintechpk.webp",
+    "image_alt": {
+      "nl": "Programmeermeetup en mentorschap",
+      "en": "Coding meetup and mentoring"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "circle-women",
+    "name": "CIRCLE Women",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2018,
+    "period": "2018 Tech Karo milestone; exact foundation year not asserted",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-literacy",
+      "education",
+      "software"
+    ],
+    "website": "https://circlewomen.com/circle-story/",
+    "sources": [
+      {
+        "label": "CIRCLE Women — Story",
+        "url": "https://circlewomen.com/circle-story/"
+      },
+      {
+        "label": "Engro Foundation — Tech Karo partnership",
+        "url": "https://www.engrofoundation.com/what-we-do/job-creation/tech-karo"
+      },
+      {
+        "label": "Sadaffe Abid — First-person founder interview",
+        "url": "https://www.brecorder.com/news/40116514"
+      }
+    ],
+    "description": {
+      "nl": "Pakistaanse organisatie die digitale vaardigheden, ondernemerschap en deelname aan de digitale economie voor vrouwen stimuleert.",
+      "en": "Pakistani organization advancing digital skills, entrepreneurship and women’s participation in the digital economy."
+    },
+    "significance": {
+      "nl": "Combineert technisch onderwijs met ondersteuning voor economische zelfstandigheid.",
+      "en": "Combines technical education with support for economic independence."
+    },
+    "people": [
+      {
+        "name": "Sadaffe Abid",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/circle-women.webp",
+    "image_alt": {
+      "nl": "Digitale klas en computervaardigheden",
+      "en": "Digital classroom and computer skills"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23,
+    "related": [
+      {
+        "id": "tech-karo",
+        "name": "Tech Karo",
+        "role": {
+          "nl": "Opleidingsprogramma",
+          "en": "Training programme"
+        },
+        "source": 2
+      }
+    ]
+  },
+  {
+    "id": "tech-karo",
+    "name": "Tech Karo",
+    "kind": "initiative",
+    "region": "asia",
+    "year": 2018,
+    "period": "2018 launch; documented through 2023 report",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://www.engrofoundation.com/what-we-do/job-creation/tech-karo",
+    "sources": [
+      {
+        "label": "Engro Foundation — Programme",
+        "url": "https://www.engrofoundation.com/what-we-do/job-creation/tech-karo"
+      },
+      {
+        "label": "CIRCLE — 2023 annual report",
+        "url": "https://circlewomen.co/wp-content/uploads/2024/06/CIRCLE-Annual-Report-2023-2-1.pdf#page=10"
+      }
+    ],
+    "description": {
+      "nl": "In 2018 begonnen technisch opleidingsprogramma van CIRCLE met steun van Engro, gericht op onder meer webontwikkeling en praktijkvaardigheden.",
+      "en": "Technical training program launched in 2018 by CIRCLE with support from Engro, focusing on web development and practical skills."
+    },
+    "significance": {
+      "nl": "Bouwt een route naar technische beroepen voor jonge mensen uit achtergestelde gemeenschappen; actuele werking niet bevestigd.",
+      "en": "Builds a pathway to technical careers for young people from underserved communities; current operation unconfirmed."
+    },
+    "people": [],
+    "image": "beelden/tech-karo.webp",
+    "image_alt": {
+      "nl": "Frontend-programmeerklas",
+      "en": "Frontend coding classroom"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23,
+    "related": [
+      {
+        "id": "circle-women",
+        "name": "CIRCLE Women",
+        "role": {
+          "nl": "Opleidingsprogramma van",
+          "en": "Training programme of"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "iamthecode",
+    "name": "iamtheCODE",
+    "kind": "organization",
+    "region": "global",
+    "year": 2016,
+    "period": "2016 publicly presented →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "digital-literacy"
+    ],
+    "website": "https://www.weforum.org/organizations/iamthecode/",
+    "sources": [
+      {
+        "label": "World Economic Forum — Organization",
+        "url": "https://www.weforum.org/organizations/iamthecode/"
+      },
+      {
+        "label": "Jamaica Information Service — Technical training",
+        "url": "https://jis.gov.jm/education-state-minister-urges-jamaicans-to-seize-free-iamthecode-tech-training/"
+      },
+      {
+        "label": "Mariéme Jamme — 2016 public presentation",
+        "url": "https://www.youtube.com/watch?v=MahC4n0A8MM"
+      }
+    ],
+    "description": {
+      "nl": "Afrikaans geleid internationaal initiatief voor programmeeronderwijs en STEAMD, publiek gepresenteerd in 2016.",
+      "en": "African-led international initiative for coding and STEAMD education, publicly presented in 2016."
+    },
+    "significance": {
+      "nl": "Verbindt programmeervaardigheden met wereldwijde toegang tot leren, vooral voor meisjes en jonge vrouwen.",
+      "en": "Connects coding skills with global access to learning, particularly for girls and young women."
+    },
+    "people": [
+      {
+        "name": "Mariéme Jamme",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3,
+        "record_id": "marieme-jamme"
+      }
+    ],
+    "image": "beelden/iamthecode.webp",
+    "image_alt": {
+      "nl": "Codeonderwijs en wereldbol",
+      "en": "Code training with globe"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "girls-in-ict-day",
+    "name": "International Girls in ICT Day (ITU)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2011,
+    "period": "2010 resolution; first celebration 28 April 2011",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "computing-history",
+      "digital-literacy"
+    ],
+    "website": "https://www.itu.int/women-and-girls/girls-in-ict/about-international-girls-in-ict-day/",
+    "sources": [
+      {
+        "label": "ITU — About Girls in ICT Day",
+        "url": "https://www.itu.int/women-and-girls/girls-in-ict/about-international-girls-in-ict-day/"
+      },
+      {
+        "label": "ITU — 2011 programme",
+        "url": "https://www.itu.int/en/ITU-D/Digital-Inclusion/Women-and-Girls/Girls-in-ICT-Portal/Pages/GirlsInICTDay/2011/default.aspx"
+      }
+    ],
+    "description": {
+      "nl": "Internationaal initiatief dat via ITU-resolutie in 2010 werd ingesteld en op 28 april 2011 voor het eerst werd gevierd.",
+      "en": "International initiative established through an ITU resolution in 2010 and celebrated for the first time on 28 April 2011."
+    },
+    "significance": {
+      "nl": "Brengt scholen, overheden en technische professionals samen om meisjes kennis te laten maken met ICT.",
+      "en": "Brings schools, governments and technology professionals together to introduce girls to ICT."
+    },
+    "people": [],
+    "image": "beelden/girls-in-ict-day.webp",
+    "image_alt": {
+      "nl": "Wereldwijde kalender en programmeerleerlingen",
+      "en": "Global calendar with coding students"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "equals-global",
+    "name": "EQUALS Global Partnership",
+    "kind": "collective",
+    "region": "global",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-literacy",
+      "data",
+      "education"
+    ],
+    "website": "https://www.equalsintech.org/about",
+    "sources": [
+      {
+        "label": "EQUALS — Partnership",
+        "url": "https://www.equalsintech.org/about"
+      },
+      {
+        "label": "ITU — 2016 launch",
+        "url": "https://www.itu.int/en/mediacentre/Pages/2016-PR38.aspx"
+      },
+      {
+        "label": "EQUALS — Ten-year report",
+        "url": "https://www.equalsintech.org/post/equals-at-10-report-celebrating-a-decade-of-action-for-digital-gender-equality"
+      }
+    ],
+    "description": {
+      "nl": "In 2016 gestart internationaal partnerschap om toegang tot digitale technologie, vaardigheden en leiderschap voor vrouwen en meisjes te bevorderen.",
+      "en": "International partnership launched in 2016 to advance women’s and girls’ access to digital technology, skills and leadership."
+    },
+    "significance": {
+      "nl": "Combineert onderzoek naar digitale ongelijkheid met programma’s en samenwerking tussen instellingen.",
+      "en": "Combines research on digital inequality with programs and inter-institutional collaboration."
+    },
+    "people": [],
+    "image": "beelden/equals-global.webp",
+    "image_alt": {
+      "nl": "Verbonden digitale toegangspijlers",
+      "en": "Connected digital access pillars"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "black-women-in-ai",
+    "name": "Black Women in Artificial Intelligence",
+    "kind": "organization",
+    "region": "global",
+    "year": 2020,
+    "period": "2020 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "racial-equity"
+    ],
+    "topics": [
+      "ai",
+      "community",
+      "education"
+    ],
+    "website": "https://www.blackwomeninai.com/aboutus",
+    "sources": [
+      {
+        "label": "Black Women in AI — Mission and founder",
+        "url": "https://www.blackwomeninai.com/aboutus"
+      },
+      {
+        "label": "ITU — Founder profile",
+        "url": "https://aiforgood.itu.int/speaker/angle-bush/"
+      }
+    ],
+    "description": {
+      "nl": "In 2020 opgerichte gemeenschap die zwarte vrouwen ondersteunt bij opleiding en professionele deelname in AI.",
+      "en": "Community founded in 2020 supporting Black women’s education and professional participation in AI."
+    },
+    "significance": {
+      "nl": "Bouwt mentorschap en technische kansen op voor een ondervertegenwoordigde groep in AI.",
+      "en": "Builds mentorship and technical opportunities for an underrepresented community in AI."
+    },
+    "people": [
+      {
+        "name": "Angle Bush",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/black-women-in-ai.webp",
+    "image_alt": {
+      "nl": "AI-netwerk en mentorschap",
+      "en": "AI network and mentorship"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "latinas-in-tech",
+    "name": "Latinas in Tech",
+    "kind": "organization",
+    "region": "global",
+    "year": 2014,
+    "period": "2014 origins in Silicon Valley →",
+    "status": "active",
+    "groups": [
+      "women",
+      "racial-equity"
+    ],
+    "topics": [
+      "community",
+      "mentoring",
+      "technology"
+    ],
+    "website": "https://latinasintech.org/about",
+    "sources": [
+      {
+        "label": "Latinas in Tech — About",
+        "url": "https://latinasintech.org/about"
+      },
+      {
+        "label": "Latinas in Tech — Silicon Valley chapter",
+        "url": "https://latinasintech.org/chapter/silicon-valley"
+      },
+      {
+        "label": "VC4A — Organization profile",
+        "url": "https://vc4a.com/latinas-in-tech"
+      }
+    ],
+    "description": {
+      "nl": "In 2014 vanuit Silicon Valley gegroeid netwerk voor Latina-professionals in technologie.",
+      "en": "Network for Latina technology professionals originating in Silicon Valley in 2014."
+    },
+    "significance": {
+      "nl": "Ondersteunt technische ontwikkeling, mentorschap en leiderschap via internationale afdelingen.",
+      "en": "Supports technical development, mentorship and leadership through international chapters."
+    },
+    "people": [],
+    "image": "beelden/latinas-in-tech.webp",
+    "image_alt": {
+      "nl": "Professioneel netwerk over de Amerika’s",
+      "en": "Professional network across the Americas"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "wicys-west-africa",
+    "name": "WiCyS West Africa Affiliate",
+    "kind": "collective",
+    "region": "africa",
+    "year": 2022,
+    "period": "2022 event documented; founding date unverified",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://www.wicys.org/wicys-west-africa-affiliate/",
+    "sources": [
+      {
+        "label": "WiCyS — West Africa affiliate",
+        "url": "https://www.wicys.org/wicys-west-africa-affiliate/"
+      },
+      {
+        "label": "Ghana Cyber Security Authority — 2022 event",
+        "url": "https://www.csa.gov.gh/wicys_news.php"
+      },
+      {
+        "label": "WiCyS — Regional workshop",
+        "url": "https://www.wicys.org/event/wicys-west-africa-affiliate-a-social-media-fact-checking-and-ensuring-cyber-resilience-workshop/"
+      }
+    ],
+    "description": {
+      "nl": "West-Afrikaanse afdeling van Women in CyberSecurity, met een netwerk en professionele ondersteuning voor vrouwen in cybersecurity.",
+      "en": "West African affiliate of Women in CyberSecurity, offering networking and professional support for women in cybersecurity."
+    },
+    "significance": {
+      "nl": "Verbindt regionale kennisuitwisseling met digitale veiligheid en professionele ontwikkeling.",
+      "en": "Connects regional knowledge-sharing with digital safety and professional development."
+    },
+    "people": [],
+    "image": "beelden/wicys-west-africa.webp",
+    "image_alt": {
+      "nl": "Regionale cybersecurityworkshop",
+      "en": "Regional cybersecurity workshop"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23,
+    "related": [
+      {
+        "id": "wicys",
+        "name": "Women in CyberSecurity (WiCyS)",
+        "role": {
+          "nl": "Regionale afdeling",
+          "en": "Regional affiliate"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "wicys-southern-africa",
+    "name": "WiCyS Southern Africa Affiliate",
+    "kind": "collective",
+    "region": "africa",
+    "year": 2021,
+    "period": "2021 documented leadership; foundation date not asserted",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://www.wicys.org/wicys-southern-africa-affiliate/",
+    "sources": [
+      {
+        "label": "WiCyS — Southern Africa affiliate",
+        "url": "https://www.wicys.org/wicys-southern-africa-affiliate/"
+      },
+      {
+        "label": "WiCyS — 2026 affiliate overview",
+        "url": "https://www.wicys.org/wp-content/uploads/2026/01/WiCyS-Affiliates-Flyer-1.15.26.pdf#page=1"
+      },
+      {
+        "label": "Kerissa Varma — Role and technology leadership",
+        "url": "https://cioafrica.co/why-the-tech-industry-needs-women-cisos/"
+      }
+    ],
+    "description": {
+      "nl": "Zuidelijk-Afrikaanse afdeling van Women in CyberSecurity, met ondersteuning voor technische en professionele ontwikkeling.",
+      "en": "Southern African affiliate of Women in CyberSecurity, supporting technical and professional development."
+    },
+    "significance": {
+      "nl": "Bouwt een regionale gemeenschap waarin expertise, begeleiding en loopbaankansen kunnen worden gedeeld.",
+      "en": "Builds a regional community for sharing expertise, guidance and career opportunities."
+    },
+    "people": [],
+    "image": "beelden/wicys-southern-africa.webp",
+    "image_alt": {
+      "nl": "Regionaal veiligheidsnetwerk",
+      "en": "Regional security network"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23,
+    "related": [
+      {
+        "id": "wicys",
+        "name": "Women in CyberSecurity (WiCyS)",
+        "role": {
+          "nl": "Regionale afdeling",
+          "en": "Regional affiliate"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "wicys-nigeria",
+    "name": "WiCyS Nigeria Affiliate",
+    "kind": "collective",
+    "region": "africa",
+    "year": 2026,
+    "period": "2026 documented activities; founding date unverified",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "networking",
+      "education"
+    ],
+    "website": "https://sites.google.com/wicys.org/wicysnigeria/events-programmes/collaborations",
+    "sources": [
+      {
+        "label": "WiCyS Nigeria — Collaborations",
+        "url": "https://sites.google.com/wicys.org/wicysnigeria/events-programmes/collaborations"
+      },
+      {
+        "label": "WiCyS — DNS and internet governance event",
+        "url": "https://www.wicys.org/event/wicys-nigeria-affiliate-strengthening-womens-role-in-cybersecurity-dns-and-internet-governance/"
+      }
+    ],
+    "description": {
+      "nl": "Nigeriaanse afdeling van Women in CyberSecurity met technische samenwerking rond cyberveiligheid, DNS en internetbestuur.",
+      "en": "Nigerian affiliate of Women in CyberSecurity with technical collaboration on cybersecurity, DNS and internet governance."
+    },
+    "significance": {
+      "nl": "Biedt lokale toegang tot technische opleiding en professionele netwerken in internetinfrastructuur.",
+      "en": "Provides local access to technical learning and professional networks in internet infrastructure."
+    },
+    "people": [],
+    "image": "beelden/wicys-nigeria.webp",
+    "image_alt": {
+      "nl": "DNS-knopen en trainingsklas",
+      "en": "DNS nodes and classroom"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23,
+    "related": [
+      {
+        "id": "wicys",
+        "name": "Women in CyberSecurity (WiCyS)",
+        "role": {
+          "nl": "Regionale afdeling",
+          "en": "Regional affiliate"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "africa-women-in-security",
+    "name": "Africa Women in Security (AWiS)",
+    "kind": "collective",
+    "region": "africa",
+    "year": 2022,
+    "period": "2022 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://awis.live/",
+    "sources": [
+      {
+        "label": "AWiS — Public mission and programmes",
+        "url": "https://awis.live/"
+      }
+    ],
+    "description": {
+      "nl": "Sinds 2022 actief netwerk voor vrouwen in cybersecurity met bootcamps, mentorschap en professionele ondersteuning tussen Afrika en het VK.",
+      "en": "Network active since 2022 supporting women in cybersecurity through bootcamps, mentorship and professional support across Africa and the UK."
+    },
+    "significance": {
+      "nl": "Maakt technische beveiligingsvaardigheden en toegang tot werk bereikbaar via praktijkgerichte trajecten.",
+      "en": "Makes technical security skills and access to employment more reachable through hands-on pathways."
+    },
+    "people": [],
+    "image": "beelden/africa-women-in-security.webp",
+    "image_alt": {
+      "nl": "Veiligheidsleerroute en digitale netwerken",
+      "en": "Security learning track and digital networks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "tgforum",
+    "name": "Transgender Forum (TGForum)",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 1995,
+    "period": "1995 early web community; current activity not asserted",
+    "status": "historical",
+    "groups": [
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "computing-history",
+      "infrastructure",
+      "community"
+    ],
+    "website": "https://repository.digitaltransgenderarchive.net/files/xs55mc45f",
+    "sources": [
+      {
+        "label": "Digital Transgender Archive — Historical TGForum documentation",
+        "url": "https://repository.digitaltransgenderarchive.net/files/xs55mc45f"
+      },
+      {
+        "label": "TGForum — Public interface history",
+        "url": "https://tgforum.com/using-the-new-features-on-tgforum/"
+      }
+    ],
+    "description": {
+      "nl": "Een in 1995 opgericht online forum voor trans gemeenschappen, met informatie en discussie. Een historische versie is in een digitaal archief bewaard.",
+      "en": "Online forum established in 1995 for trans communities, with information and discussion. A historical version is preserved in a digital archive."
+    },
+    "significance": {
+      "nl": "Documenteert hoe het vroege web gemeenschapsvorming en kennisuitwisseling mogelijk maakte.",
+      "en": "Documents how the early web enabled community-building and knowledge sharing."
+    },
+    "people": [],
+    "image": "beelden/tgforum.webp",
+    "image_alt": {
+      "nl": "Retro browservenster met abstracte spraakballonnen",
+      "en": "1990s browser window and abstract chat bubbles"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "alt-transgendered",
+    "name": "alt.transgendered (Usenet)",
+    "kind": "collective",
+    "region": "global",
+    "year": 1992,
+    "period": "1992 creation documented; historical newsgroup",
+    "status": "historical",
+    "groups": [
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "computing-history",
+      "community",
+      "infrastructure"
+    ],
+    "website": "https://www.digitaltransgenderarchive.net/downloads/8w32r587b#page=2",
+    "sources": [
+      {
+        "label": "Digital Transgender Archive — Historical Usenet documentation",
+        "url": "https://www.digitaltransgenderarchive.net/downloads/8w32r587b#page=2"
+      },
+      {
+        "label": "Transgender Map — Historical websites overview",
+        "url": "https://www.transgendermap.com/guidance/resources/websites/historic/"
+      }
+    ],
+    "description": {
+      "nl": "In 1992 ontstane Usenet-nieuwsgroep voor trans onderwerpen, binnen een verspreid systeem van elektronische discussies.",
+      "en": "Usenet newsgroup established in 1992 for transgender topics, in a distributed system of electronic discussions."
+    },
+    "significance": {
+      "nl": "Toont hoe gedistribueerde netwerktechnologie vroege trans gemeenschappen hielp verbinden.",
+      "en": "Shows how distributed networking technology helped connect early trans communities."
+    },
+    "people": [],
+    "image": "beelden/alt-transgendered.webp",
+    "image_alt": {
+      "nl": "Retro tekstterminal en gedistribueerde knopen",
+      "en": "Retro text terminal and distributed nodes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "bytenet",
+    "name": "Love Bytes / ByteNet Online",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 1994,
+    "period": "Early 1990s Love Bytes; ByteNet 1994–2005",
+    "status": "closed",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "computing-history",
+      "community",
+      "infrastructure"
+    ],
+    "website": "https://www.bytenet.com/",
+    "sources": [
+      {
+        "label": "ByteNet — Historical memorial archive",
+        "url": "https://www.bytenet.com/"
+      }
+    ],
+    "description": {
+      "nl": "Historische inbelgemeenschap die begon als Love Bytes in de vroege jaren negentig en uitgroeide tot ByteNet, een online dienst actief in 1994–2005.",
+      "en": "Historical dial-up community that began as Love Bytes in the early 1990s and grew into ByteNet, an online service active in 1994–2005."
+    },
+    "significance": {
+      "nl": "Laat zien hoe queer gemeenschappen ook eigen technische toegangssystemen en webdiensten bouwden.",
+      "en": "Shows how queer communities also built their own technical access systems and web services."
+    },
+    "people": [],
+    "image": "beelden/bytenet.webp",
+    "image_alt": {
+      "nl": "Inbelmodem en retro webportaal",
+      "en": "Dial-up modem and retro web portal"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "crossroads-bbs",
+    "name": "Crossroads BBS (Milwaukee)",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 1996,
+    "period": "1996 contemporary documentation; foundation date unknown",
+    "status": "historical",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "computing-history",
+      "community",
+      "infrastructure"
+    ],
+    "website": "https://archive.wislgbthistory.com/media/print/instep/issues-v11-15/instep_v13-01.pdf#page=8",
+    "sources": [
+      {
+        "label": "Wisconsin LGBTQ History Project — Contemporary 1996 press archive",
+        "url": "https://archive.wislgbthistory.com/media/print/instep/issues-v11-15/instep_v13-01.pdf#page=8"
+      },
+      {
+        "label": "Humanities Wisconsin — Historical BBS context",
+        "url": "https://www.humanities.org/spark/love-acceptance-and-screeching-modems/"
+      }
+    ],
+    "description": {
+      "nl": "Historisch queer bulletin board dat in de jaren negentig een non-profit internetdienst wilde ontwikkelen. In 1996 beschreven in de lokale queer pers.",
+      "en": "Historical queer bulletin board that sought to develop a nonprofit internet service in the 1990s. Documented in local queer press in 1996."
+    },
+    "significance": {
+      "nl": "Biedt een voorbeeld van lokaal beheerde inbel- en informatietechnologie vóór breedbandinternet.",
+      "en": "Offers an example of locally managed dial-up and information technology before broadband internet."
+    },
+    "people": [],
+    "image": "beelden/crossroads-bbs.webp",
+    "image_alt": {
+      "nl": "Retro modem en gemeenschapsbulletinboard",
+      "en": "Retro modem and community message board"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 23
+  },
+  {
+    "id": "sarah-allen",
+    "name": "Sarah Allen",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2009,
+    "period": "2009 · RailsBridge",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "open-source",
+      "education"
+    ],
+    "website": "https://docs.railsbridge.org/workshop/more_teacher_training",
+    "sources": [
+      {
+        "label": "Sarah Allen — Documented contribution",
+        "url": "https://docs.railsbridge.org/workshop/more_teacher_training"
+      },
+      {
+        "label": "Sarah Allen — Additional documented source",
+        "url": "https://businessofsoftware.org/talks/speakers/sarah-allen/"
+      },
+      {
+        "label": "Sarah Allen — Additional documented source",
+        "url": "https://bridgefoundry.org/history-and-where-we-are-now"
+      }
+    ],
+    "description": {
+      "nl": "Werkte aan de ontwikkeling van Shockwave- en Flash-mediasoftware en richtte samen met collega’s RailsBridge op om meer mensen toegang te geven tot Ruby on Rails.",
+      "en": "Worked on Shockwave and Flash media software and co-founded RailsBridge with colleagues to broaden access to Ruby on Rails."
+    },
+    "significance": {
+      "nl": "Verbindt de geschiedenis van interactieve internetsoftware met praktisch open-sourceonderwijs.",
+      "en": "Connects the history of interactive internet software with hands-on open-source education."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "railsbridge",
+        "name": "RailsBridge / Bridge Foundry",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/sarah-allen.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Sarah Allen",
+      "en": "Pixel-art portrait of Sarah Allen"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Business of Software named photograph; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://businessofsoftware.org/talks/speakers/sarah-allen/"
+  },
+  {
+    "id": "lorna-jane-mitchell",
+    "name": "Lorna Jane Mitchell",
+    "kind": "person",
+    "region": "europe",
+    "year": 2024,
+    "period": "2024 · OpenAPI Technical Steering Committee",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "open-source",
+      "documentation"
+    ],
+    "website": "https://lornajane.net/pages/about",
+    "sources": [
+      {
+        "label": "Lorna Jane Mitchell — Documented contribution",
+        "url": "https://lornajane.net/pages/about"
+      },
+      {
+        "label": "Lorna Jane Mitchell — Additional documented source",
+        "url": "https://openapis.org/about/technical-developer-community/"
+      },
+      {
+        "label": "Lorna Jane Mitchell — Additional documented source",
+        "url": "https://lornajane.net/posts/2006/phpwomen-a-community-is-born"
+      }
+    ],
+    "description": {
+      "nl": "Schrijft over PHP, Git en webservices en werkt in de OpenAPI Technical Steering Committee aan open API-standaarden.",
+      "en": "Writes about PHP, Git and web services and contributes to open API standards through the OpenAPI Technical Steering Committee."
+    },
+    "significance": {
+      "nl": "Helpt softwareontwikkelaars diensten begrijpelijk te beschrijven en interoperabel te bouwen.",
+      "en": "Helps software developers describe services clearly and build interoperable systems."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "phpwomen",
+        "name": "PHPWomen",
+        "role": {
+          "nl": "Vroege deelnemer",
+          "en": "Early contributor"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/lorna-jane-mitchell.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Lorna Jane Mitchell",
+      "en": "Pixel-art portrait of Lorna Jane Mitchell"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "OpenAPI named professional portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://openapis.org/about/technical-developer-community/"
+  },
+  {
+    "id": "ligaya-turmelle",
+    "name": "Ligaya Turmelle",
+    "kind": "person",
+    "region": "global",
+    "year": 2011,
+    "period": "2011 · documented PHPWomen founding role",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "data",
+      "open-source"
+    ],
+    "website": "https://usesthis.com/interviews/ligaya.turmelle/",
+    "sources": [
+      {
+        "label": "Ligaya Turmelle — Documented contribution",
+        "url": "https://usesthis.com/interviews/ligaya.turmelle/"
+      },
+      {
+        "label": "Ligaya Turmelle — Additional documented source",
+        "url": "https://7php.com/php-interview-ligaya-turmelle/"
+      }
+    ],
+    "description": {
+      "nl": "Werkte als MySQL-supportengineer en PHP-programmeur en was een van de oprichters van PHPWomen.",
+      "en": "Worked as a MySQL support engineer and PHP programmer and was one of the founders of PHPWomen."
+    },
+    "significance": {
+      "nl": "Verbindt praktisch database- en programmeerwerk met een ondersteunende open-sourcegemeenschap.",
+      "en": "Connects hands-on database and programming work with a supportive open-source community."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "phpwomen",
+        "name": "PHPWomen",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/ligaya-turmelle.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Ligaya Turmelle",
+      "en": "Pixel-art portrait of Ligaya Turmelle"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Rob Allen / Uses This named portrait; reference only. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://usesthis.com/interviews/ligaya.turmelle/"
+  },
+  {
+    "id": "elizabeth-barron",
+    "name": "Elizabeth Barron",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2026,
+    "period": "2026 · PHP Foundation role documented",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "open-source",
+      "community"
+    ],
+    "website": "https://developer.vonage.com/en/blog/an-interview-with-the-executive-director-of-the-php-foundation",
+    "sources": [
+      {
+        "label": "Elizabeth Barron — Documented contribution",
+        "url": "https://developer.vonage.com/en/blog/an-interview-with-the-executive-director-of-the-php-foundation"
+      }
+    ],
+    "description": {
+      "nl": "Werkte aanvankelijk in webontwikkeling en hielp PHPWomen, technische bijeenkomsten en gebruikersgroepen opbouwen.",
+      "en": "Initially worked in web development and helped build PHPWomen, technical events and user groups."
+    },
+    "significance": {
+      "nl": "Als bestuurder ondersteunt zij de sociale en organisatorische infrastructuur die duurzame ontwikkeling van PHP mogelijk maakt.",
+      "en": "As a leader she supports the social and organizational infrastructure enabling sustainable PHP development."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "phpwomen",
+        "name": "PHPWomen",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/elizabeth-barron.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Elizabeth Barron",
+      "en": "Pixel-art portrait of Elizabeth Barron"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Vonage named professional portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://developer.vonage.com/en/blog/an-interview-with-the-executive-director-of-the-php-foundation"
+  },
+  {
+    "id": "daniela-petruzalek",
+    "name": "Daniela Petruzalek",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2017,
+    "period": "2017 · Women Who Go Porto Alegre",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "data",
+      "software"
+    ],
+    "website": "https://speakerdeck.com/danicat/wwg-promoting-diversity-and-inclusion-in-the-go-community",
+    "sources": [
+      {
+        "label": "Daniela Petruzalek — Documented contribution",
+        "url": "https://speakerdeck.com/danicat/wwg-promoting-diversity-and-inclusion-in-the-go-community"
+      },
+      {
+        "label": "Daniela Petruzalek — Additional documented source",
+        "url": "https://danicat.dev/about/"
+      }
+    ],
+    "description": {
+      "nl": "Leidde een Women Who Go-gemeenschap in Porto Alegre en ontwikkelt technische kennis rond Go, data-engineering en softwarearchitectuur.",
+      "en": "Led a Women Who Go community in Porto Alegre and develops technical knowledge in Go, data engineering and software architecture."
+    },
+    "significance": {
+      "nl": "Verbindt het bouwen van betrouwbare systemen met open-sourceonderwijs en diversiteit in softwareontwikkeling.",
+      "en": "Connects building reliable systems with open-source education and diversity in software development."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "women-who-go",
+        "name": "Women Who Go",
+        "role": {
+          "nl": "Regionale organisator",
+          "en": "Regional organizer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/daniela-petruzalek.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Daniela Petruzalek",
+      "en": "Pixel-art portrait of Daniela Petruzalek"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Self-published named professional portrait; reference only. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://danicat.dev/about/"
+  },
+  {
+    "id": "ashley-williams",
+    "name": "Ashley Williams",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2019,
+    "period": "2019 · Rust core team",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "open-source",
+      "software",
+      "infrastructure"
+    ],
+    "website": "https://rust-lang.org/governance/people/ashleygwilliams/",
+    "sources": [
+      {
+        "label": "Ashley Williams — Documented contribution",
+        "url": "https://rust-lang.org/governance/people/ashleygwilliams/"
+      },
+      {
+        "label": "Ashley Williams — Additional documented source",
+        "url": "https://blog.rust-lang.org/2019/02/22/Core-team-changes/"
+      },
+      {
+        "label": "Ashley Williams — Additional documented source",
+        "url": "https://eurorust.eu/2023/speakers/ashley-williams/"
+      }
+    ],
+    "description": {
+      "nl": "Droeg bij aan de Rust-coregroep, de infrastructuur en de WebAssembly-werkgroep en ondersteunde technisch onderwijs via RustBridge.",
+      "en": "Contributed to Rust’s core team, infrastructure and WebAssembly working group, and supported technical education through RustBridge."
+    },
+    "significance": {
+      "nl": "Verbindt de ontwikkeling van programmeertaalinfrastructuur met toegankelijkheid voor nieuwe open-sourcebijdragers.",
+      "en": "Connects programming-language infrastructure development with access for new open-source contributors."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "rustbridge",
+        "name": "RustBridge",
+        "role": {
+          "nl": "Organisator",
+          "en": "Organizer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/ashley-williams.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Ashley Williams",
+      "en": "Pixel-art portrait of Ashley Williams"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "EuroRust 2023 named speaker portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://eurorust.eu/2023/speakers/ashley-williams/"
+  },
+  {
+    "id": "barbara-birungi-mutabazi",
+    "name": "Barbara Birungi Mutabazi",
+    "kind": "person",
+    "region": "africa",
+    "year": null,
+    "period": "Women in Technology Uganda founding; year not established here",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "education",
+      "community"
+    ],
+    "website": "https://utamu.ac.ug/staff/barbara-birungi-mutabazi/",
+    "sources": [
+      {
+        "label": "Barbara Birungi Mutabazi — Documented contribution",
+        "url": "https://utamu.ac.ug/staff/barbara-birungi-mutabazi/"
+      },
+      {
+        "label": "Barbara Birungi Mutabazi — Additional documented source",
+        "url": "https://www.kas.de/en/web/uganda/single-title/-/content/from-work-to-working-it"
+      },
+      {
+        "label": "Barbara Birungi Mutabazi — Additional documented source",
+        "url": "https://sici.hks.harvard.edu/person/barbara-birungi-mutabazi/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Women in Technology Uganda op en bouwde mee aan Hive Colab, een innovatiecentrum voor technologieprojecten.",
+      "en": "Founded Women in Technology Uganda and helped develop Hive Colab, an innovation hub for technology projects."
+    },
+    "significance": {
+      "nl": "Vergroot lokale technische capaciteit en toegang tot IT-onderwijs en softwarewerk voor vrouwen.",
+      "en": "Expands local technical capacity and access to IT education and software work for women."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "women-in-technology-uganda",
+        "name": "Women in Technology Uganda (WITU)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/barbara-birungi-mutabazi.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Barbara Birungi Mutabazi",
+      "en": "Pixel-art portrait of Barbara Birungi Mutabazi"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "UTAMU named professional portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://utamu.ac.ug/staff/barbara-birungi-mutabazi/"
+  },
+  {
+    "id": "anbita-nadine-siregar",
+    "name": "Anbita Nadine Siregar",
+    "kind": "person",
+    "region": "asia",
+    "year": 2018,
+    "period": "2018 · Generation Girl",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "software"
+    ],
+    "website": "https://www.ashoka.org/en-us/fellow/nadine-siregar",
+    "sources": [
+      {
+        "label": "Anbita Nadine Siregar — Documented contribution",
+        "url": "https://www.ashoka.org/en-us/fellow/nadine-siregar"
+      },
+      {
+        "label": "Anbita Nadine Siregar — Additional documented source",
+        "url": "https://generationgirl.org/about"
+      },
+      {
+        "label": "Anbita Nadine Siregar — Additional documented source",
+        "url": "https://www.ikeasocialentrepreneurship.org/en/social-enterprises/generation-girl"
+      }
+    ],
+    "description": {
+      "nl": "Werkte als iOS-softwareontwikkelaar en richtte Generation Girl mede op om meisjes technische en programmeervaardigheden te leren.",
+      "en": "Worked as an iOS software developer and co-founded Generation Girl to teach girls technical and coding skills."
+    },
+    "significance": {
+      "nl": "Verbindt ervaring uit softwareontwikkeling met lokale onderwijsprogramma’s en technische rolmodellen.",
+      "en": "Connects software engineering experience with local education programs and technical role models."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "generation-girl",
+        "name": "Generation Girl",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/anbita-nadine-siregar.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Anbita Nadine Siregar",
+      "en": "Pixel-art portrait of Anbita Nadine Siregar"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Generation Girl named team portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://generationgirl.org/about"
+  },
+  {
+    "id": "ethel-cofie",
+    "name": "Ethel Cofie",
+    "kind": "person",
+    "region": "africa",
+    "year": 2016,
+    "period": "2016 · Women in Tech Africa documented",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "community",
+      "entrepreneurship"
+    ],
+    "website": "https://techweek.womenintechafrica.com/wp-content/uploads/2016/04/WomeninTechAfricaUpdate.pdf#page=9",
+    "sources": [
+      {
+        "label": "Ethel Cofie — Documented contribution",
+        "url": "https://techweek.womenintechafrica.com/wp-content/uploads/2016/04/WomeninTechAfricaUpdate.pdf#page=9"
+      },
+      {
+        "label": "Ethel Cofie — Additional documented source",
+        "url": "https://whc.unesco.org/en/50-minds/digital/"
+      },
+      {
+        "label": "Ethel Cofie — Additional documented source",
+        "url": "https://womenintechweek.com/speakers/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte EDEL Technology Consulting en Women in Tech Africa op en hielp technische kennis en professionele samenwerking over Afrikaanse landsgrenzen heen organiseren.",
+      "en": "Founded EDEL Technology Consulting and Women in Tech Africa and helped organize technical knowledge exchange and professional collaboration across African borders."
+    },
+    "significance": {
+      "nl": "Verbindt digitale productontwikkeling en IT-werk met een pan-Afrikaans ondersteuningsnetwerk.",
+      "en": "Connects digital product development and IT work with a pan-African support network."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "women-in-tech-africa",
+        "name": "Women in Tech Africa (WITA)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/ethel-cofie.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Ethel Cofie",
+      "en": "Pixel-art portrait of Ethel Cofie"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "UNCTAD / Gleestitch Studios, 11 December 2018, CC BY-SA 2.0; this adaptation is shared under CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Ethel_Cofie-1_(45669043254).jpg"
+  },
+  {
+    "id": "jana-marle-zizkova",
+    "name": "Jana Marlé-Zizkova",
+    "kind": "person",
+    "region": "asia",
+    "year": 2016,
+    "period": "2016 · She Loves Data",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "data",
+      "education",
+      "infrastructure"
+    ],
+    "website": "https://www.meiro.io/about/",
+    "sources": [
+      {
+        "label": "Jana Marlé-Zizkova — Documented contribution",
+        "url": "https://www.meiro.io/about/"
+      },
+      {
+        "label": "Jana Marlé-Zizkova — Additional documented source",
+        "url": "https://shelovesdata.com/about-us/"
+      }
+    ],
+    "description": {
+      "nl": "Bouwde mee aan dataplatform Meiro en richtte She Loves Data mede op om vrouwen technische data- en digitale vaardigheden te leren.",
+      "en": "Helped build the data platform Meiro and co-founded She Loves Data to teach women technical data and digital skills."
+    },
+    "significance": {
+      "nl": "Verbindt de ontwikkeling van data-infrastructuur met toegankelijk dataonderwijs en professionele kansen.",
+      "en": "Connects development of data infrastructure with accessible data education and career opportunities."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "she-loves-data",
+        "name": "She Loves Data",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/jana-marle-zizkova.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Jana Marlé-Zizkova",
+      "en": "Pixel-art portrait of Jana Marlé-Zizkova"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "She Loves Data named founder portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://shelovesdata.com/about-us/"
+  },
+  {
+    "id": "audrey-pe",
+    "name": "Audrey Pe",
+    "kind": "person",
+    "region": "asia",
+    "year": 2020,
+    "period": "2020 · documented WiTech work",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "community"
+    ],
+    "website": "https://witechblog.wordpress.com/team/team-bios/",
+    "sources": [
+      {
+        "label": "Audrey Pe — Documented contribution",
+        "url": "https://witechblog.wordpress.com/team/team-bios/"
+      },
+      {
+        "label": "Audrey Pe — Additional documented source",
+        "url": "https://www.tatlerasia.com/people/audrey-pe"
+      },
+      {
+        "label": "Audrey Pe — Additional documented source",
+        "url": "https://msha.ke/audreype14/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte WiTech op om programmeeronderwijs en digitale geletterdheid voor jongeren toegankelijk te maken ongeacht gender en achtergrond.",
+      "en": "Founded WiTech to make coding education and digital literacy accessible to young people regardless of gender and background."
+    },
+    "significance": {
+      "nl": "Maakt zichtbaar hoe lokale technische leergemeenschappen toegang tot computers, lesmateriaal en rolmodellen kunnen vergroten.",
+      "en": "Highlights how local technical communities can expand access to computers, learning materials and role models."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "witech-ph",
+        "name": "WiTech (Youth for Women in Technology)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/audrey-pe.webp",
+    "image_alt": {
+      "nl": "Werkillustratie: laptop, programmeerblokken en lesmateriaal",
+      "en": "Work illustration: laptop, code blocks and learning materials"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "image_credit": "Work illustration only: no adult reference portrait independently confirmed.",
+    "verified": "2026-12-28",
+    "batch": 24
+  },
+  {
+    "id": "cyhana-lena-williams",
+    "name": "Cyhana Lena Williams",
+    "kind": "person",
+    "region": "africa",
+    "year": 2020,
+    "period": "2020 · African Women in GIS",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "gis",
+      "data",
+      "software"
+    ],
+    "website": "https://www.esri.com/about/newsroom/publications/wherenext/breaking-business-barriers-a-pioneers-story",
+    "sources": [
+      {
+        "label": "Cyhana Lena Williams — Documented contribution",
+        "url": "https://www.esri.com/about/newsroom/publications/wherenext/breaking-business-barriers-a-pioneers-story"
+      },
+      {
+        "label": "Cyhana Lena Williams — Additional documented source",
+        "url": "https://sc.isprs.org/media/e5spddjf/isprs-sc_spectrum_vol15_issue3.pdf#page=4"
+      }
+    ],
+    "description": {
+      "nl": "Paste geografische informatiesystemen toe om bedrijfsgegevens ruimtelijk te analyseren en richtte met Chidimma Maduka African Women in GIS mede op.",
+      "en": "Applied geographic information systems to spatially analyze business data and co-founded African Women in GIS with Chidimma Maduka."
+    },
+    "significance": {
+      "nl": "Verbindt praktische geodata-analyse met technische kennisdeling en zichtbaarheid van Afrikaanse vrouwen in GIS.",
+      "en": "Connects practical geodata analysis with technical knowledge sharing and the visibility of African women in GIS."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "african-women-in-gis",
+        "name": "African Women in GIS (AWiGIS)",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/cyhana-lena-williams.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Cyhana Lena Williams",
+      "en": "Pixel-art portrait of Cyhana Lena Williams"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Geospatial World 2021 Rising Stars booklet, page 5 named portrait; reference only. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://geospatialworld.net/rising-stars/2021/pdf/50-Rising-Star-Booklet.pdf#page=5"
+  },
+  {
+    "id": "hannah-dee",
+    "name": "Hannah Dee",
+    "kind": "person",
+    "region": "europe",
+    "year": 2008,
+    "period": "2008 · BCSWomen Lovelace Colloquium",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "research",
+      "ai",
+      "education"
+    ],
+    "website": "https://www.aber.ac.uk/en/cs/staff-profiles/listing/profile/hmd1/",
+    "sources": [
+      {
+        "label": "Hannah Dee — Documented contribution",
+        "url": "https://www.aber.ac.uk/en/cs/staff-profiles/listing/profile/hmd1/"
+      },
+      {
+        "label": "Hannah Dee — Additional documented source",
+        "url": "https://www.aber.ac.uk/en/news/archive/2024/06/title-272092-en.html"
+      }
+    ],
+    "description": {
+      "nl": "Onderzocht computer vision en automatische analyse van beelden en richtte het BCSWomen Lovelace Colloquium op voor studenten informatica.",
+      "en": "Researched computer vision and automated image analysis and founded the BCSWomen Lovelace Colloquium for computing students."
+    },
+    "significance": {
+      "nl": "Verbindt technisch beeldonderzoek met ondersteuning en erkenning van nieuwe generaties computerwetenschappers.",
+      "en": "Connects technical image research with supporting and recognizing new generations of computer scientists."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "bcswomen",
+        "name": "BCSWomen",
+        "role": {
+          "nl": "Oprichter Lovelace Colloquium",
+          "en": "Founder of Lovelace Colloquium"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/hannah-dee.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Hannah Dee",
+      "en": "Pixel-art portrait of Hannah Dee"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Aberystwyth University named faculty portrait; reference only. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://www.aber.ac.uk/en/cs/staff-profiles/listing/profile/hmd1/"
+  },
+  {
+    "id": "sarah-lamb",
+    "name": "Sarah Lamb",
+    "kind": "person",
+    "region": "europe",
+    "year": 2005,
+    "period": "2005 · Girl Geek Dinners",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://girlgeekdinners.com/about/founder/",
+    "sources": [
+      {
+        "label": "Sarah Lamb — Documented contribution",
+        "url": "https://girlgeekdinners.com/about/founder/"
+      }
+    ],
+    "description": {
+      "nl": "Werkte als softwareontwikkelaar aan medische apparatuur en richtte Girl Geek Dinners op als ontmoetingsnetwerk voor vrouwen in technologie.",
+      "en": "Worked as a software developer on medical devices and founded Girl Geek Dinners as a networking community for women in technology."
+    },
+    "significance": {
+      "nl": "Verbindt technische beroepspraktijk met ondersteunende kennisuitwisseling en internationale gemeenschapsvorming.",
+      "en": "Connects technical work with supportive knowledge sharing and international community building."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "girl-geek-dinners",
+        "name": "Girl Geek Dinners",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/sarah-lamb.webp",
+    "image_alt": {
+      "nl": "Werkillustratie: ontmoetingsplek met laptops en medische elektronica",
+      "en": "Work illustration: meetup table with laptops and medical electronics"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "image_credit": "Work illustration; no reliable named reference portrait independently confirmed.",
+    "verified": "2026-12-28",
+    "batch": 24
+  },
+  {
+    "id": "carol-nichols",
+    "name": "Carol Nichols",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2017,
+    "period": "2017 · Rust core team",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "open-source",
+      "documentation"
+    ],
+    "website": "https://internals.rust-lang.org/t/announcement-carol-nichols-and-nick-cameron-join-the-core-team-patrick-walton-retires/5070",
+    "sources": [
+      {
+        "label": "Carol Nichols — Documented contribution",
+        "url": "https://internals.rust-lang.org/t/announcement-carol-nichols-and-nick-cameron-join-the-core-team-patrick-walton-retires/5070"
+      },
+      {
+        "label": "Carol Nichols — Additional documented source",
+        "url": "https://blog.rust-lang.org/inside-rust/2020/10/23/Core-team-membership/"
+      },
+      {
+        "label": "Carol Nichols — Additional documented source",
+        "url": "https://rustfoundation.org/rust-foundation-trusted-training/"
+      },
+      {
+        "label": "Carol Nichols — Additional documented source",
+        "url": "https://users.rust-lang.org/t/rust-belt-rustbridges/28332"
+      }
+    ],
+    "description": {
+      "nl": "Schreef mee aan The Rust Programming Language, werkte aan de Rust-gemeenschap en pakket-infrastructuur crates.io en trad toe tot het coreteam.",
+      "en": "Co-authored The Rust Programming Language, contributed to the Rust community and crates.io package infrastructure, and joined the core team."
+    },
+    "significance": {
+      "nl": "Verbindt systeemprogrammeren met duidelijke technische documentatie en duurzame open-source-infrastructuur.",
+      "en": "Connects systems programming with clear technical documentation and sustainable open-source infrastructure."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "rustbridge",
+        "name": "RustBridge",
+        "role": {
+          "nl": "Organisator",
+          "en": "Organizer"
+        },
+        "source": 4
+      }
+    ],
+    "image": "beelden/carol-nichols.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Carol Nichols",
+      "en": "Pixel-art portrait of Carol Nichols"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Rust Foundation named professional portrait; reference only. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://rustfoundation.org/rust-foundation-trusted-training/"
+  },
+  {
+    "id": "marieme-jamme",
+    "name": "Mariéme Jamme",
+    "kind": "person",
+    "region": "africa",
+    "year": 2016,
+    "period": "2016 · iamtheCODE public launch",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "community"
+    ],
+    "website": "https://www.youtube.com/watch?v=MahC4n0A8MM",
+    "sources": [
+      {
+        "label": "Mariéme Jamme — Documented contribution",
+        "url": "https://www.youtube.com/watch?v=MahC4n0A8MM"
+      },
+      {
+        "label": "Mariéme Jamme — Additional documented source",
+        "url": "https://www.itu.int/en/ITU-D/Conferences/WTDC/WTDC21/R2A/Pages/BiographiesMari%C3%A9meJamme.aspx"
+      }
+    ],
+    "description": {
+      "nl": "Startte iamtheCODE, een wereldwijd initiatief dat meisjes en vrouwen toegang geeft tot programmeeronderwijs, digitale vaardigheden en creatieve technische projecten.",
+      "en": "Started iamtheCODE, a global initiative providing girls and women with coding education, digital skills and creative technical projects."
+    },
+    "significance": {
+      "nl": "Verbindt lokaal leren programmeren met internationale samenwerking en toegang tot digitale kansen.",
+      "en": "Connects local coding education with international collaboration and access to digital opportunities."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "iamthecode",
+        "name": "iamtheCODE",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/marieme-jamme.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Mariéme Jamme",
+      "en": "Pixel-art portrait of Mariéme Jamme"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "ITU named speaker portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 24,
+    "image_reference": "https://www.itu.int/en/ITU-D/Conferences/WTDC/WTDC21/R2A/Pages/BiographiesMari%C3%A9meJamme.aspx"
   }
 ]

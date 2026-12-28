@@ -24,7 +24,7 @@ Vroege professionele meetups doorbraken het isolement van vrouwen bij technische
 
 ## Personen en geverifieerde rollen
 
-- Sarah Blow (Sarah Lamb) — Oprichter.[^s1]
+- [Sarah Lamb](sarah-lamb.md) — Oprichter.[^s1]
 
 ## Bronnen
 

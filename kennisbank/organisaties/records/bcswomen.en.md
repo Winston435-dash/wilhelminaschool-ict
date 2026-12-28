@@ -16,7 +16,7 @@ verified: "2026-12-28"
 
 AI-generated editorial illustration, not a photograph or official logo.
 
-Sue Black started an online network for women in computing in London in 1998. It became the national BCSWomen specialist group in 2001. An early project recorded oral histories of women who worked at Bletchley Park.[^s1][^s2]
+Sue Black started an online network for women in computing in London in 1998. It became the national BCSWomen specialist group in 2001. An early project recorded oral histories of women who worked at Bletchley Park.[^s1][^s2][^s3]
 
 ## Why it matters
 
@@ -25,6 +25,7 @@ The network connects professional support and documentation of computing history
 ## People and verified roles
 
 - [Sue Black](sue-black.en.md) — Founder.[^s1]
+- [Hannah Dee](hannah-dee.en.md) — Founder of Lovelace Colloquium.[^s3]
 
 ## Related organizations and collectives
 
@@ -34,3 +35,4 @@ The network connects professional support and documentation of computing history
 
 [^s1]: [BCS — Our history](https://www.bcs.org/membership-and-registrations/member-communities/bcswomen-specialist-group/about-bcswomen/our-history/).
 [^s2]: [BCS — 25 years, interview with Sue Black](https://www.bcs.org/articles-opinion-and-research/celebrating-25-years-of-bcswomen-a-conversation-with-founder-professor-sue-black-obe/).
+[^s3]: [Hannah Dee — Documented role](https://www.aber.ac.uk/en/news/archive/2024/06/title-272092-en.html).

@@ -25,6 +25,7 @@ Verkleint drempels tot deelname aan een moderne programmeertaal en de bijbehoren
 ## Personen en geverifieerde rollen
 
 - Sarah Adams — Oprichter.[^s1]
+- [Daniela Petruzalek](daniela-petruzalek.md) — Regionale organisator.[^s1]
 
 ## Bronnen
 

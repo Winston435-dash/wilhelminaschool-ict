@@ -24,7 +24,7 @@ Connects practical training with employment access for women in underserved comm
 
 ## People and verified roles
 
-- Barbara Birungi Mutabazi — Founder.[^s2]
+- [Barbara Birungi Mutabazi](barbara-birungi-mutabazi.en.md) — Founder.[^s2]
 
 ## Sources
 

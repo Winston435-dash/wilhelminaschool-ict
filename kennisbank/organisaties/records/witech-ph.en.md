@@ -24,7 +24,7 @@ Youth-led infrastructure for visibility and access to programming.
 
 ## People and verified roles
 
-- Audrey Pe — Founder.[^s2]
+- [Audrey Pe](audrey-pe.en.md) — Founder.[^s2]
 
 ## Sources
 

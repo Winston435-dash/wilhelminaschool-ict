@@ -24,8 +24,9 @@ Is een historisch voorbeeld van gemeenschapsvorming in webprogrammering.
 
 ## Personen en geverifieerde rollen
 
-- Ligaya Turmelle — Medeoprichter.[^s2]
-- Elizabeth Narramore — Mede-initiatiefnemer.[^s1]
+- [Ligaya Turmelle](ligaya-turmelle.md) — Medeoprichter.[^s2]
+- [Elizabeth Barron](elizabeth-barron.md) — Mede-initiatiefnemer.[^s1]
+- [Lorna Jane Mitchell](lorna-jane-mitchell.md) — Vroege deelnemer.[^s1]
 
 ## Bronnen
 

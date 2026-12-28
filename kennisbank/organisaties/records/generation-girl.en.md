@@ -24,7 +24,7 @@ Makes software development accessible through personal projects and local learni
 
 ## People and verified roles
 
-- Anbita Nadine Siregar — Founder.[^s2]
+- [Anbita Nadine Siregar](anbita-nadine-siregar.en.md) — Founder.[^s2]
 
 ## Sources
 

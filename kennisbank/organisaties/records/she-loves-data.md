@@ -22,6 +22,10 @@ In Singapore begonnen internationaal netwerk voor kosteloos onderwijs in data, A
 
 Verlaagt drempels tot datavaardigheden en bouwt gemeenschappen rond technische ontwikkeling.
 
+## Personen en geverifieerde rollen
+
+- [Jana Marlé-Zizkova](jana-marle-zizkova.md) — Medeoprichter.[^s2]
+
 ## Bronnen
 
 [^s1]: [She Loves Data — FAQ and history](https://shelovesdata.com/faq/).

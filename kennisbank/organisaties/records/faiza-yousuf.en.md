@@ -16,7 +16,7 @@ verified: "2026-12-28"
 
 AI pixel-art portrait based on a documented reference.
 
-Software engineer Yousuf founded WomenInTechPK and co-founded CodeGirls in Pakistan.[^s1][^s2]
+Software engineer Yousuf founded WomenInTechPK and co-founded CodeGirls in Pakistan.[^s1][^s2][^s3]
 
 ## Why it matters
 
@@ -25,6 +25,7 @@ Through coding bootcamps and professional networks she supports women entering t
 ## Related organizations and collectives
 
 - [CodeGirls](codegirls-pakistan.en.md) — Co-founder.[^s2]
+- [WomenInTechPK](womenintechpk.en.md) — Founder.[^s3]
 
 ## Image reference
 
@@ -34,3 +35,4 @@ Through coding bootcamps and professional networks she supports women entering t
 
 [^s1]: [Faiza Yousuf — Professional or organizational source](https://www.faizayousuf.com/).
 [^s2]: [Faiza Yousuf — Additional documented source](https://womenintechpk.com/codegirls-graduated-its-3rd-cohort/).
+[^s3]: [WomenInTechPK — Founder and community](https://www.faizayousuf.com/).

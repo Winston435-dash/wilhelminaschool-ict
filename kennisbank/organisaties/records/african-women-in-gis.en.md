@@ -25,6 +25,7 @@ Broadens representation among those creating and analyzing maps and spatial data
 ## People and verified roles
 
 - [Chidimma Chisom Maduka](chidimma-chisom-maduka.en.md) — Co-founder.[^s2]
+- [Cyhana Lena Williams](cyhana-lena-williams.en.md) — Co-founder.[^s2]
 
 ## Sources
 

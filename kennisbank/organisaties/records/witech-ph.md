@@ -24,7 +24,7 @@ Jeugdgeleide infrastructuur voor zichtbaarheid en toegang tot programmeren.
 
 ## Personen en geverifieerde rollen
 
-- Audrey Pe — Oprichter.[^s2]
+- [Audrey Pe](audrey-pe.md) — Oprichter.[^s2]
 
 ## Bronnen
 

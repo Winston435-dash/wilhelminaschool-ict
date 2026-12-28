@@ -22,6 +22,10 @@ International network originating in Singapore for free learning in data, AI and
 
 Reduces barriers to data skills and builds technical development communities.
 
+## People and verified roles
+
+- [Jana Marlé-Zizkova](jana-marle-zizkova.en.md) — Co-founder.[^s2]
+
 ## Sources
 
 [^s1]: [She Loves Data — FAQ and history](https://shelovesdata.com/faq/).

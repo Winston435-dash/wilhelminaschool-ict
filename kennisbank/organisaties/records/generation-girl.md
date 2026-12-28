@@ -24,7 +24,7 @@ Maakt softwareontwikkeling toegankelijk via eigen projecten en lokale leergemeen
 
 ## Personen en geverifieerde rollen
 
-- Anbita Nadine Siregar — Oprichter.[^s2]
+- [Anbita Nadine Siregar](anbita-nadine-siregar.md) — Oprichter.[^s2]
 
 ## Bronnen
 

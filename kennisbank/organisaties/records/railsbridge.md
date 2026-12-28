@@ -25,7 +25,7 @@ Vrije curricula en vrijwilligersmentorschap ondersteunen toegang tot verschillen
 ## Personen en geverifieerde rollen
 
 - [Sarah Mei](sarah-mei.md) — Mede-initiatiefnemer.[^s1]
-- Sarah Allen — Mede-initiatiefnemer.[^s1]
+- [Sarah Allen](sarah-allen.md) — Mede-initiatiefnemer.[^s1]
 
 ## Bronnen
 

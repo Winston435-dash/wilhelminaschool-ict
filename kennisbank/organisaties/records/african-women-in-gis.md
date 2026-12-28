@@ -25,6 +25,7 @@ Vergroot de diversiteit van mensen die kaarten en ruimtelijke gegevens maken en 
 ## Personen en geverifieerde rollen
 
 - [Chidimma Chisom Maduka](chidimma-chisom-maduka.md) — Medeoprichter.[^s2]
+- [Cyhana Lena Williams](cyhana-lena-williams.md) — Medeoprichter.[^s2]
 
 ## Bronnen
 

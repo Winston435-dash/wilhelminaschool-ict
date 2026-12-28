@@ -25,7 +25,7 @@ Open curricula and volunteer mentoring support entry into multiple open-source e
 ## People and verified roles
 
 - [Sarah Mei](sarah-mei.en.md) — Co-initiator.[^s1]
-- Sarah Allen — Co-initiator.[^s1]
+- [Sarah Allen](sarah-allen.en.md) — Co-initiator.[^s1]
 
 ## Sources
 

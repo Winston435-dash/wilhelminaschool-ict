@@ -25,6 +25,7 @@ Reduces barriers to participation in a modern programming language and its softw
 ## People and verified roles
 
 - Sarah Adams — Founder.[^s1]
+- [Daniela Petruzalek](daniela-petruzalek.en.md) — Regional organizer.[^s1]
 
 ## Sources
 

@@ -16,7 +16,7 @@ verified: "2026-12-28"
 
 AI-pixel-artportret op basis van gedocumenteerd beeld.
 
-Software-engineer Yousuf richtte WomenInTechPK op en is medeoprichter van CodeGirls in Pakistan.[^s1][^s2]
+Software-engineer Yousuf richtte WomenInTechPK op en is medeoprichter van CodeGirls in Pakistan.[^s1][^s2][^s3]
 
 ## Waarom dit belangrijk is
 
@@ -25,6 +25,7 @@ Via programmeerbootcamps en professionele netwerken ondersteunt zij de toegang v
 ## Verbonden organisaties en collectieven
 
 - [CodeGirls](codegirls-pakistan.md) — Medeoprichter.[^s2]
+- [WomenInTechPK](womenintechpk.md) — Oprichter.[^s3]
 
 ## Beeldreferentie
 
@@ -34,3 +35,4 @@ Via programmeerbootcamps en professionele netwerken ondersteunt zij de toegang v
 
 [^s1]: [Faiza Yousuf — Professional or organizational source](https://www.faizayousuf.com/).
 [^s2]: [Faiza Yousuf — Additional documented source](https://womenintechpk.com/codegirls-graduated-its-3rd-cohort/).
+[^s3]: [WomenInTechPK — Founder and community](https://www.faizayousuf.com/).

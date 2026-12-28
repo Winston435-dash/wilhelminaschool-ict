@@ -24,7 +24,8 @@ Maakt technische kennismaking met systeemprogrammering mogelijk via open lesmate
 
 ## Personen en geverifieerde rollen
 
-- Ashley Williams — Bijdrage aan workshopcurriculum.[^s2]
+- [Ashley Williams](ashley-williams.md) — Bijdrage aan workshopcurriculum.[^s2]
+- [Carol Nichols](carol-nichols.md) — Organisator.[^s3]
 
 ## Bronnen
 

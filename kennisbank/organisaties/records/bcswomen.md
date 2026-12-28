@@ -16,7 +16,7 @@ verified: "2026-12-28"
 
 AI-gegenereerde redactionele illustratie, geen foto of officieel logo.
 
-Sue Black startte in 1998 een Londens online netwerk voor vrouwen in informatica. In 2001 werd dit de landelijke BCSWomen-specialistengroep. Een vroeg project verzamelde mondelinge geschiedenis van vrouwen die op Bletchley Park werkten.[^s1][^s2]
+Sue Black startte in 1998 een Londens online netwerk voor vrouwen in informatica. In 2001 werd dit de landelijke BCSWomen-specialistengroep. Een vroeg project verzamelde mondelinge geschiedenis van vrouwen die op Bletchley Park werkten.[^s1][^s2][^s3]
 
 ## Waarom dit belangrijk is
 
@@ -25,6 +25,7 @@ Het netwerk verbindt professionele ondersteuning met de documentatie van compute
 ## Personen en geverifieerde rollen
 
 - [Sue Black](sue-black.md) — Oprichter.[^s1]
+- [Hannah Dee](hannah-dee.md) — Oprichter Lovelace Colloquium.[^s3]
 
 ## Verbonden organisaties en collectieven
 
@@ -34,3 +35,4 @@ Het netwerk verbindt professionele ondersteuning met de documentatie van compute
 
 [^s1]: [BCS — Our history](https://www.bcs.org/membership-and-registrations/member-communities/bcswomen-specialist-group/about-bcswomen/our-history/).
 [^s2]: [BCS — 25 years, interview with Sue Black](https://www.bcs.org/articles-opinion-and-research/celebrating-25-years-of-bcswomen-a-conversation-with-founder-professor-sue-black-obe/).
+[^s3]: [Hannah Dee — Documented role](https://www.aber.ac.uk/en/news/archive/2024/06/title-272092-en.html).

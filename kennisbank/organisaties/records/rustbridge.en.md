@@ -24,7 +24,8 @@ Enables an introduction to systems programming through open curricula and guided
 
 ## People and verified roles
 
-- Ashley Williams — Workshop curriculum contributor.[^s2]
+- [Ashley Williams](ashley-williams.en.md) — Workshop curriculum contributor.[^s2]
+- [Carol Nichols](carol-nichols.en.md) — Organizer.[^s3]
 
 ## Sources
 

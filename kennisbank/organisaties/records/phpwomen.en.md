@@ -24,8 +24,9 @@ Is a historical example of community-building in web programming.
 
 ## People and verified roles
 
-- Ligaya Turmelle — Co-founder.[^s2]
-- Elizabeth Narramore — Co-initiator.[^s1]
+- [Ligaya Turmelle](ligaya-turmelle.en.md) — Co-founder.[^s2]
+- [Elizabeth Barron](elizabeth-barron.en.md) — Co-initiator.[^s1]
+- [Lorna Jane Mitchell](lorna-jane-mitchell.en.md) — Early contributor.[^s1]
 
 ## Sources
 
