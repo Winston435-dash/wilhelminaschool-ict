@@ -24,7 +24,7 @@ It documents the growth of professional networks for women in technology and the
 
 ## People and verified roles
 
-- Carolyn Leighton — Founder.[^s1]
+- [Carolyn Leighton](carolyn-leighton.en.md) — Founder.[^s1]
 
 ## Sources
 

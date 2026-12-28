@@ -24,7 +24,7 @@ Verbindt digitale rechten met de specifieke gevolgen van uitsluiting in Oeganda.
 
 ## Personen en geverifieerde rollen
 
-- Sandra Kwikiriza — Oprichter en directeur.[^s1]
+- [Sandra Kwikiriza](sandra-kwikiriza.md) — Oprichter en directeur.[^s1]
 
 ## Bronnen
 

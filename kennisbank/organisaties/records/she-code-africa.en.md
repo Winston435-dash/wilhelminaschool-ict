@@ -16,7 +16,7 @@ verified: "2026-12-28"
 
 AI-generated editorial illustration, not a photograph or official logo.
 
-She Code Africa began in Nigeria in 2016 and supports girls and women with technical training, mentoring and local communities.[^s1]
+She Code Africa began in Nigeria in 2016 and supports girls and women with technical training, mentoring and local communities.[^s1][^s2]
 
 ## Why it matters
 
@@ -25,7 +25,9 @@ It expands pathways into software development across Africa.
 ## People and verified roles
 
 - [Ada Nduka Oyom](ada-nduka-oyom.en.md) — Founder.[^s1]
+- [Omotola Omotayo](omotola-omotayo.en.md) — Community management and Contributhon contribution.[^s2]
 
 ## Sources
 
 [^s1]: [She Code Africa — About](https://shecodeafrica.org/about).
+[^s2]: [Omotola Omotayo — Professional or organizational source](https://www.outreachy.org/blog/2022-04-15/outreachy-welcomes-new-community-manager/).

@@ -24,7 +24,7 @@ Connects digital rights to the specific consequences of exclusion in Uganda.
 
 ## People and verified roles
 
-- Sandra Kwikiriza — Founder and executive director.[^s1]
+- [Sandra Kwikiriza](sandra-kwikiriza.en.md) — Founder and executive director.[^s1]
 
 ## Sources
 

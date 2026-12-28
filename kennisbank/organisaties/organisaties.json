@@ -3455,6 +3455,36 @@
           "en": "Co-founder"
         },
         "source": 5
+      },
+      {
+        "name": "Omotola Omotayo",
+        "id": null,
+        "record_id": "omotola-omotayo",
+        "role": {
+          "nl": "Communitymanager",
+          "en": "Community manager"
+        },
+        "source": 5
+      },
+      {
+        "name": "Anna e só",
+        "id": null,
+        "record_id": "anna-e-so",
+        "role": {
+          "nl": "Informatie- en procesarchitect",
+          "en": "Information and process architect"
+        },
+        "source": 5
+      },
+      {
+        "name": "Tilda Udufo",
+        "id": null,
+        "record_id": "tilda-udufo",
+        "role": {
+          "nl": "Mentor advocate",
+          "en": "Mentor advocate"
+        },
+        "source": 5
       }
     ],
     "image": "beelden/outreachy.webp",
@@ -3557,6 +3587,10 @@
       {
         "label": "She Code Africa — About",
         "url": "https://shecodeafrica.org/about"
+      },
+      {
+        "label": "Omotola Omotayo — Professional or organizational source",
+        "url": "https://www.outreachy.org/blog/2022-04-15/outreachy-welcomes-new-community-manager/"
       }
     ],
     "description": {
@@ -3577,6 +3611,16 @@
           "en": "Founder"
         },
         "source": 1
+      },
+      {
+        "name": "Omotola Omotayo",
+        "id": null,
+        "record_id": "omotola-omotayo",
+        "role": {
+          "nl": "Communitymanager en Contributhon-bijdrage",
+          "en": "Community management and Contributhon contribution"
+        },
+        "source": 2
       }
     ],
     "image": "beelden/she-code-africa.webp",
@@ -5355,7 +5399,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "carolyn-leighton"
       }
     ],
     "image": "beelden/witi.webp",
@@ -5410,7 +5455,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "sue-black"
       }
     ],
     "image": "beelden/bcswomen.webp",
@@ -6813,7 +6859,8 @@
           "nl": "Oprichter en directeur",
           "en": "Founder and executive director"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "sandra-kwikiriza"
       }
     ],
     "image": "beelden/her-internet.webp",
@@ -7893,5 +7940,2440 @@
     "batch": 9,
     "image_reference": "https://www.law.columbia.edu/faculty/karen-m-sandler",
     "image_credit": "Columbia Law School named faculty portrait, rights unspecified. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "ostem",
+    "name": "Out in Science, Technology, Engineering, and Mathematics (oSTEM)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2005,
+    "period": "2005 student network; 2009 incorporation effort",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "stem",
+      "education",
+      "community"
+    ],
+    "website": "https://ostem.org/page/about-ostem",
+    "sources": [
+      {
+        "label": "oSTEM — About",
+        "url": "https://ostem.org/page/about-ostem"
+      },
+      {
+        "label": "Berkeley Engineering — Early history",
+        "url": "https://engineering.berkeley.edu/news/2013/04/building-an-lgbt-community-for-stem-majors/"
+      }
+    ],
+    "description": {
+      "nl": "oSTEM ontstond in 2005 uit een bijeenkomst van studenten en bouwde afdelingen aan universiteiten op. Vijf afdelingen richtten in 2009 de formele organisatie op.",
+      "en": "oSTEM emerged from a student meeting in 2005 and developed university chapters. Five chapters formed the formal organization in 2009."
+    },
+    "significance": {
+      "nl": "Het maakt technische kennisuitwisseling, begeleiding en professionele ontwikkeling toegankelijk voor LHBTQ+-studenten en technologen.",
+      "en": "It makes technical knowledge sharing, mentoring and professional development accessible to LGBTQ+ students and technologists."
+    },
+    "people": [],
+    "image": "beelden/ostem.webp",
+    "image_alt": {
+      "nl": "Studenten rond verbonden wetenschappelijke werkstations",
+      "en": "Students at connected scientific workstations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "pride-in-stem",
+    "name": "Pride in STEM",
+    "kind": "organization",
+    "region": "europe",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "stem",
+      "coding",
+      "education"
+    ],
+    "website": "https://prideinstem.org/organisation/",
+    "sources": [
+      {
+        "label": "Pride in STEM — Organisation and projects",
+        "url": "https://prideinstem.org/organisation/"
+      },
+      {
+        "label": "Pride in STEM — Historical style guide",
+        "url": "https://prideinstem.org/wp-content/uploads/2020/10/StyleGuide_v02.pdf#page=2"
+      }
+    ],
+    "description": {
+      "nl": "Pride in STEM begon in 2016 in het Verenigd Koninkrijk. Het ondersteunt LHBTQ+-mensen in wetenschap en technologie via publiekslezingen, technische en creatieve activiteiten en projecten zoals Code with Pride.",
+      "en": "Pride in STEM began in the United Kingdom in 2016. It supports LGBTQ+ people in science and technology through public talks, technical and creative activities, and projects such as Code with Pride."
+    },
+    "significance": {
+      "nl": "Het verbindt wetenschapscommunicatie met praktische toegang tot technische vaardigheden.",
+      "en": "It connects science communication to hands-on access to technical skills."
+    },
+    "people": [],
+    "image": "beelden/pride-in-stem.webp",
+    "image_alt": {
+      "nl": "Publiekslezing met programmeercode en sterren",
+      "en": "Public science talk with code and stars"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "lgbt-tech",
+    "name": "LGBT Tech",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 2013,
+    "period": "2013 launch",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "digital-literacy",
+      "policy"
+    ],
+    "website": "https://www.lgbttech.org/about",
+    "sources": [
+      {
+        "label": "LGBT Tech — About",
+        "url": "https://www.lgbttech.org/about"
+      },
+      {
+        "label": "LGBT Tech — Programs",
+        "url": "https://www.lgbttech.org/programs"
+      },
+      {
+        "label": "LGBT Tech — Co-founder and launch",
+        "url": "https://www.lgbttech.org/leadership-team/christopher-wood"
+      }
+    ],
+    "description": {
+      "nl": "LGBT Tech startte in 2013 en combineert onderzoek naar digitale toegang met onderwijs en beleidswerk. Het PowerOn-programma distribueert onder meer digitale apparatuur via maatschappelijke partnerorganisaties.",
+      "en": "LGBT Tech launched in 2013 and combines research into digital access with education and policy work. Its PowerOn program distributes digital devices through community partner organizations."
+    },
+    "significance": {
+      "nl": "Het helpt de digitale kloof te verkleinen door toegang tot apparaten, vaardigheden en online veiligheid te verbinden.",
+      "en": "It helps address the digital divide by connecting access to devices, skills and online safety."
+    },
+    "people": [
+      {
+        "name": "Christopher Wood",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/lgbt-tech.webp",
+    "image_alt": {
+      "nl": "Gedeelde mobiele apparaten en veilige netwerken",
+      "en": "Shared mobile devices and secure networks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "queer-design-club",
+    "name": "Queer Design Club (QDC)",
+    "kind": "collective",
+    "region": "global",
+    "year": 2019,
+    "period": "2019 →; relaunched in 2025",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-design",
+      "research",
+      "community"
+    ],
+    "website": "https://www.queerdesign.club/about",
+    "sources": [
+      {
+        "label": "QDC — About and history",
+        "url": "https://www.queerdesign.club/about"
+      },
+      {
+        "label": "QDC — Queer Design Count 2019",
+        "url": "https://assets.website-files.com/5f34bf6c22dcee01718503f6/60a258bf06d44a046400b703_queer-design-count-2019.pdf#page=43"
+      }
+    ],
+    "description": {
+      "nl": "Queer Design Club begon in 2019 als online netwerk en directory van LHBTQ+-ontwerpers. Het onderzocht met de Queer Design Count de ervaringen van ontwerpers, inclusief mensen in digitaal en UX-ontwerp. In 2025 kreeg het een nieuwe vorm onder FLOX Studio.",
+      "en": "Queer Design Club began in 2019 as an online network and directory for LGBTQ+ designers. Its Queer Design Count researched designers’ experiences, including people in digital and UX design. It was relaunched under FLOX Studio in 2025."
+    },
+    "significance": {
+      "nl": "Het maakt de verbanden tussen vormgeving, digitale werkcultuur en inclusie zichtbaar.",
+      "en": "It highlights links between design, digital workplace culture and inclusion."
+    },
+    "people": [
+      {
+        "name": "Rebecca Booker",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "John Voss",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/queer-design-club.webp",
+    "image_alt": {
+      "nl": "Digitale ontwerpwerkplek met interfacekaarten en onderzoeksdiagrammen",
+      "en": "Digital design workspace with interface cards and research charts"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "lgbtq-video-game-archive",
+    "name": "LGBTQ Video Game Archive",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2015,
+    "period": "2015 research; public site 2016",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "computing-history",
+      "games",
+      "archives"
+    ],
+    "website": "https://lgbtqgamearchive.com/about/about-archive/",
+    "sources": [
+      {
+        "label": "Archive — Methodology",
+        "url": "https://lgbtqgamearchive.com/about/about-archive/"
+      },
+      {
+        "label": "The Strong — Archival finding aid",
+        "url": "https://www.museumofplay.org/app/uploads/2021/09/Finding-Aid-to-the-LGBTQ-Game-Archive-collection_020321.pdf#page=3"
+      },
+      {
+        "label": "Temple University — Adrienne Shaw",
+        "url": "https://klein.temple.edu/news/2025/10/documenting-lgbtq-gaming-histories-adrienne-shaw"
+      }
+    ],
+    "description": {
+      "nl": "Adrienne Shaw begon in 2015 een onderzoeksarchief van LHBTQ+-inhoud in digitale games. De online collectie documenteert games, personages, makers en bronnen en maakt onderscheid tussen expliciete en onzekere representatie.",
+      "en": "Adrienne Shaw began a research archive of LGBTQ+ content in digital games in 2015. The online collection documents games, characters, developers and sources, distinguishing explicit from uncertain representation."
+    },
+    "significance": {
+      "nl": "Het bewaart materiaal uit de digitale cultuur dat anders gemakkelijk verloren raakt en maakt historische vergelijking mogelijk.",
+      "en": "It preserves digital-cultural material that could otherwise disappear and enables historical comparison."
+    },
+    "people": [
+      {
+        "name": "Adrienne Shaw",
+        "id": null,
+        "role": {
+          "nl": "Oprichter en onderzoeker",
+          "en": "Founder and researcher"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/lgbtq-video-game-archive.webp",
+    "image_alt": {
+      "nl": "Archiefkast met oude spelcartridges, diskettes en catalogus",
+      "en": "Archive cabinet with old game cartridges, disks and catalog"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "gaymerx",
+    "name": "GaymerX",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2012,
+    "period": "2012 launch effort; first convention 2013",
+    "status": "historical",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "games",
+      "community",
+      "digital-culture"
+    ],
+    "website": "https://gaymerx.com/presskit",
+    "sources": [
+      {
+        "label": "GaymerX — Historical press kit",
+        "url": "https://gaymerx.com/presskit"
+      },
+      {
+        "label": "GaymerX — First convention archive",
+        "url": "https://gaymerx.com/2013/08/"
+      }
+    ],
+    "description": {
+      "nl": "GaymerX ontstond in 2012 via crowdfunding. De eerste bijeenkomst in 2013 bracht queer spelers, ontwikkelaars en ontwerpers samen rond digitale games en technische cultuur. De historische evenementen zijn gedocumenteerd; actueel programma niet vastgesteld.",
+      "en": "GaymerX emerged through crowdfunding in 2012. Its first convention in 2013 brought queer players, developers and designers together around digital games and technical culture. Historical events are documented; current programming is not established."
+    },
+    "significance": {
+      "nl": "Het bood ruimte aan queer gamecultuur en gesprekken over wie games maakt en voor wie.",
+      "en": "It provided space for queer game culture and conversations about who makes games and for whom."
+    },
+    "people": [
+      {
+        "name": "Matt Conn",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/gaymerx.webp",
+    "image_alt": {
+      "nl": "Retro gamebeurs met arcade en ontwikkelaarspodium",
+      "en": "Retro game convention with arcade and developer stage"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "women-in-games",
+    "name": "Women in Games (WIGJ)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2009,
+    "period": "2009 →; incorporated 2011",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "games",
+      "career",
+      "education"
+    ],
+    "website": "https://www.womeningames.org/about-us/",
+    "sources": [
+      {
+        "label": "WIG — HerStory",
+        "url": "https://www.womeningames.org/about-us/"
+      },
+      {
+        "label": "WIG — Founder interview",
+        "url": "https://www.womeningames.org/an-interview-with-women-in-games-founder-david-smith-on-his-retirement/"
+      },
+      {
+        "label": "WIG — 2026 manifesto",
+        "url": "https://www.womeningames.org/wp-content/uploads/2026/02/Wig_Manifesto26_download.pdf#page=3"
+      }
+    ],
+    "description": {
+      "nl": "Women in Games ontstond in 2009 in het Verenigd Koninkrijk als Women in Games Jobs. Het ondersteunt gendergelijkheid in de game-industrie, met onder meer onderwijs, professionele netwerken en onderzoek.",
+      "en": "Women in Games began in the UK in 2009 as Women in Games Jobs. It supports gender equity in the games industry through education, professional networks and research."
+    },
+    "significance": {
+      "nl": "Het verbindt toegang tot banen in gameontwikkeling met de bredere cultuur van games en esports.",
+      "en": "It connects access to jobs in game development with the broader culture of games and esports."
+    },
+    "people": [
+      {
+        "name": "David Smith",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/women-in-games.webp",
+    "image_alt": {
+      "nl": "Game-ontwikkelstudio met controller en professionele routekaart",
+      "en": "Game development studio with controller and career road map"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "dames-making-games",
+    "name": "Dames Making Games (DMG)",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 2012,
+    "period": "2012–2024 · archive",
+    "status": "closed",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary",
+      "racial-equity"
+    ],
+    "topics": [
+      "games",
+      "coding",
+      "digital-art"
+    ],
+    "website": "https://dmg.to/",
+    "sources": [
+      {
+        "label": "DMG — 2012–2024 archive",
+        "url": "https://dmg.to/"
+      },
+      {
+        "label": "Future Skills Centre — Project evaluation",
+        "url": "https://fsc-ccf.ca/wp-content/uploads/2024/04/FSC_Final-Evaluation-Report-DMG-June-2023.pdf#page=4"
+      }
+    ],
+    "description": {
+      "nl": "Dames Making Games in Toronto organiseerde van 2012 tot 2024 workshops, game jams, ontwikkeltrajecten en begeleiding voor queer en gemarginaliseerde gamemakers. De website is inmiddels een archief.",
+      "en": "Dames Making Games in Toronto organized workshops, game jams, development programs and mentoring for queer and marginalized game makers from 2012 to 2024. The website is now an archive."
+    },
+    "significance": {
+      "nl": "Het laat zien hoe een lokale maakgemeenschap praktische toegang tot gametechnologie en studio-ondernemerschap kon bieden.",
+      "en": "It shows how a local makers’ community could provide practical access to game technology and studio entrepreneurship."
+    },
+    "people": [],
+    "image": "beelden/dames-making-games.webp",
+    "image_alt": {
+      "nl": "Samenwerkende gamemakers met pixelspel en ontwerpschetsen",
+      "en": "Collaborative game makers with pixel game and design sketches"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "code-coven",
+    "name": "Code Coven",
+    "kind": "organization",
+    "region": "global",
+    "year": null,
+    "period": "Activities documented from 2020; founding year unverified",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary",
+      "queer"
+    ],
+    "topics": [
+      "games",
+      "coding",
+      "education"
+    ],
+    "website": "https://www.codecoven.co/game-development-programs",
+    "sources": [
+      {
+        "label": "Code Coven — Programs",
+        "url": "https://www.codecoven.co/game-development-programs"
+      },
+      {
+        "label": "Code Coven — Early games and activity",
+        "url": "https://codecoven.itch.io/"
+      }
+    ],
+    "description": {
+      "nl": "Code Coven ontwikkelt online opleidingen en acceleratorprogramma’s voor gamemakers uit gemarginaliseerde genders en andere ondervertegenwoordigde groepen. De programma’s zijn vanaf 2020 gedocumenteerd.",
+      "en": "Code Coven develops online education and accelerator programs for game makers from marginalized genders and other underrepresented groups. Its programs are documented from 2020."
+    },
+    "significance": {
+      "nl": "Het biedt praktische begeleiding bij ontwikkeling van games, portfolio’s en samenwerking.",
+      "en": "It provides hands-on support in game development, portfolios and collaboration."
+    },
+    "people": [],
+    "image": "beelden/code-coven.webp",
+    "image_alt": {
+      "nl": "Digitale spelwereld in ontwikkelingsstudio met portfolio",
+      "en": "Digital game world in a development studio with portfolio"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "pixelles",
+    "name": "Pixelles",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 2013,
+    "period": "Game incubator documented 2013; founding date unverified",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "games",
+      "coding",
+      "mentoring"
+    ],
+    "website": "https://pixelles.ca/",
+    "sources": [
+      {
+        "label": "Pixelles — Programs",
+        "url": "https://pixelles.ca/"
+      },
+      {
+        "label": "Pixelles directors — Interview on history",
+        "url": "https://forums.autodesk.com/t5/community-blog-m-e-english/how-pixelles-is-breaking-boundaries-for-women-in-games/ba-p/13901592"
+      }
+    ],
+    "description": {
+      "nl": "Pixelles in Montréal ontstond rond een game-incubator voor beginnende gamemakers. Het groeide uit tot een netwerk met workshops, professionele begeleiding en mogelijkheden voor ontwikkelaars uit historisch uitgesloten genders.",
+      "en": "Pixelles in Montréal grew out of a game incubator for first-time makers. It developed into a network offering workshops, professional mentoring and opportunities for developers from historically excluded genders."
+    },
+    "significance": {
+      "nl": "Het ondersteunt zowel de eerste stappen in gameprogrammering als de ontwikkeling van ervaren makers.",
+      "en": "It supports both first steps in game programming and the development of experienced creators."
+    },
+    "people": [],
+    "image": "beelden/pixelles.webp",
+    "image_alt": {
+      "nl": "Spelprototype met Montréal skyline en game-engine interface",
+      "en": "Game prototype with Montreal skyline and game engine interface"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "girls-make-games",
+    "name": "Girls Make Games",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "games",
+      "coding",
+      "education"
+    ],
+    "website": "https://www.girlsmakegames.com/missionandstory",
+    "sources": [
+      {
+        "label": "GMG — Mission and founding story",
+        "url": "https://www.girlsmakegames.com/missionandstory"
+      },
+      {
+        "label": "GMG Scholarship Fund — Mission",
+        "url": "https://www.gmgsf.org/mission"
+      }
+    ],
+    "description": {
+      "nl": "Girls Make Games startte in 2014 om meisjes ervaring te geven met gameontwikkeling. Zomerkampen, workshops en game jams brengen programmeren, ontwerp, kunst en samenwerking samen.",
+      "en": "Girls Make Games launched in 2014 to give girls experience in game development. Summer camps, workshops and game jams combine programming, design, art and teamwork."
+    },
+    "significance": {
+      "nl": "Deelnemers maken eigen digitale spellen en leren zo dat zij niet alleen spelers, maar ook ontwerpers kunnen zijn.",
+      "en": "Participants make their own digital games and learn that they can be creators, not only players."
+    },
+    "people": [
+      {
+        "name": "Laila Shabir",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Ish Syed",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/girls-make-games.webp",
+    "image_alt": {
+      "nl": "Jonge makers bouwen een platformgame met sprites en code",
+      "en": "Young creators making a platform game with sprites and code"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "queer-games-bundle",
+    "name": "Queer Games Bundle",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2021,
+    "period": "2021–2025; ended 2026",
+    "status": "closed",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "games",
+      "digital-art",
+      "community"
+    ],
+    "website": "https://queergamesbundle.itch.io/queer-games-bundle-2021",
+    "sources": [
+      {
+        "label": "QGB — Original bundle",
+        "url": "https://queergamesbundle.itch.io/queer-games-bundle-2021"
+      },
+      {
+        "label": "QGB — End of project",
+        "url": "https://itch.io/blog/1374909/queer-games-bundle-is-ending"
+      }
+    ],
+    "description": {
+      "nl": "De Queer Games Bundle begon in 2021 als gezamenlijk digitaal aanbod van onafhankelijke queer games en kunstprojecten, waarbij inkomsten tussen makers werden verdeeld. De organisator kondigde in 2026 het einde van het project aan.",
+      "en": "The Queer Games Bundle began in 2021 as a collaborative digital collection of independent queer games and art projects, with revenue shared among contributors. The organizer announced the project’s end in 2026."
+    },
+    "significance": {
+      "nl": "Het is een voorbeeld van collectieve financiering en distributie van digitale cultuur buiten de grote game-industrie.",
+      "en": "It is an example of collective funding and distribution of digital culture outside the major games industry."
+    },
+    "people": [],
+    "image": "beelden/queer-games-bundle.webp",
+    "image_alt": {
+      "nl": "Bundel van verschillende onafhankelijke pixelgamewerelden",
+      "en": "Bundle of distinct independent pixel game worlds"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "igda-lgbtq-sig",
+    "name": "IGDA LGBTQ+ Special Interest Group",
+    "kind": "collective",
+    "region": "global",
+    "year": null,
+    "period": "Documented by 2018; founding date unknown",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "games",
+      "career",
+      "community"
+    ],
+    "website": "https://igda.org/sigs/lgbtq/",
+    "sources": [
+      {
+        "label": "IGDA — LGBTQ+ SIG",
+        "url": "https://igda.org/sigs/lgbtq/"
+      },
+      {
+        "label": "IGDA — 2018 partnership",
+        "url": "https://members.igda.org/blogpost/1016423/312942/New-Partnership-with-Queerly-Represent-Me-for-IGDA-LGBTQ-SIG"
+      }
+    ],
+    "description": {
+      "nl": "De LGBTQ+-groep van de International Game Developers Association is een professioneel netwerk voor queer gameontwikkelaars. Ze organiseert kennisuitwisseling en loopbaanondersteuning; de groep is ten minste sinds 2018 gedocumenteerd.",
+      "en": "The International Game Developers Association LGBTQ+ group is a professional network for queer game developers. It organizes knowledge sharing and career support; the group is documented at least since 2018."
+    },
+    "significance": {
+      "nl": "Het geeft gameontwikkelaars mogelijkheden om samen te werken aan representatie en inclusieve werkomgevingen.",
+      "en": "It offers game developers opportunities to collaborate on representation and inclusive workplaces."
+    },
+    "people": [],
+    "image": "beelden/igda-lgbtq-sig.webp",
+    "image_alt": {
+      "nl": "Gameontwikkelaars verbinden spelcontrollers en ontwerpdocumenten",
+      "en": "Game developers connecting controllers and design documents"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10,
+    "related": [
+      {
+        "id": "represent-me",
+        "name": "Represent Me (formerly Queerly Represent Me)",
+        "role": {
+          "nl": "Partner in 2018",
+          "en": "Partner in 2018"
+        },
+        "source": 2
+      }
+    ]
+  },
+  {
+    "id": "women-in-games-international",
+    "name": "Women in Games International (WIGI)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2005,
+    "period": "2005 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "games",
+      "career",
+      "mentoring"
+    ],
+    "website": "https://www.getwigi.com/about",
+    "sources": [
+      {
+        "label": "WIGI — About",
+        "url": "https://www.getwigi.com/about"
+      },
+      {
+        "label": "WIGI — Twentieth anniversary",
+        "url": "https://www.getwigi.com/20th"
+      }
+    ],
+    "description": {
+      "nl": "WIGI werd in 2005 opgericht en biedt professionele ondersteuning aan vrouwen, femme-identificerende en non-binaire personen in de internationale game-industrie.",
+      "en": "Established in 2005, WIGI provides professional support for women, femme-identifying and nonbinary people in the international games industry."
+    },
+    "significance": {
+      "nl": "Het bevordert technische kennisdeling, begeleiding en toegang tot loopbanen in games, los van de Britse organisatie Women in Games.",
+      "en": "It promotes technical knowledge sharing, mentoring and access to games careers, distinct from the UK organization Women in Games."
+    },
+    "people": [],
+    "image": "beelden/women-in-games-international.webp",
+    "image_alt": {
+      "nl": "Wereldwijd gameontwikkelingsnetwerk met mentoring",
+      "en": "Global game development network with mentoring"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "represent-me",
+    "name": "Represent Me (formerly Queerly Represent Me)",
+    "kind": "organization",
+    "region": "oceania",
+    "year": 2016,
+    "period": "May 2016; renamed 2020; nonprofit now closed",
+    "status": "closed",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "games",
+      "research",
+      "archives"
+    ],
+    "website": "https://representme.charity/about/about/",
+    "sources": [
+      {
+        "label": "Represent Me — History",
+        "url": "https://representme.charity/about/about/"
+      },
+      {
+        "label": "Represent Me — Database methodology",
+        "url": "https://representme.charity/projects/queer/database/about/"
+      },
+      {
+        "label": "Represent Me — Archive status",
+        "url": "https://representme.charity/contact/"
+      }
+    ],
+    "description": {
+      "nl": "Alayna Cole richtte Queerly Represent Me in 2016 in Australië op als database van queer representatie in videogames. In 2020 werd het Represent Me met een bredere focus. De organisatie is niet meer als non-profit geregistreerd; de bronnen blijven beschikbaar.",
+      "en": "Alayna Cole founded Queerly Represent Me in Australia in 2016 as a database of queer representation in video games. It became Represent Me in 2020 with a wider focus. It is no longer registered as a nonprofit; its resources remain available."
+    },
+    "significance": {
+      "nl": "Het zet onderzoek naar digitale representatie om in praktische kennis voor makers en organisaties.",
+      "en": "It turns research about digital representation into practical knowledge for creators and organizations."
+    },
+    "people": [
+      {
+        "name": "Alayna Cole",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/represent-me.webp",
+    "image_alt": {
+      "nl": "Database met gamepersonages en inclusieve ontwerpkaarten",
+      "en": "Database with game characters and inclusive design cards"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10,
+    "related": [
+      {
+        "id": "lgbtq-video-game-archive",
+        "name": "LGBTQ Video Game Archive",
+        "role": {
+          "nl": "Complementair onderzoeksarchief",
+          "en": "Complementary research archive"
+        },
+        "source": 2
+      }
+    ]
+  },
+  {
+    "id": "out-to-innovate",
+    "name": "Out to Innovate (NOGLSTP)",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 1980,
+    "period": "1980 grassroots network; formalized 1983",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "stem",
+      "computing-history",
+      "privacy"
+    ],
+    "website": "https://www.outtoinnovate.org/history",
+    "sources": [
+      {
+        "label": "Out to Innovate — History",
+        "url": "https://www.outtoinnovate.org/history"
+      },
+      {
+        "label": "Out to Innovate — About",
+        "url": "https://www.outtoinnovate.org/about"
+      }
+    ],
+    "description": {
+      "nl": "Out to Innovate ontstond in 1980 als informeel netwerk van lesbische en homoseksuele wetenschappers en werd in 1983 geformaliseerd. Het groeide uit tot een beroepsvereniging voor LHBTQ+-wetenschappers en technische professionals; vroeg werk behandelde onder meer computerprivacy en discriminatie.",
+      "en": "Out to Innovate began in 1980 as an informal network of lesbian and gay scientists and was formalized in 1983. It grew into a professional association for LGBTQ+ scientists and technical professionals; early work addressed computer privacy and discrimination."
+    },
+    "significance": {
+      "nl": "Het is een vroege gedocumenteerde infrastructuur voor samenwerking en belangenbehartiging in wetenschap en technologie.",
+      "en": "It is an early documented infrastructure for collaboration and advocacy in science and technology."
+    },
+    "people": [],
+    "image": "beelden/out-to-innovate.webp",
+    "image_alt": {
+      "nl": "Vroege computerterminal, nieuwsbrief en samenwerkende onderzoekers",
+      "en": "Early computer terminal, newsletter and cooperating researchers"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 10
+  },
+  {
+    "id": "arabwic",
+    "name": "Arab Women in Computing (ArabWIC)",
+    "kind": "collective",
+    "region": "middle-east",
+    "year": 2012,
+    "period": "2012 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing",
+      "research",
+      "mentoring"
+    ],
+    "website": "https://arabwic.org/about/",
+    "sources": [
+      {
+        "label": "ArabWIC — About",
+        "url": "https://arabwic.org/about/"
+      }
+    ],
+    "description": {
+      "nl": "Verbindt Arabische vrouwen in informatica, technologie, onderzoek en ondernemerschap via lokale afdelingen, conferenties en samenwerking.",
+      "en": "Connects Arab women in computing, technology, research and entrepreneurship through chapters, conferences and collaboration."
+    },
+    "significance": {
+      "nl": "Vergroot technische zichtbaarheid en kennisuitwisseling over landsgrenzen.",
+      "en": "Expands technical visibility and knowledge-sharing across borders."
+    },
+    "people": [
+      {
+        "name": "Sana Odeh",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/arabwic.webp",
+    "image_alt": {
+      "nl": "Regionale constellatie van verbonden onderzoekswerkstations",
+      "en": "Regional constellation of connected research workstations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "wicsme",
+    "name": "Women in Cyber Security Middle East (WiCSME)",
+    "kind": "collective",
+    "region": "middle-east",
+    "year": 2018,
+    "period": "2018 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://womenincybersecurity.me/",
+    "sources": [
+      {
+        "label": "WiCSME — Official site",
+        "url": "https://womenincybersecurity.me/"
+      },
+      {
+        "label": "Black Hat MEA — History",
+        "url": "https://insights.blackhatmea.com/wicsme-rewriting-the-narrative-of-women-in-cybersecurity/"
+      }
+    ],
+    "description": {
+      "nl": "Ondersteunt vrouwen in cyberbeveiliging met technische kennisuitwisseling, training en mentorschap. Het regionale netwerk, opgericht in 2018, staat los van WiCyS.",
+      "en": "Supports women in cybersecurity through technical knowledge exchange, training and mentorship. Founded in 2018, this regional network is distinct from WiCyS."
+    },
+    "significance": {
+      "nl": "Maakt doorgroeien in beveiligingswerk toegankelijker binnen de regio.",
+      "en": "Improves access to cybersecurity careers across the region."
+    },
+    "people": [],
+    "image": "beelden/wicsme.webp",
+    "image_alt": {
+      "nl": "Beveiligingsdashboard met schild en verbonden datapunten",
+      "en": "Security operations dashboard with shield and connected nodes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "women-in-tech-maldives",
+    "name": "Women in Tech Maldives",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2018,
+    "period": "6 September 2018 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "digital-literacy"
+    ],
+    "website": "https://www.womenintechmv.org/aboutus",
+    "sources": [
+      {
+        "label": "Women in Tech Maldives — About",
+        "url": "https://www.womenintechmv.org/aboutus"
+      },
+      {
+        "label": "Women in Tech Maldives — Programs",
+        "url": "https://www.womenintechmv.org/"
+      }
+    ],
+    "description": {
+      "nl": "Organiseert programmeeronderwijs, mentorschap en digitale vaardigheidstraining op de Malediven, onder meer via LetsCodeMV.",
+      "en": "Organizes coding education, mentoring and digital-skills training in the Maldives, including LetsCodeMV."
+    },
+    "significance": {
+      "nl": "Vergroot toegang tot informatica op verspreid liggende eilanden.",
+      "en": "Expands access to computing across dispersed islands."
+    },
+    "people": [],
+    "image": "beelden/women-in-tech-maldives.webp",
+    "image_alt": {
+      "nl": "Eilandengroep met draadloze verbindingen tussen programmeerlaptops",
+      "en": "Island archipelago with wireless paths linking coding laptops"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "girls-in-ict-rwanda",
+    "name": "Girls in ICT Rwanda",
+    "kind": "collective",
+    "region": "africa",
+    "year": 2017,
+    "period": "Documented by 2017; exact founding unknown",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "stem",
+      "digital-literacy",
+      "education"
+    ],
+    "website": "https://www.migeprof.gov.rw/fileadmin/user_upload/Migeprof/Publications/Reports/Gender_Profile_in_ICT_Sector_Booklet-March_2017.pdf#page=12",
+    "sources": [
+      {
+        "label": "Rwanda government — 2017 gender profile",
+        "url": "https://www.migeprof.gov.rw/fileadmin/user_upload/Migeprof/Publications/Reports/Gender_Profile_in_ICT_Sector_Booklet-March_2017.pdf#page=12"
+      },
+      {
+        "label": "UN Women — Rwanda profile",
+        "url": "https://www.unwomen.org/sites/default/files/2022-06/Rwanda%20%28EN%29.pdf#page=11"
+      }
+    ],
+    "description": {
+      "nl": "Brengt studenten en technische professionals samen om meisjes kennis te laten maken met ICT en creatief gebruik van technologie. In 2017 was het netwerk gedocumenteerd; actuele activiteit niet vastgesteld.",
+      "en": "Brings students and technical professionals together to introduce girls to ICT and creative uses of technology. The network was documented in 2017; current activity not established."
+    },
+    "significance": {
+      "nl": "Maakt lokale technische rolmodellen en leeractiviteiten zichtbaar.",
+      "en": "Makes local technical role models and learning activities visible."
+    },
+    "people": [],
+    "image": "beelden/girls-in-ict-rwanda.webp",
+    "image_alt": {
+      "nl": "Leerterminal en kleurrijke technische bouwstenen",
+      "en": "Learning terminal and colorful STEM circuit blocks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "african-women-in-gis",
+    "name": "African Women in GIS (AWiGIS)",
+    "kind": "collective",
+    "region": "africa",
+    "year": 2020,
+    "period": "2020 → documented",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "gis",
+      "data",
+      "visualization"
+    ],
+    "website": "https://www.unesco.org/en/open-science/inclusive-science/african-women-gis",
+    "sources": [
+      {
+        "label": "UNESCO — Network profile",
+        "url": "https://www.unesco.org/en/open-science/inclusive-science/african-women-gis"
+      },
+      {
+        "label": "ISPRS — Group-authored newsletter",
+        "url": "https://sc.isprs.org/media/e5spddjf/isprs-sc_spectrum_vol15_issue3.pdf#page=4"
+      }
+    ],
+    "description": {
+      "nl": "Verbindt vrouwen in GIS met mentoring, technische kennis en kansen voor samenwerking in geodata-onderzoek.",
+      "en": "Connects women in GIS with mentoring, technical knowledge and collaboration in geospatial research."
+    },
+    "significance": {
+      "nl": "Vergroot de diversiteit van mensen die kaarten en ruimtelijke gegevens maken en analyseren.",
+      "en": "Broadens representation among those creating and analyzing maps and spatial data."
+    },
+    "people": [],
+    "image": "beelden/african-women-in-gis.webp",
+    "image_alt": {
+      "nl": "Gelaagde pixelkaart, hoogtelijnen en satellietmarkeringen",
+      "en": "Layered pixel map, topographic contours, satellite markers"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "waaw-foundation",
+    "name": "WAAW Foundation",
+    "kind": "organization",
+    "region": "africa",
+    "year": 2007,
+    "period": "2007 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "stem",
+      "coding",
+      "education"
+    ],
+    "website": "https://waawfoundation.org/about-waaw-foundation/",
+    "sources": [
+      {
+        "label": "WAAW — About and founding",
+        "url": "https://waawfoundation.org/about-waaw-foundation/"
+      },
+      {
+        "label": "WAAW — Programs",
+        "url": "https://waawfoundation.org/"
+      }
+    ],
+    "description": {
+      "nl": "Ondersteunt Afrikaanse meisjes en vrouwen met technisch onderwijs, praktische STEM-vaardigheden en leiderschapstraining.",
+      "en": "Supports African girls and women with technical education, practical STEM skills and leadership training."
+    },
+    "significance": {
+      "nl": "Bouwt routes naar technische beroepen en lokale innovatie.",
+      "en": "Builds pathways into technical careers and local innovation."
+    },
+    "people": [
+      {
+        "name": "Unoma Okorafor",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/waaw-foundation.webp",
+    "image_alt": {
+      "nl": "Technische leerblokken, programmeertablet en circuitplant",
+      "en": "STEM learning blocks, coding tablet, circuit sprout"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "afro-fem-coders",
+    "name": "Afro Fem Coders",
+    "kind": "collective",
+    "region": "africa",
+    "year": null,
+    "period": "Founding year unknown; courses documented",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "python",
+      "education"
+    ],
+    "website": "https://afrofemcoders.org/",
+    "sources": [
+      {
+        "label": "Afro Fem Coders — Courses and community",
+        "url": "https://afrofemcoders.org/"
+      }
+    ],
+    "description": {
+      "nl": "Biedt jonge Afrikaanse vrouwen projectgestuurde programmeercursussen, bijvoorbeeld webontwikkeling, Python-algoritmen en ontwerpen.",
+      "en": "Offers project-based coding courses for young African women, including web development, Python algorithms and design."
+    },
+    "significance": {
+      "nl": "Maakt concrete softwarevaardigheden en begeleiding toegankelijk over meerdere landen.",
+      "en": "Makes practical software skills and mentoring accessible across countries."
+    },
+    "people": [],
+    "image": "beelden/afro-fem-coders.webp",
+    "image_alt": {
+      "nl": "Drie fasen van webproject van editor tot browser",
+      "en": "Three stages of web project from code editor to browser"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "wlit-nepal",
+    "name": "Women Leaders in Technology (WLiT)",
+    "kind": "collective",
+    "region": "asia",
+    "year": 2014,
+    "period": "2014 program history; activities documented 2025",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "coding",
+      "mentoring"
+    ],
+    "website": "https://wlit.org/",
+    "sources": [
+      {
+        "label": "WLiT — Mission and programs",
+        "url": "https://wlit.org/"
+      },
+      {
+        "label": "WLiT — Impact",
+        "url": "https://www.wlit.org/impact"
+      }
+    ],
+    "description": {
+      "nl": "Organiseert intensieve technische fellowships, programmeerbootcamps en begeleiding voor vrouwen in Nepal.",
+      "en": "Organizes intensive technical fellowships, coding bootcamps and mentoring for women in Nepal."
+    },
+    "significance": {
+      "nl": "Verbindt softwarevaardigheden met leiderschap, banen en lokale digitale gemeenschappen.",
+      "en": "Links software skills with leadership, careers and local digital communities."
+    },
+    "people": [],
+    "image": "beelden/wlit-nepal.webp",
+    "image_alt": {
+      "nl": "Programmeertraject met codeblokken en bergachtige grafiek",
+      "en": "Training pathway with code blocks and mountain-like stepped graph"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "girls-got-it-lebanon",
+    "name": "Girls Got IT",
+    "kind": "initiative",
+    "region": "middle-east",
+    "year": 2016,
+    "period": "First documented event 12 March 2016",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "stem",
+      "digital-literacy",
+      "education"
+    ],
+    "website": "https://llwb.org/portfolio/girls-got-it/",
+    "sources": [
+      {
+        "label": "LLWB — Girls Got IT",
+        "url": "https://llwb.org/portfolio/girls-got-it/"
+      },
+      {
+        "label": "LLWB — Our work",
+        "url": "https://llwb.org/our-work/"
+      },
+      {
+        "label": "UNICEF Lebanon — GIL",
+        "url": "https://www.unicef.org/lebanon/GIL"
+      }
+    ],
+    "description": {
+      "nl": "Laat meisjes uit verschillende scholen in Libanon technologie uitproberen via technische workshops en praktische projecten.",
+      "en": "Lets girls from different schools in Lebanon try technology through technical workshops and practical projects."
+    },
+    "significance": {
+      "nl": "Vermindert stereotypen over ICT door directe kennismaking met gereedschap en vaardigheden.",
+      "en": "Counters stereotypes about ICT through direct exposure to tools and skills."
+    },
+    "people": [],
+    "image": "beelden/girls-got-it-lebanon.webp",
+    "image_alt": {
+      "nl": "Werkbank met robotchassis, laptop en gereedschap",
+      "en": "Maker bench with robot chassis, laptop and tool icons"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "equalitech-cambodia",
+    "name": "#equalitech – DTC Cambodia",
+    "kind": "initiative",
+    "region": "asia",
+    "year": null,
+    "period": "Founding year unknown; documented program",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-literacy",
+      "coding",
+      "education"
+    ],
+    "website": "https://dtc-cambodia.com/women-in-tech/",
+    "sources": [
+      {
+        "label": "DTC Cambodia — Women in Tech",
+        "url": "https://dtc-cambodia.com/women-in-tech/"
+      }
+    ],
+    "description": {
+      "nl": "Verbindt meisjes en vrouwen met technische cursussen, netwerken en praktische digitale oplossingen voor dagelijkse uitdagingen.",
+      "en": "Connects girls and women with technical courses, networks and practical digital solutions for everyday challenges."
+    },
+    "significance": {
+      "nl": "Maakt technologieontwikkeling toegankelijker voor vrouwen in de Cambodjaanse ICT-sector.",
+      "en": "Makes technology development more accessible to women in the Cambodian ICT sector."
+    },
+    "people": [],
+    "image": "beelden/equalitech-cambodia.webp",
+    "image_alt": {
+      "nl": "Drie kaarten voor leren, verbinden en bouwen bij smartphone",
+      "en": "Three cards for learning, connecting and building linked to smartphone"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "chevs-tech-justice",
+    "name": "CHEVS – Tech Justice",
+    "kind": "initiative",
+    "region": "africa",
+    "year": null,
+    "period": "CHEVS founded 2019; program date unknown",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "education",
+      "data-justice"
+    ],
+    "website": "https://www.chevs.org/tech-justice",
+    "sources": [
+      {
+        "label": "CHEVS — Tech Justice",
+        "url": "https://www.chevs.org/tech-justice"
+      },
+      {
+        "label": "CHEVS — 2022 annual report",
+        "url": "https://www.chevs.org/resources/CHEVS-2022-Annual-Report.pdf#page=4"
+      }
+    ],
+    "description": {
+      "nl": "Organiseert leeractiviteiten en samenwerking waarmee queer jongeren in Afrika digitale systemen en hun gevolgen beter kunnen begrijpen en beïnvloeden.",
+      "en": "Organizes learning and collaboration enabling queer youth in Africa to better understand and shape digital systems and their consequences."
+    },
+    "significance": {
+      "nl": "Verbindt digitale veiligheid en zeggenschap over technologie met de rechten van queer gemeenschappen.",
+      "en": "Connects digital safety and agency over technology with queer community rights."
+    },
+    "people": [],
+    "image": "beelden/chevs-tech-justice.webp",
+    "image_alt": {
+      "nl": "Beschermd netwerk van abstracte spraakballonnen en dataknopen",
+      "en": "Protected network of abstract speech bubbles and data nodes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "body-and-data",
+    "name": "Body & Data",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2017,
+    "period": "2017 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "open-source",
+      "privacy"
+    ],
+    "website": "https://bodyanddata.org/our-mission/",
+    "sources": [
+      {
+        "label": "Body & Data — Our mission",
+        "url": "https://bodyanddata.org/our-mission/"
+      }
+    ],
+    "description": {
+      "nl": "Onderzoekt digitale rechten, wetgeving en ervaringen rond technologie in Nepal en deelt kennis voor vrije, veilige en toegankelijke digitale ruimtes.",
+      "en": "Researches digital rights, law and lived experiences of technology in Nepal and shares knowledge for free, safe and accessible digital spaces."
+    },
+    "significance": {
+      "nl": "Verbindt feministische perspectieven aan vrije software, privacy en toegang tot informatie.",
+      "en": "Links feminist perspectives to free software, privacy and information access."
+    },
+    "people": [],
+    "image": "beelden/body-and-data.webp",
+    "image_alt": {
+      "nl": "Open-source-circuit, gelaagde data en beschermend slot",
+      "en": "Open-source circuit, layered data and protective lock"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "digital-safety-kit",
+    "name": "Digital Safety Kit (formerly Safe Queers)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2019,
+    "period": "2019 Safe Queers origins",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "cybersecurity"
+    ],
+    "website": "https://digitalsafetykit.org/about-us/",
+    "sources": [
+      {
+        "label": "Digital Safety Kit — About",
+        "url": "https://digitalsafetykit.org/about-us/"
+      },
+      {
+        "label": "Digital Safety Kit — Resources",
+        "url": "https://digitalsafetykit.org/"
+      }
+    ],
+    "description": {
+      "nl": "Publiceert praktische digitale veiligheidsinformatie voor LHBTQ+-mensen en organisaties, met kennis over veilig gebruik van online technologie. Het ontstond uit samenwerking van African Queer Youth Initiative en Out in Tech.",
+      "en": "Publishes practical digital-safety information for LGBTQ+ people and organizations, with guidance on safer technology use. It originated in collaboration between African Queer Youth Initiative and Out in Tech."
+    },
+    "significance": {
+      "nl": "Maakt beveiligingskennis begrijpelijk en toegankelijk voor gemeenschappen die specifieke digitale risico’s ervaren.",
+      "en": "Makes security knowledge understandable and accessible to communities facing specific digital risks."
+    },
+    "people": [],
+    "image": "beelden/digital-safety-kit.webp",
+    "image_alt": {
+      "nl": "Gereedschapskist met digitaal schild, wachtwoordstipjes en beschermde chat",
+      "en": "Pixel toolbox with shield, password dots and protected chat"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11,
+    "related": [
+      {
+        "id": "out-in-tech",
+        "name": "Out in Tech",
+        "role": {
+          "nl": "Samenwerkingspartner",
+          "en": "Collaborating partner"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "holaa",
+    "name": "HOLAA! (Hub of Loving Action in Africa)",
+    "kind": "collective",
+    "region": "africa",
+    "year": null,
+    "period": "Founding year unknown; documented partner profile",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "archives",
+      "digital-culture",
+      "community"
+    ],
+    "website": "https://feministinternet.org/en/organization/holaa",
+    "sources": [
+      {
+        "label": "Feminist Internet — HOLAA profile",
+        "url": "https://feministinternet.org/en/organization/holaa"
+      }
+    ],
+    "description": {
+      "nl": "Archiveert en publiceert verhalen en kennis van queer vrouwen en gender-nonconforme personen uit Afrika en de diaspora en organiseert digitale gemeenschapsactiviteiten.",
+      "en": "Archives and publishes stories and knowledge from queer women and gender-nonconforming people in Africa and the diaspora, and organizes digital community activities."
+    },
+    "significance": {
+      "nl": "Laat zien hoe gemeenschappen digitale media gebruiken om eigen verhalen te bewaren en zichtbaar te maken.",
+      "en": "Shows how communities use digital media to preserve and share their own stories."
+    },
+    "people": [],
+    "image": "beelden/holaa.webp",
+    "image_alt": {
+      "nl": "Digitaal archief met abstracte verhaartegels en geluidsgolf",
+      "en": "Digital archive shelf with abstract story tiles and audio waveform"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "pacificwit",
+    "name": "Pacific Women in Tech-Telecommunications (PacificWiT)",
+    "kind": "initiative",
+    "region": "oceania",
+    "year": null,
+    "period": "Founding year unknown; documented network",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "networking",
+      "cybersecurity",
+      "education"
+    ],
+    "website": "https://www.ptc.org/pacific-women-in-telco/",
+    "sources": [
+      {
+        "label": "Pacific Telecommunications Council — Pacific WiT",
+        "url": "https://www.ptc.org/pacific-women-in-telco/"
+      }
+    ],
+    "description": {
+      "nl": "Biedt vrouwen en meisjes in de Pacific toegang tot technische opleiding, netwerken en kennis over digitale communicatie-infrastructuur.",
+      "en": "Offers women and girls in the Pacific access to technical education, networks and knowledge about digital communications infrastructure."
+    },
+    "significance": {
+      "nl": "Ondersteunt inclusieve ontwikkeling van de digitale sector in verspreid liggende eilandgemeenschappen.",
+      "en": "Supports an inclusive digital workforce across dispersed island communities."
+    },
+    "people": [],
+    "image": "beelden/pacificwit.webp",
+    "image_alt": {
+      "nl": "Onderzeese kabelroutes en zendmasten tussen abstracte eilanden",
+      "en": "Undersea cable routes and signal towers across abstract islands"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "code-4-change-nz",
+    "name": "Code 4 Change NZ",
+    "kind": "initiative",
+    "region": "oceania",
+    "year": null,
+    "period": "Founding year unknown; documented school program",
+    "status": "documented",
+    "groups": [
+      "women",
+      "racial-equity"
+    ],
+    "topics": [
+      "coding",
+      "robotics",
+      "education"
+    ],
+    "website": "https://code4changenz.org/",
+    "sources": [
+      {
+        "label": "Code 4 Change NZ — Program",
+        "url": "https://code4changenz.org/"
+      }
+    ],
+    "description": {
+      "nl": "Verzorgt gratis programmeer-, robotica- en 3D-ontwerponderwijs op basisscholen en richt zich op betere vertegenwoordiging van vrouwen, Māori en Pacific-gemeenschappen.",
+      "en": "Provides free coding, robotics and 3D-design education in primary schools and works toward better representation of women, Māori and Pacific communities."
+    },
+    "significance": {
+      "nl": "Verbindt digitale vaardigheden met cultureel passend leren en lokale gemeenschappen.",
+      "en": "Connects digital skills to culturally relevant learning and local communities."
+    },
+    "people": [],
+    "image": "beelden/code-4-change-nz.webp",
+    "image_alt": {
+      "nl": "Klaslokaal met robot, 3D-geprinte vormen en visuele codeblokken",
+      "en": "Classroom robot, 3D-printed shapes, colorful visual code blocks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 11
+  },
+  {
+    "id": "sue-black",
+    "name": "Sue Black",
+    "kind": "person",
+    "region": "europe",
+    "year": 1998,
+    "period": "1998 · BCSWomen origins",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "software",
+      "archives"
+    ],
+    "website": "https://www.dur.ac.uk/staff/sue-black/",
+    "sources": [
+      {
+        "label": "Sue Black — Professional or organizational source",
+        "url": "https://www.dur.ac.uk/staff/sue-black/"
+      },
+      {
+        "label": "Sue Black — Additional documented source",
+        "url": "https://www.bcs.org/membership-and-registrations/member-communities/bcswomen-specialist-group/about-bcswomen/our-history"
+      }
+    ],
+    "description": {
+      "nl": "Britse computerwetenschapper die BCSWomen begon en een campagne voor behoud van Bletchley Park leidde.",
+      "en": "British computer scientist who founded BCSWomen and led a campaign to preserve Bletchley Park."
+    },
+    "significance": {
+      "nl": "Verbindt professionele netwerken voor vrouwen met het behoud van vergeten computergeschiedenis.",
+      "en": "Connects professional networks for women with preserving neglected computing history."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "bcswomen",
+        "name": "BCSWomen",
+        "role": {
+          "nl": "Oprichter en eerste voorzitter",
+          "en": "Founder and first chair"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/sue-black.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Sue Black",
+      "en": "Pixel-art portrait of Sue Black"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Dr_Sue_Black_visiting_Brazil.jpg",
+    "image_credit": "Mark Hillary, 23 September 2012, CC BY 2.0; adaptation under https://creativecommons.org/licenses/by/2.0/ Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "carolyn-leighton",
+    "name": "Carolyn Leighton",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1989,
+    "period": "1989 · WITI",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "community",
+      "career",
+      "mentoring"
+    ],
+    "website": "https://www.witi.com/corporate/files/2019-WITI-Career-Fair-Rate-Card.pdf",
+    "sources": [
+      {
+        "label": "Carolyn Leighton — Professional or organizational source",
+        "url": "https://www.witi.com/corporate/files/2019-WITI-Career-Fair-Rate-Card.pdf"
+      },
+      {
+        "label": "Carolyn Leighton — Additional documented source",
+        "url": "https://www.smith.edu/witi/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Women in Technology International op als professioneel netwerk voor vrouwen in de technologie.",
+      "en": "Founded Women in Technology International as a professional network for women in technology."
+    },
+    "significance": {
+      "nl": "Bouwde langdurige infrastructuur voor professionele uitwisseling en loopbaanontwikkeling.",
+      "en": "Built lasting infrastructure for professional exchange and career development."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "witi",
+        "name": "Women in Technology International (WITI)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/carolyn-leighton.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Carolyn Leighton",
+      "en": "Pixel-art portrait of Carolyn Leighton"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.smith.edu/witi/",
+    "image_credit": "Smith College explicitly captioned image; rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "sandra-kwikiriza",
+    "name": "Sandra Kwikiriza",
+    "kind": "person",
+    "region": "africa",
+    "year": 2018,
+    "period": "2018 · HER Internet",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "cybersecurity"
+    ],
+    "website": "https://www.herinternet.org/about-us/",
+    "sources": [
+      {
+        "label": "Sandra Kwikiriza — Professional or organizational source",
+        "url": "https://www.herinternet.org/about-us/"
+      },
+      {
+        "label": "Sandra Kwikiriza — Additional documented source",
+        "url": "https://www.herinternet.org/sandra-kwikiriza-executive-director-at-her-internet-spotlighted-by-leading-ladies-africa-during-16-days-of-activism/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte HER Internet in Oeganda op om digitale rechten en veiligheid voor gemarginaliseerde gemeenschappen te bevorderen.",
+      "en": "Founded HER Internet in Uganda to promote digital rights and safety for marginalized communities."
+    },
+    "significance": {
+      "nl": "Digitale veiligheidstraining en onderzoek naar online geweld verbreden toegang tot het internet.",
+      "en": "Digital safety training and research on online violence expand access to the internet."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "her-internet",
+        "name": "HER Internet",
+        "role": {
+          "nl": "Oprichter en digitaal veiligheidstrainer",
+          "en": "Founder and digital security trainer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/sandra-kwikiriza.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Sandra Kwikiriza",
+      "en": "Pixel-art portrait of Sandra Kwikiriza"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Sandra_Kwikiriza.jpg",
+    "image_credit": "Señoritaleona, 26 September 2022, CC BY-SA 4.0; adaptation under https://creativecommons.org/licenses/by-sa/4.0/ Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "omotola-omotayo",
+    "name": "Omotola Omotayo",
+    "kind": "person",
+    "region": "africa",
+    "year": 2022,
+    "period": "2022 · Outreachy community management",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://www.outreachy.org/blog/2022-04-15/outreachy-welcomes-new-community-manager/",
+    "sources": [
+      {
+        "label": "Omotola Omotayo — Professional or organizational source",
+        "url": "https://www.outreachy.org/blog/2022-04-15/outreachy-welcomes-new-community-manager/"
+      },
+      {
+        "label": "Omotola Omotayo — Additional documented source",
+        "url": "https://omotolaomotayo.com/about-me/"
+      },
+      {
+        "label": "Outreachy — official public role",
+        "url": "https://www.outreachy.org/contact/contact-us/"
+      }
+    ],
+    "description": {
+      "nl": "Werd communitymanager van Outreachy na werk voor She Code Africa, met onder meer bijdragen aan Contributhon-programma's.",
+      "en": "Became Outreachy's community manager after work with She Code Africa, including Contributhon initiatives."
+    },
+    "significance": {
+      "nl": "Maakt opensource-mentorschap en deelname toegankelijker voor Afrikaanse technologen.",
+      "en": "Helps make open-source mentorship and participation more accessible for African technologists."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "outreachy",
+        "name": "Outreachy",
+        "role": {
+          "nl": "Communitymanager",
+          "en": "Community manager"
+        },
+        "source": 3
+      },
+      {
+        "id": "she-code-africa",
+        "name": "She Code Africa",
+        "role": {
+          "nl": "Communitymanager en Contributhon-bijdrage",
+          "en": "Community management and Contributhon contribution"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/omotola-omotayo.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Omotola Omotayo",
+      "en": "Pixel-art portrait of Omotola Omotayo"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.outreachy.org/contact/contact-us/",
+    "image_credit": "Named official staff photograph, rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "anna-e-so",
+    "name": "Anna e só",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2018,
+    "period": "2018 · Outreachy organizing",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "open-source",
+      "software",
+      "process-design"
+    ],
+    "website": "https://sfconservancy.org/blog/2018/dec/20/outreachy2018/",
+    "sources": [
+      {
+        "label": "Anna e só — Professional or organizational source",
+        "url": "https://sfconservancy.org/blog/2018/dec/20/outreachy2018/"
+      },
+      {
+        "label": "Anna e só — Additional documented source",
+        "url": "https://notapplicable.dev/about-extended/"
+      },
+      {
+        "label": "Outreachy — official public role",
+        "url": "https://www.outreachy.org/contact/contact-us/"
+      }
+    ],
+    "description": {
+      "nl": "Na een Wikimedia-stage werd Anna organisator bij Outreachy; ontwikkelt informatie- en procesarchitectuur voor opensourceprogramma's.",
+      "en": "After a Wikimedia internship, Anna became an Outreachy organizer and develops information and process architecture for open-source programs."
+    },
+    "significance": {
+      "nl": "Helpt open technische samenwerking organisatorisch toegankelijk en duurzaam te maken.",
+      "en": "Helps make open technical collaboration organizationally accessible and sustainable."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "outreachy",
+        "name": "Outreachy",
+        "role": {
+          "nl": "Informatie- en procesarchitect",
+          "en": "Information and process architect"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/anna-e-so.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Anna e só",
+      "en": "Pixel-art portrait of Anna e só"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.outreachy.org/contact/contact-us/",
+    "image_credit": "Named staff photo; use they/them in English, not identity inference; rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "tilda-udufo",
+    "name": "Tilda Udufo",
+    "kind": "person",
+    "region": "africa",
+    "year": 2023,
+    "period": "2023 · Outreachy mentor advocacy",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "open-source",
+      "mentoring",
+      "citizen-science"
+    ],
+    "website": "https://www.outreachy.org/blog/2023-08-24/outreachy-welcomes-mentor-advocate/",
+    "sources": [
+      {
+        "label": "Tilda Udufo — Professional or organizational source",
+        "url": "https://www.outreachy.org/blog/2023-08-24/outreachy-welcomes-mentor-advocate/"
+      },
+      {
+        "label": "Tilda Udufo — Additional documented source",
+        "url": "https://www.outreachy.org/blog/2024-01-11/outreachy-2023-in-review/"
+      },
+      {
+        "label": "Outreachy — official public role",
+        "url": "https://www.outreachy.org/contact/contact-us/"
+      }
+    ],
+    "description": {
+      "nl": "Werkte als Outreachy-stagiair aan Public Lab en werd in 2023 mentor advocate bij Outreachy.",
+      "en": "Worked on Public Lab as an Outreachy intern and became Outreachy's mentor advocate in 2023."
+    },
+    "significance": {
+      "nl": "Ondersteunt mentoren en open-sourcegemeenschappen bij het begeleiden van nieuwe bijdragers.",
+      "en": "Supports mentors and open-source communities in guiding new contributors."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "outreachy",
+        "name": "Outreachy",
+        "role": {
+          "nl": "Mentor advocate",
+          "en": "Mentor advocate"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/tilda-udufo.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Tilda Udufo",
+      "en": "Pixel-art portrait of Tilda Udufo"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.outreachy.org/contact/contact-us/",
+    "image_credit": "Named official staff photograph, rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "nnenna-nwakanma",
+    "name": "Nnenna Nwakanma",
+    "kind": "person",
+    "region": "africa",
+    "year": 2013,
+    "period": "2013 · Web Foundation",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "open-source",
+      "digital-rights",
+      "data"
+    ],
+    "website": "https://webfoundation.org/2013/11/nnenna-nwakanma-joins-web-foundation/",
+    "sources": [
+      {
+        "label": "Nnenna Nwakanma — Professional or organizational source",
+        "url": "https://webfoundation.org/2013/11/nnenna-nwakanma-joins-web-foundation/"
+      },
+      {
+        "label": "Nnenna Nwakanma — Additional documented source",
+        "url": "https://webfoundation.org/2014/04/nnenna-nwakanma-delivers-keynote-speech-at-opening-ceremony-of-netmundial/"
+      }
+    ],
+    "description": {
+      "nl": "Medeoprichter van Free Software and Open Source Foundation for Africa; trad in 2013 toe tot de Web Foundation.",
+      "en": "Co-founded the Free Software and Open Source Foundation for Africa and joined the Web Foundation in 2013."
+    },
+    "significance": {
+      "nl": "Verbindt open software en open data met betaalbare toegang tot het web in Afrika.",
+      "en": "Connects open software and open data with affordable web access in Africa."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/nnenna-nwakanma.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Nnenna Nwakanma",
+      "en": "Pixel-art portrait of Nnenna Nwakanma"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.opengovpartnership.org/people/nnenna-nwakanma/",
+    "image_credit": "Named institutional profile; rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "rebecca-enonchong",
+    "name": "Rebecca Enonchong",
+    "kind": "person",
+    "region": "africa",
+    "year": 1999,
+    "period": "1999 · AppsTech",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "software",
+      "databases",
+      "entrepreneurship"
+    ],
+    "website": "https://appstech.com/en/",
+    "sources": [
+      {
+        "label": "Rebecca Enonchong — Professional or organizational source",
+        "url": "https://appstech.com/en/"
+      },
+      {
+        "label": "Rebecca Enonchong — Additional documented source",
+        "url": "https://cherieblairfoundation.org/news-list/rebecca-enonchong-digital-entrepreneurship/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte AppsTech in 1999 op, een bedrijf dat enterprise-applicaties en Oracle-databases ondersteunt.",
+      "en": "Founded AppsTech in 1999, supporting enterprise applications and Oracle databases."
+    },
+    "significance": {
+      "nl": "Bouwde met haar onderneming en steun aan Afrikaanse startups technische bedrijfsinfrastructuur uit.",
+      "en": "Built enterprise technology infrastructure through her company and support for African startups."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/rebecca-enonchong.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Rebecca Enonchong",
+      "en": "Pixel-art portrait of Rebecca Enonchong"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://old.gesda.global/speaker/rebecca-enonchong/",
+    "image_credit": "Named GESDA speaker profile, rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "hilda-moraa",
+    "name": "Hilda Moraa",
+    "kind": "person",
+    "region": "africa",
+    "year": 2015,
+    "period": "2015 · WezaTele transition",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "data",
+      "fintech",
+      "software"
+    ],
+    "website": "https://www.cgap.org/about/people/hilda-moraa",
+    "sources": [
+      {
+        "label": "Hilda Moraa — Professional or organizational source",
+        "url": "https://www.cgap.org/about/people/hilda-moraa"
+      },
+      {
+        "label": "Hilda Moraa — Additional documented source",
+        "url": "https://etradeforall.org/et4women/advocates/hilda-moraa"
+      }
+    ],
+    "description": {
+      "nl": "Kenyaanse fintech-ondernemer; haar bedrijf WezaTele werd in 2015 overgenomen, daarna ontwikkelde zij Pezesha voor digitale financiering.",
+      "en": "Kenyan fintech entrepreneur whose company WezaTele was acquired in 2015; subsequently developed Pezesha for digital financing."
+    },
+    "significance": {
+      "nl": "Digitale kredietbeoordeling en financieringsinfrastructuur ondersteunen kleine bedrijven.",
+      "en": "Digital credit scoring and financing infrastructure support small businesses."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/hilda-moraa.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Hilda Moraa",
+      "en": "Pixel-art portrait of Hilda Moraa"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.cgap.org/about/people/hilda-moraa",
+    "image_credit": "CGAP named profile photograph, rights unverified. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "nanjira-sambuli",
+    "name": "Nanjira Sambuli",
+    "kind": "person",
+    "region": "africa",
+    "year": 2016,
+    "period": "2016 · Web Foundation digital equality",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-rights",
+      "networking",
+      "policy"
+    ],
+    "website": "https://cipesa.org/2016/09/nanjira-sambuli-policy-analyst/",
+    "sources": [
+      {
+        "label": "Nanjira Sambuli — Professional or organizational source",
+        "url": "https://cipesa.org/2016/09/nanjira-sambuli-policy-analyst/"
+      },
+      {
+        "label": "Nanjira Sambuli — Additional documented source",
+        "url": "https://webfoundation.org/2016/09/web-foundation-commitment-to-the-un-high-level-panel-on-womens-economic-empowerment/"
+      }
+    ],
+    "description": {
+      "nl": "Leidde in 2016 digitale gelijkheidsadvocacy bij de Web Foundation, met focus op online rechten van vrouwen.",
+      "en": "Led digital equality advocacy at the Web Foundation in 2016 focusing on women's online rights."
+    },
+    "significance": {
+      "nl": "Koppelt onderzoek naar internettoegang aan beleid voor digitale en gendergelijkheid.",
+      "en": "Connects research on internet access with policies for digital and gender equality."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/nanjira-sambuli.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Nanjira Sambuli",
+      "en": "Pixel-art portrait of Nanjira Sambuli"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.internetsociety.org/author/sambuli/",
+    "image_credit": "Internet Society named author profile; rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "keren-elazari",
+    "name": "Keren Elazari",
+    "kind": "person",
+    "region": "middle-east",
+    "year": 2014,
+    "period": "2014 · TED security talk",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "research",
+      "community"
+    ],
+    "website": "https://en-cyber.tau.ac.il/icrc/story/Keren_Elazari",
+    "sources": [
+      {
+        "label": "Keren Elazari — Professional or organizational source",
+        "url": "https://en-cyber.tau.ac.il/icrc/story/Keren_Elazari"
+      },
+      {
+        "label": "Keren Elazari — Additional documented source",
+        "url": "https://www.canarie.ca/event/canarie-summit-2021/"
+      }
+    ],
+    "description": {
+      "nl": "Cybersecurityonderzoeker die in 2014 bij TED sprak over de betekenis van hackers voor internetveiligheid. Richtte BSidesTLV op en bouwde Leading Cyber Ladies mee op.",
+      "en": "Cybersecurity researcher whose 2014 TED talk examined hackers' role in internet security. Founded BSidesTLV and helped build Leading Cyber Ladies."
+    },
+    "significance": {
+      "nl": "Verbindt veiligheidsonderzoek en professionele gemeenschappen voor vrouwen in cybersecurity.",
+      "en": "Connects security research with professional communities for women in cybersecurity."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/keren-elazari.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Keren Elazari",
+      "en": "Pixel-art portrait of Keren Elazari"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.ted.com/speakers/keren_elezari",
+    "image_credit": "TED named speaker photograph; rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "anne-marie-imafidon",
+    "name": "Anne-Marie Imafidon",
+    "kind": "person",
+    "region": "europe",
+    "year": 2013,
+    "period": "2013 · Stemettes",
+    "status": "documented",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://www.gov.uk/government/people/anne-marie-imafidon",
+    "sources": [
+      {
+        "label": "Anne-Marie Imafidon — Professional or organizational source",
+        "url": "https://www.gov.uk/government/people/anne-marie-imafidon"
+      },
+      {
+        "label": "Anne-Marie Imafidon — Additional documented source",
+        "url": "https://www.ucl.ac.uk/ioe/news/2024/sep/ioe-honorary-doctorate-awarded-social-entrepreneur-and-computer-scientist"
+      }
+    ],
+    "description": {
+      "nl": "Computerwetenschapper en medeoprichter van Stemettes, opgericht in 2013 voor jonge mensen in STEM.",
+      "en": "Computer scientist and co-founder of Stemettes, launched in 2013 to support young people in STEM."
+    },
+    "significance": {
+      "nl": "Mentorschap en praktische evenementen helpen meisjes en non-binaire jongeren barrières in technologie te overwinnen.",
+      "en": "Mentorship and practical events help girls and non-binary young people overcome barriers in technology."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/anne-marie-imafidon.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Anne-Marie Imafidon",
+      "en": "Pixel-art portrait of Anne-Marie Imafidon"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Anne-Marie_Imafidon_2018_(cropped).jpg",
+    "image_credit": "Doc Searls, 7 November 2018, CC BY 2.0; adaptation under https://creativecommons.org/licenses/by/2.0/ Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "nadia-odunayo",
+    "name": "Nadia Odunayo",
+    "kind": "person",
+    "region": "europe",
+    "year": 2019,
+    "period": "2019 · StoryGraph",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "software",
+      "data",
+      "user-research"
+    ],
+    "website": "https://www.thestorygraph.com/team",
+    "sources": [
+      {
+        "label": "Nadia Odunayo — Professional or organizational source",
+        "url": "https://www.thestorygraph.com/team"
+      },
+      {
+        "label": "Nadia Odunayo — Additional documented source",
+        "url": "https://www.kobo.com/blog/nadia-odunayo-the-storygraph-interview"
+      }
+    ],
+    "description": {
+      "nl": "Softwareontwikkelaar die in 2019 aan The StoryGraph begon, een digitaal systeem voor leesregistratie en boekaanbevelingen.",
+      "en": "Software developer who began The StoryGraph in 2019, a digital reading-tracking and book-recommendation system."
+    },
+    "significance": {
+      "nl": "Laat zien hoe gebruikersgericht onderzoek een zelfstandig softwareproduct kan vormen.",
+      "en": "Demonstrates how user research can shape an independent software product."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/nadia-odunayo.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Nadia Odunayo",
+      "en": "Pixel-art portrait of Nadia Odunayo"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.univ.ox.ac.uk/news/digital-entrepreneurs-nadia-odunayo/",
+    "image_credit": "Oxford College captioned photo, rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "limor-fried",
+    "name": "Limor Fried",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2005,
+    "period": "2005 · Adafruit",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "hardware",
+      "open-source",
+      "education"
+    ],
+    "website": "https://www.adafruit.com/about",
+    "sources": [
+      {
+        "label": "Limor Fried — Professional or organizational source",
+        "url": "https://www.adafruit.com/about"
+      },
+      {
+        "label": "Limor Fried — Additional documented source",
+        "url": "https://news.mit.edu/index.php/2013/limor-fried-adafruit-0531"
+      },
+      {
+        "label": "Adafruit — CircuitPython 1.0 release, 2017",
+        "url": "https://blog.adafruit.com/2017/07/19/circuitpython-1-0-0/"
+      }
+    ],
+    "description": {
+      "nl": "MIT-ingenieur die in 2005 Adafruit oprichtte voor open elektronica, educatie en ontwerp.",
+      "en": "MIT engineer who founded Adafruit in 2005 for open electronics, education and design."
+    },
+    "significance": {
+      "nl": "Adafruit ontwikkelde ook CircuitPython (2017), waarmee programmeren van microcontrollers toegankelijker wordt.",
+      "en": "Adafruit also developed CircuitPython (2017), which makes microcontroller programming more approachable."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/limor-fried.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Limor Fried",
+      "en": "Pixel-art portrait of Limor Fried"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://news.mit.edu/index.php/2013/limor-fried-adafruit-0531",
+    "image_credit": "MIT named photograph, rights unverified; OCW portrait explicitly excluded from CC Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "gina-haussge",
+    "name": "Gina Häußge",
+    "kind": "person",
+    "region": "europe",
+    "year": 2012,
+    "period": "2012 · OctoPrint",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "open-source",
+      "3d-printing",
+      "software"
+    ],
+    "website": "https://foosel.net/about/",
+    "sources": [
+      {
+        "label": "Gina Häußge — Professional or organizational source",
+        "url": "https://foosel.net/about/"
+      },
+      {
+        "label": "Gina Häußge — Additional documented source",
+        "url": "https://github.com/readme/stories/gina-haeussge"
+      }
+    ],
+    "description": {
+      "nl": "Duitse software-ingenieur die eind 2012 OctoPrint ontwikkelde, een opensource-webinterface voor 3D-printers.",
+      "en": "German software engineer who developed OctoPrint in late 2012, an open-source web interface for 3D printers."
+    },
+    "significance": {
+      "nl": "De software en communityfinanciering laten zien hoe open ontwikkeling digitale productie ondersteunt.",
+      "en": "The software and community funding show how open development supports digital fabrication."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/gina-haussge.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Gina Häußge",
+      "en": "Pixel-art portrait of Gina Häußge"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://stars.github.com/profiles/foosel",
+    "image_credit": "GitHub Stars named profile, rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
+  },
+  {
+    "id": "rita-orji",
+    "name": "Rita Orji",
+    "kind": "person",
+    "region": "global",
+    "year": 2020,
+    "period": "2020 · Canada Research Chair",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "hci",
+      "accessibility",
+      "games"
+    ],
+    "website": "https://www.dal.ca/news/2021/04/05/dal-s-rita-orji-honoured-with-top-canadian-computer-science-rese.html",
+    "sources": [
+      {
+        "label": "Rita Orji — Professional or organizational source",
+        "url": "https://www.dal.ca/news/2021/04/05/dal-s-rita-orji-honoured-with-top-canadian-computer-science-rese.html"
+      },
+      {
+        "label": "Rita Orji — Additional documented source",
+        "url": "https://web.cs.dal.ca/~orji/index.html"
+      }
+    ],
+    "description": {
+      "nl": "Computerwetenschapper uit Nigeria die in 2020 Canada Research Chair in Persuasive Technology werd.",
+      "en": "Computer scientist from Nigeria appointed Canada Research Chair in Persuasive Technology in 2020."
+    },
+    "significance": {
+      "nl": "Onderzoekt interactieve apps en games die welzijn ondersteunen, met aandacht voor achtergestelde gemeenschappen.",
+      "en": "Studies interactive apps and games that support wellbeing, with attention to underserved communities."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/rita-orji.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Rita Orji",
+      "en": "Pixel-art portrait of Rita Orji"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.dal.ca/faculty/computerscience/faculty-staff/rita-orji.html",
+    "image_credit": "Named faculty photo, rights unverified Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 12
   }
 ]

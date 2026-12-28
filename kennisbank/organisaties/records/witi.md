@@ -24,7 +24,7 @@ Het documenteert de groei van professionele netwerken voor vrouwen in technologi
 
 ## Personen en geverifieerde rollen
 
-- Carolyn Leighton — Oprichter.[^s1]
+- [Carolyn Leighton](carolyn-leighton.md) — Oprichter.[^s1]
 
 ## Bronnen
 

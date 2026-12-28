@@ -27,6 +27,9 @@ Paid internships make it possible to spend time contributing to open source. Thi
 - [Marina Zhurakhinskaya](marina-zhurakhinskaya.en.md) — Founder and program architect.[^s3]
 - [Sage Sharp](sage-sharp.en.md) — Program development.[^s5]
 - [Karen Sandler](karen-sandler.en.md) — Co-founder.[^s5]
+- [Omotola Omotayo](omotola-omotayo.en.md) — Community manager.[^s5]
+- [Anna e só](anna-e-so.en.md) — Information and process architect.[^s5]
+- [Tilda Udufo](tilda-udufo.en.md) — Mentor advocate.[^s5]
 
 ## Sources
 

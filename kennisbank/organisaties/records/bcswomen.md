@@ -24,7 +24,7 @@ Het netwerk verbindt professionele ondersteuning met de documentatie van compute
 
 ## Personen en geverifieerde rollen
 
-- Sue Black — Oprichter.[^s1]
+- [Sue Black](sue-black.md) — Oprichter.[^s1]
 
 ## Verbonden organisaties en collectieven
 

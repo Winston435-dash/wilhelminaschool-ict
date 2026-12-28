@@ -27,6 +27,9 @@ Betaalde stages maken het mogelijk om daadwerkelijk tijd te besteden aan open-so
 - [Marina Zhurakhinskaya](marina-zhurakhinskaya.md) — Oprichter en programma-architect.[^s3]
 - [Sage Sharp](sage-sharp.md) — Programmaontwikkeling.[^s5]
 - [Karen Sandler](karen-sandler.md) — Medeoprichter.[^s5]
+- [Omotola Omotayo](omotola-omotayo.md) — Communitymanager.[^s5]
+- [Anna e só](anna-e-so.md) — Informatie- en procesarchitect.[^s5]
+- [Tilda Udufo](tilda-udufo.md) — Mentor advocate.[^s5]
 
 ## Bronnen
 

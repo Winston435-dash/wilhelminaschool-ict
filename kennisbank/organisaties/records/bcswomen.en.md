@@ -24,7 +24,7 @@ The network connects professional support and documentation of computing history
 
 ## People and verified roles
 
-- Sue Black — Founder.[^s1]
+- [Sue Black](sue-black.en.md) — Founder.[^s1]
 
 ## Related organizations and collectives
 
