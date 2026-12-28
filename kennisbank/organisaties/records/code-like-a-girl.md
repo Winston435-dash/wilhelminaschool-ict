@@ -24,7 +24,7 @@ Het archief van dit initiatief maakt ook zichtbaar welke organisaties zijn verdw
 
 ## Personen en geverifieerde rollen
 
-- Ally Watson — Oprichter.[^s1]
+- [Ally Watson](ally-watson.md) — Oprichter.[^s1]
 
 ## Bronnen
 

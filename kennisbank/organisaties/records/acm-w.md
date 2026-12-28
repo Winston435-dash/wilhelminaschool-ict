@@ -24,7 +24,7 @@ Toegang tot wetenschappelijke conferenties en professionele netwerken maakt deel
 
 ## Personen en geverifieerde rollen
 
-- Elaine Weyuker — Initiatiefnemer beursprogramma.[^s2]
+- [Elaine Weyuker](elaine-weyuker.md) — Initiatiefnemer beursprogramma.[^s2]
 
 ## Bronnen
 

@@ -24,7 +24,7 @@ It shows how safety and care can be embedded in the design of digital informatio
 
 ## People and verified roles
 
-- Hera Hussain — Founder.[^s1]
+- [Hera Hussain](hera-hussain.en.md) — Founder.[^s1]
 
 ## Sources
 

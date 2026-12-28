@@ -24,7 +24,7 @@ It emphasizes how access to the internet and coding skills can expand economic a
 
 ## People and verified roles
 
-- Fereshteh Forough — Founder.[^s1]
+- [Fereshteh Forough](fereshteh-forough.en.md) — Founder.[^s1]
 
 ## Sources
 

@@ -24,7 +24,7 @@ Its archive makes visible the organizations that have closed as well as the know
 
 ## People and verified roles
 
-- Ally Watson — Founder.[^s1]
+- [Ally Watson](ally-watson.en.md) — Founder.[^s1]
 
 ## Sources
 

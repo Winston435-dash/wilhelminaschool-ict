@@ -23,3 +23,5 @@ The initial 48 records comprise 14 organizations, 16 collectives, 2 initiatives,
 ## Batch 5: Regional communities and digital rights
 
 16 additional records document coding education and feminist digital infrastructure across Africa, Asia, Latin America and Oceania, including training, digital safety, civic data research, open source and practical technology careers. Unknown dates remain unknown; historical documentation is not evidence that current programs are accepting participants.
+
+Batch 6: 16 additional documented contributors, networks and reciprocal role links, each with a reference-based pixel-art portrait.

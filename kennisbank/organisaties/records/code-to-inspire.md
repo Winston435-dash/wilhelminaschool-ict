@@ -24,7 +24,7 @@ De organisatie benadrukt hoe toegang tot internet en codeervaardigheden economis
 
 ## Personen en geverifieerde rollen
 
-- Fereshteh Forough — Oprichter.[^s1]
+- [Fereshteh Forough](fereshteh-forough.md) — Oprichter.[^s1]
 
 ## Bronnen
 

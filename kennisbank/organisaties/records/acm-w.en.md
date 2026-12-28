@@ -24,7 +24,7 @@ Access to research conferences and professional networks enables participation a
 
 ## People and verified roles
 
-- Elaine Weyuker — Founder of scholarship program.[^s2]
+- [Elaine Weyuker](elaine-weyuker.en.md) — Founder of scholarship program.[^s2]
 
 ## Sources
 

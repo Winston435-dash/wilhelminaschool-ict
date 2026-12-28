@@ -25,7 +25,7 @@ Het project hielp inclusie als onderdeel van de infrastructuur van open source t
 ## Personen en geverifieerde rollen
 
 - [Valerie Aurora](../../personen/valerie-aurora.md) — Medeoprichter.[^s1]
-- Mary Gardiner — Medeoprichter.[^s1]
+- [Mary Gardiner](mary-gardiner.md) — Medeoprichter.[^s1]
 
 ## Bronnen
 

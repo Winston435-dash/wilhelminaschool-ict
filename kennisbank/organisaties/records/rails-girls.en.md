@@ -16,12 +16,17 @@ verified: "2026-12-28"
 
 AI-generated editorial illustration, not a photograph or official logo.
 
-Rails Girls grew from a workshop in Helsinki in late 2010 into an international network of coding workshops with open learning materials for web development.[^s1]
+Rails Girls grew from a workshop in Helsinki in late 2010 into an international network of coding workshops with open learning materials for web development.[^s1][^s2]
 
 ## Why it matters
 
 Its open guides provide reusable infrastructure for local communities to welcome beginners.
 
+## People and verified roles
+
+- [Linda Liukas](linda-liukas.en.md) — Co-founder.[^s2]
+
 ## Sources
 
 [^s1]: [Rails Girls — Guide and history](https://guides.railsgirls.com/guide).
+[^s2]: [Linda Liukas — Professional or organizational source](https://railsgirls.com/press.html).

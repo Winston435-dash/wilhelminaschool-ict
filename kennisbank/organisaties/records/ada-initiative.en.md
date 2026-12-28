@@ -25,7 +25,7 @@ It treated inclusion as part of open-source infrastructure: code alone is not en
 ## People and verified roles
 
 - [Valerie Aurora](../../profile.en.html?id=valerie-aurora) — Co-founder.[^s1]
-- Mary Gardiner — Co-founder.[^s1]
+- [Mary Gardiner](mary-gardiner.en.md) — Co-founder.[^s1]
 
 ## Sources
 

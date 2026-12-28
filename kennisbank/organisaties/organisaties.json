@@ -102,7 +102,8 @@
           "nl": "Initiatiefnemer beursprogramma",
           "en": "Founder of scholarship program"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "elaine-weyuker"
       }
     ],
     "image": "beelden/acm-w.webp",
@@ -166,7 +167,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "mary-gardiner"
       }
     ],
     "image": "beelden/ada-initiative.webp",
@@ -294,6 +296,18 @@
       {
         "label": "AkiraChix — Research and impact",
         "url": "https://akirachix.com/research-impact/"
+      },
+      {
+        "label": "Judith Owigar — Professional or organizational source",
+        "url": "https://sectors.kenyayearbook.go.ke/2022/05/07/judith-owigar/"
+      },
+      {
+        "label": "Jamila Abass — Additional documented source",
+        "url": "https://nation.africa/kenya/news/Girls-who-created-social-network-for-farmers-/1056-1085706-oxqkwxz/index.html"
+      },
+      {
+        "label": "Angela Oduor Lungati — Additional documented source",
+        "url": "https://afp.oxford-aiethics.ox.ac.uk/article/angela-oduor-lungati-joins-the-accelerator-fellowship-programme"
       }
     ],
     "description": {
@@ -304,7 +318,48 @@
       "nl": "Het verbindt toegang tot computeronderwijs met praktische ondersteuning en regionale technologieontwikkeling.",
       "en": "It connects access to computing education with practical support and regional technology development."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Judith Owigar",
+        "id": null,
+        "record_id": "judith-owigar",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      },
+      {
+        "name": "Linda Kamau",
+        "id": null,
+        "record_id": "linda-kamau",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Jamila Abass",
+        "id": null,
+        "record_id": "jamila-abass",
+        "role": {
+          "nl": "Lid volgens historisch interview",
+          "en": "Member per historical interview"
+        },
+        "source": 4
+      },
+      {
+        "name": "Angela Oduor Lungati",
+        "id": null,
+        "record_id": "angela-oduor-lungati",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 5
+      }
+    ],
     "image": "beelden/akirachix.webp",
     "image_alt": {
       "nl": "Oost-Afrikaanse computerwerkplaats",
@@ -335,6 +390,10 @@
       {
         "label": "Laboratoria — History and mission",
         "url": "https://laboratoria.la/en/about-laboratoria/"
+      },
+      {
+        "label": "Gabriela Rocha — Additional documented source",
+        "url": "https://www.as-coa.org/speakers/gabriela-rocha"
       }
     ],
     "description": {
@@ -345,7 +404,28 @@
       "nl": "De geschiedenis toont hoe lokale opleiding kan uitgroeien tot regionale infrastructuur voor toegang tot digitaal werk.",
       "en": "Its history demonstrates how local training can grow into regional infrastructure for access to digital work."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Mariana Costa Checa",
+        "id": null,
+        "record_id": "mariana-costa-checa",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Gabriela Rocha",
+        "id": null,
+        "record_id": "gabriela-rocha",
+        "role": {
+          "nl": "Medeoprichter en CEO",
+          "en": "Co-founder and CEO"
+        },
+        "source": 2
+      }
+    ],
     "image": "beelden/laboratoria.webp",
     "image_alt": {
       "nl": "Latijns-Amerikaanse codeerwerkplaats met stad op de achtergrond",
@@ -505,7 +585,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "ally-watson"
       }
     ],
     "image": "beelden/code-like-a-girl.webp",
@@ -1011,6 +1092,10 @@
       {
         "label": "Coding Rights — Annual report 2016",
         "url": "https://codingrights.org/docs/Annual_Report_CodingRights_2016.pdf#page=3"
+      },
+      {
+        "label": "Joana Varon — Professional or organizational source",
+        "url": "https://codingrights.org/en/about-coding-rights/"
       }
     ],
     "description": {
@@ -1021,7 +1106,18 @@
       "nl": "Dit werk maakt zichtbaar dat de technische inrichting van datastromen een maatschappelijke en politieke keuze is.",
       "en": "Its work shows that the technical organization of data flows is a social and political choice."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Joana Varon",
+        "id": null,
+        "record_id": "joana-varon",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
     "image": "beelden/coding-rights.webp",
     "image_alt": {
       "nl": "Vergrootglas over beveiligde datastroom",
@@ -1095,6 +1191,10 @@
       {
         "label": "FAT — Annual Report 2009",
         "url": "https://fat.ngo/sites/default/files/resources/Annual%20Report%202009.pdf#page=3"
+      },
+      {
+        "label": "Gayatri Buragohain — Professional or organizational source",
+        "url": "https://fat.ngo/about-us"
       }
     ],
     "description": {
@@ -1105,7 +1205,18 @@
       "nl": "De benadering behandelt toegang tot techniek als een kwestie van sociale macht en zelfstandigheid.",
       "en": "Its approach treats access to technology as a question of social power and autonomy."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Gayatri Buragohain",
+        "id": null,
+        "record_id": "gayatri-buragohain",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
     "image": "beelden/feminist-approach-to-technology.webp",
     "image_alt": {
       "nl": "Werkplaats met laptop, gereedschapskist en bloeiende circuits",
@@ -1201,7 +1312,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "hera-hussain"
       }
     ],
     "image": "beelden/chayn.webp",
@@ -1390,7 +1502,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "fereshteh-forough"
       }
     ],
     "image": "beelden/code-to-inspire.webp",
@@ -1423,6 +1536,10 @@
       {
         "label": "Rails Girls — Guide and history",
         "url": "https://guides.railsgirls.com/guide"
+      },
+      {
+        "label": "Linda Liukas — Professional or organizational source",
+        "url": "https://railsgirls.com/press.html"
       }
     ],
     "description": {
@@ -1433,7 +1550,18 @@
       "nl": "De open handleidingen vormen herbruikbare infrastructuur waarmee verschillende lokale gemeenschappen beginners kunnen verwelkomen.",
       "en": "Its open guides provide reusable infrastructure for local communities to welcome beginners."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Linda Liukas",
+        "id": null,
+        "record_id": "linda-liukas",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
     "image": "beelden/rails-girls.webp",
     "image_alt": {
       "nl": "Robijnrode edelsteen en webvensters",
@@ -4103,5 +4231,907 @@
     "image_type": "ai-generated-editorial-illustration",
     "verified": "2026-12-28",
     "batch": 5
+  },
+  {
+    "id": "fereshteh-forough",
+    "name": "Fereshteh Forough",
+    "kind": "person",
+    "region": "asia",
+    "year": 2015,
+    "period": "2015 · Code to Inspire",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://www.codetoinspire.org/ourstory",
+    "sources": [
+      {
+        "label": "Fereshteh Forough — Professional or organizational source",
+        "url": "https://www.codetoinspire.org/ourstory"
+      },
+      {
+        "label": "Fereshteh Forough — Additional documented source",
+        "url": "https://workspace.google.com/blog/productivity-collaboration/code-to-inspire-uses-g-suite-to-bring-developer-skills-to-girls-in-afghanistan"
+      }
+    ],
+    "description": {
+      "nl": "Forough, opgeleid in informatica en docent aan de universiteit van Herat, richtte Code to Inspire op, een programmeerschool voor Afghaanse meisjes en vrouwen.",
+      "en": "Forough, trained in computer science and a lecturer at Herat University, founded Code to Inspire, a coding school for Afghan girls and women."
+    },
+    "significance": {
+      "nl": "Haar gratis onderwijsprogramma biedt onder meer webontwikkeling, mobiele apps, programmeer- en ontwerpvaardigheden voor digitale werkgelegenheid.",
+      "en": "Her free educational programme covers web development, mobile apps, programming and design skills for digital employment."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "code-to-inspire",
+        "name": "Code to Inspire",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/fereshteh-forough.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Fereshteh Forough",
+      "en": "Pixel-art portrait of Fereshteh Forough"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Fereshteh_Forough_-_IOM_UN_Migration_2017_(cropped).png",
+    "image_credit": "International Organization for Migration, 16 May 2017, CC BY 3.0/4.0 dual license as Commons file states; video still cropped. Reference-based pixel-art adaptation; not an original photograph. Adapted under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "hera-hussain",
+    "name": "Hera Hussain",
+    "kind": "person",
+    "region": "global",
+    "year": 2013,
+    "period": "2013 · Chayn",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-rights",
+      "participatory-design",
+      "privacy"
+    ],
+    "website": "https://www.chayn.co/pt/about",
+    "sources": [
+      {
+        "label": "Hera Hussain — Professional or organizational source",
+        "url": "https://www.chayn.co/pt/about"
+      },
+      {
+        "label": "Hera Hussain — Additional documented source",
+        "url": "https://www.ashoka.org/en-us/fellow/hera-hussain"
+      }
+    ],
+    "description": {
+      "nl": "Hussain startte Chayn als vrijwillig digitaal project en bouwde meertalige online hulpmiddelen voor overlevenden van gendergerelateerd geweld.",
+      "en": "Hussain started Chayn as a volunteer digital project and built multilingual online resources for survivors of gender-based violence."
+    },
+    "significance": {
+      "nl": "Met een participatief ontwerp en toegankelijke informatie helpt Chayn mensen hun rechten en steunmogelijkheden te vinden.",
+      "en": "Through participatory design and accessible information, Chayn helps people discover their rights and avenues for support."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "chayn",
+        "name": "Chayn",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/hera-hussain.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Hera Hussain",
+      "en": "Pixel-art portrait of Hera Hussain"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://globalaffairs.org/research/experts/hera-hussain",
+    "image_credit": "Chicago Council on Global Affairs named portrait; rights not published. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "mary-gardiner",
+    "name": "Mary Gardiner",
+    "kind": "person",
+    "region": "oceania",
+    "year": 2011,
+    "period": "2011 · Ada Initiative",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "community",
+      "safety"
+    ],
+    "website": "https://adainitiative.org/about-us/",
+    "sources": [
+      {
+        "label": "Mary Gardiner — Professional or organizational source",
+        "url": "https://adainitiative.org/about-us/"
+      }
+    ],
+    "description": {
+      "nl": "Gardiner richtte samen met Valerie Aurora het Ada Initiative op, een organisatie voor vrouwen in open technologie en cultuur.",
+      "en": "Gardiner co-founded the Ada Initiative with Valerie Aurora, an organization supporting women in open technology and culture."
+    },
+    "significance": {
+      "nl": "De organisatie ontwikkelde onder andere richtlijnen tegen intimidatie en de open toolkit voor AdaCamp-evenementen.",
+      "en": "The organization developed anti-harassment policies and an open toolkit for AdaCamp events, among other resources."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "ada-initiative",
+        "name": "Ada Initiative",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/mary-gardiner.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Mary Gardiner",
+      "en": "Pixel-art portrait of Mary Gardiner"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Mary_Gardiner_2016.jpg",
+    "image_credit": "Querent, 12 Nov 2016, Wikimedia Commons CC BY-SA 4.0; derivative share-alike. Reference-based pixel-art adaptation; not an original photograph. Adaptation CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "ally-watson",
+    "name": "Ally Watson",
+    "kind": "person",
+    "region": "oceania",
+    "year": 2015,
+    "period": "2015 · Code Like a Girl",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "coding",
+      "education"
+    ],
+    "website": "https://www.codelikeagirl.com/about/our-story/",
+    "sources": [
+      {
+        "label": "Ally Watson — Professional or organizational source",
+        "url": "https://www.codelikeagirl.com/about/our-story/"
+      },
+      {
+        "label": "Ally Watson — Additional documented source",
+        "url": "https://careers.amsi.org.au/ally/"
+      }
+    ],
+    "description": {
+      "nl": "Watson, van beroep backendontwikkelaar, richtte Code Like a Girl op om andere vrouwen in programmeerberoepen samen te brengen.",
+      "en": "Watson, a backend developer by profession, founded Code Like a Girl to bring together women working in coding."
+    },
+    "significance": {
+      "nl": "Het Australische sociale bedrijf verlaagt drempels tot codeonderwijs met workshops, ondersteuning en loopbaanontwikkeling.",
+      "en": "The Australian social enterprise lowers barriers to coding education with workshops, support and career development."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "code-like-a-girl",
+        "name": "Code Like a Girl",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/ally-watson.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Ally Watson",
+      "en": "Pixel-art portrait of Ally Watson"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://careers.amsi.org.au/ally/",
+    "image_credit": "Australian Mathematical Sciences Institute named profile photo; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "elaine-weyuker",
+    "name": "Elaine Weyuker",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2004,
+    "period": "2004 · ACM-W chair",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software-testing",
+      "software-engineering",
+      "research"
+    ],
+    "website": "https://www.cecs.ucf.edu/faculty/elaine-weyuker/",
+    "sources": [
+      {
+        "label": "Elaine Weyuker — Professional or organizational source",
+        "url": "https://www.cecs.ucf.edu/faculty/elaine-weyuker/"
+      },
+      {
+        "label": "Elaine Weyuker — Additional documented source",
+        "url": "https://www.computer.org/profiles/elaine-weyuker"
+      }
+    ],
+    "description": {
+      "nl": "Weyuker is een onderzoeker in softwaretesten, foutvoorspelling en softwaremetrieken; van 2004 tot 2012 leidde zij ACM-W.",
+      "en": "Weyuker researches software testing, fault prediction and software metrics; she chaired ACM-W from 2004 to 2012."
+    },
+    "significance": {
+      "nl": "Zij combineerde empirische software-engineering met het vergroten van toegang en deelname aan informatica.",
+      "en": "She combined empirical software engineering with work to improve access and participation in computing."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "acm-w",
+        "name": "ACM-W",
+        "role": {
+          "nl": "Voorzitter 2004–2012",
+          "en": "Chair 2004–2012"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/elaine-weyuker.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Elaine Weyuker",
+      "en": "Pixel-art portrait of Elaine Weyuker"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.computer.org/profiles/elaine-weyuker",
+    "image_credit": "IEEE Computer Society profile photograph; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "judith-owigar",
+    "name": "Judith Owigar",
+    "kind": "person",
+    "region": "africa",
+    "year": 2010,
+    "period": "2010 · AkiraChix",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "career",
+      "education"
+    ],
+    "website": "https://sectors.kenyayearbook.go.ke/2022/05/07/judith-owigar/",
+    "sources": [
+      {
+        "label": "Judith Owigar — Professional or organizational source",
+        "url": "https://sectors.kenyayearbook.go.ke/2022/05/07/judith-owigar/"
+      },
+      {
+        "label": "Judith Owigar — Additional documented source",
+        "url": "https://akirachix.com/impactReports/2019Report.pdf#page=3"
+      }
+    ],
+    "description": {
+      "nl": "Owigar is medeoprichter van AkiraChix en bouwde JuaKali, een online arbeidsplatform voor vakmensen in Kenia.",
+      "en": "Owigar co-founded AkiraChix and built JuaKali, an online employment platform for skilled workers in Kenya."
+    },
+    "significance": {
+      "nl": "Met training, mentoring en digitale arbeidsbemiddeling geeft zij aandacht aan vrouwen in technologie en werk in de informele economie.",
+      "en": "Through training, mentorship and digital job matching she addresses women's participation in technology and work in the informal economy."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "akirachix",
+        "name": "AkiraChix",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/judith-owigar.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Judith Owigar",
+      "en": "Pixel-art portrait of Judith Owigar"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://wearevuka.com/speaker/judith-adem-owigar/",
+    "image_credit": "VUKA, named speaker portrait; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "linda-kamau",
+    "name": "Linda Kamau",
+    "kind": "person",
+    "region": "africa",
+    "year": 2010,
+    "period": "2010 · AkiraChix",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "open-source",
+      "mentoring"
+    ],
+    "website": "https://akirachix.com/about/",
+    "sources": [
+      {
+        "label": "Linda Kamau — Professional or organizational source",
+        "url": "https://akirachix.com/about/"
+      },
+      {
+        "label": "Linda Kamau — Additional documented source",
+        "url": "https://anitabindia.org/profile/linda-kamau/"
+      }
+    ],
+    "description": {
+      "nl": "Kamau, software-engineer en voormalig ontwikkelaar bij Ushahidi, is medeoprichter van AkiraChix in Kenia.",
+      "en": "Kamau, a software engineer and former Ushahidi developer, co-founded AkiraChix in Kenya."
+    },
+    "significance": {
+      "nl": "AkiraChix biedt technische opleiding en mentoring voor jonge vrouwen in Oost-Afrika en verbindt hen met technologiebanen.",
+      "en": "AkiraChix provides technical training and mentorship to young women in East Africa and connects them with technology jobs."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "akirachix",
+        "name": "AkiraChix",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/linda-kamau.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Linda Kamau",
+      "en": "Pixel-art portrait of Linda Kamau"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.obama.org/programs/leaders/africa/2019/linda-kamau/",
+    "image_credit": "Obama Foundation public portrait; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "jamila-abass",
+    "name": "Jamila Abass",
+    "kind": "person",
+    "region": "africa",
+    "year": 2011,
+    "period": "2011 · M-Farm / AkiraChix",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "agriculture",
+      "data"
+    ],
+    "website": "https://www.aspenglobalinnovators.org/en/our_fellows/jamila-abass/",
+    "sources": [
+      {
+        "label": "Jamila Abass — Professional or organizational source",
+        "url": "https://www.aspenglobalinnovators.org/en/our_fellows/jamila-abass/"
+      },
+      {
+        "label": "Jamila Abass — Additional documented source",
+        "url": "https://nation.africa/kenya/news/Girls-who-created-social-network-for-farmers-/1056-1085706-oxqkwxz/index.html"
+      }
+    ],
+    "description": {
+      "nl": "Abass, computerwetenschapper en software-engineer, richtte mede M-Farm op, een digitaal platform voor marktinformatie en landbouw in Kenia.",
+      "en": "Abass, a computer scientist and software engineer, co-founded M-Farm, a digital platform for agricultural market information in Kenya."
+    },
+    "significance": {
+      "nl": "Het platform hielp kleine boeren prijzen en leveranciers te vinden via digitale communicatie.",
+      "en": "The platform helped smallholder farmers find prices and suppliers using digital communication."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "akirachix",
+        "name": "AkiraChix",
+        "role": {
+          "nl": "Lid volgens historisch interview",
+          "en": "Member per historical interview"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/jamila-abass.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Jamila Abass",
+      "en": "Pixel-art portrait of Jamila Abass"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Jamila_Abass_-_PopTech_2012_-_Camden_Maine_USA_(8100256351).jpg",
+    "image_credit": "Thatcher Cook for PopTech, 18 Oct 2012, CC BY-SA 2.0. Reference-based pixel-art adaptation; not an original photograph. Adaptation CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "angela-oduor-lungati",
+    "name": "Angela Oduor Lungati",
+    "kind": "person",
+    "region": "africa",
+    "year": 2019,
+    "period": "2019 · Ushahidi leadership",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "civic-tech",
+      "data"
+    ],
+    "website": "https://www.hotosm.org/en/members/angela-odour-lungati/",
+    "sources": [
+      {
+        "label": "Angela Oduor Lungati — Professional or organizational source",
+        "url": "https://www.hotosm.org/en/members/angela-odour-lungati/"
+      },
+      {
+        "label": "Angela Oduor Lungati — Additional documented source",
+        "url": "https://afp.oxford-aiethics.ox.ac.uk/article/angela-oduor-lungati-joins-the-accelerator-fellowship-programme"
+      }
+    ],
+    "description": {
+      "nl": "Lungati, Keniaans softwareontwikkelaar en medeoprichter van AkiraChix, werd in 2019 uitvoerend directeur van Ushahidi.",
+      "en": "Lungati, a Kenyan software developer and AkiraChix co-founder, became Ushahidi's Executive Director in 2019."
+    },
+    "significance": {
+      "nl": "Zij hielp drempels voor het gebruiken van open-sourceplatformen voor lokale dataverzameling en crisisrespons te verlagen.",
+      "en": "She helped lower barriers to using open-source platforms for local data collection and crisis response."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "akirachix",
+        "name": "AkiraChix",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/angela-oduor-lungati.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Angela Oduor Lungati",
+      "en": "Pixel-art portrait of Angela Oduor Lungati"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://data.org/people/angela-oduor-lungati/",
+    "image_credit": "Data.org named professional headshot; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "mariana-costa-checa",
+    "name": "Mariana Costa Checa",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2014,
+    "period": "2014 · Laboratoria",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "career"
+    ],
+    "website": "https://laboratoria.la/en/about-laboratoria/",
+    "sources": [
+      {
+        "label": "Mariana Costa Checa — Professional or organizational source",
+        "url": "https://laboratoria.la/en/about-laboratoria/"
+      },
+      {
+        "label": "Mariana Costa Checa — Additional documented source",
+        "url": "https://magazine.columbia.edu/article/new-resource-women-who-want-make-money-tech?view=card"
+      }
+    ],
+    "description": {
+      "nl": "Costa Checa richtte in Lima mede Laboratoria op, een organisatie die vrouwen voorbereidt op werk in de Latijns-Amerikaanse technologiesector.",
+      "en": "Costa Checa co-founded Laboratoria in Lima, an organization preparing women for work in Latin American technology."
+    },
+    "significance": {
+      "nl": "Laboratoria combineerde webontwikkeling, UX-ontwerp en begeleiding naar werk om ondervertegenwoordiging aan te pakken.",
+      "en": "Laboratoria combined web development, UX design and career support to address underrepresentation."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "laboratoria",
+        "name": "Laboratoria",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/mariana-costa-checa.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Mariana Costa Checa",
+      "en": "Pixel-art portrait of Mariana Costa Checa"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Mariana_Costa_17_Nov_2016.png",
+    "image_credit": "PROMPERÚ Oficial, 17 Nov 2016, CC BY 3.0 video still. Reference-based pixel-art adaptation; not an original photograph. Adaptation CC BY 3.0: https://creativecommons.org/licenses/by/3.0/.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "gabriela-rocha",
+    "name": "Gabriela Rocha",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2023,
+    "period": "2023 · Laboratoria CEO",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "career",
+      "education",
+      "community"
+    ],
+    "website": "https://laboratoria.la/en/about-laboratoria/",
+    "sources": [
+      {
+        "label": "Gabriela Rocha — Professional or organizational source",
+        "url": "https://laboratoria.la/en/about-laboratoria/"
+      },
+      {
+        "label": "Gabriela Rocha — Additional documented source",
+        "url": "https://www.as-coa.org/speakers/gabriela-rocha"
+      }
+    ],
+    "description": {
+      "nl": "Rocha is medeoprichter van Laboratoria en volgde Costa Checa in 2023 op als CEO.",
+      "en": "Rocha co-founded Laboratoria and succeeded Costa Checa as CEO in 2023."
+    },
+    "significance": {
+      "nl": "Zij ondersteunde de uitbreiding van technische loopbaanprogramma's naar meerdere Latijns-Amerikaanse landen.",
+      "en": "She supported the expansion of technology career programmes to multiple Latin American countries."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "laboratoria",
+        "name": "Laboratoria",
+        "role": {
+          "nl": "Medeoprichter en CEO",
+          "en": "Co-founder and CEO"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/gabriela-rocha.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Gabriela Rocha",
+      "en": "Pixel-art portrait of Gabriela Rocha"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.wise-qatar.org/community-innovators/laboratoria/details",
+    "image_credit": "WISE Qatar, named Laboratoria innovator photograph; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "joana-varon",
+    "name": "Joana Varon",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2015,
+    "period": "2015 · Coding Rights",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-rights",
+      "feminist-tech",
+      "privacy"
+    ],
+    "website": "https://codingrights.org/en/about-coding-rights/",
+    "sources": [
+      {
+        "label": "Joana Varon — Professional or organizational source",
+        "url": "https://codingrights.org/en/about-coding-rights/"
+      },
+      {
+        "label": "Joana Varon — Additional documented source",
+        "url": "https://www.bmz.de/resource/blob/23430/smaterialie420-frauen-technik.pdf#page=33"
+      }
+    ],
+    "description": {
+      "nl": "Varon richtte Coding Rights op, een feministische organisatie die onderzoek, belangenbehartiging, digitale hulpmiddelen en digitale zorg verbindt.",
+      "en": "Varon founded Coding Rights, a feminist organization connecting research, advocacy, digital tools and digital care."
+    },
+    "significance": {
+      "nl": "Het collectief onderzoekt hoe privacy, gegevens en de regulering van technologie samenhangen met mensenrechten.",
+      "en": "The collective examines how privacy, data and technology regulation connect with human rights."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "coding-rights",
+        "name": "Coding Rights",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/joana-varon.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Joana Varon",
+      "en": "Pixel-art portrait of Joana Varon"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://static1.squarespace.com/static/5ee39a386949b27bc9d123c7/t/623cc2e9c33de54bbf050704/1648149225645/All%2BSpeaker%2BBiographies%2B03.21.2022.pdf#page=8",
+    "image_credit": "Harvard Advanced Leadership Initiative conference speaker biographies, named portrait; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "gayatri-buragohain",
+    "name": "Gayatri Buragohain",
+    "kind": "person",
+    "region": "asia",
+    "year": 2010,
+    "period": "2010 · FAT Tech Center",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "engineering",
+      "education",
+      "feminist-tech"
+    ],
+    "website": "https://fat.ngo/about-us",
+    "sources": [
+      {
+        "label": "Gayatri Buragohain — Professional or organizational source",
+        "url": "https://fat.ngo/about-us"
+      },
+      {
+        "label": "Gayatri Buragohain — Additional documented source",
+        "url": "https://fat.ngo/node/88"
+      }
+    ],
+    "description": {
+      "nl": "Buragohain, opgeleid als elektronica-ingenieur, richtte Feminist Approach to Technology in India op; in 2010 begon het Tech Center in New Delhi.",
+      "en": "Buragohain, trained as an electronics engineer, founded Feminist Approach to Technology in India; its Tech Center in New Delhi began in 2010."
+    },
+    "significance": {
+      "nl": "Zij verbond digitaal en STEM-onderwijs aan inspraak, feministisch leiderschap en de toegankelijkheid van technologie.",
+      "en": "She connected digital and STEM education with participation, feminist leadership and technology access."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "feminist-approach-to-technology",
+        "name": "Feminist Approach to Technology (FAT)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/gayatri-buragohain.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Gayatri Buragohain",
+      "en": "Pixel-art portrait of Gayatri Buragohain"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://gender-summit.com/archive/gs8-speakers/1303-buragohain.html",
+    "image_credit": "Gender Summit named speaker portrait; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "linda-liukas",
+    "name": "Linda Liukas",
+    "kind": "person",
+    "region": "europe",
+    "year": 2010,
+    "period": "2010 · Rails Girls",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "open-source"
+    ],
+    "website": "https://railsgirls.com/press.html",
+    "sources": [
+      {
+        "label": "Linda Liukas — Professional or organizational source",
+        "url": "https://railsgirls.com/press.html"
+      },
+      {
+        "label": "Linda Liukas — Additional documented source",
+        "url": "https://www.helloruby.com/about"
+      }
+    ],
+    "description": {
+      "nl": "Liukas richtte in Finland samen met Karri Saarinen Rails Girls op en schreef en illustreerde de Hello Ruby-boeken over informatica voor kinderen.",
+      "en": "Liukas co-founded Rails Girls in Finland with Karri Saarinen and wrote and illustrated the Hello Ruby children's computing books."
+    },
+    "significance": {
+      "nl": "Zij maakte programmeren voor vrouwen toegankelijker via open workshops en verbeeldt computationeel denken in kinderonderwijs.",
+      "en": "She made programming more accessible to women through open workshops and uses imagination to teach computational thinking to children."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "rails-girls",
+        "name": "Rails Girls",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/linda-liukas.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Linda Liukas",
+      "en": "Pixel-art portrait of Linda Liukas"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.lindaliukas.com/speaking.html",
+    "image_credit": "Meeri Koutaniemi / Mellakka Management press portrait; published download, license not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "ruchi-sanghvi",
+    "name": "Ruchi Sanghvi",
+    "kind": "person",
+    "region": "global",
+    "year": 2016,
+    "period": "2016 · South Park Commons",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "software",
+      "privacy",
+      "community"
+    ],
+    "website": "https://www.southparkcommons.com/team/ruchi-sanghvi",
+    "sources": [
+      {
+        "label": "Ruchi Sanghvi — Professional or organizational source",
+        "url": "https://www.southparkcommons.com/team/ruchi-sanghvi"
+      },
+      {
+        "label": "Ruchi Sanghvi — Additional documented source",
+        "url": "https://www.southparkcommons.com/our-story"
+      }
+    ],
+    "description": {
+      "nl": "Sanghvi was de eerste vrouwelijke engineer bij Facebook en werkte aan vroege versies van News Feed, Platform en privacyfuncties. In 2016 begon ze South Park Commons.",
+      "en": "Sanghvi was Facebook's first female engineer and worked on early versions of News Feed, Platform and privacy features. In 2016 she started South Park Commons."
+    },
+    "significance": {
+      "nl": "Haar werk verbond sociale software met een technische gemeenschap voor engineers en ondernemers.",
+      "en": "Her work connected social software with a technical community for engineers and entrepreneurs."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/ruchi-sanghvi.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Ruchi Sanghvi",
+      "en": "Pixel-art portrait of Ruchi Sanghvi"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.southparkcommons.com/team/ruchi-sanghvi",
+    "image_credit": "South Park Commons named founder headshot; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
+  },
+  {
+    "id": "sonia-bashir-kabir",
+    "name": "Sonia Bashir Kabir",
+    "kind": "person",
+    "region": "asia",
+    "year": 2017,
+    "period": "2017 · UN SDG Pioneer",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-literacy",
+      "career",
+      "community"
+    ],
+    "website": "https://unglobalcompact.org/sdgs/sdgpioneers/2017/sonia-bashir-kabir",
+    "sources": [
+      {
+        "label": "Sonia Bashir Kabir — Professional or organizational source",
+        "url": "https://unglobalcompact.org/sdgs/sdgpioneers/2017/sonia-bashir-kabir"
+      },
+      {
+        "label": "Sonia Bashir Kabir — Additional documented source",
+        "url": "https://www.britishcouncil.org.np/panellists-contributing-wow-kathmandu"
+      }
+    ],
+    "description": {
+      "nl": "Kabir, medeoprichter en voormalig vicepresident van Bangladesh Women in Technology, ondersteunt digitale geletterdheid voor vrouwen in Bangladesh.",
+      "en": "Kabir, co-founder and former vice-president of Bangladesh Women in Technology, supports digital literacy for women in Bangladesh."
+    },
+    "significance": {
+      "nl": "De UN Global Compact erkende haar in 2017 als SDG-pionier voor haar inzet voor digitale inclusie en professionele kansen.",
+      "en": "The UN Global Compact recognized her as an SDG Pioneer in 2017 for her work on digital inclusion and professional opportunities."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/sonia-bashir-kabir.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Sonia Bashir Kabir",
+      "en": "Pixel-art portrait of Sonia Bashir Kabir"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://unglobalcompact.org/sdgs/sdgpioneers/2017/sonia-bashir-kabir",
+    "image_credit": "UN Global Compact named profile portrait; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 6
   }
 ]

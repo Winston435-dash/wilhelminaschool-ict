@@ -24,7 +24,7 @@ De organisatie toont hoe veiligheid en zorg onderdeel kunnen zijn van het ontwer
 
 ## Personen en geverifieerde rollen
 
-- Hera Hussain — Oprichter.[^s1]
+- [Hera Hussain](hera-hussain.md) — Oprichter.[^s1]
 
 ## Bronnen
 
