@@ -15,3 +15,7 @@ Editorial rationale: individual careers and collective access to infrastructure 
 
 The initial 48 records comprise 14 organizations, 16 collectives, 2 initiatives, and 16 individual contributors. The first 32 images illustrate collective work. The subsequent 16 portraits are original pixel-art interpretations of individually verified archival, Commons or professional reference images; each image has a link and credit in the record. Portraits are not documentary photographs. Individual record categories refer to publicly documented community focus, self-description or public advocacy, not unverified personal attributes. The existing main portrait atlas is not recategorized.
 
+
+## Batch 4: Educational, professional and open-computing networks
+
+16 additional source-checked records cover computing education, Linux, open source, supercomputing, cybersecurity, machine learning and data science. Historical closures and successor programming are explicitly distinguished (LinuxChix and Women Who Code). Black in AI and LatinX in AI are related racial-equity networks, not exclusively gender-focused.

@@ -2384,5 +2384,951 @@
     "image_credit": "FOSDEM 2023 confirmed named speaker photo, source license not verified; bio explicitly transgender activism.",
     "verified": "2026-12-28",
     "batch": 3
+  },
+  {
+    "id": "ncwit",
+    "name": "National Center for Women & Information Technology (NCWIT)",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 2004,
+    "period": "2004 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "education",
+      "research",
+      "career"
+    ],
+    "website": "https://ncwit.org/about-ncwit/",
+    "sources": [
+      {
+        "label": "NCWIT — About",
+        "url": "https://ncwit.org/about-ncwit/"
+      },
+      {
+        "label": "Broadening Participation in Computing — history, p. 1",
+        "url": "https://ncwit.org/?ncwit_document=1994#page=1"
+      }
+    ],
+    "description": {
+      "nl": "NCWIT werd in 2004 opgericht door Lucy Sanders, Bobby Schnabel en Telle Whitney om de deelname van vrouwen aan informatica structureel te vergroten. Het netwerk verbindt onderwijs, onderzoeksinstellingen en werkgevers met onderzoeksgebaseerde hulpbronnen.",
+      "en": "NCWIT was founded in 2004 by Lucy Sanders, Bobby Schnabel and Telle Whitney to broaden women’s participation in computing. Its network connects schools, research institutions and employers with research-informed resources."
+    },
+    "significance": {
+      "nl": "Het maakt veranderingen in onderwijs, werk en institutioneel beleid tot een gezamenlijke opgave, in plaats van alleen individuele loopbaankeuzes.",
+      "en": "It makes changes to education, work and institutional policy a shared responsibility rather than an individual career choice."
+    },
+    "people": [
+      {
+        "name": "Lucy Sanders",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      },
+      {
+        "name": "Bobby Schnabel",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      },
+      {
+        "name": "Telle Whitney",
+        "id": "telle-whitney",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/ncwit.webp",
+    "image_alt": {
+      "nl": "Verbonden onderwijs- en technologieplekken",
+      "en": "Connected schools and technology workplaces"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "wicys",
+    "name": "Women in CyberSecurity (WiCyS)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2013,
+    "period": "2013 grant; 2014 first conference",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "mentoring",
+      "career"
+    ],
+    "website": "https://www.wicys.org/about/our-story/",
+    "sources": [
+      {
+        "label": "WiCyS — Our story",
+        "url": "https://www.wicys.org/about/our-story/"
+      },
+      {
+        "label": "WiCyS — 2024 conference programme, p. 4",
+        "url": "https://www.wicys.org/wp-content/uploads/2024/06/2024_WiCyS_Program.pdf#page=4"
+      }
+    ],
+    "description": {
+      "nl": "Ambareen Siraj begon WiCyS vanuit een subsidie van de National Science Foundation in 2013. De eerste conferentie volgde in 2014. Het groeide uit tot een internationaal netwerk voor vrouwen in cybersecurity, met technische opleidingen, professionele ontwikkeling en mentorschap.",
+      "en": "Ambareen Siraj initiated WiCyS with a National Science Foundation grant in 2013. Its first conference followed in 2014. It grew into an international network for women in cybersecurity, with technical training, professional development and mentoring."
+    },
+    "significance": {
+      "nl": "Cybersecurity vereist toegang tot specialistische kennis en professionele infrastructuur; het netwerk ondersteunt vrouwen op verschillende punten in die loopbaan.",
+      "en": "Cybersecurity requires access to specialist knowledge and professional infrastructure; the network supports women at different points in that career."
+    },
+    "people": [
+      {
+        "name": "Ambareen Siraj",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/wicys.webp",
+    "image_alt": {
+      "nl": "Cybersecurity-lab met netwerkknooppunten en schild",
+      "en": "Cybersecurity lab with network nodes and shield"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "women-who-code",
+    "name": "Women Who Code",
+    "kind": "organization",
+    "region": "global",
+    "year": 2011,
+    "period": "2011–2024; successor programming 2026",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "community",
+      "career",
+      "mentoring"
+    ],
+    "website": "https://womenwhocode.com/about/",
+    "sources": [
+      {
+        "label": "Women Who Code — April 2024 closure announcement",
+        "url": "https://womenwhocode.com/blog/the-end-of-an-era-women-who-code-closing/"
+      },
+      {
+        "label": "Women Who Code / TechFutures — About and legacy",
+        "url": "https://womenwhocode.com/about/"
+      }
+    ],
+    "description": {
+      "nl": "Women Who Code begon in 2011 als een grassrootsnetwerk van ontwikkelaars en organiseerde technische bijeenkomsten, studiegroepen en loopbaanondersteuning. De oorspronkelijke non-profit kondigde in april 2024 haar opheffing aan. TechFutures zette later de naam en missie voort met onder meer leiderschapsbijeenkomsten.",
+      "en": "Women Who Code began in 2011 as a grassroots developers’ network and organized technical meetings, study groups and career support. The original nonprofit announced its dissolution in April 2024. TechFutures later continued the name and mission, including leadership events."
+    },
+    "significance": {
+      "nl": "De geschiedenis illustreert zowel de kracht van vrijwillige netwerken als hun afhankelijkheid van duurzame financiering. De oorspronkelijke organisatie wordt niet verward met de latere opvolgende programmering.",
+      "en": "Its history illustrates both the strength of volunteer networks and their dependence on sustainable funding. The original organization is distinguished from the later successor programming."
+    },
+    "people": [],
+    "image": "beelden/women-who-code.webp",
+    "image_alt": {
+      "nl": "Codeerbijeenkomst met mentorverbindingen",
+      "en": "Coding meetup with mentoring connections"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "girl-develop-it",
+    "name": "Girl Develop It",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 2010,
+    "period": "2010 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "web"
+    ],
+    "website": "https://girldevelopit.com/",
+    "sources": [
+      {
+        "label": "Girl Develop It — Mission and history",
+        "url": "https://girldevelopit.com/v0/About/About-us/"
+      },
+      {
+        "label": "Girl Develop It — Official site",
+        "url": "https://girldevelopit.com/"
+      }
+    ],
+    "description": {
+      "nl": "Girl Develop It begon in 2010 in New York met een introductieles webontwikkeling. De non-profit organiseert betaalbare, praktische softwareopleidingen voor volwassen vrouwen en non-binaire personen.",
+      "en": "Girl Develop It began in New York in 2010 with an introductory web development class. The nonprofit organizes affordable, hands-on software training for adult women and non-binary individuals."
+    },
+    "significance": {
+      "nl": "Het laat zien hoe een toegankelijk lokaal initiatief rond praktische vaardigheden uit kan groeien tot een netwerk voor technisch onderwijs.",
+      "en": "It demonstrates how an accessible local practical-learning initiative can grow into a technical education network."
+    },
+    "people": [],
+    "image": "beelden/girl-develop-it.webp",
+    "image_alt": {
+      "nl": "Webontwikkelingswerkplaats met browservensters",
+      "en": "Web development workshop with browser windows"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "black-in-ai",
+    "name": "Black in AI",
+    "kind": "organization",
+    "region": "global",
+    "year": 2017,
+    "period": "2017 →",
+    "status": "active",
+    "groups": [
+      "racial-equity"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "mentoring",
+      "community"
+    ],
+    "website": "https://www.blackinai.org/about",
+    "sources": [
+      {
+        "label": "Black in AI — Founding and mission",
+        "url": "https://www.blackinai.org/about"
+      },
+      {
+        "label": "Black in AI — 2017 workshop",
+        "url": "https://www.blackinai.org/event/2017-black-in-ai-workshop"
+      }
+    ],
+    "description": {
+      "nl": "Timnit Gebru en Rediet Abebe richtten Black in AI in 2017 op om de ondervertegenwoordiging van zwarte onderzoekers in AI aan te pakken. Het netwerk ondersteunt deelname aan conferenties, onderzoek en professionele ontwikkeling.",
+      "en": "Timnit Gebru and Rediet Abebe co-founded Black in AI in 2017 to address the underrepresentation of Black AI researchers. The network supports participation in conferences, research and professional development."
+    },
+    "significance": {
+      "nl": "Het verbindt de technische ontwikkeling van AI met de vraag wie toegang heeft tot onderzoeksnetwerken en invloed kan uitoefenen op AI-systemen.",
+      "en": "It connects technical AI development to who has access to research networks and can influence AI systems."
+    },
+    "people": [
+      {
+        "name": "Timnit Gebru",
+        "id": "timnit-gebru",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Rediet Abebe",
+        "id": "rediet-abebe",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/black-in-ai.webp",
+    "image_alt": {
+      "nl": "Onderzoekers bij een machine-learningposter",
+      "en": "Researchers with a machine learning poster"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "latinx-in-ai",
+    "name": "LatinX in AI (LXAI)",
+    "kind": "collective",
+    "region": "global",
+    "year": 2018,
+    "period": "2018 →",
+    "status": "active",
+    "groups": [
+      "racial-equity"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "data",
+      "mentoring"
+    ],
+    "website": "https://www.latinxinai.org/about",
+    "sources": [
+      {
+        "label": "LatinX in AI — About",
+        "url": "https://www.latinxinai.org/about"
+      },
+      {
+        "label": "LatinX in AI — Research workshops at NeurIPS",
+        "url": "https://research.latinxinai.org/workshops/neurips/neurips.html"
+      }
+    ],
+    "description": {
+      "nl": "LatinX in AI ontstond in januari 2018 als een vrijwillig netwerk van onderzoekers, technici en maatschappelijke organisaties. Het organiseert onder meer wetenschappelijke workshops, mentorschap en initiatieven rond AI-infrastructuur en datawetenschap.",
+      "en": "LatinX in AI began in January 2018 as a volunteer network of researchers, engineers and community organizations. It organizes research workshops, mentorship and initiatives related to AI infrastructure and data science."
+    },
+    "significance": {
+      "nl": "Het vergroot de toegang van Latijns-Amerikaanse en diasporaonderzoekers tot internationale kennisuitwisseling over AI.",
+      "en": "It expands access for Latin American and diaspora researchers to international AI knowledge exchange."
+    },
+    "people": [],
+    "image": "beelden/latinx-in-ai.webp",
+    "image_alt": {
+      "nl": "Machine-learningonderzoek en kaart van Latijns-Amerika",
+      "en": "Machine learning research and a map of Latin America"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "women-in-machine-learning",
+    "name": "Women in Machine Learning (WiML)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2006,
+    "period": "2006 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "mentoring"
+    ],
+    "website": "https://www.wiml.org/",
+    "sources": [
+      {
+        "label": "WiML — Workshop history and founders",
+        "url": "https://www.wiml.org/about-workshops"
+      },
+      {
+        "label": "NeurIPS — 2026 affinity events",
+        "url": "https://blog.neurips.cc/2026/09/25/announcing-the-neurips-2026-affinity-events/"
+      }
+    ],
+    "description": {
+      "nl": "Hanna Wallach, Jenn Wortman en Lisa Wainer begonnen WiML in 2006 met steun van Amy Greenwald. Het groeide van een workshop voor onderzoeksters in machine learning naar technische bijeenkomsten en mentorschap. De jaarlijkse workshop vindt sinds 2008 samen met NIPS/NeurIPS plaats.",
+      "en": "Hanna Wallach, Jenn Wortman and Lisa Wainer started WiML in 2006 with support from Amy Greenwald. It grew from a workshop for women in machine learning into technical events and mentoring. Its annual workshop has been co-located with NIPS/NeurIPS since 2008."
+    },
+    "significance": {
+      "nl": "Het biedt onderzoekers mogelijkheden om hun werk zichtbaar te maken, technische kennis uit te wisselen en toegang te krijgen tot wetenschappelijke netwerken.",
+      "en": "It provides opportunities for researchers to make their work visible, exchange technical knowledge and access scholarly networks."
+    },
+    "people": [
+      {
+        "name": "Hanna Wallach",
+        "id": "hanna-wallach",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Jenn Wortman Vaughan",
+        "id": "jenn-wortman-vaughan",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Lisa Wainer",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Amy Greenwald",
+        "id": null,
+        "role": {
+          "nl": "Facultair adviseur",
+          "en": "Faculty advisor"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/women-in-machine-learning.webp",
+    "image_alt": {
+      "nl": "Onderzoekspresentatie met neurale netwerken",
+      "en": "Research presentation with neural networks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "wids-worldwide",
+    "name": "Women in Data Science (WiDS Worldwide)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2015,
+    "period": "2015 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "data",
+      "ai",
+      "research",
+      "education"
+    ],
+    "website": "https://www.widsworldwide.org/about/",
+    "sources": [
+      {
+        "label": "WiDS Worldwide — About and history",
+        "url": "https://www.widsworldwide.org/about/"
+      },
+      {
+        "label": "Stanford Data Science — 2024 flagship conference",
+        "url": "https://datascience.stanford.edu/news/women-data-science-wids-worldwide-and-stanford-data-science-host-flagship-conference-stanford"
+      }
+    ],
+    "description": {
+      "nl": "WiDS begon in 2015 aan Stanford University als een technische conferentie met vrouwelijke datawetenschappers. Het ontwikkelde een wereldwijd netwerk van bijeenkomsten, datathons, onderwijs en mentorschap.",
+      "en": "WiDS began at Stanford University in 2015 as a technical conference featuring women working in data science. It developed a global network of events, datathons, education and mentoring."
+    },
+    "significance": {
+      "nl": "Datawetenschap wordt toegankelijker wanneer werk van vrouwen zichtbaar is en deelnemers hun vaardigheden samen kunnen ontwikkelen.",
+      "en": "Data science becomes more accessible when women’s work is visible and participants can develop their skills together."
+    },
+    "people": [],
+    "image": "beelden/wids-worldwide.webp",
+    "image_alt": {
+      "nl": "Datathon met grafieken en wereldkaart",
+      "en": "Datathon with charts and world map"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "girls-who-code",
+    "name": "Girls Who Code",
+    "kind": "organization",
+    "region": "global",
+    "year": 2012,
+    "period": "2012 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "ai",
+      "games"
+    ],
+    "website": "https://girlswhocode.com/about-us",
+    "sources": [
+      {
+        "label": "Girls Who Code — About",
+        "url": "https://girlswhocode.com/about-us"
+      },
+      {
+        "label": "Girls Who Code — Founder and 10th anniversary",
+        "url": "https://girlswhocode.com/news/ahead-of-10th-anniversary-girls-who-code-celebrates-changes-to-board-of-directors"
+      },
+      {
+        "label": "Girls Who Code — Pathways",
+        "url": "https://girlswhocode.com/programs/pathways"
+      }
+    ],
+    "description": {
+      "nl": "Reshma Saujani richtte Girls Who Code in 2012 op om de genderkloof in computeronderwijs te verkleinen. Het biedt clubs, zomerprogramma’s en andere leertrajecten voor meisjes en non-binaire leerlingen, met onder meer games, datawetenschap en webontwikkeling.",
+      "en": "Reshma Saujani founded Girls Who Code in 2012 to narrow the gender gap in computing education. It offers clubs, summer programs and other learning pathways for girls and non-binary students, including games, data science and web development."
+    },
+    "significance": {
+      "nl": "Door kinderen vroeg te laten programmeren, draagt het initiatief bij aan andere verwachtingen over wie technologie kan maken.",
+      "en": "By supporting young learners to program, the initiative helps change expectations about who can build technology."
+    },
+    "people": [
+      {
+        "name": "Reshma Saujani",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/girls-who-code.webp",
+    "image_alt": {
+      "nl": "Leerlingen programmeren games en apps",
+      "en": "Students programming games and apps"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "women-in-linux",
+    "name": "Women In Linux",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "linux",
+      "devops",
+      "infrastructure",
+      "career"
+    ],
+    "website": "https://www.womeninlinux.org/about",
+    "sources": [
+      {
+        "label": "Women In Linux — Founders and mission",
+        "url": "https://www.womeninlinux.org/about"
+      },
+      {
+        "label": "HashiCorp — interview with Tameika Reed",
+        "url": "https://www.hashicorp.com/en/resources/hashicast-episode-25-tameika-reed-women-in-linux"
+      }
+    ],
+    "description": {
+      "nl": "Tameika Reed startte in 2016 Women In Linux om het gebrek aan representatie in Linux en infrastructuur aan te pakken. Samen met medeoprichter De Parler ontwikkelde zij een gemeenschap rond Linux, systeembeheer, DevOps en technische loopbaanontwikkeling.",
+      "en": "Tameika Reed started Women In Linux in 2016 to address underrepresentation in Linux and infrastructure. Together with co-founder De Parler, she developed a community around Linux, system administration, DevOps and technical career development."
+    },
+    "significance": {
+      "nl": "De gemeenschap laat zien dat toegang tot technische infrastructuur en operationele kennis eveneens belangrijk is voor deelname aan open technologie.",
+      "en": "The community shows that access to infrastructure and operational knowledge also matters for participation in open technology."
+    },
+    "people": [
+      {
+        "name": "Tameika Reed",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "De Parler",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/women-in-linux.webp",
+    "image_alt": {
+      "nl": "Systeembeheerders bij Linux-servers",
+      "en": "Systems administrators working with Linux servers"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "women-in-hpc",
+    "name": "Women in High Performance Computing (WHPC)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2014,
+    "period": "2013 origins; 2014 network",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "high-performance-computing",
+      "research",
+      "mentoring"
+    ],
+    "website": "https://womeninhpc.org/about-us",
+    "sources": [
+      {
+        "label": "WHPC — About",
+        "url": "https://womeninhpc.org/about-us"
+      },
+      {
+        "label": "CERN — WHPC founding and chapters",
+        "url": "https://home.cern/cern-openlab-cto-co-founds-swiss-chapter-women-high-performance-computing/"
+      },
+      {
+        "label": "WHPC — Toni Collis on early development",
+        "url": "https://womeninhpc.org/women-in-hpc-events/whpc-at-isc-changing-the-world"
+      }
+    ],
+    "description": {
+      "nl": "Women in HPC ontstond vanuit werk aan de Britse supercomputerfaciliteit ARCHER in 2013; CERN dateert de oprichting van het netwerk bij Edinburgh in 2014. Het brengt vrouwen in high-performance computing samen via workshops, onderzoek, mentorschap en regionale afdelingen.",
+      "en": "Women in HPC grew from work with the UK ARCHER supercomputing service in 2013; CERN dates the establishment of the Edinburgh network to 2014. It brings women in high-performance computing together through workshops, research, mentoring and regional chapters."
+    },
+    "significance": {
+      "nl": "Het verbindt inclusie met supercomputers en wetenschappelijke infrastructuur, een essentieel maar minder zichtbaar onderdeel van computergeschiedenis.",
+      "en": "It connects inclusion to supercomputers and scientific infrastructure, an essential but less visible part of computing history."
+    },
+    "people": [
+      {
+        "name": "Toni Collis",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/women-in-hpc.webp",
+    "image_alt": {
+      "nl": "Supercomputerzaal met wetenschappelijke simulaties",
+      "en": "Supercomputer hall with scientific simulations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "wimlds",
+    "name": "Women in Machine Learning & Data Science (WiMLDS)",
+    "kind": "collective",
+    "region": "global",
+    "year": 2013,
+    "period": "2013 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "ai",
+      "data",
+      "community",
+      "coding"
+    ],
+    "website": "https://wimlds.org/",
+    "sources": [
+      {
+        "label": "WiMLDS — Mission",
+        "url": "https://wimlds.org/"
+      },
+      {
+        "label": "SuperDataScience — 2022 interview on AutoML and founding WiMLDS",
+        "url": "https://www.superdatascience.com/podcast/sds-627-automl-automated-machine-learning"
+      }
+    ],
+    "description": {
+      "nl": "WiMLDS ontstond in 2013 als een regelmatig ontmoetingsnetwerk voor vrouwen en genderminderheden in machine learning en datawetenschap. Het organiseert technische lezingen, workshops, hackathons en professionele bijeenkomsten.",
+      "en": "WiMLDS began in 2013 as a regular meetup network for women and gender minorities in machine learning and data science. It organizes technical talks, workshops, hackathons and professional gatherings."
+    },
+    "significance": {
+      "nl": "Deze vorm van gemeenschap verbindt wetenschappelijke en praktische datawetenschap buiten de jaarlijkse conferentiecyclus.",
+      "en": "This community model connects academic and practical data science beyond the annual conference cycle."
+    },
+    "people": [],
+    "image": "beelden/wimlds.webp",
+    "image_alt": {
+      "nl": "Machine-learningmeetup met data-analyses",
+      "en": "Machine learning meetup with data analysis"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "rladies",
+    "name": "RLadies+ (formerly R-Ladies)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2012,
+    "period": "2012 →; RLadies+ name 2026",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "r",
+      "data",
+      "open-source",
+      "mentoring"
+    ],
+    "website": "https://rladies.org/about-us/history/",
+    "sources": [
+      {
+        "label": "RLadies+ — Our story",
+        "url": "https://rladies.org/about-us/history/"
+      },
+      {
+        "label": "RLadies+ — 2026 rebrand",
+        "url": "https://rladies.org/news/2026/rebrand-launch/"
+      }
+    ],
+    "description": {
+      "nl": "Gabriela de Queiroz richtte R-Ladies in 2012 op in San Francisco. Het groeide uit tot een wereldwijd netwerk van gebruikers en ontwikkelaars van de programmeertaal R. In 2026 werd de naam RLadies+ ingevoerd om de bredere groep van ondervertegenwoordigde genders expliciet welkom te heten.",
+      "en": "Gabriela de Queiroz founded R-Ladies in San Francisco in 2012. It grew into a worldwide network of users and developers of the R programming language. In 2026 the name RLadies+ was introduced to explicitly welcome a broader range of underrepresented genders."
+    },
+    "significance": {
+      "nl": "De gemeenschap vergroot niet alleen toegang tot statistisch programmeren, maar ook tot pakketontwikkeling, conferenties en leidinggevende rollen in open source.",
+      "en": "The community expands access not only to statistical programming but also to package development, conferences and leadership roles in open source."
+    },
+    "people": [
+      {
+        "name": "Gabriela de Queiroz",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/rladies.webp",
+    "image_alt": {
+      "nl": "Statistische visualisaties en gedeelde code",
+      "en": "Statistical visualizations and shared code"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "linuxchix",
+    "name": "LinuxChix",
+    "kind": "collective",
+    "region": "global",
+    "year": 1999,
+    "period": "1999–2025",
+    "status": "closed",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "linux",
+      "open-source",
+      "computing-history",
+      "education"
+    ],
+    "website": "https://linuxchix.org/",
+    "sources": [
+      {
+        "label": "LinuxChix — Historical account and archives",
+        "url": "https://linuxchix.org/"
+      },
+      {
+        "label": "LinuxChix — Mailing list archive",
+        "url": "https://mailman.linuxchix.org/"
+      }
+    ],
+    "description": {
+      "nl": "Deb Richardson richtte LinuxChix in 1999 op als een gastvrije omgeving voor vrouwen en bondgenoten in Linux en vrije software. Vrijwilligers verzorgden mailinglijsten, cursussen en regionale afdelingen, waaronder in Afrika, India en Brazilië. In 2025 besloot de groep te stoppen.",
+      "en": "Deb Richardson founded LinuxChix in 1999 as a welcoming environment for women and allies in Linux and free software. Volunteers ran mailing lists, courses and regional chapters, including in Africa, India and Brazil. The group decided to cease operations in 2025."
+    },
+    "significance": {
+      "nl": "LinuxChix is een vroeg voorbeeld van zelfgeorganiseerde technische kennisdeling via online netwerken. De archieven documenteren deelname aan vrije software.",
+      "en": "LinuxChix is an early example of self-organized technical knowledge sharing through online networks. Its archives document participation in free software."
+    },
+    "people": [
+      {
+        "name": "Deb Richardson",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/linuxchix.webp",
+    "image_alt": {
+      "nl": "Retrocomputers en een netwerk van e-mailberichten",
+      "en": "Retro computers and network of email messages"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "outreachy",
+    "name": "Outreachy",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2006,
+    "period": "2006 origins; 2009 redesigned",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary",
+      "racial-equity"
+    ],
+    "topics": [
+      "open-source",
+      "coding",
+      "mentoring",
+      "career"
+    ],
+    "website": "https://www.outreachy.org/",
+    "sources": [
+      {
+        "label": "Outreachy — Internships and eligibility",
+        "url": "https://www.outreachy.org/"
+      },
+      {
+        "label": "Outreachy — Past projects since 2006",
+        "url": "https://www.outreachy.org/past-projects/"
+      },
+      {
+        "label": "Outreachy — Remembering founder Marina Zhurakhinskaya",
+        "url": "https://www.outreachy.org/blog/2022-06-14/remembering-and-honoring-marina-zhurakhinskaya-founder-of-outreachy/"
+      }
+    ],
+    "description": {
+      "nl": "Outreachy heeft wortels in een open-source stageprogramma uit 2006. Marina Zhurakhinskaya ontwierp het GNOME-programma voor vrouwen in 2009 opnieuw met betaalde stages; samen met Sage Sharp werd dit een breder initiatief voor mensen die ondervertegenwoordiging of systematische discriminatie ervaren.",
+      "en": "Outreachy has roots in an open-source internship program dating to 2006. Marina Zhurakhinskaya redesigned the GNOME program for women in 2009 with paid internships; with Sage Sharp it developed into a broader initiative for people facing underrepresentation or systemic discrimination."
+    },
+    "significance": {
+      "nl": "Betaalde stages maken het mogelijk om daadwerkelijk tijd te besteden aan open-sourcebijdragen. Dat verandert wie kan deelnemen aan de ontwikkeling van gedeelde infrastructuur.",
+      "en": "Paid internships make it possible to spend time contributing to open source. This changes who can participate in developing shared infrastructure."
+    },
+    "people": [
+      {
+        "name": "Marina Zhurakhinskaya",
+        "id": null,
+        "role": {
+          "nl": "Oprichter en programma-architect",
+          "en": "Founder and program architect"
+        },
+        "source": 3
+      },
+      {
+        "name": "Sage Sharp",
+        "id": null,
+        "role": {
+          "nl": "Programmaontwikkeling",
+          "en": "Program development"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/outreachy.webp",
+    "image_alt": {
+      "nl": "Op afstand samenwerken aan een codeproject",
+      "en": "Remote collaboration on a code project"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
+  },
+  {
+    "id": "technovation",
+    "name": "Technovation",
+    "kind": "organization",
+    "region": "global",
+    "year": 2006,
+    "period": "2006 organization; 2009–2010 Girls program",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "ai",
+      "entrepreneurship"
+    ],
+    "website": "https://www.technovation.org/about",
+    "sources": [
+      {
+        "label": "Technovation — History",
+        "url": "https://www.technovation.org/about"
+      },
+      {
+        "label": "Technovation — Tara Chklovski and Anu Tewary",
+        "url": "https://www.technovation.org/team"
+      },
+      {
+        "label": "WestEd — 2018 program evaluation, p. 5",
+        "url": "https://www.technovation.org/wp-content/uploads/2019/07/WestEd_Technovation-Evaluation-Final-Report-1-1.pdf#page=5"
+      }
+    ],
+    "description": {
+      "nl": "Tara Chklovski begon in 2006 de organisatie die later Technovation werd. Anu Tewary ontwikkelde Technovation Girls in 2009; de competitie startte in 2010. De internationale programma’s combineren programmeren, prototypes, mentorschap en ondernemerschap om lokale problemen op te lossen.",
+      "en": "Tara Chklovski founded the organization that became Technovation in 2006. Anu Tewary developed Technovation Girls in 2009; the competition launched in 2010. Its international programs combine programming, prototypes, mentorship and entrepreneurship to address local problems."
+    },
+    "significance": {
+      "nl": "Het programma verbindt technisch leren met het vermogen van jonge mensen om zelf digitale oplossingen te ontwerpen.",
+      "en": "The program connects technical learning with young people’s ability to design digital solutions themselves."
+    },
+    "people": [
+      {
+        "name": "Tara Chklovski",
+        "id": null,
+        "role": {
+          "nl": "Oprichter organisatie",
+          "en": "Organization founder"
+        },
+        "source": 2
+      },
+      {
+        "name": "Anu Tewary",
+        "id": null,
+        "role": {
+          "nl": "Oprichter Technovation Girls",
+          "en": "Founder of Technovation Girls"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/technovation.webp",
+    "image_alt": {
+      "nl": "Mobiele app-prototypes voor lokale problemen",
+      "en": "Mobile app prototypes for local problems"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 4
   }
 ]
