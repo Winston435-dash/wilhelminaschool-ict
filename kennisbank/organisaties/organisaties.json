@@ -544,6 +544,10 @@
       {
         "label": "Queer in AI — Early history interview",
         "url": "https://www.queerinai.com/blog/the-atari-to-ethics-pipeline"
+      },
+      {
+        "label": "Carnegie Mellon — William Agnew, organizer",
+        "url": "https://hcii.cmu.edu/news/cmu-technologists-look-more-inclusive-future"
       }
     ],
     "description": {
@@ -554,7 +558,18 @@
       "nl": "Naast toegang tot AI-onderzoek bevordert de gemeenschap expertise over hoe AI-systemen queer mensen en hun gegevens beïnvloeden.",
       "en": "Beyond access to AI research, the community advances understanding of how AI systems affect queer people and their data."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "William Agnew",
+        "id": null,
+        "record_id": "william-agnew",
+        "role": {
+          "nl": "Organisator",
+          "en": "Organizer"
+        },
+        "source": 3
+      }
+    ],
     "image": "beelden/queer-in-ai.webp",
     "image_alt": {
       "nl": "Neuraal netwerk en regenboogkleurige onderzoeksposter",
@@ -659,7 +674,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "angelica-ross"
       }
     ],
     "image": "beelden/transtech-social.webp",
@@ -719,7 +735,8 @@
           "nl": "Oprichter en organisator",
           "en": "Founder and organizer"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "kortney-ryan-ziegler"
       }
     ],
     "image": "beelden/transh4ck.webp",
@@ -823,7 +840,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "leanne-pittsford"
       }
     ],
     "image": "beelden/lesbians-who-tech.webp",
@@ -1558,5 +1576,813 @@
     "image_type": "ai-generated-editorial-illustration",
     "verified": "2026-12-28",
     "batch": 2
+  },
+  {
+    "id": "mary-ann-horton",
+    "name": "Mary Ann Horton",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1981,
+    "period": "1981 · B News",
+    "status": "documented",
+    "groups": [
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "unix",
+      "networking",
+      "computing-history"
+    ],
+    "website": "https://maryannhorton.com/mary-ann-horton/a-career-in-computing/career/",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://maryannhorton.com/mary-ann-horton/a-career-in-computing/career/"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://www.usenix.org/system/files/login/issues/spring20_issue.pdf#page=41"
+      },
+      {
+        "label": "Mary Ann Horton — Transgender advocacy",
+        "url": "https://maryannhorton.com/mary-ann-horton/transgender-advocacy/"
+      }
+    ],
+    "description": {
+      "nl": "Bij Berkeley droeg Horton bij aan BSD Unix; met Matt Glickman ontwikkelde ze B News voor Usenet en schreef ze uuencode/uudecode. In 1997 hielp zij Lucent ook om trans-inclusieve antidiscriminatieregels te formuleren.",
+      "en": "At Berkeley Horton contributed to BSD Unix; with Matt Glickman she developed B News for Usenet and wrote uuencode/uudecode. In 1997 she also helped Lucent formulate trans-inclusive nondiscrimination rules."
+    },
+    "significance": {
+      "nl": "Haar werk hielp tekstgebaseerde netwerken uitgroeien tot systemen voor uitwisseling van berichten en bestanden.",
+      "en": "Her work helped text networks grow into systems for sharing messages and files."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/mary-ann-horton.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Mary Ann Horton",
+      "en": "Pixel-art portrait of Mary Ann Horton"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.facesofopensource.com/mary-ann-horton/",
+    "image_credit": "Peter Adams, Faces of Open Source; source photo for likeness only; original pixel-art adaptation. Source photo license not established.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "audrey-tang",
+    "name": "Audrey Tang",
+    "kind": "person",
+    "region": "asia",
+    "year": 2022,
+    "period": "2022–2024 · digital ministry",
+    "status": "documented",
+    "groups": [
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "open-source",
+      "civic-tech",
+      "digital-rights"
+    ],
+    "website": "https://github.com/audreyt/audreyt",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://github.com/audreyt/audreyt"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://igp.sipa.columbia.edu/distinguished-fellows/Audrey-Tang"
+      }
+    ],
+    "description": {
+      "nl": "Tang ontwikkelde open-sourcesoftware en werkte binnen het Taiwanese g0v-netwerk aan transparante overheid en participatieve digitale platforms.",
+      "en": "Tang developed open-source software and worked within Taiwan’s g0v network on transparent government and participatory digital platforms."
+    },
+    "significance": {
+      "nl": "Als eerste Taiwanese minister van Digitale Zaken (2022–2024) verbond Tang burgerparticipatie met publieke software.",
+      "en": "As Taiwan’s first Minister of Digital Affairs (2022–2024), Tang connected civic participation with public software."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/audrey-tang.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Audrey Tang",
+      "en": "Pixel-art portrait of Audrey Tang"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Audrey_Tang_Portrait_(Crop).jpg",
+    "image_credit": "Audrey Tang Flickr, CC0; current public self-description nonbinary via own Github bio, not in female category. License: https://creativecommons.org/publicdomain/zero/1.0/; adapted as pixel art.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "danielle-bunten-berry",
+    "name": "Danielle Bunten Berry",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1983,
+    "period": "1983 · M.U.L.E.",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "games",
+      "computing-history",
+      "software"
+    ],
+    "website": "https://www.interactive.org/special_awards/details.asp?idSpecialAwards=12",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://www.interactive.org/special_awards/details.asp?idSpecialAwards=12"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://media.gdcvault.com/GD_Mag_Archives/GDM_October_1998.pdf#page=55"
+      }
+    ],
+    "description": {
+      "nl": "Berry ontwierp M.U.L.E. en andere spellen waarin spelers tegelijk konden samenwerken en concurreren.",
+      "en": "Berry designed M.U.L.E. and other games in which players could cooperate and compete simultaneously."
+    },
+    "significance": {
+      "nl": "Zij maakte multiplayerinteractie een centraal ontwerpprincipe in de vroege thuiscomputergeschiedenis; in 1998 ontving ze een oeuvreprijs van de Computer Game Developers Association.",
+      "en": "She made multiplayer interaction a central design principle in early home computing; in 1998 she received the Computer Game Developers Association’s Lifetime Achievement Award."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/danielle-bunten-berry.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Danielle Bunten Berry",
+      "en": "Pixel-art portrait of Danielle Bunten Berry"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://media.gdcvault.com/GD_Mag_Archives/GDM_October_1998.pdf#page=55",
+    "image_credit": "Computer Gaming World editor Johnny Wilson (credited in Game Developer, October 1998, p.72); archival likeness reference only; original pixel-art composition. Source photo license not established.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "edie-windsor",
+    "name": "Edie Windsor",
+    "kind": "person",
+    "region": "north-america",
+    "year": null,
+    "period": "IBM / PC Classics",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "software",
+      "community",
+      "computing-history"
+    ],
+    "website": "https://findingaids.library.nyu.edu/fales/mss_642/contents/aspace_63c742f5938270a1c0f5d8d46d2a9916/",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://findingaids.library.nyu.edu/fales/mss_642/contents/aspace_63c742f5938270a1c0f5d8d46d2a9916/"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://findingaids.library.nyu.edu/fales/mss_642/"
+      }
+    ],
+    "description": {
+      "nl": "Na haar loopbaan als computerprogrammeur bij IBM ontwikkelde Windsor via PC Classics eigen boekhoudsoftware en hielp zij LGBTQ+-organisaties met digitale ledenadministratie.",
+      "en": "After a career as a programmer at IBM, Windsor developed her own accounting software through PC Classics and helped LGBTQ+ organisations digitise membership systems."
+    },
+    "significance": {
+      "nl": "Haar bedrijfsarchief bij NYU documenteert zowel de professionele computerpraktijk als de maatschappelijke inzet van software.",
+      "en": "Her business archive at NYU documents both professional computing practice and software's social application."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/edie-windsor.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Edie Windsor",
+      "en": "Pixel-art portrait of Edie Windsor"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Edie_Windsor_DC_Pride_2017.jpg",
+    "image_credit": "Rex Block, CC0. Year of exact software project unknown; use timeline decade only or omit year. License: https://creativecommons.org/publicdomain/zero/1.0/; adapted as pixel art.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "megan-smith",
+    "name": "Megan Smith",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2014,
+    "period": "2014 · US CTO",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "mobile",
+      "web",
+      "community"
+    ],
+    "website": "https://obamawhitehouse.archives.gov/blog/author/megan-smith/",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://obamawhitehouse.archives.gov/blog/author/megan-smith/"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://meche.mit.edu/people/megan-smith"
+      }
+    ],
+    "description": {
+      "nl": "Smith ontwierp vroege mobiele technologie bij General Magic, leidde het online LGBTQ+-platform PlanetOut en werd in 2014 Chief Technology Officer van de Verenigde Staten.",
+      "en": "Smith designed early mobile technology at General Magic, led LGBTQ+ online platform PlanetOut and became the United States Chief Technology Officer in 2014."
+    },
+    "significance": {
+      "nl": "Ze droeg bij aan digitale gemeenschappen en publieke technologie, en hielp bij Google het initiatief WomenTechmakers op te zetten.",
+      "en": "She helped build digital communities and public technology and co-created Google's WomenTechmakers initiative."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/megan-smith.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Megan Smith",
+      "en": "Pixel-art portrait of Megan Smith"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Megan_Smith_official_portrait.jpg",
+    "image_credit": "Official White House photo Chuck Kennedy, public domain; source biography public.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "leanne-pittsford",
+    "name": "Leanne Pittsford",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2014,
+    "period": "2014 · network documented",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "mentoring",
+      "career",
+      "community"
+    ],
+    "website": "https://lwtsquad.com/about/leanne-pittsford/",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://lwtsquad.com/about/leanne-pittsford/"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://leannepittsford.com/"
+      }
+    ],
+    "description": {
+      "nl": "Pittsford richtte Lesbians Who Tech & Allies op, een netwerk voor LGBTQ+-technologen met mentoring, beurzen en leiderschapsontwikkeling.",
+      "en": "Pittsford founded Lesbians Who Tech & Allies, a network for LGBTQ+ technologists offering mentoring, scholarships and leadership development."
+    },
+    "significance": {
+      "nl": "Het netwerk richt zich op toegang tot technologiebanen en zichtbaarheid van ondervertegenwoordigde makers.",
+      "en": "The network addresses access to technology jobs and visibility of underrepresented contributors."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "lesbians-who-tech",
+        "name": "Lesbians Who Tech & Allies",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/leanne-pittsford.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Leanne Pittsford",
+      "en": "Pixel-art portrait of Leanne Pittsford"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://leannepittsford.com/wp-content/uploads/2016/05/Press-Photo.png",
+    "image_credit": "Helena Price, San Francisco magazine group photograph, subject explicitly labeled Leanne Pittsford; reference only. Original pixel-art composition. Source photo license not established.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "ann-mei-chang",
+    "name": "Ann Mei Chang",
+    "kind": "person",
+    "region": "north-america",
+    "year": null,
+    "period": "Digital innovation / Candid",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "data",
+      "social-innovation",
+      "career"
+    ],
+    "website": "https://www.annmei.com/bio",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://www.annmei.com/bio"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://candid.org/authors/ann-mei-chang/"
+      }
+    ],
+    "description": {
+      "nl": "Chang werkte in de technologie-industrie en werd de eerste uitvoerend directeur van het US Global Development Lab van USAID.",
+      "en": "Chang worked in the technology industry and became the first Executive Director of USAID’s US Global Development Lab."
+    },
+    "significance": {
+      "nl": "Haar werk bracht iteratieve innovatie en gebruik van technologie samen met maatschappelijke ontwikkeling; zij leidde ook Candid, een dataorganisatie voor de non-profitsector.",
+      "en": "Her work connected iterative innovation and technology with social development; she also led Candid, a data organisation for the nonprofit sector."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/ann-mei-chang.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Ann Mei Chang",
+      "en": "Pixel-art portrait of Ann Mei Chang"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://candid.org/authors/ann-mei-chang/",
+    "image_credit": "Candid author portrait; license not verified. Do not assign queer identity based on awards.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "peter-landin",
+    "name": "Peter Landin",
+    "kind": "person",
+    "region": "europe",
+    "year": 1964,
+    "period": "1964 · SECD",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "programming-languages",
+      "computer-science",
+      "computing-history"
+    ],
+    "website": "https://www.qmul.ac.uk/about/queen-mary-heritage/queen-mary-and-westfield/queen-mary-college/queen-mary-college-tour/peter-landin-building/index.html",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://www.qmul.ac.uk/about/queen-mary-heritage/queen-mary-and-westfield/queen-mary-college/queen-mary-college-tour/peter-landin-building/index.html"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://www.qmul.ac.uk/lgbtqaplus-history-month/events-programme-2026/2026-lgbtqia-scientist-and-innovator-profiles/index.html"
+      }
+    ],
+    "description": {
+      "nl": "Landin introduceerde de SECD-machine en liet zien hoe lambda-calculus kon worden gebruikt om programmeertalen te modelleren.",
+      "en": "Landin introduced the SECD machine and showed how lambda calculus could model programming languages."
+    },
+    "significance": {
+      "nl": "Zijn werk aan abstracte machines en functioneel programmeren was van invloed op latere programmeertalen; Queen Mary University eert ook zijn inzet als homorechtenactivist.",
+      "en": "His work on abstract machines and functional programming influenced later languages; Queen Mary University also commemorates his gay rights campaigning."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/peter-landin.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Peter Landin",
+      "en": "Pixel-art portrait of Peter Landin"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://ithistory.org/honoree/peter-john-landin",
+    "image_credit": "IT History Society, portrait identified as Peter John Landin; photographer not identified. Reference only; original pixel-art composition. Source photo license not established.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "jon-maddog-hall",
+    "name": "Jon “maddog” Hall",
+    "kind": "person",
+    "region": "global",
+    "year": null,
+    "period": "Linux International",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "linux",
+      "open-source",
+      "community"
+    ],
+    "website": "https://www.computerworld.com/article/1444913/jon-maddog-hall-plots-a-course-for-linux.html",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://www.computerworld.com/article/1444913/jon-maddog-hall-plots-a-course-for-linux.html"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://www.out.com/out-exclusives/out100-2012/2012/11/15/out100-jon-maddog-hall-linux"
+      }
+    ],
+    "description": {
+      "nl": "Hall hielp via Linux International Linux en vrije software wereldwijd bekend te maken.",
+      "en": "Hall helped expand worldwide adoption of Linux and free software through Linux International."
+    },
+    "significance": {
+      "nl": "Hij legde verbinding tussen ontwikkelaars, bedrijven en gebruikersgroepen en sprak publiekelijk over inclusie van LGBTQ+-mensen in technologie.",
+      "en": "He connected developers, companies and user groups and spoke publicly about LGBTQ+ inclusion in technology."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/jon-maddog-hall.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Jon “maddog” Hall",
+      "en": "Pixel-art portrait of Jon “maddog” Hall"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Jon_Maddog_Hall.png",
+    "image_credit": "campuspartybrasil, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/); adapted as pixel art, this individual image is available under CC BY-SA 2.0.",
+    "verified": "2026-12-28",
+    "batch": 3,
+    "image_license": "CC BY-SA 2.0"
+  },
+  {
+    "id": "angelica-ross",
+    "name": "Angelica Ross",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2014,
+    "period": "2014 · TransTech",
+    "status": "documented",
+    "groups": [
+      "trans-nonbinary",
+      "queer"
+    ],
+    "topics": [
+      "coding",
+      "career",
+      "education"
+    ],
+    "website": "https://transtechsocial.org/about/",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://transtechsocial.org/about/"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://transtechsocial.org/transtech-summit-creating-equity-through-tech/"
+      }
+    ],
+    "description": {
+      "nl": "Ross leerde zichzelf digitale ontwerp- en codevaardigheden aan en richtte TransTech Social Enterprises op.",
+      "en": "Ross taught herself digital design and coding skills and founded TransTech Social Enterprises."
+    },
+    "significance": {
+      "nl": "TransTech biedt praktische technische opleiding, samenwerking en economische kansen voor transgender en gendernonconforme mensen.",
+      "en": "TransTech offers practical technical training, collaboration and economic opportunities for transgender and gender-nonconforming people."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "transtech-social",
+        "name": "TransTech Social Enterprises",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/angelica-ross.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Angelica Ross",
+      "en": "Pixel-art portrait of Angelica Ross"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Angelica_Ross_profile.jpg",
+    "image_credit": "Miss Ross, Inc., CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/); redrawn as pixel art.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "kortney-ryan-ziegler",
+    "name": "Kortney Ryan Ziegler",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2013,
+    "period": "2013 · Trans*H4CK",
+    "status": "documented",
+    "groups": [
+      "trans-nonbinary",
+      "queer"
+    ],
+    "topics": [
+      "coding",
+      "hackathons",
+      "community"
+    ],
+    "website": "https://ncwit.org/profile/kortney-ziegler/",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://ncwit.org/profile/kortney-ziegler/"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://modelviewculture.com/pieces/it-is-bigger-than-microaggressions"
+      }
+    ],
+    "description": {
+      "nl": "Ziegler richtte Trans*H4CK op, een initiatief om technologie voor transgemeenschappen en zichtbaarheid van transmakers te bevorderen.",
+      "en": "Ziegler founded Trans*H4CK, an initiative supporting technology for trans communities and visibility for trans technologists."
+    },
+    "significance": {
+      "nl": "Door hackathons en communityvorming maakte hij ruimte voor makers die in reguliere technologiekringen vaak worden gemarginaliseerd.",
+      "en": "Through hackathons and community-building he created space for contributors often marginalised in mainstream technology circles."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "transh4ck",
+        "name": "Trans*H4CK",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/kortney-ryan-ziegler.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Kortney Ryan Ziegler",
+      "en": "Pixel-art portrait of Kortney Ryan Ziegler"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://ncwit.org/profile/kortney-ziegler/",
+    "image_credit": "NCWIT institutional professional portrait; license unverified. First-person article explicitly identifies himself as a Black trans man.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "vivienne-ming",
+    "name": "Vivienne Ming",
+    "kind": "person",
+    "region": "north-america",
+    "year": null,
+    "period": "AI / Socos Labs",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "ai",
+      "neuroscience",
+      "data"
+    ],
+    "website": "https://computerhistory.org/profile/vivienne-ming/",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://computerhistory.org/profile/vivienne-ming/"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://socos.org/about-vivienne"
+      }
+    ],
+    "description": {
+      "nl": "Ming is theoretisch neurowetenschapper en medeoprichter van Socos Labs; zij ontwikkelt AI-systemen voor leren, gezondheid en analyse van vooroordelen bij werving.",
+      "en": "Ming is a theoretical neuroscientist and co-founder of Socos Labs; she develops AI systems for learning, health and analysis of hiring bias."
+    },
+    "significance": {
+      "nl": "Haar werk koppelt machine learning aan menselijke ontwikkeling en onderzoek naar ongelijkheid.",
+      "en": "Her work connects machine learning with human development and research on inequality."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/vivienne-ming.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Vivienne Ming",
+      "en": "Pixel-art portrait of Vivienne Ming"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Vivienne_Ming_on_SiliconAngle_theCube.jpg",
+    "image_credit": "SiliconANGLE theCUBE, 10 March 2018, CC BY 3.0; captured from public interview. License: https://creativecommons.org/licenses/by/3.0/; adapted as pixel art.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "shakir-mohamed",
+    "name": "Shakir Mohamed",
+    "kind": "person",
+    "region": "africa",
+    "year": 2017,
+    "period": "2017 · Deep Learning Indaba",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "community"
+    ],
+    "website": "https://www.shakirm.com/index.html",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://www.shakirm.com/index.html"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://blog.shakirm.com/2020/08/queering-machine-learning/"
+      }
+    ],
+    "description": {
+      "nl": "De Zuid-Afrikaanse machine-learningonderzoeker Mohamed werkt aan generatieve modellen en richtte mede de Deep Learning Indaba op.",
+      "en": "South African machine-learning researcher Mohamed works on generative models and co-founded the Deep Learning Indaba."
+    },
+    "significance": {
+      "nl": "De Indaba versterkt onderzoek, kennisdeling en zeggenschap over AI in Afrika; Mohamed publiceerde ook een persoonlijke reflectie over queer machine learning.",
+      "en": "The Indaba strengthens African AI research, knowledge sharing and ownership; Mohamed also published a personal reflection on queer machine learning."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/shakir-mohamed.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Shakir Mohamed",
+      "en": "Pixel-art portrait of Shakir Mohamed"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://www.adalovelaceinstitute.org/person/shakir-mohamed/",
+    "image_credit": "Institutional headshot license unverified; self-authored queer reflection.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "william-agnew",
+    "name": "William Agnew",
+    "kind": "person",
+    "region": "north-america",
+    "year": null,
+    "period": "Queer in AI / AI research",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "data"
+    ],
+    "website": "https://www.queerinai.com/team",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://www.queerinai.com/team"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://hcii.cmu.edu/news/cmu-technologists-look-more-inclusive-future"
+      }
+    ],
+    "description": {
+      "nl": "Agnew is medeoprichter van Queer in AI en onderzoekt de representatie van gemarginaliseerde gemeenschappen in datasets en AI.",
+      "en": "Agnew co-founded Queer in AI and researches representation of marginalised communities in datasets and AI."
+    },
+    "significance": {
+      "nl": "Het werk brengt technische analyse van AI-systemen samen met communityorganisatie en participatie.",
+      "en": "The work combines technical analysis of AI systems with community organisation and participation."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "queer-in-ai",
+        "name": "Queer in AI",
+        "role": {
+          "nl": "Medeoprichter / organisator",
+          "en": "Co-founder / organizer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/william-agnew.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van William Agnew",
+      "en": "Pixel-art portrait of William Agnew"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://sigai.acm.org/static/aimatters/10-4/AIMatters-10-4.pdf#page=8",
+    "image_credit": "ACM AI Matters, vol. 10 issue 4 (2024), p.8, author portrait identified as William Agnew. Reference only; original pixel-art composition. Source photo license not established.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "martine-rothblatt",
+    "name": "Martine Rothblatt",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1990,
+    "period": "1990 · satellite radio",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "satellite",
+      "networking",
+      "computing-history"
+    ],
+    "website": "https://www.uspto.gov/learning-and-resources/journeys-innovation/field-stories/persistence-omnipotent",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/field-stories/persistence-omnipotent"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://www.unither.com/about-us/leadership/martine-rothblatt"
+      }
+    ],
+    "description": {
+      "nl": "Rothblatt richtte in 1990 het bedrijf op dat SiriusXM werd en werkte aan de regelgevende en technische infrastructuur voor satellietcommunicatie.",
+      "en": "Rothblatt founded the company that became SiriusXM in 1990 and worked on the regulatory and technological infrastructure for satellite communications."
+    },
+    "significance": {
+      "nl": "Het werk maakte nieuwe vormen van digitale uitzending en communicatie via satellieten mogelijk.",
+      "en": "This work enabled new forms of digital broadcasting and satellite communications."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/martine-rothblatt.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Martine Rothblatt",
+      "en": "Pixel-art portrait of Martine Rothblatt"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Martine_Rothblatt_Mar24_(cropped).jpg",
+    "image_credit": "Maryland GovPics/Joe Andrucyk, 19 March 2024, CC BY 2.0. License: https://creativecommons.org/licenses/by/2.0/; adapted as pixel art.",
+    "verified": "2026-12-28",
+    "batch": 3
+  },
+  {
+    "id": "kris-nova",
+    "name": "Kris Nóva",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2023,
+    "period": "2023 · open-source community",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "linux",
+      "kubernetes",
+      "open-source"
+    ],
+    "website": "https://krisnova.net/bio/",
+    "sources": [
+      {
+        "label": "Biographical or professional source",
+        "url": "https://krisnova.net/bio/"
+      },
+      {
+        "label": "Additional primary or archival source",
+        "url": "https://archive.fosdem.org/2023/schedule/speaker/kris_nova/"
+      }
+    ],
+    "description": {
+      "nl": "Nóva werkte aan Linux, Kubernetes en gedistribueerde software-infrastructuur; in 2023 richtte zij mede de Nivenly Foundation op voor Hachyderm en Aurae.",
+      "en": "Nóva worked on Linux, Kubernetes and distributed software infrastructure; in 2023 she co-founded the Nivenly Foundation for Hachyderm and Aurae."
+    },
+    "significance": {
+      "nl": "Haar werk verbond technische infrastructuur met gemeenschappelijk bestuur van open-sourceprojecten.",
+      "en": "Her work connected technical infrastructure with community governance of open-source projects."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/kris-nova.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Kris Nóva",
+      "en": "Pixel-art portrait of Kris Nóva"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_reference": "https://archive.fosdem.org/2023/schedule/speaker/kris_nova/",
+    "image_credit": "FOSDEM 2023 confirmed named speaker photo, source license not verified; bio explicitly transgender activism.",
+    "verified": "2026-12-28",
+    "batch": 3
   }
 ]

@@ -24,7 +24,7 @@ The project established trans-centered technology as a concrete part of hackatho
 
 ## People and verified roles
 
-- Kortney Ryan Ziegler — Founder and organizer.[^s1]
+- [Kortney Ryan Ziegler](kortney-ryan-ziegler.en.md) — Founder and organizer.[^s1]
 
 ## Sources
 

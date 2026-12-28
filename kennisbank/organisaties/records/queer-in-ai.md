@@ -16,13 +16,18 @@ verified: "2026-12-28"
 
 AI-gegenereerde redactionele illustratie, geen foto of officieel logo.
 
-De gemeenschap ontstond rond NeurIPS 2017 en organiseerde in 2018 haar eerste workshop. Ze ondersteunt queer onderzoekers in AI en machine learning met wetenschappelijke bijeenkomsten, mentoring, financiële hulp bij studieaanvragen en aandacht voor inclusieve publicatiepraktijken.[^s1][^s2]
+De gemeenschap ontstond rond NeurIPS 2017 en organiseerde in 2018 haar eerste workshop. Ze ondersteunt queer onderzoekers in AI en machine learning met wetenschappelijke bijeenkomsten, mentoring, financiële hulp bij studieaanvragen en aandacht voor inclusieve publicatiepraktijken.[^s1][^s2][^s3]
 
 ## Waarom dit belangrijk is
 
 Naast toegang tot AI-onderzoek bevordert de gemeenschap expertise over hoe AI-systemen queer mensen en hun gegevens beïnvloeden.
 
+## Personen en geverifieerde rollen
+
+- [William Agnew](william-agnew.md) — Organisator.[^s3]
+
 ## Bronnen
 
 [^s1]: [Queer in AI — Mission](https://www.queerinai.com/team).
 [^s2]: [Queer in AI — Early history interview](https://www.queerinai.com/blog/the-atari-to-ethics-pipeline).
+[^s3]: [Carnegie Mellon — William Agnew, organizer](https://hcii.cmu.edu/news/cmu-technologists-look-more-inclusive-future).

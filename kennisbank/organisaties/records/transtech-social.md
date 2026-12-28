@@ -24,7 +24,7 @@ TransTech maakt duidelijk hoe digitale vaardigheden en toegang tot werk kunnen b
 
 ## Personen en geverifieerde rollen
 
-- Angelica Ross — Oprichter.[^s1]
+- [Angelica Ross](angelica-ross.md) — Oprichter.[^s1]
 
 ## Bronnen
 

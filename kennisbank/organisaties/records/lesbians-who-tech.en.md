@@ -24,7 +24,7 @@ It connects professional visibility with intersectional attention to who reaches
 
 ## People and verified roles
 
-- Leanne Pittsford — Founder.[^s2]
+- [Leanne Pittsford](leanne-pittsford.en.md) — Founder.[^s2]
 
 ## Sources
 

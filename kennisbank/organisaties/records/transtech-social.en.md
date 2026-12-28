@@ -24,7 +24,7 @@ TransTech illustrates how digital skills and access to employment can support ec
 
 ## People and verified roles
 
-- Angelica Ross — Founder.[^s1]
+- [Angelica Ross](angelica-ross.en.md) — Founder.[^s1]
 
 ## Sources
 

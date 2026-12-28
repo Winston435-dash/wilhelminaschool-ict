@@ -10,3 +10,8 @@ This bilingual, source-led extension of the Cyberlab knowledge base documents th
 Link public roles only when the referenced source documents the relationship. Do not infer identity or affiliation from membership, names, photos, pronouns or association. Do not collect private participant details. Existing portrait atlas and its 607 records remain distinct and intact.
 
 Editorial rationale: individual careers and collective access to infrastructure both matter. The directory uses primary sources and notes historical or uncertain status, including closed organizations with useful archives. Each batch adds new records after deduplication and checking.
+
+## Batches 1–3
+
+The initial 48 records comprise 14 organizations, 16 collectives, 2 initiatives, and 16 individual contributors. The first 32 images illustrate collective work. The subsequent 16 portraits are original pixel-art interpretations of individually verified archival, Commons or professional reference images; each image has a link and credit in the record. Portraits are not documentary photographs. Individual record categories refer to publicly documented community focus, self-description or public advocacy, not unverified personal attributes. The existing main portrait atlas is not recategorized.
+

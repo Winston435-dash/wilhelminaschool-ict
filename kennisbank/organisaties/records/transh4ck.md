@@ -24,7 +24,7 @@ Het initiatief maakte transgerichte technologie een concreet onderdeel van de ha
 
 ## Personen en geverifieerde rollen
 
-- Kortney Ryan Ziegler — Oprichter en organisator.[^s1]
+- [Kortney Ryan Ziegler](kortney-ryan-ziegler.md) — Oprichter en organisator.[^s1]
 
 ## Bronnen
 

@@ -24,7 +24,7 @@ De organisatie combineert professionele zichtbaarheid met intersectionele aandac
 
 ## Personen en geverifieerde rollen
 
-- Leanne Pittsford — Oprichter.[^s2]
+- [Leanne Pittsford](leanne-pittsford.md) — Oprichter.[^s2]
 
 ## Bronnen
 
