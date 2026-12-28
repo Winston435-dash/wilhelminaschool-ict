@@ -19,3 +19,7 @@ The initial 48 records comprise 14 organizations, 16 collectives, 2 initiatives,
 ## Batch 4: Educational, professional and open-computing networks
 
 16 additional source-checked records cover computing education, Linux, open source, supercomputing, cybersecurity, machine learning and data science. Historical closures and successor programming are explicitly distinguished (LinuxChix and Women Who Code). Black in AI and LatinX in AI are related racial-equity networks, not exclusively gender-focused.
+
+## Batch 5: Regional communities and digital rights
+
+16 additional records document coding education and feminist digital infrastructure across Africa, Asia, Latin America and Oceania, including training, digital safety, civic data research, open source and practical technology careers. Unknown dates remain unknown; historical documentation is not evidence that current programs are accepting participants.

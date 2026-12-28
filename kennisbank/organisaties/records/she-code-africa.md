@@ -1,0 +1,27 @@
+---
+id: "she-code-africa"
+type: "organization"
+region: "africa"
+year: 2016
+period: "2016 →"
+status: "active"
+groups: ["women"]
+topics: ["coding", "mentoring", "open-source", "education"]
+website: "https://shecodeafrica.org/about"
+verified: "2026-12-28"
+---
+# She Code Africa
+
+![Verbonden Afrikaanse programmeerwerkplekken](../beelden/she-code-africa.webp)
+
+AI-gegenereerde redactionele illustratie, geen foto of officieel logo.
+
+She Code Africa ontstond in Nigeria in 2016 en ondersteunt meisjes en vrouwen met technische opleiding, mentorschap en lokale gemeenschappen.[^s1]
+
+## Waarom dit belangrijk is
+
+Het maakt leren programmeren en doorgroeien in de Afrikaanse softwaresector toegankelijker.
+
+## Bronnen
+
+[^s1]: [She Code Africa — About](https://shecodeafrica.org/about).

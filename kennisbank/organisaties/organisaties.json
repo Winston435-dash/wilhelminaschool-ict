@@ -3330,5 +3330,778 @@
     "image_type": "ai-generated-editorial-illustration",
     "verified": "2026-12-28",
     "batch": 4
+  },
+  {
+    "id": "she-code-africa",
+    "name": "She Code Africa",
+    "kind": "organization",
+    "region": "africa",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "mentoring",
+      "open-source",
+      "education"
+    ],
+    "website": "https://shecodeafrica.org/about",
+    "sources": [
+      {
+        "label": "She Code Africa — About",
+        "url": "https://shecodeafrica.org/about"
+      }
+    ],
+    "description": {
+      "nl": "She Code Africa ontstond in Nigeria in 2016 en ondersteunt meisjes en vrouwen met technische opleiding, mentorschap en lokale gemeenschappen.",
+      "en": "She Code Africa began in Nigeria in 2016 and supports girls and women with technical training, mentoring and local communities."
+    },
+    "significance": {
+      "nl": "Het maakt leren programmeren en doorgroeien in de Afrikaanse softwaresector toegankelijker.",
+      "en": "It expands pathways into software development across Africa."
+    },
+    "people": [],
+    "image": "beelden/she-code-africa.webp",
+    "image_alt": {
+      "nl": "Verbonden Afrikaanse programmeerwerkplekken",
+      "en": "Connected African coding workstations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "pollicy",
+    "name": "Pollicy",
+    "kind": "organization",
+    "region": "africa",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "data",
+      "data-justice",
+      "civic-tech",
+      "research"
+    ],
+    "website": "https://pollicy.org/about/",
+    "sources": [
+      {
+        "label": "Pollicy — About",
+        "url": "https://pollicy.org/about/"
+      }
+    ],
+    "description": {
+      "nl": "Pollicy, opgericht in 2016 in Kampala, ontwikkelt onderzoek, datavaardigheden en digitale instrumenten voor maatschappelijke organisaties. Het werkt aan feministische en inclusieve digitale toekomstvisies.",
+      "en": "Pollicy, founded in Kampala in 2016, develops research, data skills and digital tools for civil society. It works towards feminist and inclusive digital futures."
+    },
+    "significance": {
+      "nl": "Het verbindt Afrikaanse perspectieven en feministische datawetenschap met beleid en dienstverlening.",
+      "en": "It connects African perspectives and feminist data science to policy and service delivery."
+    },
+    "people": [],
+    "image": "beelden/pollicy.webp",
+    "image_alt": {
+      "nl": "Data-dashboard en gemeenschapsnetwerken",
+      "en": "Data dashboard and community networks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "safe-sisters",
+    "name": "Safe Sisters",
+    "kind": "initiative",
+    "region": "africa",
+    "year": 2017,
+    "period": "2017 → documented program",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "cybersecurity",
+      "mentoring"
+    ],
+    "website": "https://safesisters.org/about/",
+    "sources": [
+      {
+        "label": "Safe Sisters — Program and origin",
+        "url": "https://safesisters.org/about/"
+      }
+    ],
+    "description": {
+      "nl": "Internews en DefendDefenders ontwikkelden in 2017 het Safe Sisters-programma. Het biedt vrouwenrechtenverdedigers, journalisten en activisten praktijkgerichte training in digitale veiligheid. Een actuele aanmeldperiode is niet vastgesteld.",
+      "en": "Internews and DefendDefenders developed the Safe Sisters program in 2017. It provides practical digital-security training for women human rights defenders, journalists and activists. A current application period is not established here."
+    },
+    "significance": {
+      "nl": "Het maakt digitale veiligheidskennis lokaal deelbaar en toegankelijker.",
+      "en": "It makes digital-safety knowledge more accessible and locally shareable."
+    },
+    "people": [],
+    "image": "beelden/safe-sisters.webp",
+    "image_alt": {
+      "nl": "Digitale veiligheid en kennisdeling",
+      "en": "Digital safety and knowledge sharing"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "digital-rights-foundation-pk",
+    "name": "Digital Rights Foundation (Pakistan)",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2012,
+    "period": "2012 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "research"
+    ],
+    "website": "https://digitalrightsfoundation.pk/about-the-helpline/",
+    "sources": [
+      {
+        "label": "Digital Rights Foundation — About the helpline",
+        "url": "https://digitalrightsfoundation.pk/about-the-helpline/"
+      },
+      {
+        "label": "Digital Rights Foundation — 2023 annual report",
+        "url": "https://digitalrightsfoundation.pk/wp-content/uploads/2024/04/DRF-Annual-Report-2023.pdf#page=2"
+      }
+    ],
+    "description": {
+      "nl": "Digital Rights Foundation werd in 2012 opgericht in Pakistan. Het doet onderzoek naar digitale rechten en ondersteunt slachtoffers van online intimidatie via een gespecialiseerde hulplijn.",
+      "en": "Digital Rights Foundation was founded in Pakistan in 2012. It researches digital rights and supports survivors of online harassment through a dedicated helpline."
+    },
+    "significance": {
+      "nl": "Het verbindt digitale veiligheid, juridische ondersteuning en gelijke deelname aan online ruimtes.",
+      "en": "It connects digital safety, legal support and equal participation online."
+    },
+    "people": [],
+    "image": "beelden/digital-rights-foundation-pk.webp",
+    "image_alt": {
+      "nl": "Beveiligde digitale communicatie",
+      "en": "Protected digital communication"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "feminist-internet-research-network",
+    "name": "Feminist Internet Research Network (FIRN)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2018,
+    "period": "2018 · time-limited research project",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "feminist-data",
+      "digital-rights",
+      "research"
+    ],
+    "website": "https://www.apc.org/en/project/firn-feminist-internet-research-network",
+    "sources": [
+      {
+        "label": "APC — Feminist Internet Research Network",
+        "url": "https://www.apc.org/en/project/firn-feminist-internet-research-network"
+      }
+    ],
+    "description": {
+      "nl": "FIRN was een tijdgebonden onderzoeksnetwerk van APC rond gender en digitale technologie. Het project, gedocumenteerd vanaf 2018, vertrok vanuit ervaringen en onderzoeksprioriteiten in het mondiale Zuiden.",
+      "en": "FIRN was a time-limited APC research network on gender and digital technology. The project, documented from 2018, was grounded in Global South experiences and research priorities."
+    },
+    "significance": {
+      "nl": "Het ontwikkelde methoden en samenwerkingsverbanden voor intersectioneel onderzoek naar internet en technologie.",
+      "en": "It developed methods and partnerships for intersectional internet research."
+    },
+    "people": [],
+    "image": "beelden/feminist-internet-research-network.webp",
+    "image_alt": {
+      "nl": "Verbonden onderzoekskaarten en mondiale datastromen",
+      "en": "Connected research cards and global data flows"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "chicas-en-tecnologia",
+    "name": "Chicas en Tecnología",
+    "kind": "organization",
+    "region": "latin-america",
+    "year": 2015,
+    "period": "2015 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "mentoring",
+      "research"
+    ],
+    "website": "https://chicasentecnologia.org/",
+    "sources": [
+      {
+        "label": "Chicas en Tecnología — Official site",
+        "url": "https://chicasentecnologia.org/"
+      },
+      {
+        "label": "Buenos Aires — Civil association",
+        "url": "https://buenosaires.gob.ar/organizacion-civil/chicas-en-tecnologia-asociacion-civil"
+      },
+      {
+        "label": "Chicas en Tecnología — Women in Tech 2021 white paper",
+        "url": "https://chicasentecnologia.org/wp-content/uploads/Whitepaper-Women-in-Tech-2021..pdf#page=41"
+      }
+    ],
+    "description": {
+      "nl": "Chicas en Tecnología, opgericht in Argentinië in 2015, leert meisjes technologie maken voor maatschappelijke vraagstukken en onderzoekt deelname van vrouwen aan de sector.",
+      "en": "Chicas en Tecnología, founded in Argentina in 2015, teaches girls to create technology addressing social challenges and researches women’s participation in the sector."
+    },
+    "significance": {
+      "nl": "Het combineert praktische opleiding met bewijs over structurele ongelijkheid.",
+      "en": "It combines hands-on learning with evidence about structural inequality."
+    },
+    "people": [
+      {
+        "name": "Melina Masnatta",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      },
+      {
+        "name": "Carolina Hadad",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      },
+      {
+        "name": "Sofia Contreras",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      },
+      {
+        "name": "Mariana Varela",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/chicas-en-tecnologia.webp",
+    "image_alt": {
+      "nl": "Prototype-smartphone met onderzoeksgrafieken",
+      "en": "Prototype smartphone with research charts"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "geek-girls-latam",
+    "name": "Geek Girls LatAm",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": 2016,
+    "period": "2016 →; activities documented 2024",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "stem",
+      "community"
+    ],
+    "website": "https://geekgirlslatam.org/",
+    "sources": [
+      {
+        "label": "Geek Girls LatAm — Eighth anniversary and history",
+        "url": "https://geekgirlslatam.org/geek-girls-latam-celebra-8-anos-de-inspiracion-y-logros-a-favor-de-las-ninas-y-mujeres-en-el-stem-women-congress-latin-america/"
+      }
+    ],
+    "description": {
+      "nl": "Geek Girls LatAm begon op 1 augustus 2016 in Colombia. Het organiseert onderwijs en gemeenschapsactiviteiten voor deelname van meisjes en vrouwen aan wetenschap en technologie.",
+      "en": "Geek Girls LatAm began on 1 August 2016 in Colombia. It organizes educational and community activities to expand girls’ and women’s participation in science and technology."
+    },
+    "significance": {
+      "nl": "Het bouwt regionale netwerken en toegang tot technische rolmodellen op.",
+      "en": "It builds regional networks and access to technical role models."
+    },
+    "people": [
+      {
+        "name": "Joanna Prieto",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Diana Salazar",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/geek-girls-latam.webp",
+    "image_alt": {
+      "nl": "Laptop met STEAM-symbolen en regionaal netwerk",
+      "en": "Laptop with STEAM symbols and regional network"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "sula-batsu-tic-as",
+    "name": "Sulá Batsú – TIC-as",
+    "kind": "initiative",
+    "region": "latin-america",
+    "year": null,
+    "period": "Program documented; year unknown",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "data-justice",
+      "research",
+      "technology",
+      "career"
+    ],
+    "website": "https://sulabatsu.com/proyectos/",
+    "sources": [
+      {
+        "label": "Sulá Batsú — Bit a Bit",
+        "url": "https://sulabatsu.com/proyectos/bit-a-bit/"
+      },
+      {
+        "label": "Sulá Batsú — Projects",
+        "url": "https://sulabatsu.com/proyectos/"
+      }
+    ],
+    "description": {
+      "nl": "Het TIC-as-programma van de Costa Ricaanse coöperatie Sulá Batsú onderzoekt met vrouwen in de technologiesector uitsluiting en arbeidsomstandigheden, met gezamenlijk ontworpen meetinstrumenten en data-analyse.",
+      "en": "The TIC-as program of the Costa Rican cooperative Sulá Batsú works with women in technology to research exclusion and working conditions, co-designing data tools and analysis."
+    },
+    "significance": {
+      "nl": "Het laat zien hoe gemeenschappen zelf onderzoeksvragen en data kunnen vormgeven.",
+      "en": "It shows how communities can shape research questions and data themselves."
+    },
+    "people": [],
+    "image": "beelden/sula-batsu-tic-as.webp",
+    "image_alt": {
+      "nl": "Gezamenlijk ontworpen enquête en datagrafiek",
+      "en": "Collaboratively designed survey and data chart"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "mujeres-en-tecnologia-met",
+    "name": "MeT – Mujeres en Tecnología",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": null,
+    "period": "Date not independently established",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "data",
+      "digital-literacy",
+      "wikipedia"
+    ],
+    "website": "https://mujeresentecnologia.org/",
+    "sources": [
+      {
+        "label": "MeT — Mission and programs",
+        "url": "https://mujeresentecnologia.org/"
+      }
+    ],
+    "description": {
+      "nl": "MeT biedt in Argentinië technische opleidingen en een gemeenschap voor vrouwen en genderdiverse mensen, met onder meer datawetenschapsactiviteiten en Wikipedia-bewerking.",
+      "en": "MeT in Argentina offers technical training and a community for women and gender-diverse people, including data science activities and Wikipedia editing."
+    },
+    "significance": {
+      "nl": "Het verbindt programmeervaardigheden aan veranderingen in werkcultuur en digitale kennisdeling.",
+      "en": "It links computing skills to workplace culture change and digital knowledge sharing."
+    },
+    "people": [],
+    "image": "beelden/mujeres-en-tecnologia-met.webp",
+    "image_alt": {
+      "nl": "Code, kennis en data",
+      "en": "Code, knowledge and data"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "mata-sea",
+    "name": "MataSEA",
+    "kind": "collective",
+    "region": "asia",
+    "year": null,
+    "period": "Decade of regional roots; exact date unverified",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "feminist-tech",
+      "climate-justice"
+    ],
+    "website": "https://matasea.space/about/",
+    "sources": [
+      {
+        "label": "MataSEA — About",
+        "url": "https://matasea.space/about/"
+      },
+      {
+        "label": "MataSEA — Projects and events",
+        "url": "https://matasea.space/"
+      }
+    ],
+    "description": {
+      "nl": "MataSEA verbindt activisten en organisaties in Zuidoost-Azië die technologie vanuit feministische zorg, rechtvaardigheid en regionale ervaringen willen vormgeven.",
+      "en": "MataSEA connects activists and organizations in Southeast Asia shaping technology through feminist care, justice and regional experience."
+    },
+    "significance": {
+      "nl": "Het maakt Zuidoost-Aziatische perspectieven zichtbaar in discussies over digitale systemen.",
+      "en": "It brings Southeast Asian perspectives to debates about digital systems."
+    },
+    "people": [],
+    "image": "beelden/mata-sea.webp",
+    "image_alt": {
+      "nl": "Regionaal verweven technologie en zorg",
+      "en": "Interwoven regional technology and care"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "point-of-view-india",
+    "name": "Point of View (India)",
+    "kind": "organization",
+    "region": "asia",
+    "year": 1997,
+    "period": "November 1997 → documented",
+    "status": "documented",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "media",
+      "expression"
+    ],
+    "website": "https://feministinternet.org/en/organization/point-view",
+    "sources": [
+      {
+        "label": "Feminist Internet — Point of View",
+        "url": "https://feministinternet.org/en/organization/point-view"
+      }
+    ],
+    "description": {
+      "nl": "Point of View ontstond in november 1997 in Mumbai. Het versterkt vrijheid van meningsuiting met media, cultuur en online technologie, in het bijzonder voor vrouwen en trans mensen.",
+      "en": "Point of View was established in Mumbai in November 1997. It advances freedom of expression through media, culture and online technology, particularly for women and trans people."
+    },
+    "significance": {
+      "nl": "Het benadrukt wie toegang heeft tot digitale publieke ruimte en wiens stem wordt gehoord.",
+      "en": "It highlights whose voices have access to digital public space."
+    },
+    "people": [],
+    "image": "beelden/point-of-view-india.webp",
+    "image_alt": {
+      "nl": "Digitale stemmen en verbonden schermen",
+      "en": "Digital voices and connected screens"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "codegirls-pakistan",
+    "name": "CodeGirls",
+    "kind": "initiative",
+    "region": "asia",
+    "year": 2018,
+    "period": "2018 → documented",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "career"
+    ],
+    "website": "https://codegirls.consulnet.net/",
+    "sources": [
+      {
+        "label": "CodeGirls — Program",
+        "url": "https://codegirls.consulnet.net/"
+      },
+      {
+        "label": "CodeGirls — 2023 program report, p. 3",
+        "url": "https://codegirls.consulnet.net/images/uploads/2023/6/1ce5fa761043c98cf2afa6cde934bf6c.pdf#page=3"
+      }
+    ],
+    "description": {
+      "nl": "Het Pakistaanse programma CodeGirls, gestart in 2018, biedt praktijkgerichte programmeer- en zakelijke vaardigheden aan meisjes en jonge vrouwen, met begeleiding naar werk.",
+      "en": "The Pakistani CodeGirls program, started in 2018, offers hands-on coding and business skills for girls and young women, with mentoring towards employment."
+    },
+    "significance": {
+      "nl": "Het ondersteunt financiële zelfstandigheid door technische opleiding.",
+      "en": "It supports financial independence through technical education."
+    },
+    "people": [],
+    "image": "beelden/codegirls-pakistan.webp",
+    "image_alt": {
+      "nl": "Technisch leren en loopbaanstappen",
+      "en": "Technical learning and career pathways"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "wise-japan",
+    "name": "WiSE Japan",
+    "kind": "collective",
+    "region": "asia",
+    "year": 2014,
+    "period": "2014 Tokyo chapter origins; later independent community",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "engineering",
+      "mentoring"
+    ],
+    "website": "https://womeninsoftware.jp/",
+    "sources": [
+      {
+        "label": "WiSE Japan — Community and history",
+        "url": "https://womeninsoftware.jp/"
+      }
+    ],
+    "description": {
+      "nl": "WiSE Japan bouwt voort op de lokale Tokyo-afdeling van Women Who Code, die in 2014 ontstond. Het organiseert bijeenkomsten en ondersteuning voor vrouwen in software-engineering, van beginners tot ervaren professionals.",
+      "en": "WiSE Japan builds on the Tokyo chapter of Women Who Code, whose origins date to 2014. It organizes events and support for women in software engineering, from beginners to experienced professionals."
+    },
+    "significance": {
+      "nl": "Het houdt een lokale technische gemeenschap in Japan in stand, los van de oorspronkelijke wereldwijde organisatie.",
+      "en": "It sustains a local technical community in Japan, distinct from the original global organization."
+    },
+    "people": [],
+    "image": "beelden/wise-japan.webp",
+    "image_alt": {
+      "nl": "Softwaregemeenschap in Japan",
+      "en": "Software community in Japan"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5,
+    "related": [
+      {
+        "id": "women-who-code",
+        "name": "Women Who Code",
+        "role": {
+          "nl": "Voormalige Tokyo-afdeling; zelfstandig voortgezet",
+          "en": "Former Tokyo chapter; continued independently"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "sliit-women-in-foss",
+    "name": "SLIIT Women in FOSS",
+    "kind": "collective",
+    "region": "asia",
+    "year": null,
+    "period": "2026 activities documented",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "git",
+      "cloud",
+      "education"
+    ],
+    "website": "https://wif.sliitfoss.org/",
+    "sources": [
+      {
+        "label": "SLIIT Women in FOSS — Workshops and projects",
+        "url": "https://wif.sliitfoss.org/"
+      }
+    ],
+    "description": {
+      "nl": "Deze studentenvereniging in Sri Lanka ondersteunt vrouwen om bij te dragen aan vrije en open software, met technische workshops, mentorschap en projecten. Activiteiten zijn in 2026 gedocumenteerd; het precieze oprichtingsjaar is niet vastgesteld.",
+      "en": "This student society in Sri Lanka supports women in free and open-source software through workshops, mentoring and projects. Activities are documented in 2026; the exact founding year is not established."
+    },
+    "significance": {
+      "nl": "Het maakt open-sourcebijdragen onderdeel van praktisch technisch onderwijs.",
+      "en": "It makes open-source contributions part of hands-on technical education."
+    },
+    "people": [],
+    "image": "beelden/sliit-women-in-foss.webp",
+    "image_alt": {
+      "nl": "Samen bijdragen aan vrije software",
+      "en": "Collaborating on free software"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "tech-girls-movement",
+    "name": "Tech Girls Movement Foundation",
+    "kind": "organization",
+    "region": "oceania",
+    "year": null,
+    "period": "2022 activity documented",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "innovation"
+    ],
+    "website": "https://dcdd.nt.gov.au/digital-futures/previous-events/digital-futures-conference-2022/dr-jenine-beekhuyzen-oam",
+    "sources": [
+      {
+        "label": "Northern Territory Government — Jenine Beekhuyzen and Tech Girls Movement, 2022",
+        "url": "https://dcdd.nt.gov.au/digital-futures/previous-events/digital-futures-conference-2022/dr-jenine-beekhuyzen-oam"
+      }
+    ],
+    "description": {
+      "nl": "De Australische Tech Girls Movement Foundation, opgericht door Jenine Beekhuyzen, stimuleerde schoolmeisjes om echte problemen met technologie op te lossen via praktisch leren en de campagne Tech Girls Are Superheroes. Het programma is historisch gedocumenteerd; actuele activiteiten zijn niet geverifieerd.",
+      "en": "Australia’s Tech Girls Movement Foundation, founded by Jenine Beekhuyzen, encouraged schoolgirls to solve real problems with technology through hands-on learning and Tech Girls Are Superheroes. The program is historically documented; current operations are unverified."
+    },
+    "significance": {
+      "nl": "Het maakt technische creativiteit en vrouwelijke rolmodellen zichtbaar.",
+      "en": "It highlights technical creativity and women role models."
+    },
+    "people": [
+      {
+        "name": "Jenine Beekhuyzen",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/tech-girls-movement.webp",
+    "image_alt": {
+      "nl": "Technische creativiteit met ster en schakelingen",
+      "en": "Technical creativity with a star and circuits"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
+  },
+  {
+    "id": "shadowtech",
+    "name": "ShadowTech (TechWomen NZ)",
+    "kind": "initiative",
+    "region": "oceania",
+    "year": null,
+    "period": "Program documented; year unknown",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "career",
+      "mentoring"
+    ],
+    "website": "https://techwomen.nz/shadowtech/",
+    "sources": [
+      {
+        "label": "TechWomen NZ — ShadowTech",
+        "url": "https://techwomen.nz/shadowtech/"
+      },
+      {
+        "label": "ShadowTech — About",
+        "url": "https://shadowtech.nz/about-us/"
+      }
+    ],
+    "description": {
+      "nl": "ShadowTech in Aotearoa Nieuw-Zeeland laat meisjes uit de middelbare school een dag meelopen bij technologieorganisaties om kennis te maken met technisch werk.",
+      "en": "ShadowTech in Aotearoa New Zealand offers secondary-school girls a day inside technology organizations to experience technical work."
+    },
+    "significance": {
+      "nl": "Het verbindt schoolonderwijs met echte software- en technologiebanen.",
+      "en": "It bridges school education and real software and technology careers."
+    },
+    "people": [],
+    "image": "beelden/shadowtech.webp",
+    "image_alt": {
+      "nl": "Van school naar technologische werkplek",
+      "en": "From classroom to technology workplace"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 5
   }
 ]
