@@ -24,7 +24,7 @@ Builds technical knowledge and access to international AI communities.
 
 ## People and verified roles
 
-- Hanan Salam — Co-founder.[^s1]
+- [Hanan Salam](hanan-salam.en.md) — Co-founder.[^s1]
 - Moojan Asghari — Co-founder.[^s1]
 - Caroline Lair — Co-founder, joined in 2017.[^s2]
 

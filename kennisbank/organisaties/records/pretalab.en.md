@@ -16,13 +16,18 @@ verified: "2026-12-28"
 
 AI-generated editorial illustration, not a photograph or official logo.
 
-Offers technical training, research and a professional network for Black women in technology, with programs also reaching Indigenous women. It began in 2017 within Olabi.[^s1][^s2]
+Offers technical training, research and a professional network for Black women in technology, with programs also reaching Indigenous women. It began in 2017 within Olabi.[^s1][^s2][^s3]
 
 ## Why it matters
 
 Makes racial and gender inequality in digital technology visible while building practical learning pathways.
 
+## People and verified roles
+
+- [Silvana Bahia](silvana-bahia.en.md) — Coordinator.[^s3]
+
 ## Sources
 
 [^s1]: [Olabi — PretaLab program](https://olabi.org.br/projeto/pretalab/).
 [^s2]: [PretaLab — Current initiatives](https://www.pretalab.com/).
+[^s3]: [Silvana Bahia — Documented role](https://www.britishcouncil.org.br/sites/default/files/women_in_science_magazine_-_3rd_edition.pdf#page=67).

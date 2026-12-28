@@ -24,7 +24,7 @@ Funds digital infrastructure and autonomous technology development for movements
 
 ## People and verified roles
 
-- Jac sm Kee — Founding team.[^s1]
+- [Jac sm Kee](jac-sm-kee.en.md) — Founding team.[^s1]
 - [Anasuya Sengupta](../../profile.en.html?id=anasuya-sengupta) — Founding team.[^s1]
 - Esra’a Al Shafei — Founding team.[^s1]
 

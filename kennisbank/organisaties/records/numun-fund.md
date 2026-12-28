@@ -24,7 +24,7 @@ Financiert digitale infrastructuur en eigen technologische ontwikkeling van bewe
 
 ## Personen en geverifieerde rollen
 
-- Jac sm Kee — Oprichtersteam.[^s1]
+- [Jac sm Kee](jac-sm-kee.md) — Oprichtersteam.[^s1]
 - [Anasuya Sengupta](../../personen/anasuya-sengupta.md) — Oprichtersteam.[^s1]
 - Esra’a Al Shafei — Oprichtersteam.[^s1]
 

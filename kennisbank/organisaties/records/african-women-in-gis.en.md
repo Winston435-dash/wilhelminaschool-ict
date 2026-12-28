@@ -22,6 +22,10 @@ Connects women in GIS with mentoring, technical knowledge and collaboration in g
 
 Broadens representation among those creating and analyzing maps and spatial data.
 
+## People and verified roles
+
+- [Chidimma Chisom Maduka](chidimma-chisom-maduka.en.md) — Co-founder.[^s2]
+
 ## Sources
 
 [^s1]: [UNESCO — Network profile](https://www.unesco.org/en/open-science/inclusive-science/african-women-gis).

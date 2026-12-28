@@ -24,7 +24,7 @@ Youth-led example of early coding education and technical community-building.
 
 ## People and verified roles
 
-- Isabel Sieh — Founder.[^s2]
+- [Isabel Sieh](isabel-sieh.en.md) — Founder.[^s2]
 
 ## Sources
 

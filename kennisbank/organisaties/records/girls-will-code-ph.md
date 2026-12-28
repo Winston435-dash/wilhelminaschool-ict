@@ -24,7 +24,7 @@ Een door jongeren opgezet voorbeeld van vroeg programmeeronderwijs en technische
 
 ## Personen en geverifieerde rollen
 
-- Isabel Sieh — Oprichter.[^s2]
+- [Isabel Sieh](isabel-sieh.md) — Oprichter.[^s2]
 
 ## Bronnen
 

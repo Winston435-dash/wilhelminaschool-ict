@@ -2757,6 +2757,10 @@
       {
         "label": "Girl Develop It — Official site",
         "url": "https://girldevelopit.com/"
+      },
+      {
+        "label": "Sara Chipps — Documented role",
+        "url": "https://www.facesofopensource.com/sara-chipps/"
       }
     ],
     "description": {
@@ -2767,7 +2771,18 @@
       "nl": "Het laat zien hoe een toegankelijk lokaal initiatief rond praktische vaardigheden uit kan groeien tot een netwerk voor technisch onderwijs.",
       "en": "It demonstrates how an accessible local practical-learning initiative can grow into a technical education network."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Sara Chipps",
+        "id": null,
+        "record_id": "sara-chipps",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
     "image": "beelden/girl-develop-it.webp",
     "image_alt": {
       "nl": "Webontwikkelingswerkplaats met browservensters",
@@ -9079,7 +9094,18 @@
       "nl": "Vergroot de diversiteit van mensen die kaarten en ruimtelijke gegevens maken en analyseren.",
       "en": "Broadens representation among those creating and analyzing maps and spatial data."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Chidimma Chisom Maduka",
+        "id": null,
+        "record_id": "chidimma-chisom-maduka",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
     "image": "beelden/african-women-in-gis.webp",
     "image_alt": {
       "nl": "Gelaagde pixelkaart, hoogtelijnen en satellietmarkeringen",
@@ -11380,6 +11406,10 @@
       {
         "label": "PrograMaria — History and opportunities",
         "url": "https://vamosjuntes.programaria.org/oportunidades-gratuitas"
+      },
+      {
+        "label": "Iana Chan — Documented role",
+        "url": "https://vamosjuntes.programaria.org/encontros-carreira-backend"
       }
     ],
     "description": {
@@ -11390,7 +11420,18 @@
       "nl": "Combineert praktische IT-vaardigheden met verandering van ondervertegenwoordiging in technologie.",
       "en": "Combines practical IT skills with efforts to tackle underrepresentation in technology."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Iana Chan",
+        "id": null,
+        "record_id": "iana-chan",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
     "image": "beelden/programaria.webp",
     "image_alt": {
       "nl": "Leerkaarten met code, datagrafiek en laptop",
@@ -11426,6 +11467,10 @@
       {
         "label": "PretaLab — Current initiatives",
         "url": "https://www.pretalab.com/"
+      },
+      {
+        "label": "Silvana Bahia — Documented role",
+        "url": "https://www.britishcouncil.org.br/sites/default/files/women_in_science_magazine_-_3rd_edition.pdf#page=67"
       }
     ],
     "description": {
@@ -11436,7 +11481,18 @@
       "nl": "Maakt raciale en genderongelijkheid in de ontwikkeling van digitale technologie zichtbaar en biedt praktische leerroutes.",
       "en": "Makes racial and gender inequality in digital technology visible while building practical learning pathways."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Silvana Bahia",
+        "id": null,
+        "record_id": "silvana-bahia",
+        "role": {
+          "nl": "Coördinator",
+          "en": "Coordinator"
+        },
+        "source": 3
+      }
+    ],
     "image": "beelden/pretalab.webp",
     "image_alt": {
       "nl": "Technisch dashboard met verbonden datapanels",
@@ -13543,7 +13599,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "mia-shah-dand"
       }
     ],
     "image": "beelden/women-in-ai-ethics.webp",
@@ -14071,7 +14128,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "ayumi-moore-aoki"
       }
     ],
     "image": "beelden/women-in-tech-global.webp",
@@ -14238,7 +14296,8 @@
           "nl": "Oprichtersteam",
           "en": "Founding team"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "jac-sm-kee"
       },
       {
         "name": "Anasuya Sengupta",
@@ -14312,7 +14371,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "nushin-yazdani"
       },
       {
         "name": "Buse Çetin",
@@ -14321,7 +14381,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "buse-cetin"
       }
     ],
     "image": "beelden/dreaming-beyond-ai.webp",
@@ -14425,7 +14486,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 3
+        "source": 3,
+        "record_id": "iffat-rose-gill"
       }
     ],
     "image": "beelden/code-to-change.webp",
@@ -14529,7 +14591,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "hanan-salam"
       },
       {
         "name": "Moojan Asghari",
@@ -14817,7 +14880,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 2
+        "source": 2,
+        "record_id": "isabel-sieh"
       }
     ],
     "image": "beelden/girls-will-code-ph.webp",
@@ -15772,5 +15836,2714 @@
     "image_credit": "Girl Geek Academy named founder photo; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
     "verified": "2026-12-28",
     "batch": 18
+  },
+  {
+    "id": "railsbridge",
+    "name": "RailsBridge / Bridge Foundry",
+    "kind": "organization",
+    "region": "global",
+    "year": 2009,
+    "period": "2009 RailsBridge; 2013 Bridge Foundry parent organization",
+    "status": "documented",
+    "groups": [
+      "women",
+      "racial-equity"
+    ],
+    "topics": [
+      "coding",
+      "open-source",
+      "mentoring"
+    ],
+    "website": "https://bridgefoundry.org/history-and-where-we-are-now",
+    "sources": [
+      {
+        "label": "Bridge Foundry — History",
+        "url": "https://bridgefoundry.org/history-and-where-we-are-now"
+      },
+      {
+        "label": "Bridge Foundry — Mission and open curricula",
+        "url": "https://bridgefoundry.org/about.html"
+      },
+      {
+        "label": "RailsBridge — 2013 parent organization",
+        "url": "https://blog.railsbridge.org/2013/09/01/bridge-foundry-whats-in-a-name/"
+      }
+    ],
+    "description": {
+      "nl": "Sarah Mei en Sarah Allen begonnen in 2009 met gratis Ruby on Rails-workshops. Bridge Foundry werd in 2013 opgezet als overkoepelende organisatie voor meerdere technische leergemeenschappen.",
+      "en": "Sarah Mei and Sarah Allen started free Ruby on Rails workshops in 2009. Bridge Foundry was set up in 2013 as a parent organization for multiple technical learning communities."
+    },
+    "significance": {
+      "nl": "Vrije curricula en vrijwilligersmentorschap ondersteunen toegang tot verschillende opensource-ecosystemen.",
+      "en": "Open curricula and volunteer mentoring support entry into multiple open-source ecosystems."
+    },
+    "people": [
+      {
+        "name": "Sarah Mei",
+        "id": null,
+        "role": {
+          "nl": "Mede-initiatiefnemer",
+          "en": "Co-initiator"
+        },
+        "source": 1,
+        "record_id": "sarah-mei"
+      },
+      {
+        "name": "Sarah Allen",
+        "id": null,
+        "role": {
+          "nl": "Mede-initiatiefnemer",
+          "en": "Co-initiator"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/railsbridge.webp",
+    "image_alt": {
+      "nl": "Brug tussen twee programmeerwerkplekken",
+      "en": "Bridge between two programming workstations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "debian-women",
+    "name": "Debian Women",
+    "kind": "collective",
+    "region": "global",
+    "year": 2004,
+    "period": "2004 → documented project",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "linux",
+      "open-source",
+      "mentoring"
+    ],
+    "website": "https://www.debian.org/women/about",
+    "sources": [
+      {
+        "label": "Debian — About Debian Women",
+        "url": "https://www.debian.org/women/about"
+      },
+      {
+        "label": "Debian — Contribution roles",
+        "url": "https://www.debian.org/women/"
+      }
+    ],
+    "description": {
+      "nl": "Het Debian Women-project begon in mei 2004 om deelname van vrouwen aan de ontwikkeling van Debian Linux te ondersteunen via mentorschap en zichtbaarheid.",
+      "en": "The Debian Women project began in May 2004 to support women’s participation in Debian Linux development through mentoring and visibility."
+    },
+    "significance": {
+      "nl": "Maakt duidelijk dat vrije software niet alleen programmeurs nodig heeft, maar ook documentatie, vertalingen, pakketbeheer en testen.",
+      "en": "Shows that free software needs documentation, translation, package maintenance and testing as well as programmers."
+    },
+    "people": [],
+    "image": "beelden/debian-women.webp",
+    "image_alt": {
+      "nl": "Linux-pakketten, afhankelijkheden en terminal",
+      "en": "Linux packages, dependencies and terminal"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "kde-women",
+    "name": "KDE Women",
+    "kind": "collective",
+    "region": "global",
+    "year": null,
+    "period": "Documented in KDE wiki; mailing list disabled in 2025",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "software",
+      "mentoring"
+    ],
+    "website": "https://community.kde.org/KDE_Women",
+    "sources": [
+      {
+        "label": "KDE — Community wiki",
+        "url": "https://community.kde.org/KDE_Women"
+      },
+      {
+        "label": "KDE e.V. — 2025 report",
+        "url": "https://ev.kde.org/reports/ev-2025/"
+      }
+    ],
+    "description": {
+      "nl": "Historische groep binnen KDE die vrouwen hielp een passende opensourcebijdrage te vinden, conferentiebijdragen aan te moedigen en elkaar te ondersteunen. De mailinglijst is in 2025 uitgeschakeld; actuele groepsactiviteit is niet vastgesteld.",
+      "en": "Historical group within KDE that helped women find suitable open-source contributions, encouraged conference talks and provided mutual support. Its mailing list was disabled in 2025; current group activity is unconfirmed."
+    },
+    "significance": {
+      "nl": "Documenteert vroeg inclusiewerk binnen vrije desktopsoftware en gebruikersinterfaces.",
+      "en": "Documents early inclusion work within free desktop software and user interfaces."
+    },
+    "people": [],
+    "image": "beelden/kde-women.webp",
+    "image_alt": {
+      "nl": "Desktopvensters, applicatieontwerp en code-editor",
+      "en": "Desktop windows, application design and code editor"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "gnome-women",
+    "name": "GNOME Women",
+    "kind": "collective",
+    "region": "global",
+    "year": null,
+    "period": "Historical GNOME wiki archive; later activity not verified",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "software",
+      "documentation"
+    ],
+    "website": "https://wiki.gnome.org/GnomeWomen.html",
+    "sources": [
+      {
+        "label": "GNOME — Archived women’s project",
+        "url": "https://wiki.gnome.org/GnomeWomen.html"
+      }
+    ],
+    "description": {
+      "nl": "De groep ondersteunde vrouwen die wilden bijdragen aan GNOME, met uitleg over programmeren, documentatie, vertalen, testen en betrokkenheid bij het Outreach Program for Women.",
+      "en": "The group supported women contributing to GNOME, with information about programming, documentation, translation, testing and involvement in the Outreach Program for Women."
+    },
+    "significance": {
+      "nl": "Laat zien dat inclusie in opensourcecomputing ook deelname aan niet-programmeertaken betekent.",
+      "en": "Shows that inclusion in open-source computing also means access to non-programming contributions."
+    },
+    "people": [],
+    "image": "beelden/gnome-women.webp",
+    "image_alt": {
+      "nl": "Desktopinterfacevensters en documentatiegereedschap",
+      "en": "Desktop interface windows and documentation tools"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "fedora-women",
+    "name": "Fedora Women",
+    "kind": "collective",
+    "region": "global",
+    "year": 2006,
+    "period": "2006 documented announcement; project wiki notes low activity",
+    "status": "historical",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "linux",
+      "open-source",
+      "software"
+    ],
+    "website": "https://www.fedoraproject.org/wiki/Women",
+    "sources": [
+      {
+        "label": "Fedora — Women project wiki",
+        "url": "https://www.fedoraproject.org/wiki/Women"
+      },
+      {
+        "label": "LWN — 2006 project announcement",
+        "url": "https://lwn.net/Articles/191810/"
+      },
+      {
+        "label": "Fedora — Community blog",
+        "url": "https://communityblog.fedoraproject.org/women-in-computing-and-fedora/"
+      }
+    ],
+    "description": {
+      "nl": "Bood vanaf 2006 ondersteuning voor vrouwen en later ook non-binaire personen die aan Fedora wilden bijdragen. De projectwiki beschrijft beperkte activiteit en verwijst naar het bredere inclusiewerk.",
+      "en": "Provided support from 2006 for women, and later nonbinary people, wishing to contribute to Fedora. The project wiki describes limited activity and points to broader inclusion work."
+    },
+    "significance": {
+      "nl": "Documenteert ondersteuning van bijdragers aan het Linux-ecosysteem, onder meer in pakketbeheer, testen en infrastructuur.",
+      "en": "Documents contributor support in the Linux ecosystem, including packaging, testing and infrastructure."
+    },
+    "people": [],
+    "image": "beelden/fedora-women.webp",
+    "image_alt": {
+      "nl": "Pakkettesten en servernetwerk",
+      "en": "Package testing and server network"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "phpwomen",
+    "name": "PHPWomen",
+    "kind": "collective",
+    "region": "global",
+    "year": 2006,
+    "period": "2006 origins; current status unverified",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "web",
+      "open-source"
+    ],
+    "website": "https://lornajane.net/posts/2006/phpwomen-a-community-is-born",
+    "sources": [
+      {
+        "label": "Lorna Mitchell — 2006 participant account",
+        "url": "https://lornajane.net/posts/2006/phpwomen-a-community-is-born"
+      },
+      {
+        "label": "Ligaya Turmelle — Interview on founding",
+        "url": "https://7php.com/php-interview-ligaya-turmelle/"
+      }
+    ],
+    "description": {
+      "nl": "Ontstond in 2006 uit de PHP-gemeenschap. Elizabeth Narramore en Ligaya Turmelle hielpen een netwerk opzetten waarin PHP-ontwikkelaars technische kennis en steun konden delen.",
+      "en": "Grew from the PHP community in 2006. Elizabeth Narramore and Ligaya Turmelle helped build a network for PHP developers to share technical knowledge and support."
+    },
+    "significance": {
+      "nl": "Is een historisch voorbeeld van gemeenschapsvorming in webprogrammering.",
+      "en": "Is a historical example of community-building in web programming."
+    },
+    "people": [
+      {
+        "name": "Ligaya Turmelle",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      },
+      {
+        "name": "Elizabeth Narramore",
+        "id": null,
+        "role": {
+          "nl": "Mede-initiatiefnemer",
+          "en": "Co-initiator"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/phpwomen.webp",
+    "image_alt": {
+      "nl": "Webserver, browser en database",
+      "en": "Web server, browser and database"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "women-who-go",
+    "name": "Women Who Go",
+    "kind": "collective",
+    "region": "global",
+    "year": 2015,
+    "period": "2015 origins; 2017 international chapters documented",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "software",
+      "community"
+    ],
+    "website": "https://speakerdeck.com/danicat/wwg-promoting-diversity-and-inclusion-in-the-go-community",
+    "sources": [
+      {
+        "label": "Daniela Petruzalek — 2017 community presentation",
+        "url": "https://speakerdeck.com/danicat/wwg-promoting-diversity-and-inclusion-in-the-go-community"
+      },
+      {
+        "label": "Women Who Go — Public community profile",
+        "url": "https://www.linkedin.com/company/women-who-go"
+      }
+    ],
+    "description": {
+      "nl": "Het programmeernetwerk begon in 2015 met bijeenkomsten en onderwijs over Go. In 2017 waren internationale afdelingen, waaronder een Braziliaanse gemeenschap, gedocumenteerd.",
+      "en": "The programming network began in 2015 with events and Go education. By 2017 international chapters, including a Brazilian community, were documented."
+    },
+    "significance": {
+      "nl": "Verkleint drempels tot deelname aan een moderne programmeertaal en de bijbehorende softwaregemeenschap.",
+      "en": "Reduces barriers to participation in a modern programming language and its software community."
+    },
+    "people": [
+      {
+        "name": "Sarah Adams",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/women-who-go.webp",
+    "image_alt": {
+      "nl": "Gelijktijdige berekeningspaden tussen terminals",
+      "en": "Concurrent computation paths between terminals"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "geochicas",
+    "name": "GeoChicas",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": 2016,
+    "period": "2016 → documented collaborative mapping",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "gis",
+      "open-source",
+      "data"
+    ],
+    "website": "https://geochicas.github.io/",
+    "sources": [
+      {
+        "label": "GeoChicas — Own project history",
+        "url": "https://geochicas.github.io/"
+      },
+      {
+        "label": "OpenStreetMap — Community projects",
+        "url": "https://wiki.openstreetmap.org/wiki/GeoChicas"
+      }
+    ],
+    "description": {
+      "nl": "Ontstond tijdens State of the Map LatAm in 2016 in São Paulo. GeoChicas organiseert gezamenlijke kaartenprojecten rond OpenStreetMap en zet zich in voor meer deelname van vrouwen.",
+      "en": "Originated at State of the Map LatAm in São Paulo in 2016. GeoChicas organizes collaborative OpenStreetMap mapping projects and works to increase participation by women."
+    },
+    "significance": {
+      "nl": "Verbindt open geografische data met de vraag wie kaarten maakt en welke informatie daarin zichtbaar is.",
+      "en": "Connects open geographic data with the question of who makes maps and what information is visible in them."
+    },
+    "people": [],
+    "image": "beelden/geochicas.webp",
+    "image_alt": {
+      "nl": "Open kaart met geografische datapunten",
+      "en": "Open map with geographic data points"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "open-heroines",
+    "name": "Open Heroines",
+    "kind": "collective",
+    "region": "global",
+    "year": 2016,
+    "period": "2016 community announcement →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "data",
+      "civic-tech",
+      "community"
+    ],
+    "website": "https://www.openheroines.org/our-story",
+    "sources": [
+      {
+        "label": "Open Heroines — Origin story",
+        "url": "https://www.openheroines.org/our-story"
+      },
+      {
+        "label": "Open Heroines — Community announcement",
+        "url": "https://openheroines.org/blog/hello-we-are-open-heroines"
+      }
+    ],
+    "description": {
+      "nl": "Internationale gemeenschap voor vrouwen en non-binaire mensen die werken aan open overheid, open data en burgertechnologie, met publicaties, kennisdeling en professionele ondersteuning.",
+      "en": "International community for women and nonbinary people working in open government, open data and civic technology, with publications, knowledge-sharing and professional support."
+    },
+    "significance": {
+      "nl": "Maakt zichtbaarheid en deelname onderdeel van open digitale informatiesystemen.",
+      "en": "Makes visibility and participation part of open digital information systems."
+    },
+    "people": [],
+    "image": "beelden/open-heroines.webp",
+    "image_alt": {
+      "nl": "Open overheids- en burgerdatadashboard",
+      "en": "Open government and civic data dashboard"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "genderit",
+    "name": "GenderIT.org",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2006,
+    "period": "2006 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "research",
+      "policy"
+    ],
+    "website": "https://www.genderit.org/",
+    "sources": [
+      {
+        "label": "APC — History and 2006 GenderIT milestone",
+        "url": "https://www.apc.org/en/apc-beijing-archive"
+      },
+      {
+        "label": "APC — Feminist research and GenderIT",
+        "url": "https://www.apc.org/en/news/genderitorg-feminist-perspective-researching-technology-facilitated-gender-based-violence"
+      }
+    ],
+    "description": {
+      "nl": "Het digitale publicatieplatform van APC Women’s Rights Programme begon in 2006 om internetbeleid en digitale cultuur kritisch te onderzoeken vanuit gender- en seksuele rechten.",
+      "en": "APC Women’s Rights Programme’s digital publishing platform began in 2006 to critically examine internet policy and digital culture through gender and sexual rights."
+    },
+    "significance": {
+      "nl": "Geeft onderzoekers en grassrootsgemeenschappen, vooral uit het mondiale Zuiden, ruimte om digitale systemen en beleid te analyseren.",
+      "en": "Provides space for researchers and grassroots communities, particularly from the Global South, to analyze digital systems and policy."
+    },
+    "people": [],
+    "image": "beelden/genderit.webp",
+    "image_alt": {
+      "nl": "Digitale beleidspublicatie en internetbrowser",
+      "en": "Digital policy publication and browser"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19,
+    "related": [
+      {
+        "id": "apc-womens-rights-programme",
+        "name": "APC Women’s Rights Programme (WRP)",
+        "role": {
+          "nl": "Programma of kader verbonden aan",
+          "en": "Programme or framework connected to"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "apc-womens-rights-programme",
+    "name": "APC Women’s Rights Programme (WRP)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 1993,
+    "period": "1993 WNSP; 2011 renamed WRP",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "networking",
+      "computing-history",
+      "digital-rights"
+    ],
+    "website": "https://www.apc.org/en/people/womens-rights-programme",
+    "sources": [
+      {
+        "label": "APC — Programme mission",
+        "url": "https://www.apc.org/en/people/womens-rights-programme"
+      },
+      {
+        "label": "APC — Historical timeline",
+        "url": "https://www.apc.org/en/apc-beijing-archive"
+      }
+    ],
+    "description": {
+      "nl": "Begon in 1993 als Women’s Networking Support Programme; in 1995 ondersteunde een meertalig vrouwenteam elektronische communicatievoorzieningen bij de VN-vrouwenconferentie in Beijing. In 2011 kreeg het programma zijn huidige naam.",
+      "en": "Began in 1993 as the Women’s Networking Support Programme; in 1995 a multilingual team of women supported electronic communications at the UN women’s conference in Beijing. The programme adopted its present name in 2011."
+    },
+    "significance": {
+      "nl": "Verbindt de geschiedenis van internetinfrastructuur met technische capaciteitsopbouw, gendergelijkheid en digitale rechten.",
+      "en": "Connects the history of internet infrastructure with technical capacity-building, gender equality and digital rights."
+    },
+    "people": [],
+    "image": "beelden/apc-womens-rights-programme.webp",
+    "image_alt": {
+      "nl": "Retrocomputers verbonden over de wereld",
+      "en": "Retro computers connected around the world"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19,
+    "related": [
+      {
+        "id": "genderit",
+        "name": "GenderIT.org",
+        "role": {
+          "nl": "Verbonden project of kader",
+          "en": "Connected project or framework"
+        },
+        "source": 2
+      },
+      {
+        "id": "feminist-tech-exchange",
+        "name": "Feminist Tech Exchange (FTX)",
+        "role": {
+          "nl": "Verbonden project of kader",
+          "en": "Connected project or framework"
+        },
+        "source": 2
+      },
+      {
+        "id": "feminist-principles-internet",
+        "name": "Feminist Principles of the Internet",
+        "role": {
+          "nl": "Verbonden project of kader",
+          "en": "Connected project or framework"
+        },
+        "source": 2
+      }
+    ]
+  },
+  {
+    "id": "feminist-principles-internet",
+    "name": "Feminist Principles of the Internet",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2014,
+    "period": "2014 first framework; revised 2016",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "feminist-tech",
+      "policy"
+    ],
+    "website": "https://feministinternet.org/en/page/about",
+    "sources": [
+      {
+        "label": "Feminist Principles of the Internet — About",
+        "url": "https://feministinternet.org/en/page/about"
+      },
+      {
+        "label": "APC — Feminist internet framework",
+        "url": "https://www.apc.org/en/our-work/themes/feminist-internet"
+      }
+    ],
+    "description": {
+      "nl": "Vanaf 2014 ontwikkelden internetrechten- en genderrechtenactivisten samen principes over digitale toegang, privacy, zeggenschap en vrijheid online; de herziene versie verscheen in 2016.",
+      "en": "From 2014 digital-rights and gender-rights advocates collaboratively developed principles on online access, privacy, autonomy and freedom; a revised version appeared in 2016."
+    },
+    "significance": {
+      "nl": "Biedt een gezamenlijk referentiekader om internetinfrastructuur en beleid te beoordelen, geen programmeerorganisatie.",
+      "en": "Provides a shared framework for evaluating internet infrastructure and policy, rather than a programming organization."
+    },
+    "people": [],
+    "image": "beelden/feminist-principles-internet.webp",
+    "image_alt": {
+      "nl": "Open netwerkdiagram met privacy en verbinding",
+      "en": "Open network diagram with privacy and connection"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19,
+    "related": [
+      {
+        "id": "apc-womens-rights-programme",
+        "name": "APC Women’s Rights Programme (WRP)",
+        "role": {
+          "nl": "Programma of kader verbonden aan",
+          "en": "Programme or framework connected to"
+        },
+        "source": 2
+      }
+    ]
+  },
+  {
+    "id": "feminist-tech-exchange",
+    "name": "Feminist Tech Exchange (FTX)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2008,
+    "period": "2008 first exchange; FTX Safety Reboot documented",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "cybersecurity",
+      "education",
+      "feminist-tech"
+    ],
+    "website": "https://ftx.apc.org/",
+    "sources": [
+      {
+        "label": "APC — First Feminist Tech Exchange in 2008",
+        "url": "https://www.apc.org/en/publications/closer-than-ever"
+      },
+      {
+        "label": "APC — FTX Safety Reboot history",
+        "url": "https://www.apc.org/en/pubs/we-thing"
+      }
+    ],
+    "description": {
+      "nl": "APC WRP en AWID organiseerden in 2008 de eerste Feminist Tech Exchange in Kaapstad. Het programma groeide uit tot een netwerk en curriculum rond feministische digitale veiligheid en technische vorming.",
+      "en": "APC WRP and AWID organized the first Feminist Tech Exchange in Cape Town in 2008. The programme developed into a network and curriculum for feminist digital safety and technical learning."
+    },
+    "significance": {
+      "nl": "Verbindt praktische technologische vaardigheden met collectieve zorg en autonomie.",
+      "en": "Connects practical technology skills with collective care and autonomy."
+    },
+    "people": [],
+    "image": "beelden/feminist-tech-exchange.webp",
+    "image_alt": {
+      "nl": "Digitale veiligheidsworkshop met computers en schilden",
+      "en": "Digital safety workshop with computers and shields"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19,
+    "related": [
+      {
+        "id": "apc-womens-rights-programme",
+        "name": "APC Women’s Rights Programme (WRP)",
+        "role": {
+          "nl": "Programma of kader verbonden aan",
+          "en": "Programme or framework connected to"
+        },
+        "source": 2
+      }
+    ]
+  },
+  {
+    "id": "hacking-hustling",
+    "name": "Hacking//Hustling",
+    "kind": "collective",
+    "region": "north-america",
+    "year": null,
+    "period": "Public research and activities documented through the 2020s",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "research"
+    ],
+    "website": "https://hackinghustling.org/",
+    "sources": [
+      {
+        "label": "Hacking//Hustling — Public collective mission",
+        "url": "https://hackinghustling.org/"
+      }
+    ],
+    "description": {
+      "nl": "Collectief van sekswerkers, overlevenden en bondgenoten dat de maatschappelijke effecten van technologie onderzoekt, met aandacht voor digitale veiligheid, online platforms en mensen die door systemen of beleid worden uitgesloten.",
+      "en": "Collective of sex workers, survivors and allies studying the social effects of technology, focusing on digital safety, online platforms and people excluded by systems or policy."
+    },
+    "significance": {
+      "nl": "Onderzoekt technologie vanuit gemeenschapskennis, privacy en schadebeperking; geen verzameling van individuele identiteiten.",
+      "en": "Examines technology through community knowledge, privacy and harm reduction, without collecting individual identities."
+    },
+    "people": [],
+    "image": "beelden/hacking-hustling.webp",
+    "image_alt": {
+      "nl": "Gemeenschapsdataonderzoek en privacycontroles",
+      "en": "Community data research and privacy controls"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "rustbridge",
+    "name": "RustBridge",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2017,
+    "period": "Workshops documented in 2017; team listed",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary",
+      "racial-equity"
+    ],
+    "topics": [
+      "coding",
+      "open-source",
+      "education"
+    ],
+    "website": "https://rust-lang.org/governance/teams/",
+    "sources": [
+      {
+        "label": "Rust — RustBridge team",
+        "url": "https://rust-lang.org/governance/teams/"
+      },
+      {
+        "label": "Rust — 2017 workshops and curriculum",
+        "url": "https://blog.rust-lang.org/2017/12/21/rust-in-2017/"
+      },
+      {
+        "label": "Rust community — Workshop eligibility and history",
+        "url": "https://users.rust-lang.org/t/rust-belt-rustbridges/28332"
+      }
+    ],
+    "description": {
+      "nl": "Organiseert toegankelijke workshops over de programmeertaal Rust voor groepen die in technologie ondervertegenwoordigd zijn. In 2017 vonden workshops in meerdere landen plaats.",
+      "en": "Organizes accessible Rust programming workshops for groups underrepresented in technology. Workshops took place in several countries in 2017."
+    },
+    "significance": {
+      "nl": "Maakt technische kennismaking met systeemprogrammering mogelijk via open lesmateriaal en begeleid leren.",
+      "en": "Enables an introduction to systems programming through open curricula and guided learning."
+    },
+    "people": [
+      {
+        "name": "Ashley Williams",
+        "id": null,
+        "role": {
+          "nl": "Bijdrage aan workshopcurriculum",
+          "en": "Workshop curriculum contributor"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/rustbridge.webp",
+    "image_alt": {
+      "nl": "Programmeerbrug, tandwiel en terminals",
+      "en": "Programming bridge, gear and terminals"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "women-tech-seo",
+    "name": "Women in Tech SEO (WTS)",
+    "kind": "organization",
+    "region": "global",
+    "year": 2019,
+    "period": "2019 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "web",
+      "software",
+      "community"
+    ],
+    "website": "https://www.womenintechseo.com/about/",
+    "sources": [
+      {
+        "label": "WTS — History and mission",
+        "url": "https://www.womenintechseo.com/about/"
+      },
+      {
+        "label": "WTS — Community resources",
+        "url": "https://www.womenintechseo.com/"
+      }
+    ],
+    "description": {
+      "nl": "Areej AbuAli richtte WTS in 2019 op als gemeenschap rond technisch zoekmachinewerk, webanalyse en professionele ontwikkeling voor vrouwen en andere gemarginaliseerde genders.",
+      "en": "Areej AbuAli founded WTS in 2019 as a community around technical search optimization, web analytics and career development for women and other marginalized genders."
+    },
+    "significance": {
+      "nl": "Maakt expertise over webvindbaarheid en digitale informatie-infrastructuur zichtbaar.",
+      "en": "Makes expertise about web discoverability and digital information infrastructure visible."
+    },
+    "people": [
+      {
+        "name": "Areej AbuAli",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/women-tech-seo.webp",
+    "image_alt": {
+      "nl": "Zoekindex, webcrawlerdiagram en technische controles",
+      "en": "Search index, web crawler diagram and technical checks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 19
+  },
+  {
+    "id": "majal",
+    "name": "Majal (formerly Mideast Youth)",
+    "kind": "organization",
+    "region": "middle-east",
+    "year": 2006,
+    "period": "2006 Mideast Youth → Majal",
+    "status": "active",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "digital-rights",
+      "open-source",
+      "infrastructure"
+    ],
+    "website": "https://majal.org/our-history/",
+    "sources": [
+      {
+        "label": "Majal — History",
+        "url": "https://majal.org/our-history/"
+      },
+      {
+        "label": "AWS — Public platforms",
+        "url": "https://aws.amazon.com/blogs/startups/majal-champions-minority-rights-and-social-justice-in-the-middle-east-and-north-africa/"
+      },
+      {
+        "label": "Netherlands government — Founder and human rights work",
+        "url": "https://www.government.nl/latest/weblogs/behind-the-scenes-of-the-human-rights-tulip/2021/mideast-youth---supporting-human-rights-defenders"
+      },
+      {
+        "label": "Majal — Ahwaa project",
+        "url": "https://majal.org/ahwaa/"
+      }
+    ],
+    "description": {
+      "nl": "In 2006 ontstaan als Mideast Youth, later Majal. Ontwikkelt online platforms voor ondervertegenwoordigde stemmen in het Midden-Oosten en Noord-Afrika.",
+      "en": "Established in 2006 as Mideast Youth, later Majal. Develops online platforms for underrepresented voices across the Middle East and North Africa."
+    },
+    "significance": {
+      "nl": "Laat zien hoe webtechnologie toegang tot informatie, culturele productie en digitale gemeenschappen biedt.",
+      "en": "Demonstrates how web technology supports access to information, cultural production and digital communities."
+    },
+    "people": [
+      {
+        "name": "Esra’a Al Shafei",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3,
+        "record_id": "esraa-al-shafei"
+      }
+    ],
+    "image": "beelden/majal.webp",
+    "image_alt": {
+      "nl": "Gekoppelde webplatforms en spraakballonnen",
+      "en": "Interlinked web platforms and speech bubbles"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20,
+    "related": [
+      {
+        "id": "ahwaa",
+        "name": "Ahwaa",
+        "role": {
+          "nl": "Digitaal project",
+          "en": "Digital project"
+        },
+        "source": 4
+      }
+    ]
+  },
+  {
+    "id": "ahwaa",
+    "name": "Ahwaa",
+    "kind": "initiative",
+    "region": "middle-east",
+    "year": 2011,
+    "period": "2011 →",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "digital-rights",
+      "community",
+      "privacy"
+    ],
+    "website": "https://majal.org/ahwaa/",
+    "sources": [
+      {
+        "label": "Majal — Ahwaa project",
+        "url": "https://majal.org/ahwaa/"
+      },
+      {
+        "label": "Ahwaa — Public project description",
+        "url": "https://ahwaa.org/about"
+      },
+      {
+        "label": "Esra’a Al Shafei — Documented role",
+        "url": "https://majal.org/our-history/"
+      }
+    ],
+    "description": {
+      "nl": "In 2011 door Majal gelanceerd discussieplatform voor Arabische LGBTQ+-gemeenschappen, met privacygerichte communityfuncties.",
+      "en": "Discussion platform launched by Majal in 2011 for Arab LGBTQ+ communities with privacy-oriented community features."
+    },
+    "significance": {
+      "nl": "Technisch voorbeeld van gemeenschapsontwerp dat deelname, veiligheid en wederzijdse steun centraal stelt.",
+      "en": "Technical example of community design prioritizing participation, safety and mutual support."
+    },
+    "people": [],
+    "image": "beelden/ahwaa.webp",
+    "image_alt": {
+      "nl": "Abstracte anonieme spraakballonnen en slot",
+      "en": "Abstract anonymous speech bubbles and lock"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20,
+    "related": [
+      {
+        "id": "majal",
+        "name": "Majal (formerly Mideast Youth)",
+        "role": {
+          "nl": "Project van",
+          "en": "Project of"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "girls-in-tech",
+    "name": "Girls in Tech",
+    "kind": "organization",
+    "region": "global",
+    "year": 2007,
+    "period": "2007–2024 global organization",
+    "status": "closed",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://www.adrianagascoigne.co/about",
+    "sources": [
+      {
+        "label": "Adriana Gascoigne — Founder biography",
+        "url": "https://www.adrianagascoigne.co/about"
+      },
+      {
+        "label": "Girls in Tech — 2024 farewell announcement",
+        "url": "https://www.linkedin.com/posts/girlsintech-global_girlsintech-womenintech-farewell-activity-7216121112592588803-AP-p/"
+      }
+    ],
+    "description": {
+      "nl": "In 2007 opgericht netwerk dat programma’s voor onderwijs, professionele ontwikkeling en deelname van vrouwen aan technologie bood. In 2024 sloot de wereldwijde organisatie.",
+      "en": "Network established in 2007 offering education, professional development and women’s participation in technology. The global organization closed in 2024."
+    },
+    "significance": {
+      "nl": "Historisch voorbeeld van internationale gemeenschapsvorming en ook van de kwetsbaarheid van financiering.",
+      "en": "Historical example of international community-building and the vulnerability of funding."
+    },
+    "people": [
+      {
+        "name": "Adriana Gascoigne",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/girls-in-tech.webp",
+    "image_alt": {
+      "nl": "Historische netwerktijdlijn",
+      "en": "Historical network timeline"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "cybersafe-foundation",
+    "name": "CyberSafe Foundation",
+    "kind": "organization",
+    "region": "africa",
+    "year": 2019,
+    "period": "2019 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "digital-literacy",
+      "education"
+    ],
+    "website": "https://cybersafefoundation.org/",
+    "sources": [
+      {
+        "label": "CyberSafe Foundation — 2022 report",
+        "url": "https://cybersafefoundation.org/2023/03/01/2022-annual-report/"
+      },
+      {
+        "label": "SANS — CyberSafe partnership",
+        "url": "https://www.sans.org/press/announcements/cybersafe-sans-launch-ai-security-fellowship-women-cybersecurity-across-africa"
+      },
+      {
+        "label": "CyberSafe Foundation — CyberGirls Fellowship",
+        "url": "https://cybersafefoundation.org/our-programs/cybergirls-fellowship/"
+      }
+    ],
+    "description": {
+      "nl": "In 2019 opgerichte organisatie voor veilige en inclusieve digitale toegang in Afrika. Organiseert training en programma’s voor digitale veiligheid.",
+      "en": "Organization founded in 2019 to advance safe and inclusive digital access in Africa. Runs training and digital safety programs."
+    },
+    "significance": {
+      "nl": "Versterkt digitale veiligheid én vormt een route naar technische beroepen voor vrouwen.",
+      "en": "Strengthens digital safety while creating pathways to technical careers for women."
+    },
+    "people": [
+      {
+        "name": "Confidence Staveley",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1,
+        "record_id": "confidence-staveley"
+      }
+    ],
+    "image": "beelden/cybersafe-foundation.webp",
+    "image_alt": {
+      "nl": "Digitaal veiligheidsschild en trainingslaptops",
+      "en": "Digital security shield and training laptops"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20,
+    "related": [
+      {
+        "id": "cybergirls-fellowship",
+        "name": "CyberGirls Fellowship",
+        "role": {
+          "nl": "Opleidingsprogramma",
+          "en": "Training programme"
+        },
+        "source": 3
+      }
+    ]
+  },
+  {
+    "id": "cybergirls-fellowship",
+    "name": "CyberGirls Fellowship",
+    "kind": "initiative",
+    "region": "africa",
+    "year": 2022,
+    "period": "Documented in 2022 annual report; programme ongoing",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://cybersafefoundation.org/our-programs/cybergirls-fellowship/",
+    "sources": [
+      {
+        "label": "CyberSafe Foundation — Fellowship",
+        "url": "https://cybersafefoundation.org/our-programs/cybergirls-fellowship/"
+      },
+      {
+        "label": "CyberSafe Foundation — 2022 report",
+        "url": "https://cybersafefoundation.org/2023/03/01/2022-annual-report/"
+      }
+    ],
+    "description": {
+      "nl": "Een kosteloos fellowship van CyberSafe Foundation waarin jonge Afrikaanse vrouwen cybersecurityvaardigheden ontwikkelen en begeleiding ontvangen. In 2022 gedocumenteerd in het jaarverslag.",
+      "en": "A free CyberSafe Foundation fellowship in which young African women develop cybersecurity skills and receive guidance. Documented in its 2022 annual report."
+    },
+    "significance": {
+      "nl": "Vermindert financiële drempels tot technische veiligheidstraining en werkervaring.",
+      "en": "Reduces economic barriers to technical security education and work experience."
+    },
+    "people": [],
+    "image": "beelden/cybergirls-fellowship.webp",
+    "image_alt": {
+      "nl": "Cybersecurity-leerroute",
+      "en": "Cybersecurity learning pathway"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20,
+    "related": [
+      {
+        "id": "cybersafe-foundation",
+        "name": "CyberSafe Foundation",
+        "role": {
+          "nl": "Programma van",
+          "en": "Programme of"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "women-in-technology-uganda",
+    "name": "Women in Technology Uganda (WITU)",
+    "kind": "organization",
+    "region": "africa",
+    "year": 2019,
+    "period": "Documented by 2019; exact founding date unverified",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "digital-literacy",
+      "mentoring"
+    ],
+    "website": "https://www.witu.org/about-us",
+    "sources": [
+      {
+        "label": "WITU — About",
+        "url": "https://www.witu.org/about-us"
+      },
+      {
+        "label": "Harvard — Founder",
+        "url": "https://sici.hks.harvard.edu/person/barbara-birungi-mutabazi/"
+      },
+      {
+        "label": "Konrad Adenauer Stiftung — 2019 programme documentation",
+        "url": "https://www.kas.de/en/web/uganda/single-title/-/content/from-work-to-working-it"
+      }
+    ],
+    "description": {
+      "nl": "Oegandese organisatie voor digitale en technische vaardigheden, ondernemerschap en economische zelfstandigheid. Biedt begeleiding en netwerken voor deelnemers.",
+      "en": "Ugandan organization supporting digital and technical skills, entrepreneurship and economic independence. Offers guidance and networks for participants."
+    },
+    "significance": {
+      "nl": "Verbindt praktische scholing aan toegang tot werk voor vrouwen uit ondervertegenwoordigde gemeenschappen.",
+      "en": "Connects practical training with employment access for women in underserved communities."
+    },
+    "people": [
+      {
+        "name": "Barbara Birungi Mutabazi",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/women-in-technology-uganda.webp",
+    "image_alt": {
+      "nl": "Computerlab en mentorschap",
+      "en": "Computer lab and mentoring"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "shecancode-rwanda",
+    "name": "SheCanCODE (Rwanda)",
+    "kind": "initiative",
+    "region": "africa",
+    "year": 2018,
+    "period": "2018 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://www.shecancodeschool.org/about/who-we-are",
+    "sources": [
+      {
+        "label": "SheCanCODE — History and programme",
+        "url": "https://www.shecancodeschool.org/about/who-we-are"
+      },
+      {
+        "label": "UNHCR — Technical education in 2025",
+        "url": "https://help.unhcr.org/rwanda/2025/02/26/shecancode-a-life-changing-opportunity-for-refugee-women-in-kigali/"
+      }
+    ],
+    "description": {
+      "nl": "Programmeerschool van Igire Rwanda Organization, gestart in 2018 met een eerste cohort jonge vrouwen.",
+      "en": "Coding school of Igire Rwanda Organization, launched in 2018 with a first cohort of young women."
+    },
+    "significance": {
+      "nl": "Verbindt webontwikkeling, praktijkprojecten en loopbaanbegeleiding, onder meer voor vluchtelingen.",
+      "en": "Connects web development, practical projects and career support, including for refugees."
+    },
+    "people": [],
+    "image": "beelden/shecancode-rwanda.webp",
+    "image_alt": {
+      "nl": "Webontwikkelingsbootcamp",
+      "en": "Web development bootcamp"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "generation-girl",
+    "name": "Generation Girl",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2018,
+    "period": "2018 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://generationgirl.org/about",
+    "sources": [
+      {
+        "label": "Generation Girl — About",
+        "url": "https://generationgirl.org/about"
+      },
+      {
+        "label": "IKEA Social Entrepreneurship — Partner profile",
+        "url": "https://www.ikeasocialentrepreneurship.org/en/social-enterprises/generation-girl"
+      }
+    ],
+    "description": {
+      "nl": "Indonesische organisatie die in 2018 begon met praktische programmeerworkshops voor meisjes en daarna het STEM-onderwijs verbreedde.",
+      "en": "Indonesian organization that started in 2018 with hands-on coding workshops for girls and subsequently expanded its STEM education."
+    },
+    "significance": {
+      "nl": "Maakt softwareontwikkeling toegankelijk via eigen projecten en lokale leergemeenschappen.",
+      "en": "Makes software development accessible through personal projects and local learning communities."
+    },
+    "people": [
+      {
+        "name": "Anbita Nadine Siregar",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/generation-girl.webp",
+    "image_alt": {
+      "nl": "Codeclub voor webprojecten",
+      "en": "Website coding club"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "women-in-tech-africa",
+    "name": "Women in Tech Africa (WITA)",
+    "kind": "collective",
+    "region": "africa",
+    "year": 2018,
+    "period": "2018 EQUALS in Tech Award; exact founding date not asserted",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "community",
+      "mentoring",
+      "technology"
+    ],
+    "website": "https://www.itu.int/en/mediacentre/Pages/2018-PR30.aspx",
+    "sources": [
+      {
+        "label": "ITU — 2018 EQUALS in Tech Award",
+        "url": "https://www.itu.int/en/mediacentre/Pages/2018-PR30.aspx"
+      },
+      {
+        "label": "Women in Tech Week — About",
+        "url": "https://womenintechweek.com/about-us/"
+      }
+    ],
+    "description": {
+      "nl": "Pan-Afrikaans netwerk voor vrouwen in technologie, onderscheiden bij de EQUALS in Tech Awards in 2018.",
+      "en": "Pan-African network for women in technology, recognized at the EQUALS in Tech Awards in 2018."
+    },
+    "significance": {
+      "nl": "Bevordert kennisuitwisseling, zichtbaarheid en professioneel leiderschap in de Afrikaanse technologiesector; actuele werking niet bevestigd.",
+      "en": "Promotes knowledge-sharing, visibility and professional leadership in Africa’s technology sector; current operations unconfirmed."
+    },
+    "people": [],
+    "image": "beelden/women-in-tech-africa.webp",
+    "image_alt": {
+      "nl": "Pan-Afrikaans professioneel netwerk",
+      "en": "Pan-African professional network"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "women-techsters",
+    "name": "Women Techsters",
+    "kind": "initiative",
+    "region": "africa",
+    "year": 2019,
+    "period": "2019 milestone; programme continuing",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "data",
+      "cybersecurity",
+      "education"
+    ],
+    "website": "https://www.tech4dev.com/programs/women-techsters-program",
+    "sources": [
+      {
+        "label": "Tech4Dev — Women Techsters",
+        "url": "https://www.tech4dev.com/programs/women-techsters-program"
+      },
+      {
+        "label": "Microsoft — Programme partnership",
+        "url": "https://news.microsoft.com/en-xm/2021/03/09/microsoft-and-tech4dev-partner-on-women-techsters-initiative-for-girls-and-women-acquire-digital-skills-across-the-continent/"
+      },
+      {
+        "label": "Women Techsters — History",
+        "url": "https://www.womentechsters.org/"
+      }
+    ],
+    "description": {
+      "nl": "Gratis technisch opleidingsprogramma van Tech4Dev voor meisjes en vrouwen uit achtergestelde Afrikaanse gemeenschappen. In 2019 gepresenteerd bij de UN Solutions Summit.",
+      "en": "Free technical education program by Tech4Dev for girls and women from marginalized African communities. Presented at the UN Solutions Summit in 2019."
+    },
+    "significance": {
+      "nl": "Koppelt programmeeronderwijs, data en cybersecurity aan werkervaring en professionele ondersteuning.",
+      "en": "Connects programming, data and cybersecurity education with work experience and professional support."
+    },
+    "people": [],
+    "image": "beelden/women-techsters.webp",
+    "image_alt": {
+      "nl": "Data- en softwareleertrajecten",
+      "en": "Data and software learning tracks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "she-loves-data",
+    "name": "She Loves Data",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "data",
+      "ai",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://shelovesdata.com/faq/",
+    "sources": [
+      {
+        "label": "She Loves Data — FAQ and history",
+        "url": "https://shelovesdata.com/faq/"
+      },
+      {
+        "label": "She Loves Data — About",
+        "url": "https://shelovesdata.com/about-us/"
+      }
+    ],
+    "description": {
+      "nl": "In Singapore begonnen internationaal netwerk voor kosteloos onderwijs in data, AI en digitale technologie.",
+      "en": "International network originating in Singapore for free learning in data, AI and digital technology."
+    },
+    "significance": {
+      "nl": "Verlaagt drempels tot datavaardigheden en bouwt gemeenschappen rond technische ontwikkeling.",
+      "en": "Reduces barriers to data skills and builds technical development communities."
+    },
+    "people": [],
+    "image": "beelden/she-loves-data.webp",
+    "image_alt": {
+      "nl": "Datadashboards en leercirkels",
+      "en": "Data dashboards and learning circles"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "fossia",
+    "name": "FOSSIA (formerly FOSFEM)",
+    "kind": "collective",
+    "region": "asia",
+    "year": 2025,
+    "period": "2025 documented at IndiaFOSS; founding date unverified",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "software",
+      "accessibility"
+    ],
+    "website": "https://fossia.vercel.app/resources/faq",
+    "sources": [
+      {
+        "label": "FOSSIA — Community FAQ",
+        "url": "https://fossia.vercel.app/resources/faq"
+      },
+      {
+        "label": "FOSSIA — Open-source repositories",
+        "url": "https://github.com/fossiaorg"
+      },
+      {
+        "label": "IndiaFOSS 2025 — Presentation",
+        "url": "https://fossunited.org/c/indiafoss/2025/cfp/d0fhsl154g"
+      }
+    ],
+    "description": {
+      "nl": "Vrouwgerichte Indiase gemeenschap voor vrije en opensourcesoftware. Ontwikkelt projecten die inclusie en toegankelijkheid bevorderen.",
+      "en": "Women-centered Indian community for free and open-source software. Develops projects that advance inclusion and accessibility."
+    },
+    "significance": {
+      "nl": "Stimuleert concrete softwarebijdragen en toegankelijk ontwerp vanuit ondervertegenwoordigde groepen.",
+      "en": "Encourages concrete software contributions and accessible design from underrepresented communities."
+    },
+    "people": [],
+    "image": "beelden/fossia.webp",
+    "image_alt": {
+      "nl": "Opensourcecode en toegankelijke interface",
+      "en": "Open-source coding and accessible interface"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "witech-ph",
+    "name": "WiTech (Youth for Women in Technology)",
+    "kind": "organization",
+    "region": "asia",
+    "year": 2016,
+    "period": "2016 blog; 2017 community events; current status unverified",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "software",
+      "community"
+    ],
+    "website": "https://witechblog.wordpress.com/about/witech-history/",
+    "sources": [
+      {
+        "label": "WiTech — History",
+        "url": "https://witechblog.wordpress.com/about/witech-history/"
+      },
+      {
+        "label": "Philippines Embassy — Founder and 2021 programme",
+        "url": "https://philippine-embassy.de/2021/05/18/uplift-sessions-season-2-episode-3-walang-iwanan-filipinos-innovating-inclusion/"
+      }
+    ],
+    "description": {
+      "nl": "Filipijnse jongerenorganisatie die in 2016 als blog begon en in 2017 uitgroeide tot een platform voor technische conferenties en onderwijs.",
+      "en": "Philippine youth organization that began as a blog in 2016 and grew into a platform for technical conferences and education in 2017."
+    },
+    "significance": {
+      "nl": "Jeugdgeleide infrastructuur voor zichtbaarheid en toegang tot programmeren.",
+      "en": "Youth-led infrastructure for visibility and access to programming."
+    },
+    "people": [
+      {
+        "name": "Audrey Pe",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/witech-ph.webp",
+    "image_alt": {
+      "nl": "Jongerenconferentie over technologie",
+      "en": "Student-led tech conference"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "women-of-open-source",
+    "name": "Women of Open Source",
+    "kind": "collective",
+    "region": "global",
+    "year": null,
+    "period": "Current public community documented; founding date unknown",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "open-source",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://womenofopensource.org/about/",
+    "sources": [
+      {
+        "label": "Women of Open Source — About",
+        "url": "https://womenofopensource.org/about/"
+      },
+      {
+        "label": "Women of Open Source — Support",
+        "url": "https://womenofopensource.org/support/"
+      }
+    ],
+    "description": {
+      "nl": "Internationale vrijwilligersgemeenschap die cis- en transvrouwen en genderdiverse mensen in opensourcesoftware ondersteunt.",
+      "en": "International volunteer community supporting cis and trans women and gender-diverse people in open-source software."
+    },
+    "significance": {
+      "nl": "Bouwt middelen, workshops en mentorschap voor een inclusievere bijdragersgemeenschap.",
+      "en": "Develops resources, workshops and mentorship for a more inclusive contributor community."
+    },
+    "people": [],
+    "image": "beelden/women-of-open-source.webp",
+    "image_alt": {
+      "nl": "Vertakkende software-repository en teamwork",
+      "en": "Software repository branching and teamwork"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "queer-muslim-project",
+    "name": "The Queer Muslim Project",
+    "kind": "initiative",
+    "region": "asia",
+    "year": 2017,
+    "period": "2017 →",
+    "status": "active",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "infrastructure",
+      "digital-culture",
+      "community"
+    ],
+    "website": "https://tqmp.in/who-we-are/",
+    "sources": [
+      {
+        "label": "The Queer Muslim Project — About",
+        "url": "https://tqmp.in/who-we-are/"
+      },
+      {
+        "label": "Reuters Institute at Oxford — Digital platform history",
+        "url": "https://reutersinstitute.politics.ox.ac.uk/news/born-facebook-queer-muslim-project-reaches-large-lgbtqia-community-asia-and-beyond"
+      }
+    ],
+    "description": {
+      "nl": "In 2017 in India begonnen digitaal platform voor queer moslimgemeenschappen, later uitgebreid met media-, kunst- en verhalenprogramma’s.",
+      "en": "Digital platform launched in India in 2017 for queer Muslim communities, later expanded to media, art and storytelling programs."
+    },
+    "significance": {
+      "nl": "Toont hoe digitale infrastructuur ondervertegenwoordigde stemmen ruimte biedt om eigen verhalen te delen.",
+      "en": "Shows how digital infrastructure enables underrepresented voices to share their own narratives."
+    },
+    "people": [
+      {
+        "name": "Rafiul Alom Rahman",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/queer-muslim-project.webp",
+    "image_alt": {
+      "nl": "Abstracte digitale vertelpagina’s",
+      "en": "Abstract digital storytelling pages"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "sappho-dalil",
+    "name": "Sappho DALIL (Digital Archive for LGBTQ Information and Learning)",
+    "kind": "initiative",
+    "region": "asia",
+    "year": 2016,
+    "period": "2016 launch; current archive operation unverified",
+    "status": "historical",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "archives",
+      "metadata",
+      "infrastructure"
+    ],
+    "website": "https://www.sapphokolkata.in/our-journey/details/62",
+    "sources": [
+      {
+        "label": "Sappho for Equality — DALIL project launch",
+        "url": "https://www.sapphokolkata.in/our-journey/details/62"
+      },
+      {
+        "label": "QAMRA — Parent organization",
+        "url": "https://archives.qamra.in/agents/corporate_entities/20"
+      }
+    ],
+    "description": {
+      "nl": "Digitaal archiefproject van Sappho for Equality, gelanceerd op 19 februari 2016 voor queer-feministische en seksualiteitsrechtengeschiedenis in Oost-India.",
+      "en": "Digital archive project of Sappho for Equality launched on 19 February 2016 for queer-feminist and sexuality-rights history in eastern India."
+    },
+    "significance": {
+      "nl": "Illustreert de betekenis van digitale archivering voor voortbestaan en vindbaarheid van lokale geschiedenissen.",
+      "en": "Illustrates the importance of digital archiving for preserving and discovering local histories."
+    },
+    "people": [],
+    "image": "beelden/sappho-dalil.webp",
+    "image_alt": {
+      "nl": "Digitale archiefmappen en historische documenten",
+      "en": "Digital archive folders and historical documents"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 20
+  },
+  {
+    "id": "iffat-rose-gill",
+    "name": "Iffat Rose Gill",
+    "kind": "person",
+    "region": "europe",
+    "year": 2015,
+    "period": "2015 · The Code to Change",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "coding",
+      "mentoring"
+    ],
+    "website": "https://www.unesco.org/en/open-science/inclusive-science/code-change",
+    "sources": [
+      {
+        "label": "Iffat Rose Gill — Documented contribution",
+        "url": "https://www.unesco.org/en/open-science/inclusive-science/code-change"
+      },
+      {
+        "label": "Iffat Rose Gill — Additional documented source",
+        "url": "https://codetochange.eu/"
+      },
+      {
+        "label": "Iffat Rose Gill — Additional documented source",
+        "url": "https://www.iamsterdam.com/en/business/startupamsterdam/startup-ecosystem/amsterdams-wonder-women"
+      }
+    ],
+    "description": {
+      "nl": "Richtte The Code to Change op om technische vaardigheden, mentorschap en toegang tot IT-werk beschikbaar te maken voor vrouwen en ondervertegenwoordigde groepen.",
+      "en": "Founded The Code to Change to provide technical skills, mentoring and access to IT work for women and underrepresented groups."
+    },
+    "significance": {
+      "nl": "Verbindt digitale geletterdheid met economische zelfstandigheid en praktische loopbaanroutes.",
+      "en": "Connects digital literacy with economic independence and practical career pathways."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "code-to-change",
+        "name": "The Code to Change",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/iffat-rose-gill.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Iffat Rose Gill",
+      "en": "Pixel-art portrait of Iffat Rose Gill"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "The Code to Change named leadership image; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://codetochange.eu/"
+  },
+  {
+    "id": "ayumi-moore-aoki",
+    "name": "Ayumi Moore Aoki",
+    "kind": "person",
+    "region": "global",
+    "year": 2018,
+    "period": "2018 · Women in Tech Global",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "community",
+      "policy"
+    ],
+    "website": "https://tdgi.org/people/ayumi-moore-aoki/",
+    "sources": [
+      {
+        "label": "Ayumi Moore Aoki — Documented contribution",
+        "url": "https://tdgi.org/people/ayumi-moore-aoki/"
+      },
+      {
+        "label": "Ayumi Moore Aoki — Additional documented source",
+        "url": "https://women-in-tech.org/team/"
+      }
+    ],
+    "description": {
+      "nl": "Begon in 2008 als autodidactisch programmeur en richtte in 2018 Women in Tech Global op.",
+      "en": "Began as a self-taught coder in 2008 and founded Women in Tech Global in 2018."
+    },
+    "significance": {
+      "nl": "Bouwt internationale netwerken die deelname van vrouwen aan technologie en technische beroepen ondersteunen.",
+      "en": "Builds international networks supporting women’s participation in technology and technical careers."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "women-in-tech-global",
+        "name": "Women in Tech Global",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/ayumi-moore-aoki.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Ayumi Moore Aoki",
+      "en": "Pixel-art portrait of Ayumi Moore Aoki"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Tech Diplomacy Global Institute named professional portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://tdgi.org/people/ayumi-moore-aoki/"
+  },
+  {
+    "id": "isabel-sieh",
+    "name": "Isabel Sieh",
+    "kind": "person",
+    "region": "asia",
+    "year": 2016,
+    "period": "2016 · Girls Will Code documented; later CS project portfolio",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "research"
+    ],
+    "website": "https://pycon-2016.python.ph/",
+    "sources": [
+      {
+        "label": "Isabel Sieh — Documented contribution",
+        "url": "https://pycon-2016.python.ph/"
+      },
+      {
+        "label": "Isabel Sieh — Additional documented source",
+        "url": "https://news.microsoft.com/en-ph/2018/03/08/microsoft-celebrates-international-womens-day-encouraging-young-women-asia-makewhatsnext/"
+      },
+      {
+        "label": "Isabel Sieh — Additional documented source",
+        "url": "https://isabelsieh.netlify.app/"
+      }
+    ],
+    "description": {
+      "nl": "Startte Girls Will Code om programmeeronderwijs voor meisjes toegankelijker te maken en zette haar werk voort in computerwetenschap en technisch onderwijs.",
+      "en": "Started Girls Will Code to make programming education more accessible to girls and continued her work in computer science and technical education."
+    },
+    "significance": {
+      "nl": "Verbindt vroeg leren programmeren met maatschappelijke toepassingen en computerwetenschappelijke verdieping.",
+      "en": "Connects early coding education with social applications and deeper computing study."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "girls-will-code-ph",
+        "name": "Girls Will Code (Philippines)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/isabel-sieh.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Isabel Sieh",
+      "en": "Pixel-art portrait of Isabel Sieh"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Named self-published adult professional portfolio image; reference only, not a childhood photo. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://isabelsieh.netlify.app/"
+  },
+  {
+    "id": "hanan-salam",
+    "name": "Hanan Salam",
+    "kind": "person",
+    "region": "middle-east",
+    "year": 2016,
+    "period": "2016 Women in AI origins; university CV lists 2017 co-founding",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "ai",
+      "robotics",
+      "research"
+    ],
+    "website": "https://nyuad.nyu.edu/en/academics/divisions/science/faculty/hanan-salam.html",
+    "sources": [
+      {
+        "label": "Hanan Salam — Documented contribution",
+        "url": "https://nyuad.nyu.edu/en/academics/divisions/science/faculty/hanan-salam.html"
+      },
+      {
+        "label": "Hanan Salam — Additional documented source",
+        "url": "https://www.womeninai.co/about-wai"
+      },
+      {
+        "label": "Hanan Salam — Additional documented source",
+        "url": "https://nyuad.nyu.edu/content/dam/nyuad/faculty/science/hanan-salam/hana-salam-cv.pdf#page=1"
+      }
+    ],
+    "description": {
+      "nl": "Onderzoekt mens-machine-interactie, sociale robotica, computer vision en machine learning en richtte Women in AI mede op.",
+      "en": "Researches human-machine interaction, social robotics, computer vision and machine learning and co-founded Women in AI."
+    },
+    "significance": {
+      "nl": "Verbindt technisch AI-onderzoek met onderwijs en het verminderen van ondervertegenwoordiging in het vakgebied.",
+      "en": "Connects technical AI research with education and efforts to reduce underrepresentation in the field."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "women-in-ai",
+        "name": "Women in AI (WAI)",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/hanan-salam.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Hanan Salam",
+      "en": "Pixel-art portrait of Hanan Salam"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "NYU Abu Dhabi named faculty portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://nyuad.nyu.edu/en/academics/divisions/science/faculty/hanan-salam.html"
+  },
+  {
+    "id": "mia-shah-dand",
+    "name": "Mia Shah-Dand",
+    "kind": "person",
+    "region": "global",
+    "year": 2018,
+    "period": "2018 · Women in AI Ethics list",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "ai",
+      "policy",
+      "community"
+    ],
+    "website": "https://womeninaiethics.org/about-us/",
+    "sources": [
+      {
+        "label": "Mia Shah-Dand — Documented contribution",
+        "url": "https://womeninaiethics.org/about-us/"
+      },
+      {
+        "label": "Mia Shah-Dand — Additional documented source",
+        "url": "https://www.carnegiecouncil.org/people/mia-shah-dand"
+      },
+      {
+        "label": "Mia Shah-Dand — Additional documented source",
+        "url": "https://cjai.co.uk/wp-content/uploads/2024/11/In-Conversation-with-Mia-Shah-Dand.pdf#page=1"
+      }
+    ],
+    "description": {
+      "nl": "Startte Women in AI Ethics met een jaarlijkse lijst die de bijdragen van vrouwen aan AI-ethiek zichtbaar maakt.",
+      "en": "Launched Women in AI Ethics with an annual list highlighting women’s contributions to AI ethics."
+    },
+    "significance": {
+      "nl": "Verbindt verantwoord AI-ontwerp met bredere erkenning van expertise buiten traditionele technische netwerken.",
+      "en": "Connects responsible AI design with broader recognition of expertise outside traditional technical networks."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "women-in-ai-ethics",
+        "name": "Women in AI Ethics (WAIE)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/mia-shah-dand.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Mia Shah-Dand",
+      "en": "Pixel-art portrait of Mia Shah-Dand"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Carnegie Council named professional portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://www.carnegiecouncil.org/people/mia-shah-dand"
+  },
+  {
+    "id": "confidence-staveley",
+    "name": "Confidence Staveley",
+    "kind": "person",
+    "region": "africa",
+    "year": 2019,
+    "period": "2019 · CyberSafe Foundation founded",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "cybersecurity",
+      "education",
+      "software"
+    ],
+    "website": "https://www.sans.org/profiles/confidence-staveley",
+    "sources": [
+      {
+        "label": "Confidence Staveley — Documented contribution",
+        "url": "https://www.sans.org/profiles/confidence-staveley"
+      },
+      {
+        "label": "Confidence Staveley — Additional documented source",
+        "url": "https://cybersafefoundation.org/wp-content/uploads/2024/06/Cybersafe-Foundation-2023-Impact-Report.pdf#page=2"
+      },
+      {
+        "label": "Confidence Staveley — Additional documented source",
+        "url": "https://nordicapis.com/speakers/confidence-staveley/"
+      }
+    ],
+    "description": {
+      "nl": "Schrijft en onderwijst over API-beveiliging, cyberveiligheid en verantwoord technologisch beheer en richtte CyberSafe Foundation op.",
+      "en": "Writes and teaches about API security, cybersecurity and responsible technology governance, and founded CyberSafe Foundation."
+    },
+    "significance": {
+      "nl": "Verbindt technische beveiligingskennis met toegang van ondervertegenwoordigde groepen tot IT-opleidingen.",
+      "en": "Connects technical security knowledge with access to IT training for underrepresented groups."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "cybersafe-foundation",
+        "name": "CyberSafe Foundation",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/confidence-staveley.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Confidence Staveley",
+      "en": "Pixel-art portrait of Confidence Staveley"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Nordic APIs named 2024 speaker portrait; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://nordicapis.com/speakers/confidence-staveley/"
+  },
+  {
+    "id": "sara-chipps",
+    "name": "Sara Chipps",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2014,
+    "period": "2014 · Jewelbots founded; earlier Girl Develop It",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "hardware",
+      "open-source",
+      "education"
+    ],
+    "website": "https://jewelbots.com/pages/about-us",
+    "sources": [
+      {
+        "label": "Sara Chipps — Documented contribution",
+        "url": "https://jewelbots.com/pages/about-us"
+      },
+      {
+        "label": "Sara Chipps — Additional documented source",
+        "url": "https://www.facesofopensource.com/sara-chipps/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Girl Develop It mede op en ontwikkelde met collega’s Jewelbots, programmeerbare sieraden die kinderen met software en elektronica laten experimenteren.",
+      "en": "Co-founded Girl Develop It and developed Jewelbots with colleagues, programmable jewelry enabling children to experiment with software and electronics."
+    },
+    "significance": {
+      "nl": "Verbindt open hardware en softwareonderwijs met een herkenbaar creatief product.",
+      "en": "Connects open hardware and software education with a relatable creative product."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "girl-develop-it",
+        "name": "Girl Develop It",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/sara-chipps.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Sara Chipps",
+      "en": "Pixel-art portrait of Sara Chipps"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Peter Adams / Faces of Open Source named portrait; reference only, no open license asserted. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://www.facesofopensource.com/sara-chipps/"
+  },
+  {
+    "id": "sarah-mei",
+    "name": "Sarah Mei",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2009,
+    "period": "2009 · RailsBridge",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "software",
+      "open-source",
+      "education"
+    ],
+    "website": "https://bridgefoundry.org/history-and-where-we-are-now",
+    "sources": [
+      {
+        "label": "Sarah Mei — Documented contribution",
+        "url": "https://bridgefoundry.org/history-and-where-we-are-now"
+      },
+      {
+        "label": "Sarah Mei — Additional documented source",
+        "url": "https://docs.railsbridge.org/workshop/more_teacher_training"
+      },
+      {
+        "label": "Sarah Mei — Additional documented source",
+        "url": "https://sfruby.com/speakers-2025"
+      }
+    ],
+    "description": {
+      "nl": "Leidde met Sarah Allen de ontwikkeling van RailsBridge-workshops en werkt aan softwareontwikkeling en ontwerp.",
+      "en": "Led development of RailsBridge workshops with Sarah Allen and works on software engineering and design."
+    },
+    "significance": {
+      "nl": "Maakte praktisch leren programmeren in Ruby en Rails toegankelijker voor groepen die onvoldoende vertegenwoordigd waren.",
+      "en": "Made hands-on Ruby and Rails programming education more accessible to underrepresented groups."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "railsbridge",
+        "name": "RailsBridge / Bridge Foundry",
+        "role": {
+          "nl": "Mede-initiatiefnemer",
+          "en": "Co-initiator"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/sarah-mei.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Sarah Mei",
+      "en": "Pixel-art portrait of Sarah Mei"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "SF Ruby 2025 named speaker photograph; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://sfruby.com/speakers-2025"
+  },
+  {
+    "id": "jac-sm-kee",
+    "name": "Jac sm Kee",
+    "kind": "person",
+    "region": "asia",
+    "year": 2020,
+    "period": "2020 · Numun Fund germination; 2022 first grant cycle",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "feminist-tech",
+      "infrastructure",
+      "digital-rights"
+    ],
+    "website": "https://numun.fund/who-we-are/",
+    "sources": [
+      {
+        "label": "Jac sm Kee — Documented contribution",
+        "url": "https://numun.fund/who-we-are/"
+      },
+      {
+        "label": "Jac sm Kee — Additional documented source",
+        "url": "https://www.fordfoundation.org/news-and-stories/big-ideas/make-it-count/numun-fund/"
+      },
+      {
+        "label": "Jac sm Kee — Additional documented source",
+        "url": "https://www.apc.org/en/publications/closer-than-ever"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Numun Fund mede op om feministische technologieorganisaties structureel te ondersteunen en te verbinden.",
+      "en": "Co-founded Numun Fund to sustainably resource and connect feminist technology organizations."
+    },
+    "significance": {
+      "nl": "Maakt zichtbaar dat vrije, veilige en inclusieve digitale infrastructuur ook langdurige gemeenschapsfinanciering nodig heeft.",
+      "en": "Highlights that free, safe and inclusive digital infrastructure also requires long-term community funding."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "numun-fund",
+        "name": "Numun Fund",
+        "role": {
+          "nl": "Oprichtersteam",
+          "en": "Founding team"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/jac-sm-kee.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Jac sm Kee",
+      "en": "Pixel-art portrait of Jac sm Kee"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Ford Foundation named headshot in editorial graphic; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://www.fordfoundation.org/news-and-stories/big-ideas/make-it-count/numun-fund/"
+  },
+  {
+    "id": "esraa-al-shafei",
+    "name": "Esra’a Al Shafei",
+    "kind": "person",
+    "region": "middle-east",
+    "year": 2006,
+    "period": "2006 · Majal (Mideast Youth) founded",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "infrastructure",
+      "digital-rights",
+      "privacy"
+    ],
+    "website": "https://fellows.ted.com/fellows/245423",
+    "sources": [
+      {
+        "label": "Esra’a Al Shafei — Documented contribution",
+        "url": "https://fellows.ted.com/fellows/245423"
+      },
+      {
+        "label": "Esra’a Al Shafei — Additional documented source",
+        "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/esraa-al-shafei/"
+      },
+      {
+        "label": "Esra’a Al Shafei — Additional documented source",
+        "url": "https://majal.org/our-history/"
+      },
+      {
+        "label": "Esra’a Al Shafei — Additional documented source",
+        "url": "https://www.government.nl/latest/weblogs/behind-the-scenes-of-the-human-rights-tulip/2021/mideast-youth---supporting-human-rights-defenders"
+      }
+    ],
+    "description": {
+      "nl": "Bouwde Majal, een netwerk van digitale platforms, waaronder Ahwaa voor Arabische LGBTQ+-gemeenschappen, en werkt aan onderzoek naar digitale surveillance.",
+      "en": "Built Majal, a network of digital platforms including Ahwaa for Arab LGBTQ+ communities, and works on research into digital surveillance."
+    },
+    "significance": {
+      "nl": "Laat zien hoe ontwerpkeuzes in software toegang, zeggenschap en veiligheid van gemeenschappen kunnen ondersteunen.",
+      "en": "Shows how software design choices can support community access, autonomy and safety."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "majal",
+        "name": "Majal (formerly Mideast Youth)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 4
+      }
+    ],
+    "image": "beelden/esraa-al-shafei.webp",
+    "image_alt": {
+      "nl": "Werkillustratie: verbonden digitale platforms en beveiligde spraakballonnen, geen portret",
+      "en": "Work illustration: connected digital platforms and protected speech bubbles, not a portrait"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "image_credit": "Deliberately a work illustration without any human likeness; respects the person’s public privacy choices.",
+    "verified": "2026-12-28",
+    "batch": 21
+  },
+  {
+    "id": "nushin-yazdani",
+    "name": "Nushin Yazdani",
+    "kind": "person",
+    "region": "europe",
+    "year": 2022,
+    "period": "2022 · Dreaming Beyond AI public project",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "ai",
+      "digital-design",
+      "digital-art"
+    ],
+    "website": "https://nushinyazdani.com/About",
+    "sources": [
+      {
+        "label": "Nushin Yazdani — Documented contribution",
+        "url": "https://nushinyazdani.com/About"
+      },
+      {
+        "label": "Nushin Yazdani — Additional documented source",
+        "url": "https://humanityinaction.org/news_item/alumni-news-germany-landecker-nushin-yazdani-dreaming-beyond-ai/?lang=bs"
+      },
+      {
+        "label": "Nushin Yazdani — Additional documented source",
+        "url": "https://www.digitalisierung-und-gemeinwohl.de/en/blogger/nushin-yazdani/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Dreaming Beyond AI mede op en onderzoekt machine learning, ontwerp en discriminatie vanuit een intersectioneel feministisch perspectief.",
+      "en": "Co-founded Dreaming Beyond AI and examines machine learning, design and discrimination from an intersectional feminist perspective."
+    },
+    "significance": {
+      "nl": "Verbindt kritisch AI-onderzoek met concrete digitale ontwerppraktijken, kunst en alternatieve toekomstbeelden.",
+      "en": "Connects critical AI research with practical digital design, art and alternative technological futures."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "dreaming-beyond-ai",
+        "name": "Dreaming Beyond AI",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/nushin-yazdani.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Nushin Yazdani",
+      "en": "Pixel-art portrait of Nushin Yazdani"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Beyond Tech named professional photo; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://www.digitalisierung-und-gemeinwohl.de/en/blogger/nushin-yazdani/"
+  },
+  {
+    "id": "buse-cetin",
+    "name": "R. Buse Çetin",
+    "kind": "person",
+    "region": "global",
+    "year": 2022,
+    "period": "2022 · Dreaming Beyond AI public project",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "policy"
+    ],
+    "website": "https://dreamingbeyond.ai/en",
+    "sources": [
+      {
+        "label": "R. Buse Çetin — Documented contribution",
+        "url": "https://dreamingbeyond.ai/en"
+      },
+      {
+        "label": "R. Buse Çetin — Additional documented source",
+        "url": "https://zkm.de/en/persons/r-buse-cetin"
+      },
+      {
+        "label": "R. Buse Çetin — Additional documented source",
+        "url": "https://humanityinaction.org/news_item/alumni-news-germany-landecker-nushin-yazdani-dreaming-beyond-ai/?lang=bs"
+      }
+    ],
+    "description": {
+      "nl": "Richtte Dreaming Beyond AI mede op en onderzoekt de ethiek, maatschappelijke impact en besturing van AI-systemen.",
+      "en": "Co-founded Dreaming Beyond AI and researches the ethics, societal impacts and governance of AI systems."
+    },
+    "significance": {
+      "nl": "Verbindt de werking en gevolgen van digitale systemen met onderzoek, beleid en kunst.",
+      "en": "Connects the operation and effects of digital systems with research, policy and art."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "dreaming-beyond-ai",
+        "name": "Dreaming Beyond AI",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/buse-cetin.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van R. Buse Çetin",
+      "en": "Pixel-art portrait of R. Buse Çetin"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Svétäl-Anand Chassol / ZKM named portrait; reference only. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://zkm.de/en/persons/r-buse-cetin"
+  },
+  {
+    "id": "maria-paula-saba",
+    "name": "Maria Paula Saba",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2014,
+    "period": "2014 · wearable prototypes and Jewelbots",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "hardware",
+      "digital-design",
+      "coding"
+    ],
+    "website": "https://www.mariapaulasaba.com/",
+    "sources": [
+      {
+        "label": "Maria Paula Saba — Documented contribution",
+        "url": "https://www.mariapaulasaba.com/"
+      },
+      {
+        "label": "Maria Paula Saba — Additional documented source",
+        "url": "https://www.2014.mariapaulasaba.com/pcomp.php"
+      },
+      {
+        "label": "Maria Paula Saba — Additional documented source",
+        "url": "https://jewelbots.com/pages/about-us"
+      }
+    ],
+    "description": {
+      "nl": "Ontwierp interactieve prototypes die programmeerbare elektronica met alledaagse voorwerpen verbinden en richtte Jewelbots mede op.",
+      "en": "Designed interactive prototypes linking programmable electronics with everyday objects and co-founded Jewelbots."
+    },
+    "significance": {
+      "nl": "Maakt digitale productontwikkeling en creatieve interactie met elektronica tastbaar.",
+      "en": "Makes digital product development and creative interaction with electronics tangible."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/maria-paula-saba.webp",
+    "image_alt": {
+      "nl": "Werkillustratie: programmeerbare sieraden, schakeling en interactieve spiegel",
+      "en": "Work illustration: programmable jewelry, circuitry and interactive mirror"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "image_credit": "No reliable named public photo verified; explicitly a work illustration, not a portrait.",
+    "verified": "2026-12-28",
+    "batch": 21
+  },
+  {
+    "id": "chidimma-chisom-maduka",
+    "name": "Chidimma Chisom Maduka",
+    "kind": "person",
+    "region": "africa",
+    "year": 2020,
+    "period": "2020 · African Women in GIS co-founding",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "gis",
+      "research",
+      "data"
+    ],
+    "website": "https://profile.unizik.edu.ng/nau5241",
+    "sources": [
+      {
+        "label": "Chidimma Chisom Maduka — Documented contribution",
+        "url": "https://profile.unizik.edu.ng/nau5241"
+      },
+      {
+        "label": "Chidimma Chisom Maduka — Additional documented source",
+        "url": "https://sc.isprs.org/media/e5spddjf/isprs-sc_spectrum_vol15_issue3.pdf#page=4"
+      },
+      {
+        "label": "Chidimma Chisom Maduka — Additional documented source",
+        "url": "https://2023.eko-konnect.org.ng/"
+      }
+    ],
+    "description": {
+      "nl": "Richtte African Women in GIS mede op en onderzoekt vegetatie, klimaat en ecosystemen met satellietgegevens en ruimtelijke modellen.",
+      "en": "Co-founded African Women in GIS and studies vegetation, climate and ecosystems using satellite data and spatial models."
+    },
+    "significance": {
+      "nl": "Verbindt geodatawetenschap met milieuvraagstukken en zichtbaarheid van Afrikaanse vrouwen in GIS.",
+      "en": "Connects geospatial data science with environmental challenges and visibility of African women in GIS."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "african-women-in-gis",
+        "name": "African Women in GIS (AWiGIS)",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/chidimma-chisom-maduka.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Chidimma Chisom Maduka",
+      "en": "Pixel-art portrait of Chidimma Chisom Maduka"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Eko-Konnect 2023 conference named speaker photo (Chidimma.png); reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://2023.eko-konnect.org.ng/"
+  },
+  {
+    "id": "iana-chan",
+    "name": "Iana Chan",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2015,
+    "period": "2015 · PrograMaria origins",
+    "status": "documented",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "community"
+    ],
+    "website": "https://vamosjuntes.programaria.org/oportunidades-gratuitas",
+    "sources": [
+      {
+        "label": "Iana Chan — Documented contribution",
+        "url": "https://vamosjuntes.programaria.org/oportunidades-gratuitas"
+      },
+      {
+        "label": "Iana Chan — Additional documented source",
+        "url": "https://vamosjuntes.programaria.org/encontros-carreira-backend"
+      }
+    ],
+    "description": {
+      "nl": "Richtte PrograMaria op om meer vrouwen en genderminderheden toegang te geven tot programmeeronderwijs, technische evenementen en professionele netwerken.",
+      "en": "Founded PrograMaria to increase access to coding education, technical events and professional networks for women and gender minorities."
+    },
+    "significance": {
+      "nl": "Verbindt de ontwikkeling van concrete softwarevaardigheden met vraagstukken rond structurele uitsluiting.",
+      "en": "Connects practical software skills with addressing structural exclusion."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "programaria",
+        "name": "PrograMaria",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/iana-chan.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Iana Chan",
+      "en": "Pixel-art portrait of Iana Chan"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "PrograMaria named technical event speaker photo; reference only, photographer/license not confirmed. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://vamosjuntes.programaria.org/encontros-carreira-backend"
+  },
+  {
+    "id": "silvana-bahia",
+    "name": "Silvana Bahia",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2017,
+    "period": "2017 · PretaLab within Olabi",
+    "status": "documented",
+    "groups": [
+      "women",
+      "racial-equity"
+    ],
+    "topics": [
+      "education",
+      "data",
+      "digital-culture"
+    ],
+    "website": "https://olabi.org.br/projeto/pretalab/",
+    "sources": [
+      {
+        "label": "Silvana Bahia — Documented contribution",
+        "url": "https://olabi.org.br/projeto/pretalab/"
+      },
+      {
+        "label": "Silvana Bahia — Additional documented source",
+        "url": "https://olabi.org.br/nos/"
+      },
+      {
+        "label": "Silvana Bahia — Additional documented source",
+        "url": "https://www.britishcouncil.org.br/sites/default/files/women_in_science_magazine_-_3rd_edition.pdf#page=67"
+      }
+    ],
+    "description": {
+      "nl": "Coördineerde PretaLab om zwarte vrouwen in technische innovatie, digitale productie en onderwijs te ondersteunen.",
+      "en": "Coordinated PretaLab to support Black women in technological innovation, digital production and education."
+    },
+    "significance": {
+      "nl": "Maakt raciale en genderongelijkheid in technologie zichtbaar en ontwikkelt praktische leerroutes en netwerken.",
+      "en": "Makes racial and gender inequality in technology visible and develops practical learning pathways and networks."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "pretalab",
+        "name": "PretaLab",
+        "role": {
+          "nl": "Coördinator",
+          "en": "Coordinator"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/silvana-bahia.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Silvana Bahia",
+      "en": "Pixel-art portrait of Silvana Bahia"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "image_credit": "Thaís Monteiro / Olabi named professional photograph; reference only. New reference-based pixel-art adaptation; not an original photograph.",
+    "verified": "2026-12-28",
+    "batch": 21,
+    "image_reference": "https://olabi.org.br/nos/"
   }
 ]

@@ -24,7 +24,7 @@ Brengt lokale initiatieven samen in een internationaal technologienetwerk.
 
 ## Personen en geverifieerde rollen
 
-- Ayumi Moore Aoki — Oprichter.[^s1]
+- [Ayumi Moore Aoki](ayumi-moore-aoki.md) — Oprichter.[^s1]
 
 ## Bronnen
 

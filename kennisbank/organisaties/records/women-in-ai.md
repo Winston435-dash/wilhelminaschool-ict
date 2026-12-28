@@ -24,7 +24,7 @@ Bouwt technische kennis en toegang tot internationale AI-gemeenschappen op.
 
 ## Personen en geverifieerde rollen
 
-- Hanan Salam — Medeoprichter.[^s1]
+- [Hanan Salam](hanan-salam.md) — Medeoprichter.[^s1]
 - Moojan Asghari — Medeoprichter.[^s1]
 - Caroline Lair — Medeoprichter, vanaf 2017.[^s2]
 

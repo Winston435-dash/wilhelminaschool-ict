@@ -24,7 +24,7 @@ Maakt expertise zichtbaar die in AI-onderzoek en beleid vaak over het hoofd word
 
 ## Personen en geverifieerde rollen
 
-- Mia Shah-Dand — Oprichter.[^s2]
+- [Mia Shah-Dand](mia-shah-dand.md) — Oprichter.[^s2]
 
 ## Bronnen
 

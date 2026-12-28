@@ -22,6 +22,10 @@ Verbindt vrouwen in GIS met mentoring, technische kennis en kansen voor samenwer
 
 Vergroot de diversiteit van mensen die kaarten en ruimtelijke gegevens maken en analyseren.
 
+## Personen en geverifieerde rollen
+
+- [Chidimma Chisom Maduka](chidimma-chisom-maduka.md) — Medeoprichter.[^s2]
+
 ## Bronnen
 
 [^s1]: [UNESCO — Network profile](https://www.unesco.org/en/open-science/inclusive-science/african-women-gis).

@@ -24,7 +24,7 @@ Makes expertise that is often overlooked in AI research and policy visible.
 
 ## People and verified roles
 
-- Mia Shah-Dand — Founder.[^s2]
+- [Mia Shah-Dand](mia-shah-dand.en.md) — Founder.[^s2]
 
 ## Sources
 

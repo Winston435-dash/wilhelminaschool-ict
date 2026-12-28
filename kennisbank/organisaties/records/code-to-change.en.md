@@ -24,7 +24,7 @@ Supports migrants and refugees, among others, with technical access to work and 
 
 ## People and verified roles
 
-- Iffat Gill — Founder.[^s3]
+- [Iffat Gill](iffat-rose-gill.en.md) — Founder.[^s3]
 
 ## Sources
 

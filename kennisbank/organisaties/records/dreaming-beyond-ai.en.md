@@ -24,8 +24,8 @@ Explores how AI reinforces inequality and how alternative digital futures can be
 
 ## People and verified roles
 
-- Nushin Yazdani — Co-founder.[^s2]
-- Buse Çetin — Co-founder.[^s2]
+- [Nushin Yazdani](nushin-yazdani.en.md) — Co-founder.[^s2]
+- [Buse Çetin](buse-cetin.en.md) — Co-founder.[^s2]
 
 ## Sources
 

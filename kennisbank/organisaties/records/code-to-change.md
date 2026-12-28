@@ -24,7 +24,7 @@ Ondersteunt onder meer migranten en vluchtelingen met technische toegang tot wer
 
 ## Personen en geverifieerde rollen
 
-- Iffat Gill — Oprichter.[^s3]
+- [Iffat Gill](iffat-rose-gill.md) — Oprichter.[^s3]
 
 ## Bronnen
 

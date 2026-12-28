@@ -24,7 +24,7 @@ Connects local initiatives in an international technology network.
 
 ## People and verified roles
 
-- Ayumi Moore Aoki — Founder.[^s1]
+- [Ayumi Moore Aoki](ayumi-moore-aoki.en.md) — Founder.[^s1]
 
 ## Sources
 

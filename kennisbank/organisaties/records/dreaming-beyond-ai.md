@@ -24,8 +24,8 @@ Onderzoekt hoe AI ongelijkheid versterkt en hoe alternatieve digitale toekomsten
 
 ## Personen en geverifieerde rollen
 
-- Nushin Yazdani — Medeoprichter.[^s2]
-- Buse Çetin — Medeoprichter.[^s2]
+- [Nushin Yazdani](nushin-yazdani.md) — Medeoprichter.[^s2]
+- [Buse Çetin](buse-cetin.md) — Medeoprichter.[^s2]
 
 ## Bronnen
 
