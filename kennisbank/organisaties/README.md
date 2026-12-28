@@ -1,0 +1,12 @@
+# Organisaties, collectieven & mensen / Organizations, collectives & people
+
+This bilingual, source-led extension of the Cyberlab knowledge base documents the infrastructures of computing: nonprofits, grassroots collectives, projects and individual contributors. It begins with a curated set, not an exhaustive world directory.
+
+- [Nederlandse gids](index.html) / [English directory](index.en.html)
+- [Structured data](organisaties.json) — stable IDs, entity type, region, documented dates/status, public mission categories, topics, NL/EN text, citations, explicitly sourced links to individuals. Unknown dates remain unknown; historical presence is not evidence that an organization is still operating.
+- [Markdown records](records/) — one independently readable note per language and entity, including source footnotes.
+- [Individual illustrations](beelden/) — original AI-generated editorial illustrations in the established Cyberlab pixel-art style, not documentary images or official logos. Native, small individual WebP files load lazily on mobile Safari. Images of actual individuals, when added, require reliable reference images and credit; an uncertain likeness must be marked as a work illustration.
+
+Link public roles only when the referenced source documents the relationship. Do not infer identity or affiliation from membership, names, photos, pronouns or association. Do not collect private participant details. Existing portrait atlas and its 607 records remain distinct and intact.
+
+Editorial rationale: individual careers and collective access to infrastructure both matter. The directory uses primary sources and notes historical or uncertain status, including closed organizations with useful archives. Each batch adds new records after deduplication and checking.

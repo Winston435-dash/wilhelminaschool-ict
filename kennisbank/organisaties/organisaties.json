@@ -1,0 +1,838 @@
+[
+  {
+    "id": "anitab-systers",
+    "name": "AnitaB.org / Systers",
+    "kind": "organization",
+    "region": "global",
+    "year": 1987,
+    "period": "1987 → 1997",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "community",
+      "computing-history",
+      "mentoring"
+    ],
+    "website": "https://www.anitab.org/our-history",
+    "sources": [
+      {
+        "label": "AnitaB.org — Our history",
+        "url": "https://www.anitab.org/our-history"
+      }
+    ],
+    "description": {
+      "nl": "Anita Borg en twaalf andere technologen begonnen in 1987 met Systers, een digitaal netwerk om kennis en steun uit te wisselen. Borg en Telle Whitney startten in 1994 de Grace Hopper Celebration; in 1997 richtte Borg het Institute for Women and Technology op.",
+      "en": "In 1987 Anita Borg and twelve other technologists began Systers, an online network for sharing technical knowledge and mutual support. Borg and Telle Whitney launched the Grace Hopper Celebration in 1994; Borg founded the Institute for Women and Technology in 1997."
+    },
+    "significance": {
+      "nl": "Systers laat zien dat online gemeenschappen al vroeg hielpen om het isolement van vrouwen in informatica te doorbreken. De instelling die hieruit groeide, ondersteunt professionele ontwikkeling wereldwijd.",
+      "en": "Systers demonstrates how early online communities helped women in computing overcome professional isolation. The organization that grew from it supports career development internationally."
+    },
+    "people": [
+      {
+        "name": "Anita Borg",
+        "id": "anita-borg",
+        "role": {
+          "nl": "Medeoprichter Systers; oprichter instituut",
+          "en": "Systers co-founder; institute founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Telle Whitney",
+        "id": "telle-whitney",
+        "role": {
+          "nl": "Medeoprichter Grace Hopper Celebration",
+          "en": "Grace Hopper Celebration co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/anitab-systers.webp",
+    "image_alt": {
+      "nl": "Netwerk van retrocomputers en elektronische post",
+      "en": "Network of retro computers and electronic mail"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "acm-w",
+    "name": "ACM-W",
+    "kind": "organization",
+    "region": "global",
+    "year": null,
+    "period": "≤ 2004",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "research",
+      "mentoring",
+      "community"
+    ],
+    "website": "https://women.acm.org/",
+    "sources": [
+      {
+        "label": "ACM-W — Mission",
+        "url": "https://women.acm.org/"
+      },
+      {
+        "label": "ACM-W — History of scholarships",
+        "url": "https://women.acm.org/celebrating-the-evolution-of-acm-w-scholarships-empowering-women-in-computing/"
+      }
+    ],
+    "description": {
+      "nl": "De raad Women in Computing van ACM ondersteunt vrouwen in de informatica via lokale afdelingen, wetenschappelijke bijeenkomsten, beurzen en onderscheidingen. Elaine Weyuker was in 2004 voorzitter; het beursprogramma begon in 2006.",
+      "en": "ACM’s Women in Computing council supports women in computing through chapters, research meetings, scholarships and awards. Elaine Weyuker chaired ACM-W in 2004; its scholarship program began in 2006."
+    },
+    "significance": {
+      "nl": "Toegang tot wetenschappelijke conferenties en professionele netwerken maakt deelname aan onderzoek en erkenning van bijdragen mogelijk.",
+      "en": "Access to research conferences and professional networks enables participation and recognition."
+    },
+    "people": [
+      {
+        "name": "Elaine Weyuker",
+        "id": null,
+        "role": {
+          "nl": "Initiatiefnemer beursprogramma",
+          "en": "Founder of scholarship program"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/acm-w.webp",
+    "image_alt": {
+      "nl": "Onderzoeksconferentie over informatica",
+      "en": "Computing research conference"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "ada-initiative",
+    "name": "Ada Initiative",
+    "kind": "organization",
+    "region": "global",
+    "year": 2011,
+    "period": "2011–2015",
+    "status": "closed",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "digital-rights",
+      "community"
+    ],
+    "website": "https://adainitiative.org/",
+    "sources": [
+      {
+        "label": "Ada Initiative — About and founders",
+        "url": "https://adainitiative.org/about-us/"
+      },
+      {
+        "label": "Ada Initiative — archive",
+        "url": "https://adainitiative.org/"
+      }
+    ],
+    "description": {
+      "nl": "Mary Gardiner en Valerie Aurora richtten in 2011 een non-profit op voor vrouwen in open technologie en cultuur. De organisatie ontwikkelde gedragscodes, anti-intimidatiebeleid, AdaCamp en workshops voor bondgenoten. In oktober 2015 stopte de organisatie; veel materialen bleven openbaar.",
+      "en": "Mary Gardiner and Valerie Aurora founded a nonprofit for women in open technology and culture in 2011. It developed codes of conduct, anti-harassment policies, AdaCamp and ally skills workshops. The organization closed in October 2015; many resources remain available."
+    },
+    "significance": {
+      "nl": "Het project hielp inclusie als onderdeel van de infrastructuur van open source te behandelen: naast code zijn ook omgangsregels en veilige bijeenkomsten nodig.",
+      "en": "It treated inclusion as part of open-source infrastructure: code alone is not enough without community norms and safer events."
+    },
+    "people": [
+      {
+        "name": "Valerie Aurora",
+        "id": "valerie-aurora",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      },
+      {
+        "name": "Mary Gardiner",
+        "id": null,
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/ada-initiative.webp",
+    "image_alt": {
+      "nl": "Conferentie met schild, code en gedragscode",
+      "en": "Conference with shield, code and community standards"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "pyladies",
+    "name": "PyLadies",
+    "kind": "collective",
+    "region": "global",
+    "year": 2011,
+    "period": "2011 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "open-source",
+      "coding",
+      "mentoring"
+    ],
+    "website": "https://pyladies.com/",
+    "sources": [
+      {
+        "label": "PyLadies — Mission",
+        "url": "https://pyladies.com/"
+      },
+      {
+        "label": "PyLadies Handbook — overview",
+        "url": "https://kit.pyladies.com/en/latest/overview.html"
+      }
+    ],
+    "description": {
+      "nl": "PyLadies is een internationaal netwerk van vrijwilligers dat vrouwen en andere gemarginaliseerde genders ondersteunt om Python te leren, bij te dragen aan open source en leidinggevende rollen op zich te nemen. Lokale groepen organiseren workshops, bijeenkomsten en mentoring.",
+      "en": "PyLadies is an international volunteer network supporting women and other marginalized genders in learning Python, contributing to open source and taking leadership roles. Local groups organize workshops, meetups and mentoring."
+    },
+    "significance": {
+      "nl": "Sinds 2011 helpt het netwerk niet alleen meer mensen Python te gebruiken, maar ook deel te nemen aan de ontwikkeling van de taal en haar ecosysteem.",
+      "en": "Since 2011, the network has helped people not only use Python but participate in building the language and its ecosystem."
+    },
+    "people": [],
+    "image": "beelden/pyladies.webp",
+    "image_alt": {
+      "nl": "Twee programmeurs met Python-code en kleurrijke digitale symbolen",
+      "en": "Two programmers with Python code and colorful digital symbols"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "django-girls",
+    "name": "Django Girls",
+    "kind": "collective",
+    "region": "global",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "coding",
+      "education"
+    ],
+    "website": "https://djangogirls.org/en/",
+    "sources": [
+      {
+        "label": "Django Girls — Mission and impact",
+        "url": "https://djangogirls.org/en/"
+      },
+      {
+        "label": "Django Girls — Annual Report 2015",
+        "url": "https://djangogirls.org/en/2015/"
+      }
+    ],
+    "description": {
+      "nl": "Django Girls begon in 2014 en groeide uit tot een internationaal vrijwilligersnetwerk. Gratis workshops en open tutorials helpen beginners hun eerste webapplicatie te bouwen met HTML, CSS, Python en Django.",
+      "en": "Django Girls began in 2014 and developed into an international volunteer network. Its free workshops and open tutorials help beginners build their first web application using HTML, CSS, Python and Django."
+    },
+    "significance": {
+      "nl": "De open lesmaterialen maken het mogelijk dat lokale gemeenschappen zelfstandig programmeeronderwijs organiseren.",
+      "en": "Open learning materials allow local communities to organize programming education independently."
+    },
+    "people": [],
+    "image": "beelden/django-girls.webp",
+    "image_alt": {
+      "nl": "Beginnersworkshop met webbrowser en code",
+      "en": "Beginner workshop with web browsers and code"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "akirachix",
+    "name": "AkiraChix",
+    "kind": "organization",
+    "region": "africa",
+    "year": 2010,
+    "period": "2010 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://akirachix.com/about/",
+    "sources": [
+      {
+        "label": "AkiraChix — About",
+        "url": "https://akirachix.com/about/"
+      },
+      {
+        "label": "AkiraChix — Research and impact",
+        "url": "https://akirachix.com/research-impact/"
+      }
+    ],
+    "description": {
+      "nl": "In 2010 vormden vrouwen in Kenia een gemeenschap om vrouwen in technologie te ondersteunen. AkiraChix groeide van mobiele computerlessen naar codeHive, een residentieel programma dat jonge vrouwen in Oost-Afrika opleidt en begeleidt.",
+      "en": "In 2010 women in Kenya formed a community to support women in technology. AkiraChix grew from mobile computer lessons into codeHive, a residential training and mentoring program for young women in East Africa."
+    },
+    "significance": {
+      "nl": "Het verbindt toegang tot computeronderwijs met praktische ondersteuning en regionale technologieontwikkeling.",
+      "en": "It connects access to computing education with practical support and regional technology development."
+    },
+    "people": [],
+    "image": "beelden/akirachix.webp",
+    "image_alt": {
+      "nl": "Oost-Afrikaanse computerwerkplaats",
+      "en": "East African computing workshop"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "laboratoria",
+    "name": "Laboratoria",
+    "kind": "organization",
+    "region": "latin-america",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "career",
+      "education"
+    ],
+    "website": "https://laboratoria.la/en/about-laboratoria/",
+    "sources": [
+      {
+        "label": "Laboratoria — History and mission",
+        "url": "https://laboratoria.la/en/about-laboratoria/"
+      }
+    ],
+    "description": {
+      "nl": "Laboratoria begon in Lima in 2014 met een pilot voor vijftien vrouwen. Het breidde zijn technische en loopbaantraining uit naar andere delen van Latijns-Amerika. Tegenwoordig combineert het competentieontwikkeling, begeleiding en professionele netwerken voor de digitale economie.",
+      "en": "Laboratoria began in Lima in 2014 with a pilot for fifteen women. It expanded its technical and career training to other parts of Latin America. Its present approach combines skill development, guidance and professional networks for the digital economy."
+    },
+    "significance": {
+      "nl": "De geschiedenis toont hoe lokale opleiding kan uitgroeien tot regionale infrastructuur voor toegang tot digitaal werk.",
+      "en": "Its history demonstrates how local training can grow into regional infrastructure for access to digital work."
+    },
+    "people": [],
+    "image": "beelden/laboratoria.webp",
+    "image_alt": {
+      "nl": "Latijns-Amerikaanse codeerwerkplaats met stad op de achtergrond",
+      "en": "Latin American coding workspace with a city in the background"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "black-girls-code",
+    "name": "Black Girls Code",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 2011,
+    "period": "2011 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "racial-equity",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "robotics"
+    ],
+    "website": "https://www.wearebgc.org/",
+    "sources": [
+      {
+        "label": "Black Girls Code — About",
+        "url": "https://www.wearebgc.org/about-us"
+      },
+      {
+        "label": "Vanderbilt University — Kimberly Bryant, 2013",
+        "url": "https://engineering.vanderbilt.edu/2013/08/16/grads-startup-goal-is-to-become-the-girl-scouts-of-technology/"
+      },
+      {
+        "label": "Black Girls Code — 2022 Annual Report",
+        "url": "https://blackgirlscode-media.s3.amazonaws.com/website-assets/bgc_annual_report_2022.pdf"
+      }
+    ],
+    "description": {
+      "nl": "Kimberly Bryant begon Black Girls Code in 2011 in San Francisco om meisjes van kleur toegang te geven tot programmeren. Het programma ondersteunt Black girls, vrouwen en genderdiverse jongeren met technische projecten, begeleiding en leertrajecten.",
+      "en": "Kimberly Bryant started Black Girls Code in San Francisco in 2011 to expand access to programming for girls of color. Its programs support Black girls, women and gender-expansive youth through technical projects, mentorship and learning pathways."
+    },
+    "significance": {
+      "nl": "Door kinderen zelf robots, apps en games te laten maken, verbindt het initiatief technische vaardigheden met raciale en genderrechtvaardigheid.",
+      "en": "By supporting young learners to build robots, apps and games, it connects technical skills with racial and gender equity."
+    },
+    "people": [
+      {
+        "name": "Kimberly Bryant",
+        "id": "kimberly-bryant",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/black-girls-code.webp",
+    "image_alt": {
+      "nl": "Twee meisjes bouwen een kleine robot",
+      "en": "Two girls build a small robot"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "sg-women-in-tech",
+    "name": "SG Women in Tech",
+    "kind": "initiative",
+    "region": "asia",
+    "year": 2019,
+    "period": "2019 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "career",
+      "mentoring",
+      "education"
+    ],
+    "website": "https://www.sgwomenintech.sg/",
+    "sources": [
+      {
+        "label": "SG Women in Tech — About",
+        "url": "https://www.sgwomenintech.sg/about/"
+      },
+      {
+        "label": "SG Women in Tech — Programmes",
+        "url": "https://www.sgwomenintech.sg/what-we-do/"
+      }
+    ],
+    "description": {
+      "nl": "De Infocomm Media Development Authority van Singapore startte SG Women in Tech in 2019 samen met de technologiesector en gemeenschap. De beweging organiseert mentorprogramma’s, bijeenkomsten en erkenning van vrouwelijke rolmodellen in ICT.",
+      "en": "Singapore’s Infocomm Media Development Authority launched SG Women in Tech in 2019 with the technology industry and community. It organizes mentoring, networking and recognition of women role models in ICT."
+    },
+    "significance": {
+      "nl": "Dit is een voorbeeld van een publieke en sectorbrede aanpak van deelname en loopbaanontwikkeling in computing.",
+      "en": "This is an example of a public-sector and industry-wide approach to participation and career development in computing."
+    },
+    "people": [],
+    "image": "beelden/sg-women-in-tech.webp",
+    "image_alt": {
+      "nl": "Mentoring in Singapore met digitale skyline",
+      "en": "Mentoring in Singapore with digital skyline"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "code-like-a-girl",
+    "name": "Code Like a Girl",
+    "kind": "organization",
+    "region": "oceania",
+    "year": 2015,
+    "period": "2015 → archived",
+    "status": "closed",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "career"
+    ],
+    "website": "https://www.codelikeagirl.com/",
+    "sources": [
+      {
+        "label": "Code Like a Girl — Our story",
+        "url": "https://www.codelikeagirl.com/about/"
+      },
+      {
+        "label": "Code Like a Girl — Closure and free resources",
+        "url": "https://www.codelikeagirl.com/"
+      }
+    ],
+    "description": {
+      "nl": "Backendontwikkelaar Ally Watson begon in 2015 in Australië een sociaal ondernemingsinitiatief voor vrouwen en genderdiverse codeurs. Het bood opleiding, mentoring en stages. De organisatie meldt inmiddels dat de programma’s gesloten zijn; leermateriaal is nog gratis beschikbaar.",
+      "en": "Backend developer Ally Watson started an Australian social enterprise for women and gender-diverse coders in 2015. It offered training, mentoring and internships. It now reports that its programs have closed, while learning resources remain available for free."
+    },
+    "significance": {
+      "nl": "Het archief van dit initiatief maakt ook zichtbaar welke organisaties zijn verdwenen en welke kennis zij hebben achtergelaten.",
+      "en": "Its archive makes visible the organizations that have closed as well as the knowledge they left behind."
+    },
+    "people": [
+      {
+        "name": "Ally Watson",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/code-like-a-girl.webp",
+    "image_alt": {
+      "nl": "Australische programmeerwerkplaats met kaart van Australië",
+      "en": "Australian coding workshop with map of Australia"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "queer-in-ai",
+    "name": "Queer in AI",
+    "kind": "collective",
+    "region": "global",
+    "year": 2017,
+    "period": "2017 →",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "mentoring",
+      "digital-rights"
+    ],
+    "website": "https://www.queerinai.com/",
+    "sources": [
+      {
+        "label": "Queer in AI — Mission",
+        "url": "https://www.queerinai.com/team"
+      },
+      {
+        "label": "Queer in AI — Early history interview",
+        "url": "https://www.queerinai.com/blog/the-atari-to-ethics-pipeline"
+      }
+    ],
+    "description": {
+      "nl": "De gemeenschap ontstond rond NeurIPS 2017 en organiseerde in 2018 haar eerste workshop. Ze ondersteunt queer onderzoekers in AI en machine learning met wetenschappelijke bijeenkomsten, mentoring, financiële hulp bij studieaanvragen en aandacht voor inclusieve publicatiepraktijken.",
+      "en": "The community began around NeurIPS in 2017 and organized its first workshop in 2018. It supports queer AI and machine-learning researchers through research gatherings, mentoring, financial assistance with graduate applications and inclusive publishing practices."
+    },
+    "significance": {
+      "nl": "Naast toegang tot AI-onderzoek bevordert de gemeenschap expertise over hoe AI-systemen queer mensen en hun gegevens beïnvloeden.",
+      "en": "Beyond access to AI research, the community advances understanding of how AI systems affect queer people and their data."
+    },
+    "people": [],
+    "image": "beelden/queer-in-ai.webp",
+    "image_alt": {
+      "nl": "Neuraal netwerk en regenboogkleurige onderzoeksposter",
+      "en": "Neural network and rainbow-colored research poster"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "out-in-tech",
+    "name": "Out in Tech",
+    "kind": "organization",
+    "region": "global",
+    "year": 2012,
+    "period": "2012 →",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "career",
+      "community",
+      "web",
+      "digital-rights"
+    ],
+    "website": "https://outintech.com/",
+    "sources": [
+      {
+        "label": "Out in Tech — Mission",
+        "url": "https://outintech.com/mission/"
+      },
+      {
+        "label": "Out in Tech — Digital Corps",
+        "url": "https://outintech.com/digital-corps/"
+      },
+      {
+        "label": "Out in Tech — early event history",
+        "url": "https://outintech.com/event/out-in-techs-first-new-york-demos-drinks-event/"
+      }
+    ],
+    "description": {
+      "nl": "Out in Tech ontstond in 2012 in New York en groeide uit tot een wereldwijd netwerk. Het biedt professionele ontwikkeling en verbinding voor LGBTQ+ mensen in technologie. Het Digital Corps bouwt sinds 2017 websites voor maatschappelijke organisaties.",
+      "en": "Out in Tech began in New York in 2012 and grew into a global network. It supports professional development and connection for LGBTQ+ people in technology. Its Digital Corps has built websites for community organizations since 2017."
+    },
+    "significance": {
+      "nl": "Het netwerk laat zien hoe technische vrijwilligerskennis digitale infrastructuur voor maatschappelijke organisaties kan versterken.",
+      "en": "The network shows how volunteer technical expertise can strengthen digital infrastructure for community organizations."
+    },
+    "people": [],
+    "image": "beelden/out-in-tech.webp",
+    "image_alt": {
+      "nl": "Laptop met een netwerk van verbonden websites en wereldbol",
+      "en": "Laptop with a connected website network and globe"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "transtech-social",
+    "name": "TransTech Social Enterprises",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "trans-nonbinary",
+      "queer"
+    ],
+    "topics": [
+      "career",
+      "coding",
+      "education"
+    ],
+    "website": "https://transtechsocial.org/about/",
+    "sources": [
+      {
+        "label": "TransTech Social — Who we are",
+        "url": "https://transtechsocial.org/about/"
+      },
+      {
+        "label": "TransTech Summit — Educational focus",
+        "url": "https://transtechsocial.org/transtech-summit-creating-equity-through-tech/"
+      }
+    ],
+    "description": {
+      "nl": "Angelica Ross richtte TransTech Social Enterprises in 2014 op nadat zij zichzelf digitale ontwerp- en programmeervaardigheden had aangeleerd. Het initiatief ondersteunt vooral transgender en gendernonconforme mensen via loopbaanontwikkeling, trainingen en technische netwerken.",
+      "en": "Angelica Ross founded TransTech Social Enterprises in 2014 after teaching herself digital design and programming skills. It centers transgender and gender-nonconforming people through career development, training and technical networks."
+    },
+    "significance": {
+      "nl": "TransTech maakt duidelijk hoe digitale vaardigheden en toegang tot werk kunnen bijdragen aan economische zelfstandigheid.",
+      "en": "TransTech illustrates how digital skills and access to employment can support economic independence."
+    },
+    "people": [
+      {
+        "name": "Angelica Ross",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/transtech-social.webp",
+    "image_alt": {
+      "nl": "Digitale vaardigheden en werkplaats met transkleuren",
+      "en": "Digital skills and workspace with trans pride colors"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "transh4ck",
+    "name": "Trans*H4CK",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 2013,
+    "period": "2013; later status unverified",
+    "status": "historical",
+    "groups": [
+      "trans-nonbinary",
+      "queer"
+    ],
+    "topics": [
+      "coding",
+      "digital-rights",
+      "community"
+    ],
+    "website": "https://forskning.ruc.dk/en/publications/interview-with-kortney-ryan-ziegler-of-the-transh4ck-project/",
+    "sources": [
+      {
+        "label": "Kortney Ryan Ziegler — 2013 presentation",
+        "url": "https://speakerdeck.com/fakerapper/what-i-learned-about-gender-diversity-from-organizing-the-first-ever-transgender-focused-hackathon"
+      },
+      {
+        "label": "Roskilde University — 2014 interview record",
+        "url": "https://forskning.ruc.dk/en/publications/interview-with-kortney-ryan-ziegler-of-the-transh4ck-project/"
+      },
+      {
+        "label": "NCWIT — Kortney Ziegler",
+        "url": "https://ncwit.org/profile/kortney-ziegler/"
+      }
+    ],
+    "description": {
+      "nl": "Kortney Ryan Ziegler organiseerde in september 2013 in Oakland een hackathon waar transgender, gendernonconforme en andere deelnemers digitale hulpmiddelen voor transgemeenschappen ontwikkelden. De historische bronnen documenteren het initiatief; actuele activiteit is niet bevestigd.",
+      "en": "Kortney Ryan Ziegler organized a hackathon in Oakland in September 2013 where transgender, gender-nonconforming and other participants developed digital tools for trans communities. Historical sources document the project; current activity has not been verified."
+    },
+    "significance": {
+      "nl": "Het initiatief maakte transgerichte technologie een concreet onderdeel van de hackathon- en digitale activismegeschiedenis.",
+      "en": "The project established trans-centered technology as a concrete part of hackathon and digital activism history."
+    },
+    "people": [
+      {
+        "name": "Kortney Ryan Ziegler",
+        "id": null,
+        "role": {
+          "nl": "Oprichter en organisator",
+          "en": "Founder and organizer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/transh4ck.webp",
+    "image_alt": {
+      "nl": "Samenwerkende hackathon met code en app-wireframes",
+      "en": "Collaborative hackathon with code and app wireframes"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "queertech",
+    "name": "QueerTech",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 2016,
+    "period": "2016 →",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "career",
+      "ai",
+      "community"
+    ],
+    "website": "https://queertech.org/en/",
+    "sources": [
+      {
+        "label": "QueerTech — About",
+        "url": "https://queertech.org/fr/a-propos"
+      },
+      {
+        "label": "QueerTech — 2026 inclusive AI study",
+        "url": "https://queertech.org/en/resources/11512310"
+      }
+    ],
+    "description": {
+      "nl": "QueerTech begon in 2016 als ontmoetingsgroep in Montréal in samenwerking met MontrealNewTech. De Canadese non-profit ondersteunt toegang tot technologiewerk, ondernemerschap, leiderschap en onderzoek naar inclusieve AI.",
+      "en": "QueerTech began in Montréal in 2016 as a meetup in partnership with MontrealNewTech. The Canadian nonprofit supports technology careers, entrepreneurship, leadership and research into inclusive AI."
+    },
+    "significance": {
+      "nl": "De organisatie verbindt professionele toegang met onderzoek naar de inrichting en toepassing van digitale systemen.",
+      "en": "The organization links professional access with research into the design and deployment of digital systems."
+    },
+    "people": [],
+    "image": "beelden/queertech.webp",
+    "image_alt": {
+      "nl": "Montreal skyline en samenwerkende technologen",
+      "en": "Montréal skyline and collaborating technologists"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  },
+  {
+    "id": "lesbians-who-tech",
+    "name": "Lesbians Who Tech & Allies",
+    "kind": "organization",
+    "region": "global",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "queer",
+      "women",
+      "trans-nonbinary",
+      "racial-equity"
+    ],
+    "topics": [
+      "career",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://lesbianswhotech.org/",
+    "sources": [
+      {
+        "label": "Lesbians Who Tech — 2025 programme overview",
+        "url": "https://lesbianswhotech.org/wp-content/uploads/2024/11/2025-techfutures-partner-deck.pdf"
+      },
+      {
+        "label": "Lesbians Who Tech — Founder and programmes",
+        "url": "https://events.lesbianswhotech.org/pridesummit2022/agenda/speakers/1515244"
+      }
+    ],
+    "description": {
+      "nl": "Lesbians Who Tech & Allies werd opgericht door Leanne Pittsford. Het netwerk, waarvan een recente eigen publicatie 2014 als oprichtingsjaar noemt, biedt bijeenkomsten, begeleiding en loopbaanprogramma’s voor queer vrouwen, non-binaire personen en bondgenoten in technologie.",
+      "en": "Lesbians Who Tech & Allies was founded by Leanne Pittsford. The network, whose recent official program overview dates its founding to 2014, offers gatherings, mentoring and career programs for queer women, nonbinary people and allies in technology."
+    },
+    "significance": {
+      "nl": "De organisatie combineert professionele zichtbaarheid met intersectionele aandacht voor wie technische leiderschapsposities bereikt.",
+      "en": "It connects professional visibility with intersectional attention to who reaches technology leadership roles."
+    },
+    "people": [
+      {
+        "name": "Leanne Pittsford",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/lesbians-who-tech.webp",
+    "image_alt": {
+      "nl": "Technologieconferentie met podium en publiek",
+      "en": "Technology summit with a stage and audience"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 1
+  }
+]
