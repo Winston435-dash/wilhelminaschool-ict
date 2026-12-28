@@ -24,7 +24,7 @@ LinuxChix is an early example of self-organized technical knowledge sharing thro
 
 ## People and verified roles
 
-- Deb Richardson — Founder.[^s1]
+- [Deb Richardson](deb-richardson.en.md) — Founder.[^s1]
 
 ## Sources
 

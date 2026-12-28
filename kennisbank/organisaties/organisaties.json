@@ -737,6 +737,10 @@
       {
         "label": "TransTech Summit — Educational focus",
         "url": "https://transtechsocial.org/transtech-summit-creating-equity-through-tech/"
+      },
+      {
+        "label": "E.C. Pizarro III — Additional documented source",
+        "url": "https://transtechsocial.org/watch-in-depth-with-our-executive-director-paths-season-5-finale/"
       }
     ],
     "description": {
@@ -757,6 +761,16 @@
         },
         "source": 1,
         "record_id": "angelica-ross"
+      },
+      {
+        "name": "E.C. Pizarro III",
+        "id": null,
+        "record_id": "e-c-pizarro-iii",
+        "role": {
+          "nl": "Voormalig uitvoerend directeur",
+          "en": "Former executive director"
+        },
+        "source": 3
       }
     ],
     "image": "beelden/transtech-social.webp",
@@ -855,6 +869,14 @@
       {
         "label": "QueerTech — 2026 inclusive AI study",
         "url": "https://queertech.org/en/resources/11512310"
+      },
+      {
+        "label": "Naoufel Testaouni — Professional or organizational source",
+        "url": "https://medium.com/queertech-montreal/queertech-in-2020-new-careers-program-and-more-ways-to-empower-the-queer-community-in-tech-84fd1f508fb"
+      },
+      {
+        "label": "Official project — role confirmation",
+        "url": "https://research.queertech.org/qtresearch"
       }
     ],
     "description": {
@@ -865,7 +887,28 @@
       "nl": "De organisatie verbindt professionele toegang met onderzoek naar de inrichting en toepassing van digitale systemen.",
       "en": "The organization links professional access with research into the design and deployment of digital systems."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Naoufel Testaouni",
+        "id": null,
+        "record_id": "naoufel-testaouni",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 4
+      },
+      {
+        "name": "Eustacio (Andy) Saldaña",
+        "id": null,
+        "record_id": "eustacio-andy-saldana",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 4
+      }
+    ],
     "image": "beelden/queertech.webp",
     "image_alt": {
       "nl": "Montreal skyline en samenwerkende technologen",
@@ -2835,7 +2878,18 @@
       "nl": "Het vergroot de toegang van Latijns-Amerikaanse en diasporaonderzoekers tot internationale kennisuitwisseling over AI.",
       "en": "It expands access for Latin American and diaspora researchers to international AI knowledge exchange."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Laura Montoya",
+        "id": null,
+        "record_id": "laura-montoya",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
     "image": "beelden/latinx-in-ai.webp",
     "image_alt": {
       "nl": "Machine-learningonderzoek en kaart van Latijns-Amerika",
@@ -3251,7 +3305,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "gabriela-de-queiroz"
       }
     ],
     "image": "beelden/rladies.webp",
@@ -3307,7 +3362,8 @@
           "nl": "Oprichter",
           "en": "Founder"
         },
-        "source": 1
+        "source": 1,
+        "record_id": "deb-richardson"
       }
     ],
     "image": "beelden/linuxchix.webp",
@@ -3351,6 +3407,14 @@
       {
         "label": "Outreachy — Remembering founder Marina Zhurakhinskaya",
         "url": "https://www.outreachy.org/blog/2022-06-14/remembering-and-honoring-marina-zhurakhinskaya-founder-of-outreachy/"
+      },
+      {
+        "label": "Karen Sandler — Additional documented source",
+        "url": "https://www.law.columbia.edu/faculty/karen-m-sandler"
+      },
+      {
+        "label": "Official project — role confirmation",
+        "url": "https://www.outreachy.org/contact/contact-us/"
       }
     ],
     "description": {
@@ -3369,7 +3433,8 @@
           "nl": "Oprichter en programma-architect",
           "en": "Founder and program architect"
         },
-        "source": 3
+        "source": 3,
+        "record_id": "marina-zhurakhinskaya"
       },
       {
         "name": "Sage Sharp",
@@ -3378,7 +3443,18 @@
           "nl": "Programmaontwikkeling",
           "en": "Program development"
         },
-        "source": 3
+        "source": 5,
+        "record_id": "sage-sharp"
+      },
+      {
+        "name": "Karen Sandler",
+        "id": null,
+        "record_id": "karen-sandler",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 5
       }
     ],
     "image": "beelden/outreachy.webp",
@@ -3491,7 +3567,18 @@
       "nl": "Het maakt leren programmeren en doorgroeien in de Afrikaanse softwaresector toegankelijker.",
       "en": "It expands pathways into software development across Africa."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Ada Nduka Oyom",
+        "id": null,
+        "record_id": "ada-nduka-oyom",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
     "image": "beelden/she-code-africa.webp",
     "image_alt": {
       "nl": "Verbonden Afrikaanse programmeerwerkplekken",
@@ -3523,17 +3610,36 @@
       {
         "label": "Pollicy — About",
         "url": "https://pollicy.org/about/"
+      },
+      {
+        "label": "Neema Iyer — Additional documented source",
+        "url": "https://neemaiyer.com/about"
+      },
+      {
+        "label": "Neema Iyer — Personal account of founding",
+        "url": "https://neemaiyer.com/about"
       }
     ],
     "description": {
-      "nl": "Pollicy, opgericht in 2016 in Kampala, ontwikkelt onderzoek, datavaardigheden en digitale instrumenten voor maatschappelijke organisaties. Het werkt aan feministische en inclusieve digitale toekomstvisies.",
-      "en": "Pollicy, founded in Kampala in 2016, develops research, data skills and digital tools for civil society. It works towards feminist and inclusive digital futures."
+      "nl": "Pollicy, opgericht in 2016 in Kampala, ontwikkelt onderzoek, datavaardigheden en digitale instrumenten voor maatschappelijke organisaties. Het werkt aan feministische en inclusieve digitale toekomstvisies. Iyer beschrijft de start van het initiatief in 2017, naast de registratie in 2016.",
+      "en": "Pollicy, founded in Kampala in 2016, develops research, data skills and digital tools for civil society. It works towards feminist and inclusive digital futures. Iyer describes starting the initiative in 2017, alongside the 2016 registration."
     },
     "significance": {
       "nl": "Het verbindt Afrikaanse perspectieven en feministische datawetenschap met beleid en dienstverlening.",
       "en": "It connects African perspectives and feminist data science to policy and service delivery."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Neema Iyer",
+        "id": null,
+        "record_id": "neema-iyer",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
     "image": "beelden/pollicy.webp",
     "image_alt": {
       "nl": "Data-dashboard en gemeenschapsnetwerken",
@@ -3610,6 +3716,10 @@
       {
         "label": "Digital Rights Foundation — 2023 annual report",
         "url": "https://digitalrightsfoundation.pk/wp-content/uploads/2024/04/DRF-Annual-Report-2023.pdf#page=2"
+      },
+      {
+        "label": "Nighat Dad — Additional documented source",
+        "url": "https://media.intgovforum.org/en/content/nighat-dad"
       }
     ],
     "description": {
@@ -3620,7 +3730,18 @@
       "nl": "Het verbindt digitale veiligheid, juridische ondersteuning en gelijke deelname aan online ruimtes.",
       "en": "It connects digital safety, legal support and equal participation online."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Nighat Dad",
+        "id": null,
+        "record_id": "nighat-dad",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 3
+      }
+    ],
     "image": "beelden/digital-rights-foundation-pk.webp",
     "image_alt": {
       "nl": "Beveiligde digitale communicatie",
@@ -3719,7 +3840,8 @@
           "nl": "Medeoprichter",
           "en": "Co-founder"
         },
-        "source": 3
+        "source": 3,
+        "record_id": "melina-masnatta"
       },
       {
         "name": "Carolina Hadad",
@@ -4022,6 +4144,10 @@
       {
         "label": "CodeGirls — 2023 program report, p. 3",
         "url": "https://codegirls.consulnet.net/images/uploads/2023/6/1ce5fa761043c98cf2afa6cde934bf6c.pdf#page=3"
+      },
+      {
+        "label": "Faiza Yousuf — Additional documented source",
+        "url": "https://womenintechpk.com/codegirls-graduated-its-3rd-cohort/"
       }
     ],
     "description": {
@@ -4032,7 +4158,18 @@
       "nl": "Het ondersteunt financiële zelfstandigheid door technische opleiding.",
       "en": "It supports financial independence through technical education."
     },
-    "people": [],
+    "people": [
+      {
+        "name": "Faiza Yousuf",
+        "id": null,
+        "record_id": "faiza-yousuf",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
     "image": "beelden/codegirls-pakistan.webp",
     "image_alt": {
       "nl": "Technisch leren en loopbaanstappen",
@@ -5133,5 +5270,2628 @@
     "image_credit": "UN Global Compact named profile portrait; rights not established. Reference-based pixel-art adaptation; not an original photograph.",
     "verified": "2026-12-28",
     "batch": 6
+  },
+  {
+    "id": "association-women-computing",
+    "name": "Association for Women in Computing (AWC)",
+    "kind": "organization",
+    "region": "north-america",
+    "year": 1978,
+    "period": "1978 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "community",
+      "career"
+    ],
+    "website": "https://www.awc-hq.org/",
+    "sources": [
+      {
+        "label": "AWC — History and mission",
+        "url": "https://www.awc-hq.org/"
+      }
+    ],
+    "description": {
+      "nl": "De Association for Women in Computing ontstond in 1978 in Washington, D.C. Zij verenigt onder meer programmeurs, systeemanalisten, operators en technisch schrijvers.",
+      "en": "The Association for Women in Computing began in Washington, D.C., in 1978. Its membership spans programmers, systems analysts, operators and technical writers."
+    },
+    "significance": {
+      "nl": "Een vroege beroepsvereniging die de breedte van computerwerk en de plaats van vrouwen daarin zichtbaar maakt.",
+      "en": "An early professional association highlighting the range of computing occupations and women’s place in them."
+    },
+    "people": [],
+    "image": "beelden/association-women-computing.webp",
+    "image_alt": {
+      "nl": "Jaren-zeventig computerterminal en professionele netwerkkaart",
+      "en": "1970s computer terminal and professional network map"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "witi",
+    "name": "Women in Technology International (WITI)",
+    "kind": "organization",
+    "region": "global",
+    "year": 1989,
+    "period": "1989 →; later rebranded",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "career",
+      "community"
+    ],
+    "website": "https://www.witi.com/",
+    "sources": [
+      {
+        "label": "WITI — 2019 career fair document",
+        "url": "https://www.witi.com/corporate/files/2019-WITI-Career-Fair-Rate-Card.pdf#page=1"
+      },
+      {
+        "label": "WITI — Current site",
+        "url": "https://www.witi.com/"
+      }
+    ],
+    "description": {
+      "nl": "Carolyn Leighton begon WITI in 1989 als netwerk voor vrouwen in technologie. De organisatie ontwikkelde loopbaanevenementen en professionele contacten; de huidige site gebruikt een bredere naam en positionering.",
+      "en": "Carolyn Leighton started WITI in 1989 as a network for women in technology. It developed career events and professional connections; its current website uses a broader name and positioning."
+    },
+    "significance": {
+      "nl": "Het documenteert de groei van professionele netwerken voor vrouwen in technologie en hun veranderende institutionele vorm.",
+      "en": "It documents the growth of professional networks for women in technology and their changing institutional form."
+    },
+    "people": [
+      {
+        "name": "Carolyn Leighton",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/witi.webp",
+    "image_alt": {
+      "nl": "Globale beroepsnetwerken met vroege personal computer",
+      "en": "Global professional network with an early personal computer"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "bcswomen",
+    "name": "BCSWomen",
+    "kind": "collective",
+    "region": "europe",
+    "year": 1998,
+    "period": "1998 London; 2001 national specialist group",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://www.bcs.org/membership-and-registrations/member-communities/bcswomen-specialist-group/",
+    "sources": [
+      {
+        "label": "BCS — Our history",
+        "url": "https://www.bcs.org/membership-and-registrations/member-communities/bcswomen-specialist-group/about-bcswomen/our-history/"
+      },
+      {
+        "label": "BCS — 25 years, interview with Sue Black",
+        "url": "https://www.bcs.org/articles-opinion-and-research/celebrating-25-years-of-bcswomen-a-conversation-with-founder-professor-sue-black-obe/"
+      }
+    ],
+    "description": {
+      "nl": "Sue Black startte in 1998 een Londens online netwerk voor vrouwen in informatica. In 2001 werd dit de landelijke BCSWomen-specialistengroep. Een vroeg project verzamelde mondelinge geschiedenis van vrouwen die op Bletchley Park werkten.",
+      "en": "Sue Black started an online network for women in computing in London in 1998. It became the national BCSWomen specialist group in 2001. An early project recorded oral histories of women who worked at Bletchley Park."
+    },
+    "significance": {
+      "nl": "Het netwerk verbindt professionele ondersteuning met de documentatie van computergeschiedenis.",
+      "en": "The network connects professional support and documentation of computing history."
+    },
+    "people": [
+      {
+        "name": "Sue Black",
+        "id": null,
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/bcswomen.webp",
+    "image_alt": {
+      "nl": "Britse online community met geluidsarchief en terminal",
+      "en": "British online community with audio archive and terminal"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7,
+    "related": [
+      {
+        "id": "bletchley-women",
+        "name": "Women of Bletchley Park",
+        "role": {
+          "nl": "Mondelinge geschiedenis verzameld",
+          "en": "Oral history collected"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "ieee-wie",
+    "name": "IEEE Women in Engineering (WIE)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 1997,
+    "period": "1994 committee origins; formally established 1997",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "engineering",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://wie.ieee.org/about/ieee-wie-history/",
+    "sources": [
+      {
+        "label": "IEEE WIE — History",
+        "url": "https://wie.ieee.org/about/ieee-wie-history/"
+      },
+      {
+        "label": "IEEE WIE — Formal establishment",
+        "url": "https://wie.ieee.org/membership/programs/ieee-wie-day/"
+      }
+    ],
+    "description": {
+      "nl": "IEEE Women in Engineering bouwde voort op een comité uit 1994 en werd formeel ingesteld in 1997. Het verbindt ingenieurs en onderzoekers via lokale afdelingen, technische lezingen en begeleiding.",
+      "en": "IEEE Women in Engineering grew from a committee formed in 1994 and was formally established in 1997. It connects engineers and researchers via local affinity groups, technical talks and mentoring."
+    },
+    "significance": {
+      "nl": "De technische gemeenschap ondersteunt deelname en behoud van vrouwen in ingenieursdisciplines, waaronder informatica en elektronica.",
+      "en": "The technical community supports participation and retention across engineering fields, including computing and electronics."
+    },
+    "people": [],
+    "image": "beelden/ieee-wie.webp",
+    "image_alt": {
+      "nl": "Schakelingen en samenwerkende ingenieurs",
+      "en": "Circuit boards and collaborating engineers"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "grace-hopper-celebration",
+    "name": "Grace Hopper Celebration (GHC)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 1994,
+    "period": "1994 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "research",
+      "career"
+    ],
+    "website": "https://ghc.anitab.org/about",
+    "sources": [
+      {
+        "label": "AnitaB.org — Event history",
+        "url": "https://ghc.anitab.org/about"
+      },
+      {
+        "label": "NIST — 2017 conference and founding",
+        "url": "https://www.nist.gov/news-events/events/nist-exhibits-2017-grace-hopper-women-computing-conference"
+      }
+    ],
+    "description": {
+      "nl": "Anita Borg en Telle Whitney begonnen in 1994 een bijeenkomst voor vrouwen in computing, genoemd naar Grace Hopper. Het evenement maakt technisch onderzoek, bijdragen en loopbaanmogelijkheden zichtbaar.",
+      "en": "Anita Borg and Telle Whitney began a gathering for women in computing in 1994, named for Grace Hopper. The event highlights technical research, contributions and career opportunities."
+    },
+    "significance": {
+      "nl": "Het creëert een ruimte waar technische expertise van vrouwen centraal staat, in plaats van alleen als uitzondering te worden behandeld.",
+      "en": "It creates a space where women’s technical expertise is central rather than exceptional."
+    },
+    "people": [
+      {
+        "name": "Anita Borg",
+        "id": "anita-borg",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      },
+      {
+        "name": "Telle Whitney",
+        "id": "telle-whitney",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/grace-hopper-celebration.webp",
+    "image_alt": {
+      "nl": "Computerconferentie met onderzoeksposters en podium",
+      "en": "Computing conference with research posters and stage"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7,
+    "related": [
+      {
+        "id": "anitab-systers",
+        "name": "AnitaB.org / Systers",
+        "role": {
+          "nl": "Organisator",
+          "en": "Organizer"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "gi-frauen-informatik",
+    "name": "GI Frauen und Informatik",
+    "kind": "collective",
+    "region": "europe",
+    "year": 1986,
+    "period": "1986 working group origins; 1988 specialist group",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "research",
+      "feminist-tech"
+    ],
+    "website": "https://fg-frauen-informatik.gi.de/",
+    "sources": [
+      {
+        "label": "GI — Working group history and archive",
+        "url": "https://fg-frauen-informatik.gi.de/fachgruppe/ueber-uns"
+      },
+      {
+        "label": "GI — Informatics and society group",
+        "url": "https://fb-iug.gi.de/fachgruppen/frauen-und-informatik"
+      }
+    ],
+    "description": {
+      "nl": "Deze Duitse groep ontstond uit een werkgroep in de jaren tachtig en houdt zich bezig met deelname van vrouwen, onderzoek naar informatica en feministische perspectieven op technologie. In 1989 organiseerde ze een conferentie over vrouwen en computerruimtes.",
+      "en": "This German group emerged from a working group in the 1980s and addresses women’s participation, computing research and feminist approaches to technology. In 1989 it organized a conference on women and computing spaces."
+    },
+    "significance": {
+      "nl": "Het laat zien hoe feministische vragen vroeg een plek kregen binnen een professionele informaticavereniging.",
+      "en": "It shows how feminist questions gained a place within a professional computing society early on."
+    },
+    "people": [],
+    "image": "beelden/gi-frauen-informatik.webp",
+    "image_alt": {
+      "nl": "Vroege Duitse computerconferentie met tijdschrift en terminals",
+      "en": "Early German computing conference with journal and terminals"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "vhto",
+    "name": "VHTO – Voor Haar Technische Ontwikkeling",
+    "kind": "organization",
+    "region": "europe",
+    "year": 1982,
+    "period": "1981 origins; formally founded 1982",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "education",
+      "engineering",
+      "digital-literacy"
+    ],
+    "website": "https://www.vhto.nl/over-vhto/",
+    "sources": [
+      {
+        "label": "VHTO — Origins and founders",
+        "url": "https://www.vhto.nl/verhaal/oprichting-vhto-1981/"
+      },
+      {
+        "label": "VHTO — Mission",
+        "url": "https://www.vhto.nl/over-vhto/"
+      }
+    ],
+    "description": {
+      "nl": "In 1981 kwamen Nederlandse vrouwelijke technische studenten samen; de organisatie werd in 1982 officieel opgericht. VHTO werkt aan gelijke kansen voor meisjes en vrouwen in techniek en IT, onder meer via scholen, rolmodellen en werkgevers.",
+      "en": "Dutch women studying engineering gathered in 1981; the organization was formally established in 1982. VHTO works for equal access to engineering and IT through schools, role models and employers."
+    },
+    "significance": {
+      "nl": "Deze Nederlandse geschiedenis behandelt niet het veranderen van meisjes, maar het wegnemen van institutionele barrières.",
+      "en": "This Dutch history focuses not on changing girls but on removing institutional barriers."
+    },
+    "people": [
+      {
+        "name": "Anke Bosch",
+        "id": null,
+        "role": {
+          "nl": "Initiatiefnemer",
+          "en": "Initiator"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/vhto.webp",
+    "image_alt": {
+      "nl": "Nederlandse klas met technische rolmodellen en vroege microcomputer",
+      "en": "Dutch classroom with technical role models and early microcomputer"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "femmes-numerique",
+    "name": "Femmes@Numérique",
+    "kind": "organization",
+    "region": "europe",
+    "year": 2018,
+    "period": "2018 →",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-literacy",
+      "education",
+      "career"
+    ],
+    "website": "https://www.femmes-numerique.fr/",
+    "sources": [
+      {
+        "label": "Femmes@Numérique — Launch June 2018",
+        "url": "https://www.femmes-numerique.fr/lancement-de-la-fondation-femmesnumerique-en-presence-de-4-ministres-et-de-brigitte-macron/"
+      },
+      {
+        "label": "Femmes@Numérique — Mission",
+        "url": "https://www.femmes-numerique.fr/qui-sommes-nous/"
+      }
+    ],
+    "description": {
+      "nl": "De Franse stichting Femmes@Numérique werd in juni 2018 opgericht onder de Fondation de France. Ze verenigt scholen, verenigingen, bedrijven en instellingen om deelname van vrouwen aan digitale opleidingen en beroepen te vergroten.",
+      "en": "The French foundation Femmes@Numérique was established under the Fondation de France in June 2018. It brings schools, associations, companies and institutions together to increase women’s participation in digital education and careers."
+    },
+    "significance": {
+      "nl": "Het maakt lokale initiatieven schaalbaar en brengt structurele deelname aan digitaal werk onder de aandacht.",
+      "en": "It helps local initiatives scale and brings structural participation in digital careers into focus."
+    },
+    "people": [],
+    "image": "beelden/femmes-numerique.webp",
+    "image_alt": {
+      "nl": "Educatief netwerk met Franse kaart en digitale leerwerkplek",
+      "en": "Education network with French map and digital learning station"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "ifip-gender-ict",
+    "name": "IFIP WG 9.8 – Gender, Diversity and ICT",
+    "kind": "collective",
+    "region": "global",
+    "year": 1984,
+    "period": "1984 early conference roots; group formed later",
+    "status": "active",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "research",
+      "feminist-tech",
+      "computing-history"
+    ],
+    "website": "https://ifiptc9.net/wg-9-8/",
+    "sources": [
+      {
+        "label": "IFIP — Working group aims",
+        "url": "https://ifiptc9.net/wg-9-8/"
+      },
+      {
+        "label": "Finken and Mörtberg — Group history",
+        "url": "https://pure.itu.dk/files/107738013/Finken_M_rtbergwg_9-8.pdf#page=1"
+      }
+    ],
+    "description": {
+      "nl": "De IFIP-werkgroep onderzoekt hoe gender en diversiteit verweven zijn met digitale technologie, ontwerp, werk en samenleving. Haar geschiedenis loopt terug naar de eerste conferentie Women, Work and Computerization in 1984; de werkgroep zelf ontstond later.",
+      "en": "This IFIP working group studies how gender and diversity intersect with digital technology, design, work and society. Its history reaches back to the first Women, Work and Computerization conference in 1984; the working group formed later."
+    },
+    "significance": {
+      "nl": "Het vormt een internationale academische infrastructuur voor onderzoek naar gender en computers.",
+      "en": "It provides international academic infrastructure for research on gender and computing."
+    },
+    "people": [],
+    "image": "beelden/ifip-gender-ict.webp",
+    "image_alt": {
+      "nl": "Interdisciplinair onderzoeksnetwerk met notities en computers",
+      "en": "Interdisciplinary research network with notes and computers"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "eniac-programmers",
+    "name": "The ENIAC programmers",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 1945,
+    "period": "1945–1946 · early programming team",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "coding",
+      "hardware"
+    ],
+    "website": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac",
+    "sources": [
+      {
+        "label": "IEEE Computer Society — Women of ENIAC",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "label": "National Women’s History Museum — Women and Computing",
+        "url": "https://www.womenshistory.org/stories/articles/women-and-computing"
+      }
+    ],
+    "description": {
+      "nl": "Kathleen McNulty, Jean Bartik, Betty Holberton, Marlyn Meltzer, Frances Spence en Ruth Teitelbaum vormden een team dat in 1945 en 1946 een van de vroegste elektronische computers programmeerde. Ze leerden de machine door technische documentatie te bestuderen en ontwikkelden hun eigen programmeerpraktijken.",
+      "en": "Kathleen McNulty, Jean Bartik, Betty Holberton, Marlyn Meltzer, Frances Spence and Ruth Teitelbaum formed a team programming one of the earliest electronic computers in 1945 and 1946. They learned the machine from technical documentation and developed their own programming practices."
+    },
+    "significance": {
+      "nl": "Hun gezamenlijke werk laat de ontwikkeling zien van programmeren als een vak, met een geschiedenis die lang onvoldoende werd erkend.",
+      "en": "Their collective work illustrates the emergence of programming as a profession whose history was long underrecognized."
+    },
+    "people": [
+      {
+        "name": "Kathleen McNulty",
+        "id": "kathleen-mcnulty",
+        "role": {
+          "nl": "Programmeur",
+          "en": "Programmer"
+        },
+        "source": 1
+      },
+      {
+        "name": "Jean Bartik",
+        "id": "jean-bartik",
+        "role": {
+          "nl": "Programmeur",
+          "en": "Programmer"
+        },
+        "source": 1
+      },
+      {
+        "name": "Betty Holberton",
+        "id": "betty-holberton",
+        "role": {
+          "nl": "Programmeur",
+          "en": "Programmer"
+        },
+        "source": 1
+      },
+      {
+        "name": "Marlyn Meltzer",
+        "id": "marlyn-meltzer",
+        "role": {
+          "nl": "Programmeur",
+          "en": "Programmer"
+        },
+        "source": 1
+      },
+      {
+        "name": "Frances Spence",
+        "id": "frances-spence",
+        "role": {
+          "nl": "Programmeur",
+          "en": "Programmer"
+        },
+        "source": 1
+      },
+      {
+        "name": "Ruth Teitelbaum",
+        "id": "ruth-teitelbaum",
+        "role": {
+          "nl": "Programmeur",
+          "en": "Programmer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/eniac-programmers.webp",
+    "image_alt": {
+      "nl": "Vroege elektronische computer met zes symbolische programmeerwerkplekken",
+      "en": "Early electronic computer with six symbolic programming workstations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "mathematical-tables-project",
+    "name": "Mathematical Tables Project",
+    "kind": "initiative",
+    "region": "north-america",
+    "year": 1938,
+    "period": "1938–1947 · later NBS Computational Laboratory",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "mathematics",
+      "data"
+    ],
+    "website": "https://www.nist.gov/mathematics-statistics/prehistory-math-tables-project",
+    "sources": [
+      {
+        "label": "NIST — Project prehistory",
+        "url": "https://www.nist.gov/mathematics-statistics/prehistory-math-tables-project"
+      },
+      {
+        "label": "NIST — Human computers",
+        "url": "https://www.nist.gov/news-events/news/2022/07/spotlight-human-touch-behind-some-our-earliest-calculations"
+      }
+    ],
+    "description": {
+      "nl": "Het New Deal-project in New York begon in 1938 en organiseerde honderden menselijke rekenaars voor wetenschappelijke tabellen. Gertrude Blanch leidde het wiskundige werk; het project werd uiteindelijk opgenomen in het National Bureau of Standards.",
+      "en": "This New Deal project in New York began in 1938 and organized hundreds of human computers to produce scientific tables. Gertrude Blanch directed the mathematical work; it eventually became part of the National Bureau of Standards."
+    },
+    "significance": {
+      "nl": "De verdeling van rekenwerk in kleinere taken is een belangrijk voorbeeld van georganiseerde computation vóór elektronische computers.",
+      "en": "Its division of calculations into smaller tasks is a significant example of organized computation before electronic computers."
+    },
+    "people": [
+      {
+        "name": "Gertrude Blanch",
+        "id": "gertrude-blanch",
+        "role": {
+          "nl": "Wiskundig leider",
+          "en": "Mathematical director"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/mathematical-tables-project.webp",
+    "image_alt": {
+      "nl": "Rijen handgeschreven tabellen en mechanische rekenmachines",
+      "en": "Rows of handwritten tables and mechanical calculators"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "harvard-women-computers",
+    "name": "Harvard Women Astronomical Computers",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 1881,
+    "period": "1881 → twentieth century · glass plate work",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "astronomy",
+      "data"
+    ],
+    "website": "https://platestacks.cfa.harvard.edu/women-at-hco",
+    "sources": [
+      {
+        "label": "Harvard Plate Stacks — Women at HCO",
+        "url": "https://platestacks.cfa.harvard.edu/women-at-hco"
+      },
+      {
+        "label": "Harvard HOLLIS — Observations and calculations",
+        "url": "https://hollisarchives.lib.harvard.edu/catalog/wol00001"
+      }
+    ],
+    "description": {
+      "nl": "Vanaf 1881 namen Harvard-astronomen vrouwen aan om fotografische glasplaten te meten, te ordenen en te bestuderen. Honderden vrouwen hielpen het grote astronomische gegevensarchief opbouwen en interpreteren.",
+      "en": "From 1881 Harvard astronomers hired women to measure, organize and study photographic glass plates. Hundreds of women helped build and interpret the extensive astronomical data archive."
+    },
+    "significance": {
+      "nl": "Hun werk toont hoe dataverwerking, classificatie en archivering samen wetenschappelijke kennis mogelijk maken.",
+      "en": "Their work shows how data processing, classification and archiving jointly enable scientific knowledge."
+    },
+    "people": [
+      {
+        "name": "Anna Winlock",
+        "id": null,
+        "role": {
+          "nl": "Vroege astronomische rekenaar",
+          "en": "Early astronomical computer"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/harvard-women-computers.webp",
+    "image_alt": {
+      "nl": "Sterrenkaarten, glasplaten en handgeschreven waarnemingen",
+      "en": "Star maps, glass plates and handwritten observations"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "west-area-computers",
+    "name": "West Area Computing Unit",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 1943,
+    "period": "1943–1958",
+    "status": "closed",
+    "groups": [
+      "women",
+      "racial-equity"
+    ],
+    "topics": [
+      "computing-history",
+      "mathematics",
+      "data"
+    ],
+    "website": "https://www.nasa.gov/history/langleys-computers-1935-1970/",
+    "sources": [
+      {
+        "label": "NASA — Dorothy Vaughan",
+        "url": "https://www.nasa.gov/people/dorothy-vaughan/"
+      },
+      {
+        "label": "NASA — Langley’s Computers",
+        "url": "https://www.nasa.gov/history/langleys-computers-1935-1970/"
+      }
+    ],
+    "description": {
+      "nl": "De West Area Computing Unit van NACA Langley groeide in 1943 uit een groep zwarte vrouwelijke wiskundigen die door segregatie apart werkten. Dorothy Vaughan leidde het team vanaf 1949. Toen in 1958 segregatie binnen NASA werd opgeheven, gingen veel leden verder in geïntegreerde onderzoeksteams.",
+      "en": "NACA Langley’s West Area Computing Unit developed in 1943 from a group of Black women mathematicians separated by segregation. Dorothy Vaughan led the team from 1949. When segregated units were abolished at NASA in 1958, many members continued in integrated research teams."
+    },
+    "significance": {
+      "nl": "De groep laat zien hoe collectief rekenwerk, technische expertise en de strijd tegen structurele uitsluiting verweven zijn.",
+      "en": "The group shows how collective computation, technical expertise and resistance to structural exclusion intersect."
+    },
+    "people": [
+      {
+        "name": "Dorothy Vaughan",
+        "id": "dorothy-vaughan",
+        "role": {
+          "nl": "Teamleider 1949–1958",
+          "en": "Team leader 1949–1958"
+        },
+        "source": 1
+      },
+      {
+        "name": "Mary Jackson",
+        "id": "mary-jackson",
+        "role": {
+          "nl": "Wiskundige",
+          "en": "Mathematician"
+        },
+        "source": 1
+      },
+      {
+        "name": "Katherine Johnson",
+        "id": "katherine-johnson",
+        "role": {
+          "nl": "Voormalig lid",
+          "en": "Former member"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/west-area-computers.webp",
+    "image_alt": {
+      "nl": "Zwarte vrouwelijke wiskundigen met grafieken en rekenwerk, symbolisch geen portretten",
+      "en": "Black women mathematicians with charts and computation, symbolic not portraits"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "jpl-human-computers",
+    "name": "JPL Human Computers",
+    "kind": "collective",
+    "region": "north-america",
+    "year": 1939,
+    "period": "1939 → transition to electronic computing",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "mathematics",
+      "software"
+    ],
+    "website": "https://www.nasa.gov/centers-and-facilities/jpl/when-computers-were-human/",
+    "sources": [
+      {
+        "label": "NASA — When Computers Were Human",
+        "url": "https://www.nasa.gov/centers-and-facilities/jpl/when-computers-were-human/"
+      },
+      {
+        "label": "JPL — Helen Ling, historical archive",
+        "url": "https://www.jpl.nasa.gov/images/slice-of-history-international-women-in-engineering-day-helen-ling/"
+      }
+    ],
+    "description": {
+      "nl": "Vanaf 1939 werkten vrouwelijke rekenaars bij het Jet Propulsion Laboratory. Hun berekeningen ondersteunden ruimteonderzoek; met de opkomst van elektronische computers werd een deel van het team programmeur. In de jaren zestig begeleidde Helen Ling een rekengroep en ontwikkelde zij software voor wetenschappelijke missies.",
+      "en": "Beginning in 1939 women worked as human computers at the Jet Propulsion Laboratory. Their calculations supported space research; as electronic machines arrived some became programmers. In the 1960s Helen Ling supervised a computing group and developed software for scientific missions."
+    },
+    "significance": {
+      "nl": "Het laat de overgang van menselijke berekeningen naar elektronische softwareontwikkeling zien.",
+      "en": "It illustrates the transition from human calculation to electronic software development."
+    },
+    "people": [
+      {
+        "name": "Barbara Canright",
+        "id": null,
+        "role": {
+          "nl": "Eerste vrouwelijke rekenaar",
+          "en": "First female human computer"
+        },
+        "source": 2
+      },
+      {
+        "name": "Helen Ling",
+        "id": null,
+        "role": {
+          "nl": "Supervisor en programmeur",
+          "en": "Supervisor and programmer"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/jpl-human-computers.webp",
+    "image_alt": {
+      "nl": "Historische rekenwerkplek en ruimteonderzoek met grafieken",
+      "en": "Historical calculation workspace and space research charts"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "greenwich-lady-computers",
+    "name": "Greenwich Lady Computers",
+    "kind": "collective",
+    "region": "europe",
+    "year": 1890,
+    "period": "1890–1895 first group",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "astronomy",
+      "mathematics"
+    ],
+    "website": "https://www.royalobservatorygreenwich.org/articles.php?article=1281",
+    "sources": [
+      {
+        "label": "Royal Observatory Greenwich — Women professionals",
+        "url": "https://www.royalobservatorygreenwich.org/articles.php?article=1281"
+      },
+      {
+        "label": "Royal Society — Lady Computers",
+        "url": "https://royalsociety.org/blog/2025/08/lady-computers/"
+      }
+    ],
+    "description": {
+      "nl": "De eerste groep vrouwelijke professionele rekenaars bij Greenwich werkte vanaf 1890 aan astronomische gegevens en waarnemingen. Onder hen waren Alice Everett en Annie Russell, later Annie Maunder. Het team werkte onder ongelijke arbeidsvoorwaarden.",
+      "en": "The first group of women professional computers at Greenwich worked on astronomical data and observations from 1890. Among them were Alice Everett and Annie Russell, later Annie Maunder. They worked under unequal employment conditions."
+    },
+    "significance": {
+      "nl": "De groep toont hoe vrouwen al vóór elektronische informatica data analyseerden, terwijl erkenning en carrièremogelijkheden beperkt bleven.",
+      "en": "The group shows how women analyzed data before electronic computing, while recognition and professional opportunities remained limited."
+    },
+    "people": [
+      {
+        "name": "Alice Everett",
+        "id": null,
+        "role": {
+          "nl": "Astronomisch rekenaar",
+          "en": "Astronomical computer"
+        },
+        "source": 1
+      },
+      {
+        "name": "Annie Maunder",
+        "id": null,
+        "role": {
+          "nl": "Astronomisch rekenaar",
+          "en": "Astronomical computer"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/greenwich-lady-computers.webp",
+    "image_alt": {
+      "nl": "Victoriaanse sterrenwacht, telescoop, tabellen en logboeken",
+      "en": "Victorian observatory, telescope, tables and logbooks"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "bletchley-women",
+    "name": "Women of Bletchley Park",
+    "kind": "collective",
+    "region": "europe",
+    "year": 1939,
+    "period": "1939–1945 · wartime computing and information work",
+    "status": "historical",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "computing-history",
+      "information-processing",
+      "hardware"
+    ],
+    "website": "https://artsandculture.google.com/story/qgVxQIAxvdB-JA",
+    "sources": [
+      {
+        "label": "Bletchley Park — The women of Bletchley Park",
+        "url": "https://artsandculture.google.com/story/qgVxQIAxvdB-JA"
+      },
+      {
+        "label": "UK National Archives — Women and Colossus",
+        "url": "https://cdn.nationalarchives.gov.uk/documents/education/home-front-1939-1945-part-two.pdf#page=81"
+      }
+    ],
+    "description": {
+      "nl": "Tijdens de Tweede Wereldoorlog vormden vrouwen een groot deel van het personeel bij Bletchley Park. Ze deden informatieverwerking, indexering, taalwerk en bedienden vroege computingmachines, waaronder Colossus.",
+      "en": "During the Second World War women made up much of the workforce at Bletchley Park. Their work included information processing, indexing, language work and operating early computing machines including Colossus."
+    },
+    "significance": {
+      "nl": "Hun werk maakt zichtbaar dat de vroege geschiedenis van computertechnologie ook de geschiedenis van grote teams en vaak anonieme operators is.",
+      "en": "Their work demonstrates that early computing history is also the history of large teams and often anonymous operators."
+    },
+    "people": [],
+    "image": "beelden/bletchley-women.webp",
+    "image_alt": {
+      "nl": "Symbolische operators bij een vroege elektronische computer en archiefkaarten",
+      "en": "Symbolic operators beside an early electronic computer and index cards"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 7
+  },
+  {
+    "id": "codigo-nao-binario",
+    "name": "Código Não Binário",
+    "kind": "organization",
+    "region": "latin-america",
+    "year": 2022,
+    "period": "2022 →",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "ai",
+      "policy"
+    ],
+    "website": "https://codigonaobinario.org/",
+    "sources": [
+      {
+        "label": "Código Não Binário — About",
+        "url": "https://codigonaobinario.org/"
+      }
+    ],
+    "description": {
+      "nl": "Onderzoekt en ontwikkelt technologie en beleid waarin diversiteit en rechtsbescherming centraal staan.",
+      "en": "Researches and develops technology and policy centered on diversity and rights protection."
+    },
+    "significance": {
+      "nl": "Verbindt digitale rechten, inclusiviteit en kritiek op machtsconcentratie bij technologiebedrijven.",
+      "en": "Connects digital rights, inclusion and critique of concentrated tech-industry power."
+    },
+    "people": [],
+    "image": "beelden/codigo-nao-binario.webp",
+    "image_alt": {
+      "nl": "Paars-geel schakelpaneel met beleidsdocumenten",
+      "en": "Purple-yellow circuit board and intersecting policy documents"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "rede-transfeminista-cuidados-digitais",
+    "name": "Rede Transfeminista de Cuidados Digitais (RTCD)",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": 2018,
+    "period": "2018 → documented; current status unverified",
+    "status": "documented",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "feminist-tech"
+    ],
+    "website": "https://www.hrresilience.org/foz-2/",
+    "sources": [
+      {
+        "label": "HR Resilience — RTCD interview",
+        "url": "https://www.hrresilience.org/foz-2/"
+      }
+    ],
+    "description": {
+      "nl": "Verbindt activisten en organisaties die digitale zorg, technische kennis en transparticipatie in besluitvorming versterken.",
+      "en": "Connects activists and organizations strengthening digital care, technical knowledge and trans participation in decision-making."
+    },
+    "significance": {
+      "nl": "Laat zien hoe technologische infrastructuur ook gezamenlijk kan worden beheerd vanuit zorg.",
+      "en": "Shows how technological infrastructure can be collectively governed through care."
+    },
+    "people": [],
+    "image": "beelden/rede-transfeminista-cuidados-digitais.webp",
+    "image_alt": {
+      "nl": "Digitale schilden rond een gedeeld netwerkknooppunt",
+      "en": "Digital shields circling a shared network node"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8,
+    "related": [
+      {
+        "id": "coding-rights",
+        "name": "Coding Rights",
+        "role": {
+          "nl": "Gedocumenteerde netwerkorganisatie",
+          "en": "Documented network organization"
+        },
+        "source": 1
+      },
+      {
+        "id": "marialab",
+        "name": "MariaLab",
+        "role": {
+          "nl": "Gedocumenteerde netwerkorganisatie",
+          "en": "Documented network organization"
+        },
+        "source": 1
+      },
+      {
+        "id": "vedetas",
+        "name": "Vedetas",
+        "role": {
+          "nl": "Gedocumenteerde netwerkorganisatie",
+          "en": "Documented network organization"
+        },
+        "source": 1
+      }
+    ]
+  },
+  {
+    "id": "nijit",
+    "name": "NIJIT: IT Industry LGBTQ+ Network",
+    "kind": "collective",
+    "region": "asia",
+    "year": 2017,
+    "period": "Documented by 2017; exact foundation unknown",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "career",
+      "community",
+      "software"
+    ],
+    "website": "https://nijit.wordpress.com/",
+    "sources": [
+      {
+        "label": "NIJIT — Public network site",
+        "url": "https://nijit.wordpress.com/"
+      },
+      {
+        "label": "NIJIT — Archived contact page",
+        "url": "https://nijit.wordpress.com/contact/"
+      }
+    ],
+    "description": {
+      "nl": "Verbindt LHBTQ+-medewerkers en bondgenoten in Japanse IT-bedrijven voor kennisuitwisseling over inclusieve praktijken. De openbare site noemt deelnemende bedrijven; de exacte oprichtingsdatum is onbekend.",
+      "en": "Connects LGBTQ+ employees and allies across Japanese IT companies to exchange knowledge on inclusion. The public site lists participating companies; the exact founding date is unknown."
+    },
+    "significance": {
+      "nl": "Maakt samenwerking tussen IT-werknemersgroepen mogelijk.",
+      "en": "Enables cooperation across IT employee groups."
+    },
+    "people": [],
+    "image": "beelden/nijit.webp",
+    "image_alt": {
+      "nl": "Verbonden kantoorgebouwen en kleurrijke digitale datapakketjes",
+      "en": "Interconnected office towers and colorful data packets"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "unicorns-in-tech",
+    "name": "Unicorns in Tech",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2014,
+    "period": "2014 →",
+    "status": "active",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "software",
+      "career",
+      "community"
+    ],
+    "website": "https://www.unicornsintech.com/",
+    "sources": [
+      {
+        "label": "Unicorns in Tech — Community history and mission",
+        "url": "https://www.unicornsintech.com/"
+      }
+    ],
+    "description": {
+      "nl": "Organiseert ontmoetingen en kennisuitwisseling voor LHBTIQ+-professionals in technologie.",
+      "en": "Organizes meetups and knowledge exchange for LGBTIQ+ technology professionals."
+    },
+    "significance": {
+      "nl": "Verbindt diverse IT-specialisten met elkaar en met werkgevers die inclusie bevorderen.",
+      "en": "Connects diverse IT specialists with each other and employers working on inclusion."
+    },
+    "people": [],
+    "image": "beelden/unicorns-in-tech.webp",
+    "image_alt": {
+      "nl": "Geometratisch regenboogprisma boven twee codeterminals",
+      "en": "Geometric rainbow prism above two linked code terminals"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "queerjs",
+    "name": "QueerJS",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2019,
+    "period": "2019 Barcelona; events documented through 2025",
+    "status": "documented",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "coding",
+      "javascript",
+      "community"
+    ],
+    "website": "https://queerjs.com/",
+    "sources": [
+      {
+        "label": "QueerJS — Event archive",
+        "url": "https://queerjs.com/"
+      }
+    ],
+    "description": {
+      "nl": "Biedt queer sprekers een podium voor technische talks binnen de JavaScript-gemeenschap. De evenementenreeks is vanaf 2019 gedocumenteerd.",
+      "en": "Offers queer speakers a platform for technical talks in the JavaScript community. The event series is documented from 2019."
+    },
+    "significance": {
+      "nl": "Maakt zichtbaarheid en kennisdeling door queer ontwikkelaars mogelijk.",
+      "en": "Supports visibility and knowledge sharing by queer developers."
+    },
+    "people": [],
+    "image": "beelden/queerjs.webp",
+    "image_alt": {
+      "nl": "Technisch spreekpodium en code-accolades",
+      "en": "Technical presentation podium with code braces"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "qfin",
+    "name": "Queer and Feminist Informatics Network (QFIN)",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2026,
+    "period": "Launched April 2026",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "research",
+      "ai",
+      "hci",
+      "software"
+    ],
+    "website": "https://www.qfinformatics.com/",
+    "sources": [
+      {
+        "label": "QFIN — Network and launch",
+        "url": "https://www.qfinformatics.com/"
+      }
+    ],
+    "description": {
+      "nl": "Verbindt onderzoekers en studenten die queer en feministische perspectieven op informatica ontwikkelen.",
+      "en": "Connects researchers and students advancing queer and feminist perspectives in informatics."
+    },
+    "significance": {
+      "nl": "Brengt onderzoek naar digitale macht, identiteit en inclusieve ontwerpen samen in een academisch netwerk.",
+      "en": "Brings together research on digital power, identity and inclusive design in an academic network."
+    },
+    "people": [],
+    "image": "beelden/qfin.webp",
+    "image_alt": {
+      "nl": "Onderzoekspaper met verbonden knooppunten en interfaces",
+      "en": "Research paper, connected nodes and HCI screen"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "kefir",
+    "name": "Kéfir",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": null,
+    "period": "Founding year unknown; services documented",
+    "status": "documented",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "open-source",
+      "hosting",
+      "feminist-tech"
+    ],
+    "website": "https://kefir.red/indexEN.html",
+    "sources": [
+      {
+        "label": "Kéfir — English service description",
+        "url": "https://kefir.red/indexEN.html"
+      },
+      {
+        "label": "Kéfir — Spanish site",
+        "url": "https://kefir.red/index.html"
+      }
+    ],
+    "description": {
+      "nl": "Bouwt digitale gemeenschapsruimtes met vrije software, onder meer voor hosting, e-mail, documenten en samenwerking. Actuele beschikbaarheid is niet bevestigd.",
+      "en": "Builds digital community spaces with free software, including hosting, email, documents and collaboration. Current availability is not confirmed."
+    },
+    "significance": {
+      "nl": "Geeft maatschappelijke organisaties een alternatief voor commerciële platforms.",
+      "en": "Gives civil society an alternative to commercial platforms."
+    },
+    "people": [],
+    "image": "beelden/kefir.webp",
+    "image_alt": {
+      "nl": "Serveromgeving met gedeelde mailbox en documenten",
+      "en": "Server habitat with shared mailbox and documents"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "vedetas",
+    "name": "Vedetas",
+    "kind": "initiative",
+    "region": "latin-america",
+    "year": null,
+    "period": "2019–2021 research project documented; founding unverified",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "hosting",
+      "networking"
+    ],
+    "website": "https://vedetas.org/",
+    "sources": [
+      {
+        "label": "Vedetas — Server project",
+        "url": "https://vedetas.org/"
+      },
+      {
+        "label": "FIRN — Vedetas research",
+        "url": "https://firn.genderit.org/researcher/vedetas"
+      }
+    ],
+    "description": {
+      "nl": "Ontwikkelde feministische serverdiensten zoals gezamenlijke tekstbewerking en werkte aan internettoegang in een Braziliaanse gemeenschap.",
+      "en": "Developed feminist server services such as shared text editing and worked on internet access in a Brazilian community."
+    },
+    "significance": {
+      "nl": "Verbindt digitale autonomie met daadwerkelijke technische infrastructuur.",
+      "en": "Connects digital autonomy with practical technical infrastructure."
+    },
+    "people": [],
+    "image": "beelden/vedetas.webp",
+    "image_alt": {
+      "nl": "Server met gezamenlijke teksteditor en lokaal draadloos netwerk",
+      "en": "Server with shared editor and wireless community network"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8,
+    "related": [
+      {
+        "id": "feminist-internet-research-network",
+        "name": "Feminist Internet Research Network (FIRN)",
+        "role": {
+          "nl": "Gedocumenteerd onderzoeksproject",
+          "en": "Documented research project"
+        },
+        "source": 2
+      }
+    ]
+  },
+  {
+    "id": "transhackfeminist",
+    "name": "TransHackFeminist (THF!)",
+    "kind": "initiative",
+    "region": "global",
+    "year": 2014,
+    "period": "2014, 2015, 2016 convergence archives",
+    "status": "historical",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "open-source",
+      "privacy",
+      "feminist-tech"
+    ],
+    "website": "https://transhackfeminist.noblogs.org/",
+    "sources": [
+      {
+        "label": "THF! — Event archive",
+        "url": "https://transhackfeminist.noblogs.org/"
+      },
+      {
+        "label": "Calafou — Convergence report",
+        "url": "https://archive.calafou.org/en/content/transhackfeminist-thf-convergence-report.html"
+      }
+    ],
+    "description": {
+      "nl": "Bracht feministische, queer en trans hackers samen om vrije infrastructuur, privacy en technologie kritisch te onderzoeken.",
+      "en": "Brought feminist, queer and trans hackers together to study free infrastructure, privacy and technology critically."
+    },
+    "significance": {
+      "nl": "Ontwikkelde praktijken rond technologische autonomie en gezamenlijk leren.",
+      "en": "Developed practices of technological autonomy and mutual learning."
+    },
+    "people": [],
+    "image": "beelden/transhackfeminist.webp",
+    "image_alt": {
+      "nl": "Draagbare terminals op een buitenhackcamp",
+      "en": "Portable terminals at an outdoor hackcamp"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "heart-of-code",
+    "name": "Heart of Code",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2017,
+    "period": "2017 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "coding",
+      "hardware",
+      "data"
+    ],
+    "website": "https://heartofcode.org/en/about",
+    "sources": [
+      {
+        "label": "Heart of Code — About",
+        "url": "https://heartofcode.org/en/about"
+      }
+    ],
+    "description": {
+      "nl": "Deze Berlijnse werkplaats voor FLINTA-personen biedt ruimte voor gezamenlijk leren programmeren, hardware, beveiliging en creatief experimenteren.",
+      "en": "This Berlin workshop for FLINTA people provides a collaborative space for coding, hardware, security and creative experimentation."
+    },
+    "significance": {
+      "nl": "Maakt praktische toegang tot gereedschap en techniek mogelijk voor mensen die vaak worden uitgesloten.",
+      "en": "Makes practical access to technical tools possible for people often excluded."
+    },
+    "people": [],
+    "image": "beelden/heart-of-code.webp",
+    "image_alt": {
+      "nl": "Soldeerwerkplaats met schakelingen in hartvorm",
+      "en": "Soldering station with circuit paths shaping a heart"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "donestech",
+    "name": "Donestech",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2006,
+    "period": "2006 → historically documented",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "research",
+      "feminist-tech",
+      "digital-rights"
+    ],
+    "website": "https://donestech.net/descifrando-el-codigo-lela",
+    "sources": [
+      {
+        "label": "Donestech — Research project",
+        "url": "https://donestech.net/descifrando-el-codigo-lela"
+      },
+      {
+        "label": "CCCB — Donestech",
+        "url": "https://www.cccb.org/en/w/participants/donestech"
+      }
+    ],
+    "description": {
+      "nl": "Onderzoekt vanuit feministisch actieonderzoek de toegang van vrouwen tot ICT en de praktijken van digitale kunstenaars en activisten.",
+      "en": "Uses feminist action research to study women’s access to ICT and the practices of digital artists and activists."
+    },
+    "significance": {
+      "nl": "Legt verband tussen ervaringen van gebruikers, technologie en machtsverhoudingen.",
+      "en": "Relates users’ experiences to technology and power."
+    },
+    "people": [],
+    "image": "beelden/donestech.webp",
+    "image_alt": {
+      "nl": "Vintagecomputer met veldnotities, datapunten en golfvorm",
+      "en": "Vintage computer, field notes, data points and waveform"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "mz-baltazars-laboratory",
+    "name": "Mz* Baltazar’s Laboratory",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2009,
+    "period": "2009 → documented",
+    "status": "active",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-art",
+      "hardware",
+      "feminist-tech"
+    ],
+    "website": "https://www.mzbaltazarslaboratory.org/mz-baltazars-generationswechselmanifestationsmoment/",
+    "sources": [
+      {
+        "label": "Mz* Baltazar’s Laboratory — Project",
+        "url": "https://www.mzbaltazarslaboratory.org/mz-baltazars-generationswechselmanifestationsmoment/"
+      },
+      {
+        "label": "Mz* Baltazar’s Laboratory — About",
+        "url": "https://www.patreon.com/mzbaltazarslaboratory/about"
+      }
+    ],
+    "description": {
+      "nl": "Combineert een feministische hackerspace met workshops, kunst en onderzoek naar interactie tussen mens en technologie.",
+      "en": "Combines a feminist hackerspace with workshops, art and research into human–technology interaction."
+    },
+    "significance": {
+      "nl": "Laat zien hoe inclusieve werkplaatsen nieuwe vormen van technische en artistieke productie mogelijk maken.",
+      "en": "Shows how inclusive makerspaces enable new forms of technical and artistic production."
+    },
+    "people": [],
+    "image": "beelden/mz-baltazars-laboratory.webp",
+    "image_alt": {
+      "nl": "Interactieve kunstinstallatie met sensoren, licht en digitale loep",
+      "en": "Interactive art installation with sensors, light and digital loupe"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "her-internet",
+    "name": "HER Internet",
+    "kind": "organization",
+    "region": "africa",
+    "year": 2018,
+    "period": "2018 →",
+    "status": "active",
+    "groups": [
+      "women",
+      "queer"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "education"
+    ],
+    "website": "https://www.herinternet.org/about-us/",
+    "sources": [
+      {
+        "label": "HER Internet — About",
+        "url": "https://www.herinternet.org/about-us/"
+      },
+      {
+        "label": "A+ Alliance — Sandra Kwikiriza",
+        "url": "https://aplusalliance.org/member/sandra-kwikiriza/"
+      }
+    ],
+    "description": {
+      "nl": "Komt op voor digitale rechten en internettoegang van structureel uitgesloten vrouwen, met aandacht voor privacy, digitale geletterdheid, veiligheid en vrije meningsuiting.",
+      "en": "Advocates digital rights and internet access for structurally silenced women, focusing on privacy, digital literacy, security and expression."
+    },
+    "significance": {
+      "nl": "Verbindt digitale rechten met de specifieke gevolgen van uitsluiting in Oeganda.",
+      "en": "Connects digital rights to the specific consequences of exclusion in Uganda."
+    },
+    "people": [
+      {
+        "name": "Sandra Kwikiriza",
+        "id": null,
+        "role": {
+          "nl": "Oprichter en directeur",
+          "en": "Founder and executive director"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/her-internet.webp",
+    "image_alt": {
+      "nl": "Open digitaal netwerkvenster beschermd door schild",
+      "en": "Open network window guarded by a shield"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "queer-code-studio",
+    "name": "Queer Code (studio)",
+    "kind": "collective",
+    "region": "north-america",
+    "year": null,
+    "period": "Project documented; founding year unknown",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-art",
+      "coding",
+      "virtual-reality"
+    ],
+    "website": "https://queercode.org/",
+    "sources": [
+      {
+        "label": "Queer Code — Projects and research",
+        "url": "https://queercode.org/"
+      }
+    ],
+    "description": {
+      "nl": "Ontwerpt interactieve computersimulaties, digitale kunst en onderzoek naar code vanuit queer en trans ervaringen.",
+      "en": "Designs interactive computer simulations, digital art and research on code from queer and trans experiences."
+    },
+    "significance": {
+      "nl": "Maakt zichtbaar hoe digitale systemen identiteit en machtsverhoudingen beïnvloeden.",
+      "en": "Makes visible how digital systems shape identity and power."
+    },
+    "people": [],
+    "image": "beelden/queer-code-studio.webp",
+    "image_alt": {
+      "nl": "Virtuele wereld met elkaar kruisende geometrische pixelbanen",
+      "en": "Virtual world with intersecting geometric paths and pixels"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "queer-code-london",
+    "name": "Queer Code London",
+    "kind": "collective",
+    "region": "europe",
+    "year": 2020,
+    "period": "Events documented 2020–2025; founding unknown",
+    "status": "historical",
+    "groups": [
+      "queer"
+    ],
+    "topics": [
+      "coding",
+      "software",
+      "community"
+    ],
+    "website": "https://www.meetup.com/queer-code-london/",
+    "sources": [
+      {
+        "label": "Queer Code London — Public meetup archive",
+        "url": "https://www.meetup.com/queer-code-london/"
+      }
+    ],
+    "description": {
+      "nl": "Hield programmeerworkshops, technische gesprekken en samenwerkbijeenkomsten voor queer programmeurs. Actuele activiteit is niet bevestigd.",
+      "en": "Held coding workshops, technical talks and collaborative sessions for queer programmers. Current activity is not confirmed."
+    },
+    "significance": {
+      "nl": "Bood ruimte om technische vaardigheden en persoonlijke projecten in een ondersteunende omgeving te ontwikkelen.",
+      "en": "Provided space to develop technical skills and personal projects in a supportive environment."
+    },
+    "people": [],
+    "image": "beelden/queer-code-london.webp",
+    "image_alt": {
+      "nl": "Twee terminals met code en koffiemokken",
+      "en": "Two terminals with paired code blocks and coffee mugs"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "red-feminista-ia-lac",
+    "name": "Red Feminista de Investigación en IA para América Latina y el Caribe",
+    "kind": "collective",
+    "region": "latin-america",
+    "year": 2021,
+    "period": "2021–2024 global network phase; regional founding unverified",
+    "status": "documented",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "ai",
+      "data-justice",
+      "research"
+    ],
+    "website": "https://iafeminista.lat/historia/",
+    "sources": [
+      {
+        "label": "Red Feminista — History",
+        "url": "https://iafeminista.lat/historia/"
+      },
+      {
+        "label": "A+ Alliance — Research network",
+        "url": "https://aplusalliance.org/feminist-ai-research-network-2/"
+      },
+      {
+        "label": "UNESCO — Paola Ricaurte",
+        "url": "https://www.unesco.org/ethics-ai/en/ai-ethics-experts-without-borders/paola-ricaurte-quijano?hub=47"
+      }
+    ],
+    "description": {
+      "nl": "Verbindt wetenschappers en lokale gemeenschappen om AI-systemen te ontwikkelen vanuit regionale behoeften, mensenrechten en feministische waarden.",
+      "en": "Connects researchers and local communities to develop AI systems grounded in regional needs, human rights and feminist values."
+    },
+    "significance": {
+      "nl": "Verplaatst het centrum van AI-innovatie naar gemeenschappen die vaak buiten onderzoeksagenda’s vallen.",
+      "en": "Shifts the focus of AI innovation towards communities often excluded from research agendas."
+    },
+    "people": [
+      {
+        "name": "Paola Ricaurte",
+        "id": null,
+        "role": {
+          "nl": "Regionaal coördinator",
+          "en": "Regional coordinator"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/red-feminista-ia-lac.webp",
+    "image_alt": {
+      "nl": "AI-netwerk boven Latijns-Amerika en Cariben met feedbackkaarten",
+      "en": "AI network over Latin America and Caribbean with community feedback cards"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 8
+  },
+  {
+    "id": "nighat-dad",
+    "name": "Nighat Dad",
+    "kind": "person",
+    "region": "asia",
+    "year": 2012,
+    "period": "2012 · Digital Rights Foundation",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "digital-rights",
+      "privacy",
+      "cybersecurity"
+    ],
+    "website": "https://humanrights.berkeley.edu/people/nighat-dad/",
+    "sources": [
+      {
+        "label": "Nighat Dad — Professional or organizational source",
+        "url": "https://humanrights.berkeley.edu/people/nighat-dad/"
+      },
+      {
+        "label": "Nighat Dad — Additional documented source",
+        "url": "https://media.intgovforum.org/en/content/nighat-dad"
+      }
+    ],
+    "description": {
+      "nl": "Dad richtte Digital Rights Foundation in Pakistan op om digitale vrijheid en online veiligheid te bevorderen.",
+      "en": "Dad founded Pakistan’s Digital Rights Foundation to advance online freedom and safety."
+    },
+    "significance": {
+      "nl": "Onder haar leiding ontstond een hulplijn met juridische en digitale veiligheidssteun voor mensen die online geweld ervaren.",
+      "en": "Under her leadership a helpline brought legal and digital-security support to people experiencing online abuse."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "digital-rights-foundation-pk",
+        "name": "Digital Rights Foundation (Pakistan)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/nighat-dad.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Nighat Dad",
+      "en": "Pixel-art portrait of Nighat Dad"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://commons.wikimedia.org/wiki/File:Nighat_Dad_at_the_2023_World_Economic_Forum_(cropped).jpg",
+    "image_credit": "World Economic Forum/Faruk Pinjo, 19 Jan 2023, CC BY 2.0 Reference-based pixel-art adaptation; not an original photograph. Adaptation under CC BY 2.0: https://creativecommons.org/licenses/by/2.0/."
+  },
+  {
+    "id": "neema-iyer",
+    "name": "Neema Iyer",
+    "kind": "person",
+    "region": "africa",
+    "year": 2017,
+    "period": "2017 · Pollicy",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "data",
+      "data-justice",
+      "civic-tech"
+    ],
+    "website": "https://pollicy.org/about/",
+    "sources": [
+      {
+        "label": "Neema Iyer — Professional or organizational source",
+        "url": "https://pollicy.org/about/"
+      },
+      {
+        "label": "Neema Iyer — Additional documented source",
+        "url": "https://neemaiyer.com/about"
+      }
+    ],
+    "description": {
+      "nl": "Iyer richtte Pollicy op, een feministisch civic-techcollectief in Kampala. De organisatie beschrijft registratie in 2016; Iyers eigen terugblik noemt 2017.",
+      "en": "Iyer founded Pollicy, a feminist civic technology collective in Kampala. The organization dates registration to 2016; Iyer’s own retrospective gives 2017."
+    },
+    "significance": {
+      "nl": "Haar werk verbindt datageletterdheid, digitale veiligheid, participatief onderzoek en databeleid in Afrika.",
+      "en": "Her work connects data literacy, digital safety, participatory research and data policy across Africa."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "pollicy",
+        "name": "Pollicy",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/neema-iyer.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Neema Iyer",
+      "en": "Pixel-art portrait of Neema Iyer"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://ccsre.stanford.edu/people/neema-iyer",
+    "image_credit": "Stanford CCSRE named profile photograph, rights not established. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "ada-nduka-oyom",
+    "name": "Ada Nduka Oyom",
+    "kind": "person",
+    "region": "africa",
+    "year": 2016,
+    "period": "2016 · She Code Africa",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "open-source",
+      "mentoring"
+    ],
+    "website": "https://shecodeafrica.org/about",
+    "sources": [
+      {
+        "label": "Ada Nduka Oyom — Professional or organizational source",
+        "url": "https://shecodeafrica.org/about"
+      },
+      {
+        "label": "Ada Nduka Oyom — Additional documented source",
+        "url": "https://artsandculture.google.com/asset/education-ada-nduka-oyom-mohini-ufeli/BQHmxaRy49SnDw?hl=en"
+      }
+    ],
+    "description": {
+      "nl": "Oyom richtte She Code Africa op om programmeeronderwijs en loopbaankansen voor Afrikaanse vrouwen toegankelijker te maken.",
+      "en": "Oyom founded She Code Africa to make coding education and career opportunities more accessible to African women."
+    },
+    "significance": {
+      "nl": "De gemeenschap biedt technische trainingen, mentoring en open-sourceparticipatie.",
+      "en": "The community offers technical training, mentoring and open-source participation."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "she-code-africa",
+        "name": "She Code Africa",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/ada-nduka-oyom.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Ada Nduka Oyom",
+      "en": "Pixel-art portrait of Ada Nduka Oyom"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://artsandculture.google.com/asset/education-ada-nduka-oyom-mohini-ufeli/BQHmxaRy49SnDw?hl=en",
+    "image_credit": "Mohini Ufeli, Google Arts & Culture, reproduction license not established. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "faiza-yousuf",
+    "name": "Faiza Yousuf",
+    "kind": "person",
+    "region": "asia",
+    "year": 2019,
+    "period": "2019 · CodeGirls cohort",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "mentoring"
+    ],
+    "website": "https://www.faizayousuf.com/",
+    "sources": [
+      {
+        "label": "Faiza Yousuf — Professional or organizational source",
+        "url": "https://www.faizayousuf.com/"
+      },
+      {
+        "label": "Faiza Yousuf — Additional documented source",
+        "url": "https://womenintechpk.com/codegirls-graduated-its-3rd-cohort/"
+      }
+    ],
+    "description": {
+      "nl": "Software-engineer Yousuf richtte WomenInTechPK op en is medeoprichter van CodeGirls in Pakistan.",
+      "en": "Software engineer Yousuf founded WomenInTechPK and co-founded CodeGirls in Pakistan."
+    },
+    "significance": {
+      "nl": "Via programmeerbootcamps en professionele netwerken ondersteunt zij de toegang van vrouwen tot technisch werk; in 2019 studeerde opnieuw een cohort af.",
+      "en": "Through coding bootcamps and professional networks she supports women entering technical work; another cohort graduated in 2019."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "codegirls-pakistan",
+        "name": "CodeGirls",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/faiza-yousuf.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Faiza Yousuf",
+      "en": "Pixel-art portrait of Faiza Yousuf"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://agilegatherings.pk/faiza-yousuf/",
+    "image_credit": "Named conference portrait, rights not established. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "naoufel-testaouni",
+    "name": "Naoufel Testaouni",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2016,
+    "period": "2016 · QueerTech origins",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "career",
+      "community",
+      "software"
+    ],
+    "website": "https://medium.com/queertech-montreal/queertech-in-2020-new-careers-program-and-more-ways-to-empower-the-queer-community-in-tech-84fd1f508fb",
+    "sources": [
+      {
+        "label": "Naoufel Testaouni — Professional or organizational source",
+        "url": "https://medium.com/queertech-montreal/queertech-in-2020-new-careers-program-and-more-ways-to-empower-the-queer-community-in-tech-84fd1f508fb"
+      },
+      {
+        "label": "Naoufel Testaouni — Additional documented source",
+        "url": "https://queertech.org/en/resources/1322413"
+      },
+      {
+        "label": "Official project — role confirmation",
+        "url": "https://research.queertech.org/qtresearch"
+      }
+    ],
+    "description": {
+      "nl": "Testaouni is medeoprichter van QueerTech, een Canadese organisatie voor toegang, loopbaanontwikkeling en ondernemerschap voor 2SLGBTQIA+-technologen.",
+      "en": "Testaouni co-founded QueerTech, a Canadian organization supporting access, careers and entrepreneurship for 2SLGBTQIA+ technologists."
+    },
+    "significance": {
+      "nl": "Van een lokale meetup groeide het uit tot een netwerk met mentoring, scholing en ondersteuning van ondernemers.",
+      "en": "Starting as a local meetup, it developed into a network offering mentoring, training and founder support."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "queertech",
+        "name": "QueerTech",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/naoufel-testaouni.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Naoufel Testaouni",
+      "en": "Pixel-art portrait of Naoufel Testaouni"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://innovatewest.tech/speaker/naoufel-testaouni/",
+    "image_credit": "Speaker page primary image; rights not established. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "eustacio-andy-saldana",
+    "name": "Eustacio (Andy) Saldaña",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2020,
+    "period": "2020 · QueerTech careers program",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "career",
+      "community",
+      "mentoring"
+    ],
+    "website": "https://medium.com/queertech-montreal/queertech-in-2020-new-careers-program-and-more-ways-to-empower-the-queer-community-in-tech-84fd1f508fb",
+    "sources": [
+      {
+        "label": "Eustacio (Andy) Saldaña — Professional or organizational source",
+        "url": "https://medium.com/queertech-montreal/queertech-in-2020-new-careers-program-and-more-ways-to-empower-the-queer-community-in-tech-84fd1f508fb"
+      },
+      {
+        "label": "Eustacio (Andy) Saldaña — Additional documented source",
+        "url": "https://queerchamber.ca/event/q-edge/"
+      },
+      {
+        "label": "Official project — role confirmation",
+        "url": "https://research.queertech.org/qtresearch"
+      }
+    ],
+    "description": {
+      "nl": "Saldaña is medeoprichter van QueerTech en hielp het netwerk voor queer en trans professionals in technologie uit te bouwen.",
+      "en": "Saldaña co-founded QueerTech and helped develop the network for queer and trans technology professionals."
+    },
+    "significance": {
+      "nl": "Het programma voor loopbaanontwikkeling bood in 2020 concrete steun aan de toegang tot banen, leiderschap en ondernemerschap.",
+      "en": "Its 2020 careers programme supported access to jobs, leadership and entrepreneurship."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "queertech",
+        "name": "QueerTech",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/eustacio-andy-saldana.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Eustacio (Andy) Saldaña",
+      "en": "Pixel-art portrait of Eustacio (Andy) Saldaña"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://www.meetup.com/blog/author/andy-saldana/",
+    "image_credit": "Meetup named author portrait, rights not established. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "e-c-pizarro-iii",
+    "name": "E.C. Pizarro III",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2021,
+    "period": "2021 · TransTech leadership",
+    "status": "documented",
+    "groups": [
+      "queer",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "digital-design",
+      "career",
+      "community"
+    ],
+    "website": "https://www.ecpizarro.com/about",
+    "sources": [
+      {
+        "label": "E.C. Pizarro III — Professional or organizational source",
+        "url": "https://www.ecpizarro.com/about"
+      },
+      {
+        "label": "E.C. Pizarro III — Additional documented source",
+        "url": "https://transtechsocial.org/watch-in-depth-with-our-executive-director-paths-season-5-finale/"
+      }
+    ],
+    "description": {
+      "nl": "Pizarro, ontwerper en technologiestrateeg, leidde TransTech Social van 2021 tot 2024 en richtte Marsha’s Web op.",
+      "en": "Pizarro, a designer and technology strategist, led TransTech Social from 2021 to 2024 and founded Marsha’s Web."
+    },
+    "significance": {
+      "nl": "Dit werk verbindt digitale ontwerpvaardigheden met loopbaansteun en zichtbaarheid voor transgender en gendernonconforme ondernemers.",
+      "en": "This work connects digital design skills with career support and visibility for transgender and gender-nonconforming entrepreneurs."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "transtech-social",
+        "name": "TransTech Social Enterprises",
+        "role": {
+          "nl": "Voormalig uitvoerend directeur",
+          "en": "Former executive director"
+        },
+        "source": 2
+      }
+    ],
+    "image": "beelden/e-c-pizarro-iii.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van E.C. Pizarro III",
+      "en": "Pixel-art portrait of E.C. Pizarro III"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://www.ecpizarro.com/about",
+    "image_credit": "E.C. Pizarro III professional About page, public hero image cropped to portrait; rights not established. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "sage-sharp",
+    "name": "Sage Sharp",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2020,
+    "period": "2020 · Software Freedom Conservancy",
+    "status": "documented",
+    "groups": [],
+    "topics": [
+      "linux",
+      "open-source",
+      "mentoring"
+    ],
+    "website": "https://sfconservancy.org/news/2020/dec/02/sharp-newest-employee/",
+    "sources": [
+      {
+        "label": "Sage Sharp — Professional or organizational source",
+        "url": "https://sfconservancy.org/news/2020/dec/02/sharp-newest-employee/"
+      },
+      {
+        "label": "Sage Sharp — Additional documented source",
+        "url": "https://archive.fosdem.org/2024/schedule/speaker/8VHSDR/"
+      },
+      {
+        "label": "Official project — role confirmation",
+        "url": "https://www.outreachy.org/contact/contact-us/"
+      }
+    ],
+    "description": {
+      "nl": "Sharp was beheerder van de Linux-kernel USB 3.0-driver en ging in 2020 als specialist diversiteit en inclusie bij Software Freedom Conservancy werken.",
+      "en": "Sharp maintained the Linux kernel USB 3.0 driver and joined Software Freedom Conservancy as a diversity and inclusion specialist in 2020."
+    },
+    "significance": {
+      "nl": "Hun werk verbindt bijdragen aan systeemsoftware met Outreachy-stages en praktische gedragscodetraining voor open-sourceprojecten.",
+      "en": "Their work connects systems software with Outreachy internships and practical code-of-conduct training for open-source projects."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "outreachy",
+        "name": "Outreachy",
+        "role": {
+          "nl": "Programmaontwikkeling",
+          "en": "Program development"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/sage-sharp.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Sage Sharp",
+      "en": "Pixel-art portrait of Sage Sharp"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://www.outreachy.org/contact/contact-us/",
+    "image_credit": "Outreachy named photo, rights not established. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "katta-spiel",
+    "name": "Katta Spiel",
+    "kind": "person",
+    "region": "europe",
+    "year": 2023,
+    "period": "2023 · ACCESSTECH",
+    "status": "documented",
+    "groups": [
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "hci",
+      "accessibility",
+      "research"
+    ],
+    "website": "https://hci.tuwien.ac.at/people/katta-spiel/",
+    "sources": [
+      {
+        "label": "Katta Spiel — Professional or organizational source",
+        "url": "https://hci.tuwien.ac.at/people/katta-spiel/"
+      },
+      {
+        "label": "Katta Spiel — Additional documented source",
+        "url": "https://www.tuwien.at/en/tu-wien/news/press-releases/news/wie-behinderte-ihren-zugang-zu-technik-erleben"
+      }
+    ],
+    "description": {
+      "nl": "Spiel onderzoekt mens-computerinteractie en leidt het ERC-project ACCESSTECH aan TU Wien.",
+      "en": "Spiel researches human-computer interaction and leads the ERC ACCESSTECH project at TU Wien."
+    },
+    "significance": {
+      "nl": "Hun participatieve ontwerponderzoek neemt gehandicapte, neurodivergente en non-binaire perspectieven serieus bij technisch ontwerp.",
+      "en": "Their participatory design research centres disabled, neurodivergent and nonbinary perspectives in technical design."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/katta-spiel.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Katta Spiel",
+      "en": "Pixel-art portrait of Katta Spiel"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://hci.tuwien.ac.at/people/katta-spiel/",
+    "image_credit": "TU Wien HCI named portrait, rights not established. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "os-keyes",
+    "name": "Os Keyes",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2019,
+    "period": "2019 · Ada Lovelace Fellowship",
+    "status": "documented",
+    "groups": [
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "data-justice"
+    ],
+    "website": "https://www.hcde.washington.edu/news/hcde-phd-student-os-keyes-receives-inaugural-ada-lovelace-fellowship-from-microsoft-research",
+    "sources": [
+      {
+        "label": "Os Keyes — Professional or organizational source",
+        "url": "https://www.hcde.washington.edu/news/hcde-phd-student-os-keyes-receives-inaugural-ada-lovelace-fellowship-from-microsoft-research"
+      },
+      {
+        "label": "Os Keyes — Additional documented source",
+        "url": "https://www.dataecologi.es/os-keyes"
+      }
+    ],
+    "description": {
+      "nl": "Keyes onderzocht hoe technologie gender categoriseert; in 2019 kreeg Keyes een Microsoft Ada Lovelace Fellowship voor onderzoek naar bias in gezichtsherkenning.",
+      "en": "Keyes studied how technology categorizes gender; in 2019 Keyes received a Microsoft Ada Lovelace Fellowship for research on bias in facial recognition."
+    },
+    "significance": {
+      "nl": "Werk aan trans-inclusieve onderzoeksmethoden verduidelijkt wat automatische genderclassificatie problematisch kan maken.",
+      "en": "Work on trans-inclusive methodologies clarifies why automated gender classification can be problematic."
+    },
+    "people": [],
+    "related": [],
+    "image": "beelden/os-keyes.webp",
+    "image_alt": {
+      "nl": "Werkillustratie: genderclassificatie en biascontrole",
+      "en": "Editorial work illustration: classification systems and bias audit"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_credit": "The identified University of Washington photograph shows only the back of the subject’s head; no facial likeness is inferred. Work illustration; no face.",
+    "image_reference": "https://www.hcde.washington.edu/news/hcde-phd-student-os-keyes-receives-inaugural-ada-lovelace-fellowship-from-microsoft-research"
+  },
+  {
+    "id": "gabriela-de-queiroz",
+    "name": "Gabriela de Queiroz",
+    "kind": "person",
+    "region": "global",
+    "year": 2012,
+    "period": "2012 · R-Ladies",
+    "status": "documented",
+    "groups": [
+      "women",
+      "trans-nonbinary"
+    ],
+    "topics": [
+      "data",
+      "open-source",
+      "community"
+    ],
+    "website": "https://rladies.org/about-us/history/",
+    "sources": [
+      {
+        "label": "Gabriela de Queiroz — Professional or organizational source",
+        "url": "https://rladies.org/about-us/history/"
+      },
+      {
+        "label": "Gabriela de Queiroz — Additional documented source",
+        "url": "https://k-roz.com/about/"
+      }
+    ],
+    "description": {
+      "nl": "De Queiroz richtte R-Ladies op, nu RLadies+, om minderheidsgenders in de R-programmeergemeenschap te ondersteunen.",
+      "en": "De Queiroz founded R-Ladies, now RLadies+, to support minority genders in the R programming community."
+    },
+    "significance": {
+      "nl": "Haar werk in datawetenschap en open source maakte kennisuitwisseling, mentoring en wereldwijde lokale groepen mogelijk.",
+      "en": "Her work in data science and open source supported knowledge exchange, mentoring and local groups worldwide."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "rladies",
+        "name": "RLadies+ (formerly R-Ladies)",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/gabriela-de-queiroz.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Gabriela de Queiroz",
+      "en": "Pixel-art portrait of Gabriela de Queiroz"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://www.widsworldwide.org/get-inspired/blog/people/gabriela-de-queiroz/",
+    "image_credit": "WiDS Worldwide named speaker profile image, rights not established. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "laura-montoya",
+    "name": "Laura Montoya",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2018,
+    "period": "2018 · LatinX in AI",
+    "status": "documented",
+    "groups": [
+      "racial-equity"
+    ],
+    "topics": [
+      "ai",
+      "research",
+      "mentoring"
+    ],
+    "website": "https://www.latinxinai.org/about",
+    "sources": [
+      {
+        "label": "Laura Montoya — Professional or organizational source",
+        "url": "https://www.latinxinai.org/about"
+      },
+      {
+        "label": "Laura Montoya — Additional documented source",
+        "url": "https://computerhistory.org/profile/laura-montoya/"
+      }
+    ],
+    "description": {
+      "nl": "Montoya werkte als software-engineer en was medeoprichter van LatinX in AI (LXAI), gestart in 2018.",
+      "en": "Montoya worked as a software engineer and co-founded LatinX in AI (LXAI), launched in 2018."
+    },
+    "significance": {
+      "nl": "Het netwerk ondersteunt onderzoek, mentoring en deelname van LatinX-professionals aan AI en machine learning.",
+      "en": "The network supports research, mentoring and participation of LatinX professionals in AI and machine learning."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "latinx-in-ai",
+        "name": "LatinX in AI (LXAI)",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/laura-montoya.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Laura Montoya",
+      "en": "Pixel-art portrait of Laura Montoya"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://data.org/people/laura-montoya/",
+    "image_credit": "data.org named portrait; rights unspecified. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "melina-masnatta",
+    "name": "Melina Masnatta",
+    "kind": "person",
+    "region": "latin-america",
+    "year": 2015,
+    "period": "2015 · Chicas en Tecnología",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "coding",
+      "education",
+      "research"
+    ],
+    "website": "https://chicasentecnologia.org/en/melina_masnatta/",
+    "sources": [
+      {
+        "label": "Melina Masnatta — Professional or organizational source",
+        "url": "https://chicasentecnologia.org/en/melina_masnatta/"
+      },
+      {
+        "label": "Melina Masnatta — Additional documented source",
+        "url": "https://www.penguinlibros.com/co/economia-politica-y-actualidad/244916-ebook-chicas-en-tecnologia-9789871941704"
+      }
+    ],
+    "description": {
+      "nl": "Masnatta richtte in Argentinië mede Chicas en Tecnología op, een organisatie voor toegang van jonge vrouwen tot technologie.",
+      "en": "Masnatta co-founded Chicas en Tecnología in Argentina, an organization promoting young women’s access to technology."
+    },
+    "significance": {
+      "nl": "Haar werk op het snijvlak van onderwijs en technologie helpt leerlingen zelf digitale oplossingen ontwerpen.",
+      "en": "Her work at the intersection of education and technology helps learners design digital solutions themselves."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "chicas-en-tecnologia",
+        "name": "Chicas en Tecnología",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/melina-masnatta.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Melina Masnatta",
+      "en": "Pixel-art portrait of Melina Masnatta"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://chicasentecnologia.org/en/melina_masnatta/",
+    "image_credit": "Official organization named headshot; rights unspecified. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "marina-zhurakhinskaya",
+    "name": "Marina Zhurakhinskaya",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2010,
+    "period": "2010 · GNOME Outreach Program",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "mentoring",
+      "software"
+    ],
+    "website": "https://www.outreachy.org/blog/2022-06-14/remembering-and-honoring-marina-zhurakhinskaya-founder-of-outreachy/",
+    "sources": [
+      {
+        "label": "Marina Zhurakhinskaya — Professional or organizational source",
+        "url": "https://www.outreachy.org/blog/2022-06-14/remembering-and-honoring-marina-zhurakhinskaya-founder-of-outreachy/"
+      },
+      {
+        "label": "Marina Zhurakhinskaya — Additional documented source",
+        "url": "https://sfconservancy.org/news/2020/dec/02/sharp-newest-employee/"
+      }
+    ],
+    "description": {
+      "nl": "Zhurakhinskaya bouwde bij GNOME het Outreach Program for Women verder uit, waaruit Outreachy ontstond.",
+      "en": "Zhurakhinskaya developed GNOME’s Outreach Program for Women, which grew into Outreachy."
+    },
+    "significance": {
+      "nl": "De betaalde stages bieden mensen die met ondervertegenwoordiging en systematische uitsluiting te maken hebben toegang tot vrije softwareprojecten.",
+      "en": "The paid internships open free-software projects to people affected by underrepresentation and systemic exclusion."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "outreachy",
+        "name": "Outreachy",
+        "role": {
+          "nl": "Oprichter en programma-architect",
+          "en": "Founder and program architect"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/marina-zhurakhinskaya.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Marina Zhurakhinskaya",
+      "en": "Pixel-art portrait of Marina Zhurakhinskaya"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://www.outreachy.org/blog/2022-06-14/remembering-and-honoring-marina-zhurakhinskaya-founder-of-outreachy/",
+    "image_credit": "Outreachy named memorial portrait, rights unspecified. Reference-based pixel-art adaptation; not an original photograph."
+  },
+  {
+    "id": "deb-richardson",
+    "name": "Deb Richardson",
+    "kind": "person",
+    "region": "north-america",
+    "year": 1999,
+    "period": "1999 · LinuxChix",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "linux",
+      "open-source",
+      "documentation"
+    ],
+    "website": "https://linuxchix.org/",
+    "sources": [
+      {
+        "label": "Deb Richardson — Professional or organizational source",
+        "url": "https://linuxchix.org/"
+      },
+      {
+        "label": "Deb Richardson — Additional documented source",
+        "url": "https://dria.wordpress.com/"
+      }
+    ],
+    "description": {
+      "nl": "Richardson startte LinuxChix in 1999 als gastvrije online groep voor vrouwen die Linux gebruiken en ontwikkelen.",
+      "en": "Richardson started LinuxChix in 1999 as a welcoming online group for women using and developing Linux."
+    },
+    "significance": {
+      "nl": "De mailinglijsten en later online cursussen maakten leren over programmeren, kernels en websites toegankelijker; later hielp Richardson Mozilla’s ontwikkelaarsdocumentatie opbouwen.",
+      "en": "The mailing lists and later online classes made learning programming, kernels and websites more accessible; Richardson later helped develop Mozilla's developer documentation."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "linuxchix",
+        "name": "LinuxChix",
+        "role": {
+          "nl": "Oprichter",
+          "en": "Founder"
+        },
+        "source": 1
+      }
+    ],
+    "image": "beelden/deb-richardson.webp",
+    "image_alt": {
+      "nl": "Werkillustratie: Linux-terminal, mailinglijsten en documentatie",
+      "en": "Editorial work illustration: Linux kernel terminal and mailing lists"
+    },
+    "image_type": "ai-generated-editorial-illustration",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_credit": "No exact authenticated portrait isolated; work illustration. Work illustration; no face.",
+    "image_reference": "https://linuxchix.org/"
+  },
+  {
+    "id": "karen-sandler",
+    "name": "Karen Sandler",
+    "kind": "person",
+    "region": "north-america",
+    "year": 2014,
+    "period": "2014 · Software Freedom Conservancy",
+    "status": "documented",
+    "groups": [
+      "women"
+    ],
+    "topics": [
+      "open-source",
+      "law",
+      "software"
+    ],
+    "website": "https://sfconservancy.org/news/2014/mar/31/karen-joins/",
+    "sources": [
+      {
+        "label": "Karen Sandler — Professional or organizational source",
+        "url": "https://sfconservancy.org/news/2014/mar/31/karen-joins/"
+      },
+      {
+        "label": "Karen Sandler — Additional documented source",
+        "url": "https://www.law.columbia.edu/faculty/karen-m-sandler"
+      },
+      {
+        "label": "Official project — role confirmation",
+        "url": "https://www.outreachy.org/contact/contact-us/"
+      }
+    ],
+    "description": {
+      "nl": "Sandler werd in 2014 uitvoerend directeur van Software Freedom Conservancy en is medeoprichter van Outreachy.",
+      "en": "Sandler became Executive Director of Software Freedom Conservancy in 2014 and co-founded Outreachy."
+    },
+    "significance": {
+      "nl": "Zij combineert juridische steun voor vrije software met toegang tot open-sourcewerk en pleit voor controleerbare software.",
+      "en": "She combines legal support for free software with access to open-source work and advocates for auditable software."
+    },
+    "people": [],
+    "related": [
+      {
+        "id": "outreachy",
+        "name": "Outreachy",
+        "role": {
+          "nl": "Medeoprichter",
+          "en": "Co-founder"
+        },
+        "source": 3
+      }
+    ],
+    "image": "beelden/karen-sandler.webp",
+    "image_alt": {
+      "nl": "Pixel-artportret van Karen Sandler",
+      "en": "Pixel-art portrait of Karen Sandler"
+    },
+    "image_type": "ai-generated-reference-portrait",
+    "verified": "2026-12-28",
+    "batch": 9,
+    "image_reference": "https://www.law.columbia.edu/faculty/karen-m-sandler",
+    "image_credit": "Columbia Law School named faculty portrait, rights unspecified. Reference-based pixel-art adaptation; not an original photograph."
   }
 ]

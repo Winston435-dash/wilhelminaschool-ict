@@ -24,7 +24,7 @@ The community expands access not only to statistical programming but also to pac
 
 ## People and verified roles
 
-- Gabriela de Queiroz — Founder.[^s1]
+- [Gabriela de Queiroz](gabriela-de-queiroz.en.md) — Founder.[^s1]
 
 ## Sources
 

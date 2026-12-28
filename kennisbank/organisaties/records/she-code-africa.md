@@ -22,6 +22,10 @@ She Code Africa ontstond in Nigeria in 2016 en ondersteunt meisjes en vrouwen me
 
 Het maakt leren programmeren en doorgroeien in de Afrikaanse softwaresector toegankelijker.
 
+## Personen en geverifieerde rollen
+
+- [Ada Nduka Oyom](ada-nduka-oyom.md) — Oprichter.[^s1]
+
 ## Bronnen
 
 [^s1]: [She Code Africa — About](https://shecodeafrica.org/about).

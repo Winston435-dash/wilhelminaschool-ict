@@ -22,6 +22,10 @@ She Code Africa began in Nigeria in 2016 and supports girls and women with techn
 
 It expands pathways into software development across Africa.
 
+## People and verified roles
+
+- [Ada Nduka Oyom](ada-nduka-oyom.en.md) — Founder.[^s1]
+
 ## Sources
 
 [^s1]: [She Code Africa — About](https://shecodeafrica.org/about).

@@ -24,7 +24,7 @@ LinuxChix is een vroeg voorbeeld van zelfgeorganiseerde technische kennisdeling 
 
 ## Personen en geverifieerde rollen
 
-- Deb Richardson — Oprichter.[^s1]
+- [Deb Richardson](deb-richardson.md) — Oprichter.[^s1]
 
 ## Bronnen
 

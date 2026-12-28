@@ -24,7 +24,7 @@ De gemeenschap vergroot niet alleen toegang tot statistisch programmeren, maar o
 
 ## Personen en geverifieerde rollen
 
-- Gabriela de Queiroz — Oprichter.[^s1]
+- [Gabriela de Queiroz](gabriela-de-queiroz.md) — Oprichter.[^s1]
 
 ## Bronnen
 

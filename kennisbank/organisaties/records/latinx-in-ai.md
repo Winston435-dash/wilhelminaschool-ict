@@ -22,6 +22,10 @@ LatinX in AI ontstond in januari 2018 als een vrijwillig netwerk van onderzoeker
 
 Het vergroot de toegang van Latijns-Amerikaanse en diasporaonderzoekers tot internationale kennisuitwisseling over AI.
 
+## Personen en geverifieerde rollen
+
+- [Laura Montoya](laura-montoya.md) — Medeoprichter.[^s1]
+
 ## Bronnen
 
 [^s1]: [LatinX in AI — About](https://www.latinxinai.org/about).

@@ -24,7 +24,7 @@ Het combineert praktische opleiding met bewijs over structurele ongelijkheid.
 
 ## Personen en geverifieerde rollen
 
-- Melina Masnatta — Medeoprichter.[^s3]
+- [Melina Masnatta](melina-masnatta.md) — Medeoprichter.[^s3]
 - Carolina Hadad — Medeoprichter.[^s3]
 - Sofia Contreras — Medeoprichter.[^s3]
 - Mariana Varela — Medeoprichter.[^s3]

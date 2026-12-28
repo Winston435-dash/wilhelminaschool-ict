@@ -24,7 +24,7 @@ It combines hands-on learning with evidence about structural inequality.
 
 ## People and verified roles
 
-- Melina Masnatta — Co-founder.[^s3]
+- [Melina Masnatta](melina-masnatta.en.md) — Co-founder.[^s3]
 - Carolina Hadad — Co-founder.[^s3]
 - Sofia Contreras — Co-founder.[^s3]
 - Mariana Varela — Co-founder.[^s3]

@@ -22,6 +22,10 @@ LatinX in AI began in January 2018 as a volunteer network of researchers, engine
 
 It expands access for Latin American and diaspora researchers to international AI knowledge exchange.
 
+## People and verified roles
+
+- [Laura Montoya](laura-montoya.en.md) — Co-founder.[^s1]
+
 ## Sources
 
 [^s1]: [LatinX in AI — About](https://www.latinxinai.org/about).
