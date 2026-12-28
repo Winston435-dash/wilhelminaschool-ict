@@ -4,6 +4,8 @@ Een zelfstandige, brongebaseerde collectie naast de Cyberlab-portretatlas. De ke
 
 [Open kennisbank op GitHub Pages](https://winston435-dash.github.io/wilhelminaschool-ict/kennisbank/)
 
+**[MCP-server / API voor onderzoekers en AI-assistenten](../mcp-server/README.md)** — raadpleeg de volledige portretatlas en gemeenschapsindex vanuit een MCP-client of een REST-interface.
+
 ## Eerste drie proefprofielen
 - [Ada Lovelace](personen/ada-lovelace.md) — Directe computerpionier
 - [Joy Buolamwini](personen/joy-buolamwini.md) — Directe bijdrage aan AI en algoritmische rechtvaardigheid

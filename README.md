@@ -8,6 +8,8 @@ Een praktisch, herbruikbaar lespakket voor groep 6–8, ontwikkeld vanuit nascho
 
 ## Start hier
 
+**[MCP-server voor AI-assistenten](mcp-server/README.md)** — doorzoek de tweetalige portretatlas en gemeenschapsindex met bronverwijzingen, zonder de website te wijzigen.
+
 **Snel naar:** [Mappenkaart](#mappenkaart--hoe-zit-het-pakket-in-elkaar) · [Lesmateriaal](#een-kijkje-in-het-lesmateriaal) · [Digitale geletterdheid](#doorlopende-lijn-digitale-geletterdheid) · [Werken met een AI-agent](#verder-bouwen-met-een-ai-agent)
 
 ### Mappenkaart — hoe zit het pakket in elkaar?
